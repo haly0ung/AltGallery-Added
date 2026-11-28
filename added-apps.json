@@ -228,6 +228,30 @@
       "minOSVersion": "16.0"
     },
     {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "subtitle": "第三方 Bilibili 客户端",
+      "localizedDescription": "原生第三方 Bilibili 客户端（SwiftUI，iOS 17+，Liquid Glass，mpv/AVPlayer）。安装前需对 IPA 签名。",
+      "iconURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/icon.png",
+      "tintColor": "#3F8DF5",
+      "versions": [
+        {
+          "version": "1.0.47",
+          "date": "2026-11-28T13:28:53Z",
+          "localizedDescription": "**弹窗与动画**\n\n- 评论输入框和发弹幕输入栏改用系统键盘机制：输入框跟着键盘一起升起和收回，不再跳动、错位或留白；表情、更多、弹幕样式面板直接换到键盘的位置，切换时工具栏不动，点文字即可切回键盘。\n- 评论详情、对话列表、选集、更多内容、展开的播放列表改为系统面板：停在播放器下方，视频保持可见，可下拉关闭，进入下一级也有系统动画。\n- 直播间竖屏的高能用户、醒目留言、弹幕屏蔽等面板，以及动态页的 UP 主面板，改为系统面板。\n- 下拉刷新改为系统样式。\n- 图片查看器改用系统分页滑动；观看历史和云收藏的搜索改为系统搜索框；多选和保存操作栏改为系统底部工具栏。\n- 全屏发弹幕面板打开时，键盘与面板同时弹出。\n\n**更新提醒**\n\n- 修复 GitHub 版不再提醒新版本的问题：回到前台时也会检查（至多每 6 小时一次），提醒不再被其他弹层挡住，GitHub 接口访问失败时改从发布附件读取版本信息。\n\n**搜索**\n\n- 搜索结果各分类页加上左右留白，专栏、直播间、用户和视频结果不再贴边，各页风格统一。\n- 修复切换搜索分类和结果加载时的掉帧。\n\n**播放**\n\n- 修复视频暂停后接续播放时，横版封面一直盖在画面上的问题；竖屏视频不再用横版封面占位。\n\n**iPhone Duo 与大屏**\n\n- 动态页分类栏、视频详情左右分栏的标签栏、搜索结果分类栏、动态详情操作栏改为悬浮液态玻璃胶囊。\n- 动态列表在侧边栏旁留出间隙。\n- 视频详情左右分栏和直播间放大时隐藏系统状态栏。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.47/LiLite-1.0.47-unsigned.ipa",
+          "size": 28875149,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.47",
+      "versionDate": "2026-11-28T13:28:53Z",
+      "size": 28875149,
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.47/LiLite-1.0.47-unsigned.ipa",
+      "minOSVersion": "17.0"
+    },
+    {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
@@ -406,6 +430,17 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
       "notify": true,
       "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.2.0"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "LiLite 1.0.47 · 28 Nov 2026",
+      "identifier": "LiLite-release-v1.0.47",
+      "caption": "LiLite 1.0.47 is available.",
+      "date": "2026-11-28T13:28:53Z",
+      "tintColor": "#3F8DF5",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.47"
     },
     {
       "appID": "com.jbdotparty.Erosion",
