@@ -324,6 +324,30 @@
       "minOSVersion": "17.0"
     },
     {
+      "name": "RubyReel",
+      "bundleIdentifier": "com.example.RubyReel",
+      "developerName": "mengangs",
+      "subtitle": "iOS 26+ 原生暗夜短剧影院",
+      "localizedDescription": "iOS 26+ 原生 Liquid Glass 暗夜短剧影院：私人观影档案与记忆馆、三槽位极速预加载、离线无网秒播。安装前需对 IPA 签名。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/RubyReel/icon.png",
+      "tintColor": "#FF2338",
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-11-28",
+          "localizedDescription": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/mengangs/RubyReel/main/docs/images/icon.png\" width=\"108\" alt=\"Ruby\">\n</p>\n\n> *Every Story, Every Heartbeat.*\n>\n> **RubyReel v1.3.0** 围绕「私人观影档案」与「沉浸式交互细节」进行了全面扩展。在不打破一屏静谧黑金秩序的前提下，全新引入纯本地观影回顾、3D 观影记忆馆、实体影院票根、详情页内联剧评与 120Hz 实时弹幕预览引擎。\n\n### 全新体验\n\n**观影回顾 · 私人月度与年度档案**\n- **纯本地观影账本**：按日、时段、来源、画质与倍速静默记录真实有效观看时长，100% 离线存储于本机，首次升级自动归档既有观影进度，并无缝接入「存储与备份」导出恢复。\n- **暗夜杂志级数据呈现**：无描边暗调微倾斜剧照首屏、可交互海报月历（轻点日期直览当日片单并一键续播）、正片与刷一刷双源每日时长柱状图、6 格无框瑞士风本月洞察，以及 53 周整数像素对齐的纯平红宝石年度足迹热力点阵。\n- **暗夜典藏分享画报**：一键生成 `3×` 高清全出血影院风月度回顾长图，支持直接保存相册或系统分享。\n\n**观影记忆馆 · 时光轴、海报墙与黑白胶片**\n- **3D 透视时光轴与机械刻度拨盘**：120Hz 透视层叠海报流与底部精密横向刻度尺 1:1 双向联动，跨越剧目附带清脆机械触感反馈，背景随焦点剧目防抖柔暗渐变。\n- **全出血不对称杂志海报墙**：严格保持 `3:4` 竖版构图比例的极细纯黑窄缝拼贴网格，沉浸展现每一部看过的剧集。\n- **黑白银盐胶片「回忆」放映**：全屏黑幕淡入淡出切入高对比黑白三列漂移胶片墙，以纪实字幕节拍回放属于你的观影里程碑。\n- **实体影院观影票根**：在「观影记忆馆」与「我的收藏」轻点剧目即可展开暗夜双段式电影票根，内置冲孔撕裂线、确定性票号、三列观影排期与低调烫银矢量条形码。\n\n**详情页「选集 | 剧评」同行双 Tab**\n- 详情页新增零额外网络延迟的综合评分与精选剧评，采用「选集 | 剧评」同行平滑切换，既保留首屏即点选集的利落节奏，又支持原地完整展开长评并按热度或最新重排；轻点首屏暖香槟金评分可直达剧评区并自动避让吸顶导航栏。\n\n### 重构与精修\n- **「我的」页档案无损升级**：完整保留黑金红宝石塔罗卡片与静谧留白，新增无框「观影回顾」入口，并将卡片底沿「追剧 / 收藏 / 历史 / 缓存」全面升级为本页专属高定子视图（在追与完结典藏、纯粹海报收藏墙、观影记忆馆、离线缓存空间管理）。\n- **120Hz 弹幕实时效果预览**：彻底重构播放器与设置页的弹幕预览视窗，实现轨道密度（2 / 4 / 6 轨）、滚动速度、显示区域与字幕避让、不透明度、总开关以及自定义屏蔽词的 6 维实时联动。\n- **视觉一致性提纯**：统一新模块原生无衬线排版层级，清零暗底卡片描边与冗余装饰图标，优化空月份默认态与离线列表交互细节。\n\n### 平台说明与安装校验\n- **支持平台**：目前仅提供 **iOS 版本（需 iOS 26.0 及以上，暂不支持旧版 iOS）**；后续将持续打磨体验并推出 **tvOS** 版本。\n- **安装方式**：本版本提供纯净无签名 `.ipa` 分发包，兼容 **AltStore / SideStore / Sideloadly / 全能签** 等常规自签工具安装。\n- **赞助支持（爱发电）**：[https://afdian.com/a/mengangs](https://afdian.com/a/mengangs)\n\n| 资产文件 | 大小 | SHA-256 |\n| :--- | :--- | :--- |\n| `RubyReel-v1.3.0-unsigned.ipa` | `17.41 MB` | `c867eece8db6fd3fce78be3a55c86763718ab7c0f759d7d83ef0b4df70ec3f5a` |",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+          "size": 18250626,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.3.0",
+      "versionDate": "2026-11-28",
+      "size": 18250626,
+      "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+      "minOSVersion": "26.0"
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
@@ -441,6 +465,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
       "notify": true,
       "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.47"
+    },
+    {
+      "appID": "com.example.RubyReel",
+      "title": "RubyReel 1.3.0 · 28 Nov 2026",
+      "identifier": "RubyReel-release-v1.3.0",
+      "caption": "RubyReel 1.3.0 is available.",
+      "date": "2026-11-28T06:46:29Z",
+      "tintColor": "#FF2338",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/RubyReel/images/news.png",
+      "notify": true,
+      "url": "https://github.com/mengangs/RubyReel/releases/tag/v1.3.0"
     },
     {
       "appID": "com.jbdotparty.Erosion",
