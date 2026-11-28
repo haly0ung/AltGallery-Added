@@ -1,0 +1,46 @@
+# altgen config for the LiLite AltStore source.
+# Run: uvx altgen -c config.toml
+# LiLite (轻哩): native third-party Bilibili client for iPhone/iPad
+# (SwiftUI, iOS 17+, Liquid Glass, mpv/AVPlayer).
+#
+# NOTE: this app lives in added/ (not apps/) — small-source-only.
+# Only the added-apps workflow regenerates and merges it into added-apps.json.
+# NOTE: the release IPA is UNSIGNED — sign with your own certificate in your
+# signer before installing.
+
+[github]
+repo = "liuliuya2333/LiLite"
+
+[source]
+name = "LiLite"
+subtitle = "LiLite AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for LiLite"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/icon.png"
+website = "https://github.com/liuliuya2333/LiLite"
+tint_color = "#3F8DF5"
+
+[app]
+name = "LiLite"
+bundle_identifier = "com.liuliuya.PiliNative"
+developer_name = "liuliuya2333"
+subtitle = "第三方 Bilibili 客户端"
+description = "原生第三方 Bilibili 客户端（SwiftUI，iOS 17+，Liquid Glass，mpv/AVPlayer）。安装前需对 IPA 签名。"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/icon.png"
+tint_color = "#3F8DF5"
+min_os_version = "17.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# asset_pattern is a regex (not glob): every release ships an unsigned IPA
+# named LiLite-<version>-unsigned.ipa, plus a LiLite-source.json that must
+# not match.
+asset_pattern = 'LiLite-.*-unsigned\.ipa$'
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png"
+
+[output]
+path = "apps.json"
