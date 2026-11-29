@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "2.9.3",
-          "date": "2026-11-28T18:01:10Z",
-          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：参考 Google Chrome源代码，新增一些内容\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.3/APP_2.9.3.ipa",
-          "size": 54932311,
+          "version": "2.9.7",
+          "date": "2026-11-29T17:45:38Z",
+          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n新增：一些功能\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.7/APP_2.9.7.ipa",
+          "size": 63789535,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "2.9.3",
-      "versionDate": "2026-11-28T18:01:10Z",
-      "size": 54932311,
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.3/APP_2.9.3.ipa",
+      "version": "2.9.7",
+      "versionDate": "2026-11-29T17:45:38Z",
+      "size": 63789535,
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.7/APP_2.9.7.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -88,18 +88,18 @@
       "tintColor": "#EC4949",
       "versions": [
         {
-          "version": "0.1.3",
-          "date": "2026-11-27T06:37:17Z",
-          "localizedDescription": "### 新增\n\n- 新增波点音乐：支持波点音乐 App 扫码登录与会员状态；首页按波点发现页展示个性化歌单、偶遇心动单曲、宝藏歌单库、心动收藏相似推荐、你的主题歌单与波波排行榜，「每日推荐」对应潮趣日推，并提供私人漫游按钮；搜索歌曲、歌手、专辑与歌单，并提供搜索建议与热搜；歌单广场分类、歌单、专辑与歌手页、私人漫游、歌曲评论、逐字歌词；我的歌单的新建、删除、重命名与增删歌曲，收藏歌单与专辑、关注歌手、红心收藏；「最近播放」读取波点账号的播放历史，在 Coda 里起播的歌也会同步到波点手机端的最近播放。\n- 歌词自动优选与手动切换来源新增波点音乐，其他平台的歌曲也可匹配波点的逐字歌词。\n- 新增「设置 → 自定义音源」：可从文件或链接导入Lx自定义音源。\n\n### 修复\n\n- 修复 Mac 主窗口在内容区按住拖动（含触控板单指拖动）时整个窗口跟着移动的问题，现在只有顶部标题栏可以拖动窗口。\n\n### 改进\n\n- iPhone 与竖屏播放详情页的歌词、评论、待播清单与加入歌单改为互相独立的页面：从封面直接切到对应面板，关闭后直接回到封面，不再途经歌词页。\n- Mac 与 iPad 宽屏播放详情页左侧按屏幕高度自适应：封面、歌曲信息、进度条与播放控件随可用高度同步缩放，多余空间均分到上下两侧，不再在 4:3 iPad、4:3 与 5:4 外接显示器或竖放显示器上留下大块空白。\n- 改善 iPadOS 26 等系统上的窗口与转场流畅度：底部播放栏与播放详情页的进度条由逐帧刷新改为每秒 30 次，逐字歌词也不再让屏幕维持高刷新率；进入后台卡片、下拉控制中心等应用不在前台时，播放页背景动画、逐字歌词与进度条暂停，回到前台后恢复。\n- 打开和关闭播放详情页、以及应用不在前台时，歌词列暂时取消逐行模糊，转场结束后恢复，减轻 iPad 横屏歌词较多时的转场卡顿；非当前歌词行去掉不可见的阴影。\n- 优化推荐页在窗口缩放与转场时的卡顿：歌单播放量角标改为纯色底，不再为每个角标实时模糊背景；顶部大卡片与歌单、专辑封面卡各自合成为单张图像绘制。\n- 侧边栏、底部播放栏等玻璃表面在指针悬停时高光跟随指针，按钮按下时有弹性形变并回弹。\n- QQ 音乐（QQ、QQ 音乐 App 扫码）与酷狗音乐扫码登录支持单设备切屏：切到官方 App 扫码期间网络中断不再直接报错，回到 Coda 后沿用原二维码继续等待确认；iOS 上提示可截图二维码到官方 App 相册识别，并说明可能同时需要另一个设备用以登录，微信扫码则提示可能不支持相册识别。\n\n---\n\n### macOS 安装说明 / Installing on macOS\n\n本版 Mac 应用未经 Apple 公证（ad-hoc 签名）。首次打开时 macOS 会提示无法验证开发者：\n\n1. 解压 `Coda-*.zip`，把 **Coda** 拖到「应用程序」。\n2. 双击打开，出现提示后点「完成」。\n3. 打开「系统设置 → 隐私与安全性」，在页面下方点「仍要打开」，输入密码确认。\n\n也可以在终端移除下载隔离标记后直接打开：\n\n```sh\nxattr -dr com.apple.quarantine /Applications/Coda.app\n```\n\nThis build is ad-hoc signed and not notarized. After the first launch is blocked, open **System Settings → Privacy & Security** and click **Open Anyway**, or run the command above.",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.3/Coda-iOS-0.1.3.ipa",
-          "size": 8828035,
+          "version": "0.1.4",
+          "date": "2026-11-29T19:36:07Z",
+          "localizedDescription": "### 新增\n\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\n\n### 修复\n\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，而不是直接跳过歌曲。\n- 修复 Mac 上官方音频流中断后直接跳过、不尝试其他音源的问题。\n- 修复 iOS 与 iPadOS 上「设置 → 自定义音源 → 从文件导入」时点击音源文件没有反应、无法选中的问题：文件选择改用系统文档选择器，任意文件均可选中，选好后点右上角「打开」确认，选中的文件会先复制到应用内再读取；同时支持一次导入多个音源。\n- 修复播放页歌词有时闪烁、突然放大、消失的问题：开始播放、拖动进度与重新校准时不再重建当前行；逐字歌词激活前后使用同一套排版，不会重新折行；Mac 上滑出的歌词行不再提前消失；播放时钟的微小抖动不再让歌词来回跳行。\n- 修复播放页歌词换行与逐字动画掉帧的问题：逐字动画提高到每秒 60 帧，只重绘正在变化的文字；换行动画不再从错误的位置起步。\n\n### 改进\n\n- 网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐统一为同一条播放链路：官方音源 → 自定义音源 → 其他平台 → 试听片段；汽水音乐登录失效等情况也会继续尝试其他音源。\n- 播放失败时逐项说明原因，例如登录已失效、需要会员、连接超时、音源脚本返回的错误等，不再只提示「无法播放」。\n- 重做播放详情页背景的律动：取色与画面沿用此前由专辑封面多层旋转、融合而成的流动效果；音乐频谱细分为 6 个频段（底鼓、贝斯、中低频、人声、高中频、空气感），各自驱动画面中的一块区域，以局部放大、扭转、椭圆形变与外移表现节奏，底鼓与贝斯带动画面整体舒张；频段只改变形状，不再叠加颜色与提亮；底鼓与旋律起音的放大约为此前的四成，扭曲与微转约为此前的六成，且在数帧内渐入而非一帧跳到最大，减轻此前背景随节奏一闪一跳的刺眼感；暂停时形变缓缓回落而不是突然消失。\n\n---\n\n### macOS 安装说明 / Installing on macOS\n\n本版 Mac 应用未经 Apple 公证（ad-hoc 签名）。首次打开时 macOS 会提示无法验证开发者：\n\n1. 解压 `Coda-*.zip`，把 **Coda** 拖到「应用程序」。\n2. 双击打开，出现提示后点「完成」。\n3. 打开「系统设置 → 隐私与安全性」，在页面下方点「仍要打开」，输入密码确认。\n\n也可以在终端移除下载隔离标记后直接打开：\n\n```sh\nxattr -dr com.apple.quarantine /Applications/Coda.app\n```\n\nThis build is ad-hoc signed and not notarized. After the first launch is blocked, open **System Settings → Privacy & Security** and click **Open Anyway**, or run the command above.",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
+          "size": 8940737,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.1.3",
-      "versionDate": "2026-11-27T06:37:17Z",
-      "size": 8828035,
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.3/Coda-iOS-0.1.3.ipa",
+      "version": "0.1.4",
+      "versionDate": "2026-11-29T19:36:07Z",
+      "size": 8940737,
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -165,18 +165,18 @@
       "tintColor": "#60CDFF",
       "versions": [
         {
-          "version": "3.2.0",
-          "date": "2026-11-28T14:12:09Z",
-          "localizedDescription": "# HGhubX v3.2.0\r\n\r\nHGhubX 3.2.0 正式版：新增 MacCMS v10 订阅源导入与端到端可用性探测、自定义跳过片头与 5 秒可取消跳过片尾倒计时、缓冲实时网速、全量诊断日志原生分享、源自定义排序标签、评论触底自动加载与按源分桶片库，同时修复切源后线路与个人页错乱、限区/超时源长时间无提示转圈、重复刷新叠提示卡片及全端交互细节；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\r\n\r\n## 新增与优化\r\n1. **MacCMS v10 订阅清单导入与端到端测活（#309）**：在「设置 → 视频源管理」与首启「导入视频源」支持导入 Base58 / Base64 / JSON（`{ api_site }`）及 TVBox `type: 1` 订阅清单，自动探测叶分类并隐藏空专题；新增「测试可用性」「停止测试」「一键选可用」「仅看可用」，端到端实测接口与直链片源连通性并实时反馈延迟与本地化失败原因；统一扫码与深链对订阅清单的识别，并对 TV / 局域网单源入口误传订阅清单提供明确引导；批量移除源新增内联二次确认并保持搜索筛选栏可见。\r\n2. **自定义跳过片头与 5 秒可取消跳过片尾（#309）**：在「设置 → 播放设置」新增「跳过片头 / 跳过片尾」（`0–600s`、默认 `0`，支持快捷挡位与自定义秒数）；到达片尾跳过窗口时展示 5 秒可取消倒计时胶囊，支持随时「取消」本次跳过或「立即下一集」，跨集保留跳过提示。\r\n3. **缓冲实时网速与限区/超时快速提示（#309）**：Rust 媒体代理层流式统计接收速率，在缓冲转圈下方按需展示实时网速（持续 `0 KB/s` 超过 2.5 秒置琥珀色提示）；媒体代理透传上游 `403`/`404`/`410`/`451`，并将 22 秒内未响应的黑洞或限区请求收口为 `504`，前端对 `403`/`451` 与 `504` 清单超时快速失败并提示切换网络或视频源，同时保留 `404`/`410` 的 4 次有界恢复契约。\r\n4. **全量诊断日志一键原生分享（#309）**：在「设置 → 播放与网络诊断」新增「分享全量诊断日志」，打通 Android（`FileProvider` + 系统分享面板）、iOS / iPadOS（原生 `UIActivityViewController`）、HarmonyOS（含鸿蒙 PC 原生分享/保存桥接）与桌面端导出；本地化日志导出与分享报错，修复移动端失败时误报「已保存」及私有路径暴露。\r\n5. **源自定义排序标签、评论自动加载与页面交互统一（#310）**：\r\n   - `catalog.channels` / `catalog.shortcuts` 的 `sorts` 支持 `{ key, name, default? }` 对象形态，按源声明顺序展示自定义文案并支持指定默认排序标签（兼容旧字符串数组）。\r\n   - 评论面板移除底部「查看更多」按钮，滚动接近底部自动加载下一页并在末页展示「— 到底啦 —」。\r\n   - 统一分类/标签/作者页默认排序入口为 `IFilter` 图标；无服务端排序标签的快捷频道将排序入口收入顶栏并移除冗余空行；作者列表页顶栏新增搜索入口；搜索页「搜索历史」标题补齐红色时钟图标；「我的」页右上角设置入口升级实心齿轮图标。\r\n6. **按源分桶的本地片库与全端交互打磨（#309）**：未登录本地片库（`hghubx_source_library_v1`）按当前视频源独立隔离，避免切源后收藏与历史串源；移动端浮空导航栏升级液态玻璃材质与动态高光（支持系统降低透明度与高对比度自动回退），左缘侧滑返回支持动态跟手并反显真实上一页预览，显著优化页签滑切顺滑度。\r\n\r\n## 修复\r\n1. **切换自定义源回主源后个人页报错（#309）**：跨源共享 `TRUSTED_MIRRORS` 且未恢复目标源持久化线路 -> 按 `source_id` 隔离镜像与线路状态，切回主源时自动恢复持久化线路并推进会话代次。\r\n2. **地区受限或黑洞 CDN 长时间卡在「正在加载 · 0 KB/s」（#309）**：上游长时间无响应触发 Android `wry` 自定义协议 30 秒通道超时丢响应，导致前端持续重试 -> 将 Rust 媒体抓取总超时收口至 22 秒并映射为 HTTP `504`，前端 24 秒清单超时内快速弹出地区或网络受限提示。\r\n3. **首页与收藏连续刷新叠出多张提示卡片、切回「我的」重复加载收藏详情（#310）**：连点首页刷新或连续下拉收藏会叠出多张重复提示，切页再返回「我的」会重新拉取收藏详情 -> 首页与收藏刷新提示改为单槽覆盖（`home-refresh` / `favorite-refresh`），离开「我的」保留已校验收藏集合，仅首次进入补齐缺失详情。\r\n4. **远程导入源网络不通与网页链接报错不明确（#280）**：导入远程视频源或订阅链接遇到超时/DNS/连接/代理异常时曾沿用「切换线路」文案，误贴 HTML 网页或较大订阅易撞 512 KB 上限 -> 导入链路统一提示网络/代理问题及本地文件或口令替代方案（首启页直达「网络与代理设置」），远程拉取上限对齐至 1 MB（单源仍保持 512 KB），并直接识别提示 HTML 网页响应。\r\n5. **移动端、平板与鸿蒙平台边界交互问题（#309）**：修复平板横屏误触发强制旋转全屏、宽屏长按倍速引导弹窗布局、长作者名溢出、鸿蒙首启协议与全栈返回键拦截，以及左缘侧滑返回与页内横滑/底层搜索的手势冲突。\r\n\r\n## 安装与兼容提示\r\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 `.rpm`；Android 提供按 ABI 分包签名 APK（`versionCode=3002000`）；iOS 提供已 ad-hoc 签名的 `.ipa`（需自行重签侧载安装）；HarmonyOS 提供未签名的 `HGhubX_3.2.0_ohos_arm64_unsigned.hap`（需自行签名后安装）。\r\n- 支持从 `v3.0.0`–`v3.1.2` 直接覆盖安装，所有已导入的视频源、收藏、观看记录与偏好设置均予保留。\r\n\r\n## 致谢\r\n- 感谢 @zxsos、@makisekurisu-jp 与所有参与 MacCMS 订阅测活、全端真机联调与 UX 反馈的社区成员。\r\n\r\n## 验证\r\n- 本地全量通过 `pnpm build`、`make test-tv`、`cargo test --lib`（110 passed）、`pnpm test:smoke`（24/24）、`node scripts/test-tv-remote.mjs`（14/14）、`check-i18n`（1038 条）、`check-doc-links`（336 条链接）、`check-size-budgets`、`check-version-sync`（`3.2.0` / `versionCode=3002000`）与 `check-shell-purity`（`0 site-specific references`），并已完成 Android 手机、平板 与 Linux 桌面真机实测；GitHub Actions `CI`、`TV CI` 与 `Release` 工作流执行全平台构建发布。",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
-          "size": 5320793,
+          "version": "3.2.1",
+          "date": "2026-11-29T15:39:47Z",
+          "localizedDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退链。\n\n## 修复\n1. **竖屏播放自动或手动切横屏跳成别的视频（#337、#341）**：竖屏刷到第 2 条及以上视频后，自动旋转或手动点「全屏」进入横屏时旋转回调曾按已缩小或已归零的 `scrollTop / clientHeight` 反算索引导致跳片 -> 移除旋转回调里的索引反算并加入全屏态同步与 `ResizeObserver` 高度变化重锚，横竖屏切换稳定保持当前视频。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 `.rpm`；Android 提供按 ABI 分包签名 APK（`versionCode=3002001`）；iOS 提供已 ad-hoc 签名的 `.ipa`（需自行重签侧载安装）；HarmonyOS 提供未签名的 `HGhubX_3.2.1_ohos_arm64_unsigned.hap`（需自行签名后安装）。\n- 支持从 `v3.0.0`–`v3.2.0` 直接覆盖安装，所有已导入的视频源、收藏、观看记录与偏好设置均予保留。\n\n## 致谢\n- 感谢 @zxsos 与问题反馈者 `fanwenwow-wow`。\n\n## 验证\n- 本地通过 `make check`（Rust 编译与单测、前端构建、i18n、文档链接、尺寸预算、版本同步 `3.2.1` / `versionCode=3002001` 与纯壳检查）、`make test-tv`、`pnpm test:smoke`（`24/24`）及 `pnpm test:playback` 核心场景；GitHub Actions `Release` 工作流执行全平台构建与发布。",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
+          "size": 5324985,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.2.0",
-      "versionDate": "2026-11-28T14:12:09Z",
-      "size": 5320793,
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
+      "version": "3.2.1",
+      "versionDate": "2026-11-29T15:39:47Z",
+      "size": 5324985,
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -213,18 +213,18 @@
       "tintColor": "#FA5371",
       "versions": [
         {
-          "version": "1.6b47",
-          "date": "2026-11-28T17:17:08Z",
-          "localizedDescription": "### 更新内容\n\n- **全新「听歌 / 音乐」模块（双端 100% 直连上游，零代理服务器）**：\n  - 支持网易云音乐、QQ 音乐、酷狗音乐、汽水音乐四源聚合搜索、榜单、无损/高品音质切换、歌词同步（含逐字 KRC 解析与 HTML 实体解码）、私人 FM、每日推荐与个性化推荐歌单。\n  - 支持四平台账号登录（含修复汽水音乐扫码 404 问题，改为直连 `scan_login` 码并多跳采集登录 Cookie）与云端歌单自动同步。\n  - 顶部主推升级为 5 张可左右滑动轮播卡片，并严格按「音源开关」过滤首页推荐、私人 FM、榜单与搜索。\n  - 全面优化播放页封面/歌词切换流畅度与瞬时定位，隔离 60fps 旋转动画避免高频重绘卡顿。\n- **修复小说目录直接跳转指定章节白屏卡死（双端）**：\n  - iOS 上下滚动及图文章节改用滑动章节窗口（$O(1)$ 瞬时切章，避免全书 `LazyVStack` 遍历排版与并发书源线程风暴）；翻页模式（仿真/滑动/覆盖/无动画）复用 `UIPageViewController` 并包裹无动画事务，修复动画冲突与覆盖拖拽状态残留；优化大章节网络书缓存迁移至 $O(1)$。\n  - Android 切章立即取消前序慢加载，防止空正文卸载阅读器，并修复滚动模式跳转后 `scrollTarget` 卡死与失败重试问题。\n- **Legado 书源完整能力对齐与红果扫码登录（双端）**：\n  - 补全书源 JS 扩展、替换规则、限流、段评、字体解密、调试工具及红果短剧 Web/扫码登录体验。\n- **平板横屏与全局播放器体验优化（双端）**：\n  - 适配平板沉浸式界面，修复 iOS 播放黑屏与音频丢失问题。\n\n---\n包内版本为 1.6 build 47。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：2b55e886b496abaaf2c5c4cd33dab80e673a6793\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46167694049",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
-          "size": 57771555,
+          "version": "1.6b49",
+          "date": "2026-11-29T15:15:12Z",
+          "localizedDescription": "i短剧 iOS 1.6b49 (v1.6b49)\n\n包内版本为 1.6 build 49。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：a547138f2815b8c1ebdca0f8e52f23f213a07090\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46275081419",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b49/STV-1.6b49-unsigned.ipa",
+          "size": 58139607,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.6b47",
-      "versionDate": "2026-11-28T17:17:08Z",
-      "size": 57771555,
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
+      "version": "1.6b49",
+      "versionDate": "2026-11-29T15:15:12Z",
+      "size": 58139607,
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b49/STV-1.6b49-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -237,18 +237,18 @@
       "tintColor": "#3F8DF5",
       "versions": [
         {
-          "version": "1.0.49",
-          "date": "2026-11-29T06:00:22Z",
-          "localizedDescription": "**弹窗与输入栏动画**\n\n- 弹幕栏、评论输入面板、竖屏视频的弹幕栏和直播间输入栏的开合重做：跟着键盘从屏幕底边升起、一起落下，背后的页面和画面不再被推动。\n- 弹幕样式、表情、更多面板与键盘互换时，输入栏留在原处；键盘滑下露出面板，滑上盖住。\n- 修复评论面板关闭时先往上跳一下的问题。\n- 全屏「更多」侧边抽屉关闭时滑出，不再一帧消失；退出全屏时画面不再黑一下。\n- 应用内小窗关闭时缩小淡出；点弹幕弹出的操作条加上弹出、收回动画。\n\n**点按**\n\n- 修复「弹幕样式」等图标按钮点好几次才有反应的问题：整个按钮都能点，其他同类按钮的点击区一并扩大。\n- 竖屏视频底部的「发个弹幕」整条可点。\n\n**我的**\n\n- 头像上移到顶部，上滑时收进灵动岛，名字收成顶栏标题；下拉刷新的圆环画在头像四周。\n- 观看记录、收藏等卡片重新排版。四个快捷按钮拆掉：历史和收藏从各自卡片进入，稍后再看和离线缓存移到「资料库」。\n- 顶部「我的」标题去掉。\n\n**其他**\n\n- 加回「滚动时隐藏发评论按钮」开关（设置 › 评论设置）。\n- 修复番剧播放特别篇时，「选集」只列出特别篇、没有正片，以及列表滚动时被拉回的问题。\n- 修复专栏、音乐详情正文贴着屏幕边的问题。\n- 动态附加卡片按内容定高，不再多出空白。\n- 下拉刷新圆环的颜色跟随主题色。\n- iPhone Duo：「我的」页适配外屏和展开布局；展开横屏时动态页顶栏去掉多余空白。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.49/LiLite-1.0.49-unsigned.ipa",
-          "size": 29023476,
+          "version": "1.0.50",
+          "date": "2026-11-29T10:12:39Z",
+          "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕也不再闪一下。\n\n**我的**\n\n- 头像收进灵动岛的动画重做，松手时会顺势收起或展开。\n- 去掉下拉刷新：打开页面自动更新，每张卡片有自己的刷新按钮。\n- 从首页点头像进来时先回到顶部。\n- 修复 iOS 18 上等级和 UID 没有对齐的问题。\n\n**其他**\n\n- 下拉刷新需要拉的距离缩短：圆环画满时震动一下，松手就刷新。\n- iPad 和 iPhone Duo：首页和动态的顶栏改成浮在卡片上的玻璃块，两端与卡片对齐；半折时左右各对齐自己那一半。\n- iPhone Duo 外屏：「我的」页头像和名字不再随顶栏收起、展开跳动。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
+          "size": 29162122,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.49",
-      "versionDate": "2026-11-29T06:00:22Z",
-      "size": 29023476,
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.49/LiLite-1.0.49-unsigned.ipa",
+      "version": "1.0.50",
+      "versionDate": "2026-11-29T10:12:39Z",
+      "size": 29162122,
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -309,18 +309,18 @@
       "tintColor": "#0A84FF",
       "versions": [
         {
-          "version": "1.0.6",
-          "date": "2026-11-28T17:54:27Z",
-          "localizedDescription": "## Reloc v1.0.6\n\n### 更新\n- 新增**手绘轨迹**模式：支持单指在地图上自由描画路径（靠近起点松手自动平滑闭合绕圈，双指可随时平移与缩放地图），适合操场跑步、公园环线等非道路场景。\n- 新增**虚拟摇杆**模式：独立 360° 悬浮摇杆自由漫游，支持实时推杆转向、4 档快捷速度与无级调速，并支持**锁定航向后台巡航**。\n- 新增 **GPX 导入 / 导出**与 **JSON 整库备份**：支持标准 GPX 1.0 / 1.1 轨迹、路线与航点导入导出，以及收藏与路线的 JSON 一键备份导出和去重合并导入。\n- 增强**轨迹模拟**能力：新增目标里程 / 目标圈数自动停止、步行与跑步 `min/km` 配速显示、模拟红绿灯 / 短暂停顿、中段起跑（0%–95%）以及贴路模式长按拖动途经点微调。\n- 全面升级**收藏与路线**管理：新增跨标签关键词搜索、彩色分组标签与数量筛选、备注及经纬度完整编辑、路线矢量缩略图预览与最近记录一键收藏。\n- 增强**远距离（>15 km）定位与防回弹**：选点前自动测距并预警、支持自定义刷新浮窗倒计时（自动 7s / 18s、7s、15s、30s），内置 Surge / Shadowrocket / Loon / Clash 安全防回弹代理规则（仅屏蔽 `gs-loc`，不影响 Apple 地图与搜索），并优化远距离及飞行模式下的刷新唤醒与二次深度倒计时流程。\n- 扩展**海外搜索与自动化**：新增免 API Key 的 OpenStreetMap（Nominatim）搜索兜底；新增「开始收藏路线」「指定坐标定位」原生快捷指令及浮窗开关，支持 `reloc://` URL Scheme 联动。\n- 新增**繁體中文、日本語、한국어**全量多语言支持（现共支持 5 种语言）。\n- 修复中国大陆外与港澳台区域的 GCJ-02 边界判定偏移问题，改用精确中国大陆多边形边界与系统国家码优先判定，确保海外与港澳台坐标零偏移；同时优化轨迹 `$GPGGA` / `$GPRMC` 运动学一致性以提升稳定性。\n- 提示：超过 15 km 的远距离轨迹或定格定位若配合飞行模式使用，建议同时前往系统「设置 → 无线局域网」彻底关闭 Wi-Fi（控制中心仅断开仍会在后台扫描），或搭配设置页内的防回弹规则使用。\n\n---\n\n### What's New\n- **Freehand Route Drawing**: Trace custom paths directly on the map with one finger (release near the start to auto-close smooth loops; pan and zoom with two fingers), ideal for stadium tracks and park circuits.\n- **Virtual Joystick Mode**: Dedicated 360° floating thumb joystick with live steering, 4 speed presets, continuous speed control, and background-safe **Heading Cruise Lock**.\n- **GPX Import/Export & JSON Backup**: Import and export standard GPX 1.0 / 1.1 tracks, routes, and waypoints, plus full JSON backup export and deduplicated merge import for saved places and routes.\n- **Advanced Route Controls**: Added distance/lap auto-stop goals, `min/km` pace display for walking and running, optional simulated brief stops, mid-route start slider (0%–95%), and long-press draggable waypoints on road routes.\n- **Redesigned Saved Places & Routes**: Cross-tab search, color-coded group filter pills, full favorite editor (notes, groups, WGS-84/GCJ-02 coordinates), live vector route thumbnails, one-tap favorite from recents, and quick action menus.\n- **Distant (>15 km) Anti-Snapback & Refresh**: Pre-start distance warning, customizable PiP refresh countdown (`Auto 7s / 18s`, `7s`, `15s`, `30s`), built-in safe proxy rules for Surge / Shadowrocket / Loon / Clash (blocking `gs-loc` only while keeping Apple Maps intact), and improved post-refresh wake-up & Airplane Mode handling.\n- **Search Fallback & Expanded Automation**: Keyless OpenStreetMap (Nominatim) search fallback; new \"Start Saved Route\" and \"Locate at Coordinates\" App Intents with optional PiP toggle, plus `reloc://` URL scheme support.\n- **New Localizations**: Added full Traditional Chinese (`zh-Hant`), Japanese (`ja`), and Korean (`ko`) localizations (5 languages total).\n- **Overseas Coordinate Accuracy & Trajectory Stability**: Replaced the coarse bounding box with an accurate Mainland China polygon + HK/Macau/Kinmen/Matsu exclusions and country-code checks for zero overseas GCJ-02 shift, and aligned `$GPRMC` speed/course with actual `$GPGGA` displacement for smoother tracking.\n- **Tips**: When using Airplane Mode for distant (>15 km) targets, also turn Wi-Fi completely OFF in iOS Settings → Wi-Fi (Control Center still scans in the background), or use the built-in anti-snapback proxy rules.",
-          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
-          "size": 4452977,
+          "version": "1.0.7",
+          "date": "2026-11-29T08:58:46Z",
+          "localizedDescription": "## Reloc v1.0.7\r\n\r\n### 更新\r\n\r\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\r\n- **手绘轨迹支持续画与分段撤销**：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\r\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 `5s/km`）直接滑动及 `-` / `+` 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 `km/h` 直接输入。\r\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\r\n- **拟真卫星遥测与 EGM96 大地水准面**：在 `$GPGGA` / `$GPRMC` 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代理规则支持。\r\n- **新增阿拉伯语支持与动态 RTL 排版**：新增完整阿拉伯语（`ar`）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。\r\n\r\n---\r\n\r\n### What's New\r\n\r\n- **Directional Heading Arrow on Internal Maps**: Both Apple Maps and custom Web Mercator tile maps (OSM / ArcGIS / Satellite) now switch to a smoothly rotating directional arrow puck during trajectory simulation, joystick roaming, and mid-route start previews, staying aligned with movement bearing (including when rotating Apple Maps).\r\n- **Freehand Stroke Continuation & Multi-Segment Undo**: Stay in drawing mode after finishing a stroke to pan/zoom with two fingers and magnetically continue drawing from the blue tail dot (or return to the green start dot to close a loop), plus a dedicated Continue button on the route card and a 20-step segment undo stack.\r\n- **Free Pace & Speed Adjustment**: Walking and running modes now use a pace-native slider (`5s/km` steps) with `-` / `+` fine-step buttons; tap the pace/speed pill before or during live simulation to open the custom pace editor with 1-second minute/second controls, quick pace chips, and direct `km/h` input.\r\n- **In-Page One-Tap Preset Switcher**: Added a horizontal saved-presets strip directly inside the route card to switch saved routes (along with their pace, loop, and goal settings) in one tap, plus a direct bookmark button in the card header.\r\n- **Realistic NMEA Telemetry & EGM96 Geoid**: Synthesizes smoothly varying satellite counts, HDOP, subtle velocity/course drift, and accurate EGM96 geoid separation in `$GPGGA` / `$GPRMC` sentences, and adds Stash proxy rules for anti-snapback.\r\n- **Arabic Localization & Dynamic RTL/LTR Switching**: Added full Arabic (`ar`) localization (6 languages total) with live RTL/LTR layout switching across both the app UI and PiP refresh guide, plus synchronized Chinese, English, Japanese, and Arabic READMEs with expanded FAQs.",
+          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
+          "size": 4749498,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.6",
-      "versionDate": "2026-11-28T17:54:27Z",
-      "size": 4452977,
-      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+      "version": "1.0.7",
+      "versionDate": "2026-11-29T08:58:46Z",
+      "size": 4749498,
+      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -401,15 +401,70 @@
   ],
   "news": [
     {
+      "appID": "wow.caicai.coda",
+      "title": "Coda 0.1.4 · 29 Nov 2026",
+      "identifier": "Coda-release-v0.1.4",
+      "caption": "Coda 0.1.4 is available.",
+      "date": "2026-11-29T19:36:07Z",
+      "tintColor": "#EC4949",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Coda/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4"
+    },
+    {
+      "appID": "app.bamboo3965.leo5976",
+      "title": "APP 2.9.7 · 29 Nov 2026",
+      "identifier": "APP-release-2.9.7",
+      "caption": "APP 2.9.7 is available.",
+      "date": "2026-11-29T17:45:38Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/2.9.7"
+    },
+    {
+      "appID": "com.hghubx.app",
+      "title": "HGhubX 3.2.1 · 29 Nov 2026",
+      "identifier": "HGhubX-release-v3.2.1",
+      "caption": "HGhubX 3.2.1 is available.",
+      "date": "2026-11-29T15:39:47Z",
+      "tintColor": "#60CDFF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.2.1"
+    },
+    {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.6b49 · 29 Nov 2026",
+      "identifier": "i短剧-release-v1.6b49",
+      "caption": "i短剧 1.6b49 is available.",
+      "date": "2026-11-29T15:15:12Z",
+      "tintColor": "#FA5371",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.6b49"
+    },
+    {
       "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.49 · 29 Nov 2026",
-      "identifier": "LiLite-release-v1.0.49",
-      "caption": "LiLite 1.0.49 is available.",
-      "date": "2026-11-29T06:00:22Z",
+      "title": "LiLite 1.0.50 · 29 Nov 2026",
+      "identifier": "LiLite-release-v1.0.50",
+      "caption": "LiLite 1.0.50 is available.",
+      "date": "2026-11-29T10:12:39Z",
       "tintColor": "#3F8DF5",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
       "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.49"
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.50"
+    },
+    {
+      "appID": "dev.reloc.ios",
+      "title": "Reloc 1.0.7 · 29 Nov 2026",
+      "identifier": "Reloc-release-v1.0.7",
+      "caption": "Reloc 1.0.7 is available.",
+      "date": "2026-11-29T08:58:46Z",
+      "tintColor": "#0A84FF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Reloc/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
     },
     {
       "appID": "com.mori.downloader",
@@ -423,39 +478,6 @@
       "url": "https://github.com/coflyn/Mori/releases/tag/v4.7.0"
     },
     {
-      "appID": "app.bamboo3965.leo5976",
-      "title": "APP 2.9.3 · 28 Nov 2026",
-      "identifier": "APP-release-2.9.3",
-      "caption": "APP 2.9.3 is available.",
-      "date": "2026-11-28T18:01:10Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/2.9.3"
-    },
-    {
-      "appID": "dev.reloc.ios",
-      "title": "Reloc 1.0.6 · 28 Nov 2026",
-      "identifier": "Reloc-release-v1.0.6",
-      "caption": "Reloc 1.0.6 is available.",
-      "date": "2026-11-28T17:54:27Z",
-      "tintColor": "#0A84FF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Reloc/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.6"
-    },
-    {
-      "appID": "com.local.STV",
-      "title": "i短剧 1.6b47 · 28 Nov 2026",
-      "identifier": "i短剧-release-v1.6b47",
-      "caption": "i短剧 1.6b47 is available.",
-      "date": "2026-11-28T17:17:08Z",
-      "tintColor": "#FA5371",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
-      "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.6b47"
-    },
-    {
       "appID": "cz.kolbi.wqfiles",
       "title": "WQ Files 0.9.31 · 28 Nov 2026",
       "identifier": "WQ Files-release-v0.9.31",
@@ -465,17 +487,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
       "notify": true,
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.31"
-    },
-    {
-      "appID": "com.hghubx.app",
-      "title": "HGhubX 3.2.0 · 28 Nov 2026",
-      "identifier": "HGhubX-release-v3.2.0",
-      "caption": "HGhubX 3.2.0 is available.",
-      "date": "2026-11-28T14:12:09Z",
-      "tintColor": "#60CDFF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.2.0"
     },
     {
       "appID": "com.example.RubyReel",
@@ -498,17 +509,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Erosion-CN/images/news.png",
       "notify": true,
       "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.8"
-    },
-    {
-      "appID": "wow.caicai.coda",
-      "title": "Coda 0.1.3 · 27 Nov 2026",
-      "identifier": "Coda-release-v0.1.3",
-      "caption": "Coda 0.1.3 is available.",
-      "date": "2026-11-27T06:37:17Z",
-      "tintColor": "#EC4949",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Coda/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.3"
     },
     {
       "appID": "com.gopeed.gopeed",
