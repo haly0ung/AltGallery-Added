@@ -53,6 +53,13 @@ jobs:
 
       - name: Merge into added-apps.json
         run: uvx altgen merge -c assets/added-merge.toml apps/Gopeed/apps.json apps/Cloudn/apps.json apps/WQFiles/apps.json apps/One/apps.json apps/INSAV/apps.json apps/Mori/apps.json apps/Erosion-CN/apps.json apps/Camlo/apps.json apps/APP/apps.json apps/iDuanJu/apps.json apps/Qiongtu/apps.json added/HGhubX/apps.json added/Coda/apps.json added/Reloc/apps.json added/LiLite/apps.json added/RubyReel/apps.json
+      # Mirror the release IPAs into this repo so download links no longer
+      # depend on upstream: if an author deletes their release assets (as
+      # Reloc did in 2026-11, discontinuing the project), the source keeps
+      # working. Runs after merge, before add_source_fields.py (which mirrors
+      # versions[0].downloadURL onto the flat per-app fields).
+      - name: Mirror IPAs
+        run: python3 tools/mirror_ipas.py added-apps.json
       # altgen does not emit a root identifier or sourceURL, but the AltStore
       # source format (and TrollStore, which reads the same format) requires
       # both — without identifier TrollStore rejects the source as an invalid
@@ -70,7 +77,7 @@ jobs:
       - name: Check for changes
         id: changes
         run: |
-          if [ -n "$(git status --porcelain added-apps.json added-apps-proxy.json)" ]; then
+          if [ -n "$(git status --porcelain added-apps.json added-apps-proxy.json mirrors/)" ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "No changes to commit"
@@ -82,7 +89,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add added-apps.json added-apps-proxy.json
+          git add added-apps.json added-apps-proxy.json mirrors/
           git commit -m "chore: update added-apps.json"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
