@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "2.9.7",
-          "date": "2026-11-29T17:45:38Z",
-          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n新增：一些功能\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.7/APP_2.9.7.ipa",
-          "size": 63789535,
+          "version": "3.0.1",
+          "date": "2026-11-30T17:23:42Z",
+          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：HDR色彩\r\n\r\n```\r\n<img width=\"1320\" height=\"973\" alt=\"image\" src=\"https://github.com/user-attachments/assets/6beb3753-8f3a-468b-a21d-7408a4119def\" />\r\n<img width=\"1320\" height=\"1257\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0e4a9f4d-8b66-4cc5-9e6c-11c8ad052dcb\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.1/APP_3.0.1.ipa",
+          "size": 73405377,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "2.9.7",
-      "versionDate": "2026-11-29T17:45:38Z",
-      "size": 63789535,
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.7/APP_2.9.7.ipa",
+      "version": "3.0.1",
+      "versionDate": "2026-11-30T17:23:42Z",
+      "size": 73405377,
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.1/APP_3.0.1.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -43,7 +43,7 @@
           "version": "1.3.4",
           "date": "2026-11-20T07:44:48Z",
           "localizedDescription": "## Camlo v1.3.4 (Build 27)\n\n### 彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n- **定位并满足 `WallpaperKit` 原生景深白名单校验**：通过逆向 iOS `WallpaperKit.framework` (`supportsDepthEffect`)，确认系统会在切换真机锁屏前强制检查路径中是否包含 `Clownfish` 标记（`ParameterizedCA` 检查 `wallpaper.ca` 所在 `.wallpaper` 路径；`LayeredAnimation` 检查 `floatingAnimationFileNameKey` 指向的 `Floating.ca` 路径）；若不满足，系统即记录 `Depth not supported, collapsing floating view into foreground view` 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 `09:41`，回到系统真机锁屏却总是时间压人物）。\n- **双引擎与历史壁纸自动原地自愈**：现已全面升级 3D `ParameterizedCA`（`7920.Camlo_Clownfish_3D-...wallpaper`）与滑动变身/实况 `LayeredAnimation`（`7400.Clownfish_WWDC_2022-...wallpaper` / `7400.WWDC_2022_Clownfish_Floating-...ca`）；**已保存在金库或外部导入的旧版 `.tendies` 壁纸**在升级至 `v1.3.4` 后会自动原地自愈迁移，无需重新创作。\n\n### 重塑 3D 陀螺仪 (`ParameterizedCA`) 立体视差与消重影 (#3)\n- **消除主体背后「双重轮廓重影」**：将背景 (`BG`) 与前景抠图 (`FG`) 的静止超采样倍率对齐为严格 `1:1`（`1.065x`），彻底解决旧版 `1.104x` 与 `1.052x` 尺寸不一致导致静止或晃动时人物头部、剑柄外侧露出一圈较大残影的问题。\n- **自动背景遮挡补全 (Occlusion Inpainting)**：在编译 3D 陀螺仪壁纸及金库自愈旧包时，自动对被前景抠图遮住的背景区域执行多尺度金字塔与水平扫线上下文补全，晃动手机错位时背后露出自然衔接的天空/云海/背景纹理，不再出现克隆人影。\n- **增加 `sublayerTransform` 3D 透视与立体倾斜**：收窄合理平移幅度并加入 `transform.rotation.x` / `transform.rotation.y` 空间倾角变换，还原接近原生的立体视差体验。\n- **云端全部 76 套官方 `.tendies` 同步升级**：涵盖「次元 3D」「海岸海报 3D」「iPhone Duo」「馆藏名画」共 76 套官方云端包已全部重新编译并通过 `CAPackage` 与 SHA-256 校验。\n\n---\n\n### Fix On-Device Lock Screen Clock-Depth (#7, #3)\n- **Satisfies `WallpaperKit` `Clownfish` Depth Gate**: Disassembling `WallpaperKit.framework` (`supportsDepthEffect`) confirmed that iOS collapses `FLOATING` behind the system clock (`\"Depth not supported, collapsing floating view into foreground view\"`) unless `\"Clownfish\"` appears in the `ParameterizedCA` bundle path or `LayeredAnimation` `Floating.ca` path. Both Camlo compilers (`7920.Camlo_Clownfish_3D-...wallpaper` & `7400.WWDC_2022_Clownfish_Floating-...ca`), all 76 cloud `.tendies` packs, and automatic in-place Vault/import self-healing now conform cleanly.\n\n### Overhaul 3D Gyroscope (`ParameterizedCA`) Spatial Depth & Ghosting Fix (#3)\n- **Exact 1:1 Rest Registration (`1.065x`)**: Aligns `Camlo_BG_Overscan` and `Camlo_FG_Overscan` scale identically so subjects register pixel-for-pixel at neutral rest.\n- **Exterior-Inward Background Occlusion Inpainting**: Automatically inpaints the occluded region behind `cutout_lock.png` / `cutout_unlock.png` in background JPEGs so tilting reveals continuous background scenery instead of a duplicated ghost silhouette.\n- **True 3D Perspective Tilt**: Adds `sublayerTransform` perspective projection (`m34 = -0.0010`), matched `zPosition=\"0\"` parallax planes, and subtle `transform.rotation.x/y` angular tilt alongside tight balanced translation.\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Camlo/Camlo_v1.3.4_Bilingual.ipa",
           "size": 9563095,
           "minOSVersion": "26.0"
         }
@@ -51,7 +51,7 @@
       "version": "1.3.4",
       "versionDate": "2026-11-20T07:44:48Z",
       "size": 9563095,
-      "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Camlo/Camlo_v1.3.4_Bilingual.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -67,7 +67,7 @@
           "version": "1.4.2",
           "date": "2026-11-14T07:41:19Z",
           "localizedDescription": "# Cloudn 1.4.2\n\n这一版新增 SideStore / AltStore 侧载软件源支持，修复 Instagram 网页登录点「完成」卡住的问题，并带来多项稳定性、解析与性能优化。\n\n## 新增与改进\n\n- **SideStore / AltStore 软件源**：新增 [altstore.json](https://raw.githubusercontent.com/mengangs/Cloudn/main/altstore.json) 订阅源并在发版时自动更新；在「设置 › 更新 › 添加侧载软件源」中可一键添加到 SideStore / AltStore 或复制源地址。\n- **Instagram 网页登录修复**：支持从 `sessionid` 提取用户 ID 并补全 `ds_user_id`，实时合并页面 `document.cookie`，放宽非登录页重定向时的校验误判，并在未检测到登录态或校验失败时弹出明确提示。\n- **并发与稳定性优化**：加强下载与解析任务防重入保护、完善各网盘/视频解析器与分享扩展边界处理，提升列表滚动、实时活动与无障碍体验。\n\n## 安装\n\n推荐通过 SideStore / AltStore 订阅本仓库软件源直接接收更新；也可下载下方附件里的 `Cloudn-v1.4.2.ipa` 自行签名后安装（需要 iOS 17 及以上）。",
-          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Cloudn/Cloudn-v1.4.2.ipa",
           "size": 9034290,
           "minOSVersion": "17.0"
         }
@@ -75,7 +75,7 @@
       "version": "1.4.2",
       "versionDate": "2026-11-14T07:41:19Z",
       "size": 9034290,
-      "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Cloudn/Cloudn-v1.4.2.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -91,7 +91,7 @@
           "version": "0.1.4",
           "date": "2026-11-29T19:36:07Z",
           "localizedDescription": "### 新增\r\n\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\r\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\r\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\r\n\r\n### 修复\r\n\r\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\r\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\r\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，而不是直接跳过歌曲。\r\n- 修复 Mac 上官方音频流中断后直接跳过、不尝试其他音源的问题。\r\n- 修复 iOS 与 iPadOS 上「设置 → 自定义音源 → 从文件导入」时点击音源文件没有反应、无法选中的问题：文件选择改用系统文档选择器，任意文件均可选中，选好后点右上角「打开」确认，选中的文件会先复制到应用内再读取；同时支持一次导入多个音源。\r\n- 修复播放页歌词有时闪烁、突然放大、消失的问题：开始播放、拖动进度与重新校准时不再重建当前行；逐字歌词激活前后使用同一套排版，不会重新折行；Mac 上滑出的歌词行不再提前消失；播放时钟的微小抖动不再让歌词来回跳行。\r\n- 修复播放页歌词换行与逐字动画掉帧的问题：逐字动画提高到每秒 60 帧，只重绘正在变化的文字；换行动画不再从错误的位置起步。\r\n\r\n### 改进\r\n\r\n- 网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐统一为同一条播放链路：官方音源 → 自定义音源 → 其他平台 → 试听片段；汽水音乐登录失效等情况也会继续尝试其他音源。\r\n- 播放失败时逐项说明原因，例如登录已失效、需要会员、连接超时、音源脚本返回的错误等，不再只提示「无法播放」。\r\n- 重做播放详情页背景的律动：取色与画面沿用此前由专辑封面多层旋转、融合而成的流动效果；音乐频谱细分为 6 个频段（底鼓、贝斯、中低频、人声、高中频、空气感），各自驱动画面中的一块区域，以局部放大、扭转、椭圆形变与外移表现节奏，底鼓与贝斯带动画面整体舒张；频段只改变形状，不再叠加颜色与提亮；底鼓与旋律起音的放大约为此前的四成，扭曲与微转约为此前的六成，且在数帧内渐入而非一帧跳到最大，减轻此前背景随节奏一闪一跳的刺眼感；暂停时形变缓缓回落而不是突然消失。",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Coda/Coda-iOS-0.1.4.ipa",
           "size": 8940737,
           "minOSVersion": "16.0"
         }
@@ -99,7 +99,7 @@
       "version": "0.1.4",
       "versionDate": "2026-11-29T19:36:07Z",
       "size": 8940737,
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Coda/Coda-iOS-0.1.4.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -120,7 +120,7 @@
           "version": "1.0.8",
           "date": "2026-11-28T02:48:12Z",
           "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with paired SQLite companion sync) or **Replace** (atomic safe swap).\n\n2. **Multi-Select Mode & Batch Action Bar / 多选模式与底部批量操作栏**\n   - Added **Select Items… / 选择文件…** in the top-right action menu with **Select All / Deselect All** controls and a bottom action bar supporting **Batch Share / 批量分享**, **Batch Zip / 批量打包**, and **Batch Delete / 批量删除** (with destructive confirmation and per-item failure reporting).\n\n3. **Destructive Delete Confirmations & Actionable Error Alerts / 删除二次确认弹窗与真实错误提示**\n   - Added red destructive confirmation dialogs showing exact target names/counts before deleting any single file, folder, or multi-selected batch.\n   - Surfaced exact localized failure reasons across Delete, Unzip, Zip, Rename (now pre-filled with the current filename), Duplicate, and New File/Folder/Plist actions.\n\n4. **ZIP Extraction Confirmation & Dual Mode / ZIP 解压缩确认与双模式解压**\n   - Tapping or long-pressing a `.zip` file now asks for confirmation with two choices: **Extract to Current Folder / 解压到当前目录** or **Extract to Subfolder / 解压到同名文件夹** (avoiding name collisions).\n   - Runs off the main thread with a live status indicator, pre-validates path traversal and archive symlink escapes, and displays the exact failure reason in an alert when extraction fails.\n\n5. **File Manager Safety & UX Hardening / 文件管理器底层安全护栏与交互增强**\n   - **Container Root & Protected Path Guard / 容器根目录与高危文件保护**：Blocks deleting, renaming, or overwriting app/system container roots, container metadata plists, factory backup vault files, `.erosion_adlock` sentinels, and `com.apple.MobileGestalt.plist`.\n   - **SQLite Companion Set (`-wal` / `-shm` / `-journal`) Protection / SQLite 伴随文件联动保护**：Uses non-invasive `fcntl(F_GETLK)` and active 10-second WAL write checks to block modifying in-use databases, syncs companions on delete/rename/Keep-Both import, and translates `EAGAIN (35)` / `EBUSY` / `EACCES` / `ENOSPC` into clear bilingual guidance.\n   - **Folder Rename, Empty/No-Results States & Optional Async Folder Sizes / 文件夹重命名、空目录占位与可选文件夹体积**：Added guarded folder rename, `ContentUnavailableView` empty/search states, stable path-based item IDs, and an optional **Show Folder Sizes / 显示文件夹大小** toggle in Browser Settings (asynchronous POSIX sizing integrated with Size sorting).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.8_Bilingual.ipa` (`7,081,576` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6`",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.8_Bilingual.ipa",
           "size": 7081576,
           "minOSVersion": "26.0"
         }
@@ -128,7 +128,7 @@
       "version": "1.0.8",
       "versionDate": "2026-11-28T02:48:12Z",
       "size": 7081576,
-      "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.8_Bilingual.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -144,7 +144,7 @@
           "version": "2.0.0",
           "date": "2026-11-25T23:38:28Z",
           "localizedDescription": "<table>\r\n  <tbody>\r\n    <tr>\r\n      <td rowspan=\"4\">🪟 Windows</td>\r\n      <td rowspan=\"2\"><code>EXE</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>Portable</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-amd64-portable.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-windows-arm64-portable.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"3\">🍎 MacOS</td>\r\n      <td rowspan=\"3\"><code>DMG</code></td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-macos.dmg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-macos-amd64.dmg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-macos-arm64.dmg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"6\">🐧 Linux</td>\r\n      <td><code>Flathub</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://flathub.org/apps/com.gopeed.Gopeed\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td><code>SNAP</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://snapcraft.io/gopeed\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>DEB</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-linux-amd64.deb\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-linux-arm64.deb\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>AppImage</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-linux-amd64.AppImage\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-linux-arm64.AppImage\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"4\">🤖 Android</td>\r\n      <td rowspan=\"4\"><code>APK</code></td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-android.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>armeabi-v7a</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-android-armeabi-v7a.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64-v8a</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-android-arm64-v8a.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>x86_64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-android-x86_64.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>📱 iOS</td>\r\n      <td><code>IPA</code></td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.0.0-ios.ipa\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>🐳 Docker</td>\r\n      <td>-</td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://hub.docker.com/r/liwei2633/gopeed\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\">💾 Qnap</td>\r\n      <td rowspan=\"2\"><code>QPKG</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-v2.0.0-qnap-amd64.qpkg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-v2.0.0-qnap-arm64.qpkg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"8\">🌐 Web</td>\r\n      <td rowspan=\"3\"><code>Windows</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.0.0-windows-amd64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.0.0-windows-arm64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>386</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.0.0-windows-386.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>MacOS</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.0.0-macos-amd64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.0.0-macos-arm64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"3\"><code>Linux</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.0.0-linux-amd64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.0.0-linux-arm64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>386</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.0.0-linux-386.zip\">📥</a></td>\r\n    </tr>\r\n  </tbody>\r\n</table>\r\n\r\n# Release notes\r\n\r\nGopeed 2.0.0 is here! After more than eight months of development and testing, we merged 132 PRs, with 33 contributors and roughly 160,000 lines of code changes.\r\n\r\n- 🎨 Redesigned UI — A more modern look, a cleaner layout, and easier access to everyday actions.\r\n- 🪟 Desktop multi-window support — Create tasks in a separate window or open a progress window for an individual download.\r\n- ⬇️ More download protocol support — Added FTP and HLS (M3U8) downloads.\r\n- 🧩 Enhanced extension engine — WebView supports isolated sessions and proxies. Built-in FFmpeg can merge audio and video directly.\r\n- 📋 Better task management — Task groups and automatic folder categorization make batch downloads easier to organize.\r\n- 🤖 AI integration — Connect an AI assistant through MCP to create, check, and manage downloads in natural language.\r\n- 🛠️ Bug fixes and stability — Fixed many bugs and improved HTTP and BitTorrent download stability.\r\n\r\nThank you to everyone in the community who helped develop, test, or share feedback. Upgrade now and try Gopeed 2.0.0!\r\n\r\nHere’s the full list of changes.\r\n\r\n## 🆕 Features\r\n\r\n- feat(ui): add independent desktop download status windows @w19996 (#1650)\r\n- feat(tray): add an action to open the download folder @ArtemChikolaev (#1681)\r\n- refactor(ui): refine advanced options and settings feedback @monkeyWie (#1661)\r\n- feat(ui): unify child surfaces and show web task creation in a modal @monkeyWie (#1633)\r\n- feat(tasks): group extension folder downloads @wufeng5702 (#1594)\r\n- feat(protocol): add FTP, FTPS and FTPES downloads @silasmariusz (#1569)\r\n- feat(download): auto-categorize downloads into folders by file extension @wufeng5702 (#1572)\r\n- feat(http): support estimated sizes from extension files @monkeyWie (#1599)\r\n- refactor: remove proxy API @monkeyWie (#1596)\r\n- refactor(downloader): remove opts parameter from Resolve @monkeyWie (#1595)\r\n- feat(bt): support disabling DHT and PEX @junkerderprovinz (#1555)\r\n- feat(protocol/http, mcpserver, download): add checksum verification, MCP speed tool, pause webhook, and CLI flags @Ashish6298 (#1542)\r\n- feat(ui): rework extension update detection and entry point @monkeyWie (#1535)\r\n- feat(task): record and display task completion time @monkeyWie (#1536)\r\n- refactor(ios): clean up continued processing task handling @UltraGeek0102 (#1547)\r\n- feat(extension): expose request mutation methods on task.meta.req @monkeyWie (#1538)\r\n- feat(http): accelerate connection expansion with squared batches @monkeyWie (#1530)\r\n- feat(extension): add host environment and WebView page events @monkeyWie (#1527)\r\n- feat(flutter): add action buttons to desktop download notifications @monkeyWie (#1524)\r\n- feat: spool media inputs to disk and report producer progress @monkeyWie (#1520)\r\n- feat(webview): add proxy support and per-extension profile lifecycle @monkeyWie (#1517)\r\n- feat: add FFmpeg WASM runtime @monkeyWie (#1512)\r\n- feat(hls): add native HLS (m3u8) download protocol @shenbururen (#1515)\r\n- feat(ios): add iOS 26+ continued processing and Live Activities @UltraGeek0102 (#1514)\r\n- feat(ui): emphasize task creation and add empty-list actions @monkeyWie (#1505)\r\n- feat: unify native API invocation with async callbacks @monkeyWie (#1476)\r\n- feat: add MCP support @monkeyWie (#1471)\r\n- feat: move native communication to FFI @monkeyWie (#1457)\r\n- feat: new ui @monkeyWie (#1455)\r\n- feat: HTTP add TLS fingerprint fallback @monkeyWie (#1444)\r\n- feat: Background download on iOS @Aftera1n (#1442)\r\n- feat: open data directory on iOS @Aftera1n (#1440)\r\n- feat: enhance extension API @monkeyWie (#1413)\r\n- feat: replace gblob with blob http transport @monkeyWie (#1407)\r\n- feat: add Android dialog mode for external downloads @Locon213 (#1362)\r\n- feat: add WebView support for extension @monkeyWie (#1359)\r\n- feat: add gblob scheme support for extension @monkeyWie (#1358)\r\n- feat: update flutter to 3.24.6 @monkeyWie (#1336)\r\n\r\n## 🐛 Bug Fixes\r\n\r\n- fix(bt): restore magnet re-resolution after cancellation @monkeyWie (#1689)\r\n- fix(windows): reveal downloads saved at a drive root @zhzjzz (#1679)\r\n- fix: skip unsupported window shadow calls on Linux @wufeng5702 (#1676)\r\n- fix(download): clear stale upload speed after seeding stops @monkeyWie (#1691)\r\n- fix(ui): use file type icons in the new task picker @monkeyWie (#1692)\r\n- fix(windows): handle drive-root file selection in open_dir @monkeyWie (#1688)\r\n- fix(http): retry chunks refused with 403 by a connection-limited server @monurpalan (#1593)\r\n- fix(http): don't add .bin or .asc to extensionless files @jayhemnani9910 (#1673)\r\n- fix(ui): handle the cold-start deep link only once @TropinAlexey (#1630)\r\n- fix(windows): keep hidden startup from restoring maximized state @monkeyWie (#1686)\r\n- fix(ui): keep narrow file trees readable and scrollable @monkeyWie (#1642)\r\n- fix(resolve): release cancelled torrent previews and pending resolutions @monkeyWie (#1660)\r\n- fix(download): prevent deleted tasks from restarting or being saved again @monkeyWie (#1658)\r\n- fix(extension): cancel stuck event handlers and unblock engine waiters @monkeyWie (#1659)\r\n- fix(bt): upgrade torrent to v1.62.0 for WebTorrent announces @monkeyWie (#1665)\r\n- fix(http): decode HTML entities in filenames in one pass @ChandraChaan (#1651)\r\n- fix(download): separate torrent progress from transfer rates @xunguangzlj-cloud (#1654)\r\n- fix(web): wait for the saved analytics preference @xunguangzlj-cloud (#1656)\r\n- fix(http): wait for the prefetch goroutine to exit before reusing its file @Grinv (#1606)\r\n- fix(ui): respect mobile safe areas in tablet layouts @monkeyWie (#1641)\r\n- fix(http): copy a fully prefetched body when Start runs before prefetchDone @Grinv (#1608)\r\n- fix(script): keep the task name in the script snapshot; wait for the full env output in tests @silasmariusz (#1568)\r\n- fix(macos): release closed child window engines @monkeyWie (#1639)\r\n- fix(bt): races between building and closing the shared client @junkerderprovinz (#1587)\r\n- fix(extension): restore deprecated request APIs for compatibility @monkeyWie (#1628)\r\n- fix(web): prevent browser context menu over task menus @zhzjzz (#1627)\r\n- fix(analytics): use Android ID and persist UUID fallbacks @monkeyWie (#1624)\r\n- fix(mcp): describe dynamic outputs with explicit schemas @monkeyWie (#1626)\r\n- fix(web): return startup errors instead of panicking @OKAN-SOFTWARE (#1620)\r\n- fix(extensions): match magnet URI patterns @zhzjzz (#1619)\r\n- fix(ui): widen navigation rail for macOS traffic lights @monkeyWie (#1582)\r\n- fix(http): skip prefetch wait for restored downloads @pentaoa (#1584)\r\n- fix: preserve Cookie headers in extension requests @monkeyWie (#1581)\r\n- fix(settings): use Save as the primary label on settings form dialogs @wufeng5702 (#1571)\r\n- fix(ui): smooth task progress bar updates @monkeyWie (#1532)\r\n- fix(http): use Content-Range total size for partial responses @learnr-reader (#1545)\r\n- fix(ui): fix various UI issues @monkeyWie (#1518)\r\n- fix(bt): honor selected files when creating resolved tasks @monkeyWie (#1523)\r\n- fix: sanitize archive entry paths before extraction to prevent path traversal @AAtomical (#1526)\r\n- fix(ios): recover continued processing after toggle @UltraGeek0102 (#1519)\r\n- fix(flutter): keep waiting task progress static @monkeyWie (#1516)\r\n- fix: extension install by deeplink @monkeyWie (#1510)\r\n- fix(ui): enable task detail text selection and compact extension stats @monkeyWie (#1511)\r\n- fix(ui): use typed controls for extension settings @monkeyWie (#1509)\r\n- fix(ui): show downloaded bytes for tasks with unknown size @monkeyWie (#1508)\r\n- fix(ui): preserve mobile home route and confirm Android exit @monkeyWie (#1507)\r\n- fix(ui): align history search placeholder and prevent clipping @monkeyWie (#1506)\r\n- fix(ui): keep mobile create task actions in safe area @monkeyWie (#1504)\r\n- fix(ui): refine app update dialog layout and scrolling @monkeyWie (#1503)\r\n- fix(ui): refine create task actions and relocate icon sources @monkeyWie (#1500)\r\n- fix(ui): reuse shared file path picker for script settings @monkeyWie (#1496)\r\n- fix(macos): request permission for download notifications @monkeyWie (#1498)\r\n- fix(windows): use bundled PNG for notification header icon @monkeyWie (#1499)\r\n- fix(android): restore notification permission prompt on startup @monkeyWie (#1497)\r\n- fix: unify platform window titles as Gopeed @monkeyWie (#1494)\r\n- fix: create task panel mobile UI @monkeyWie (#1488)\r\n- fix(macos): prevent closed task windows from reopening @monkeyWie (#1492)\r\n- fix(android): via browser takeover handling @monkeyWie (#1489)\r\n- fix(android): refresh download URL when create page is already open @monkeyWie (#1493)\r\n- fix: upgrade to race-safe dart_ipc @monkeyWie (#1479)\r\n- fix(ui): preserve desktop platform listeners @monkeyWie (#1483)\r\n- fix(ui): improve cross-platform text input behavior @monkeyWie (#1477)\r\n- fix(flutter): keep create task advanced options collapsed @monkeyWie (#1481)\r\n- fix(flutter): create log directory recursively @monkeyWie (#1478)\r\n- fix(windows): prevent crash when notification service is unavailable @monkeyWie (#1472)\r\n- fix(http): resume ranged downloads with unknown size @monkeyWie (#1467)\r\n- fix(http): keep Resolve response until Range takeover succeeds @monkeyWie (#1465)\r\n- fix(http): re-probe range support after sequential retry @Pseudoataraxia (#1464)\r\n- fix(http): reset discarded prefetch progress on resume @monkeyWie (#1462)\r\n- fix(http): fall back when servers ignore range requests @Pseudoataraxia (#1459)\r\n- fix: persist download directory changes @copilot-swe-agent (#1352)\r\n\r\n## 🔧 Performance Improvements\r\n\r\n- fix(windows): release FFmpeg memory and capture native crashes @monkeyWie (#1668)\r\n- perf(http): replace per-read goroutine in TimeoutReader with a timer @Arpit-Khandelwal (#1597)\r\n- perf(http): use 64 KiB connection read buffers @Arpit-Khandelwal (#1588)\r\n- perf(extensions): load store summaries and check updates asynchronously @monkeyWie (#1583)\r\n\r\n## 🧪 Tests\r\n\r\n- test: stabilize webhook synchronization and local cookie navigation @monkeyWie (#1671)\r\n- test(bt): isolate cleanup fixtures from part-file promotion @monkeyWie (#1531)\r\n- test: enforce async extension API contract @monkeyWie (#1452)\r\n\r\n## 🧰 Maintenance\r\n\r\n- chore(deps): update modules with known vulnerabilities @silasmariusz (#1612)\r\n\r\n## 🚀 CI/CD\r\n\r\n- fix(ci): keep beta Docker images off latest @monkeyWie (#1645)\r\n- fix(ci): restore Windows release asset uploads @monkeyWie (#1605)\r\n- fix(ci): select the first Windows compiler for runtime packaging @monkeyWie (#1604)\r\n- fix(ci): resolve Windows AMD64 runtime DLLs from compiler @monkeyWie (#1603)\r\n- fix(ci): restore Windows ARM builds with scoped MSVC compatibility @monkeyWie (#1586)\r\n- ci: fix windows asset upload @monkeyWie (#1326)\r\n\r\n## 🌎 Internationalization\r\n\r\n- feat(lang): Add Slovak localization (app_sk.arb) @doctor-martin-sowa (#1541)\r\n- feat(i18n): add Azerbaijani (az) locale @jamalkamaladdin (#1490)\r\n- feat(i18n): complete Traditional Chinese locale @nrps9909 (#1431)\r\n- i18n: add Korean (ko) translation @moduvoice (#1408)\r\n- feat(lang): Update Japanese translation @ScratchBuild (#1344)\r\n- feat(lang): Create ar language @OtakuArab (#1332)\r\n- feat(lang): update Catalan language strings @kayron8 (#1322)\r\n\r\n# 更新日志\r\n\r\nGopeed 2.0.0 正式发布！历经 8 个多月的开发和测试，共合入 132 个 PR，由 33 位贡献者共同完成，涉及近 16 万行代码改动。\r\n\r\n- 🎨 全新 UI — 更现代的视觉设计，布局更清爽，好看也更顺手。\r\n- 🪟 桌面多窗口 — 支持在独立窗口新建任务，也能为单个下载弹出进度窗。\r\n- ⬇️ 更多下载协议支持 — 新增 FTP 和 HLS（M3U8）下载。\r\n- 🧩 扩展引擎增强 — WebView 支持独立会话和代理，内置 FFmpeg，可直接合并音视频。\r\n- 📋 任务管理升级 — 新增任务组和自动目录分类，批量下载更容易整理。\r\n- 🤖 AI 集成 — 通过 MCP 接入 AI 助手，用自然语言创建、查询和管理下载任务。\r\n- 🛠️ Bug 修复与稳定性 — 修复了大量 Bug，提升了 HTTP 和 BitTorrent 下载的稳定性。\r\n\r\n感谢每一位参与开发、测试和反馈的社区用户，赶紧升级体验吧！\r\n\r\n以下是本次更新的详细内容。\r\n\r\n## 🆕 新功能\r\n\r\n- feat(ui): 桌面端支持独立下载进度窗 @w19996 (#1650)\r\n- feat(tray): 托盘菜单新增打开下载目录的入口 @ArtemChikolaev (#1681)\r\n- refactor(ui): 改进高级选项和设置操作的反馈 @monkeyWie (#1661)\r\n- feat(ui): Web 端通过弹窗创建任务，统一各平台创建任务入口，并支持点击应用标识返回首页 @monkeyWie (#1633)\r\n- feat(tasks): 将扩展文件夹下载聚合为一张任务卡片，统一显示进度并支持分组操作；批量创建接口改为返回 `{taskIds, parentId?}` @wufeng5702 (#1594)\r\n- feat(protocol): 新增 FTP、FTPS 和 FTPES 下载，支持目录下载、分段传输和断点续传 @silasmariusz (#1569)\r\n- feat(download): 支持按文件扩展名自动保存到分类目录，并提供可编辑的扩展名规则，默认关闭 @wufeng5702 (#1572)\r\n- feat(http): 对长度未知的下载使用扩展提供的文件大小作为估算值 @monkeyWie (#1599)\r\n- refactor: 移除代理 API，将 Tracker 订阅交由后端管理，为应用更新添加 SHA-256 校验，并改进 GitHub 镜像回退；旧 Tracker 和镜像配置不自动迁移 @monkeyWie (#1596)\r\n- refactor(downloader): 资源解析接口改为仅接收请求参数，下载选项需在创建任务时传入 @monkeyWie (#1595)\r\n- feat(bt): 新增 BitTorrent DHT 和 PEX 开关，重启应用后生效 @junkerderprovinz (#1555)\r\n- feat(download): 新增 HTTP 文件校验、MCP 下载速度与进度工具、暂停 Webhook 事件及命令行校验参数 @Ashish6298 (#1542)\r\n- feat(ui): 直接从 GitHub 检查扩展更新，统一更新入口，并显示本地扩展文档 @monkeyWie (#1535)\r\n- feat(task): 记录任务完成时间，并在任务详情中显示 @monkeyWie (#1536)\r\n- refactor(ios): 简化持续处理任务的启动流程，并与实时活动共用任务事件解析逻辑 @UltraGeek0102 (#1547)\r\n- feat(extension): 支持在任务启动和错误处理事件中通过 `task.meta.req` 修改请求参数 @monkeyWie (#1538)\r\n- feat(http): 通过批次平方增长加快 HTTP 下载连接扩张 @monkeyWie (#1530)\r\n- feat(extension): 提供宿主环境信息和 WebView 页面事件 @monkeyWie (#1527)\r\n- feat(flutter): 为桌面下载通知添加操作按钮 @monkeyWie (#1524)\r\n- feat(media): 支持将媒体输入暂存到磁盘，并报告数据生成进度 @monkeyWie (#1520)\r\n- feat(webview): 支持代理及按扩展管理 WebView 配置文件生命周期 @monkeyWie (#1517)\r\n- feat(extension): 新增 FFmpeg WASM 运行时 @monkeyWie (#1512)\r\n- feat(hls): 新增原生 HLS（m3u8）下载支持 @shenbururen (#1515)\r\n- feat(ios): 支持 iOS 26+ 持续处理任务与实时活动 @UltraGeek0102 (#1514)\r\n- feat(ui): 突出创建任务入口，并为空列表添加快捷操作 @monkeyWie (#1505)\r\n- feat(native): 统一桌面端和移动端的原生 API 异步回调调用机制 @monkeyWie (#1476)\r\n- feat: 添加 MCP 支持 @monkeyWie (#1471)\r\n- feat: 将原生通信迁移至 FFI @monkeyWie (#1457)\r\n- feat: 全新用户界面 @monkeyWie (#1455)\r\n- feat: HTTP 增加 TLS 指纹回退机制 @monkeyWie (#1444)\r\n- feat: 支持 iOS 后台下载 @Aftera1n (#1442)\r\n- feat: 支持在 iOS 上打开数据目录 @Aftera1n (#1440)\r\n- feat: 增强扩展 API @monkeyWie (#1413)\r\n- feat: 使用 Blob HTTP 传输替代 gblob @monkeyWie (#1407)\r\n- feat: 为外部下载添加 Android 对话框模式 @Locon213 (#1362)\r\n- feat: 扩展支持 WebView @monkeyWie (#1359)\r\n- feat: 扩展支持 gblob 协议 @monkeyWie (#1358)\r\n- feat: 将 Flutter 更新至 3.24.6 @monkeyWie (#1336)\r\n\r\n## 🐛 问题修复\r\n\r\n- fix(bt): 修复取消解析后无法重新解析同一磁力链接的问题 @monkeyWie (#1689)\r\n- fix(windows): 修复 Windows 资源管理器无法定位保存到盘符根目录的下载文件的问题 @zhzjzz (#1679)\r\n- fix: 在 Linux 上跳过不受支持的窗口阴影设置 @wufeng5702 (#1676)\r\n- fix(download): 停止做种后清除残留的上传速度 @monkeyWie (#1691)\r\n- fix(ui): 新建任务时按文件类型显示图标 @monkeyWie (#1692)\r\n- fix(windows): 修正 open_dir 在盘符根目录中选中文件时的处理 @monkeyWie (#1688)\r\n- fix(http): 服务器因连接数限制返回 403 时重试对应分段 @monurpalan (#1593)\r\n- fix(http): 修复无扩展名的下载文件被误加 .bin 或 .asc 的问题 @jayhemnani9910 (#1673)\r\n- fix(ui): 冷启动时只处理一次深层链接 @TropinAlexey (#1630)\r\n- fix(windows): 修复隐藏启动时窗口意外恢复为最大化的问题 @monkeyWie (#1686)\r\n- fix(ui): 在窄窗口中保持文件树可读并支持滚动 @monkeyWie (#1642)\r\n- fix(resolve): 取消时释放种子预览和待完成的解析 @monkeyWie (#1660)\r\n- fix(download): 防止已删除的任务重新启动或被再次保存 @monkeyWie (#1658)\r\n- fix(extension): 取消卡住的扩展事件，并让扩展引擎恢复处理等待中的操作 @monkeyWie (#1659)\r\n- fix(bt): 将 BitTorrent 依赖升级至 v1.62.0，改善 WebTorrent Tracker 的通告处理 @monkeyWie (#1665)\r\n- fix(http): 对文件名中的 HTML 实体只进行一轮解码 @ChandraChaan (#1651)\r\n- fix(download): 分别统计 BitTorrent 任务进度和传输速率 @xunguangzlj-cloud (#1654)\r\n- fix(web): 等待已保存的统计分析偏好加载完成 @xunguangzlj-cloud (#1656)\r\n- fix(http): 复用预取文件前等待预取 goroutine 退出 @Grinv (#1606)\r\n- fix(ui): 平板布局正确处理移动端安全区域 @monkeyWie (#1641)\r\n- fix(http): 当启动早于预取完成信号时，复制已完整预取的响应体 @Grinv (#1608)\r\n- fix(script): 在脚本任务快照中保留任务名，并让测试等待完整的环境变量输出 @silasmariusz (#1568)\r\n- fix(macos): 子窗口关闭时释放 Flutter 引擎及订阅，避免内存持续累积 @monkeyWie (#1639)\r\n- fix(bt): 修复共享 BitTorrent 客户端并发创建和关闭时的崩溃与数据竞争 @junkerderprovinz (#1587)\r\n- fix(extension): 恢复已弃用的请求 API，在 2.x 版本中保持对现有扩展的兼容 @monkeyWie (#1628)\r\n- fix(web): 避免浏览器右键菜单遮挡任务菜单，同时保留文本输入框的原生菜单 @zhzjzz (#1627)\r\n- fix(analytics): Android 统计改用 Android ID，并在无法获取设备标识时持久化 UUID 备用标识 @monkeyWie (#1624)\r\n- fix(mcp): 为工具的动态输出提供明确的 Schema，避免客户端拒绝整个工具列表 @monkeyWie (#1626)\r\n- fix(web): 服务器启动失败时输出明确错误并正常退出，避免 panic 堆栈 @OKAN-SOFTWARE (#1620)\r\n- fix(extensions): 选择扩展时正确匹配 magnet URI 规则 @zhzjzz (#1619)\r\n- fix(ui): 加宽导航栏以适配 macOS 窗口控制按钮，并优化较窄桌面窗口的布局 @monkeyWie (#1582)\r\n- fix(http): 消除恢复已保存下载任务时不必要的预读取等待 @pentaoa (#1584)\r\n- fix(extension): 保留扩展 fetch 和 XMLHttpRequest 请求中的 Cookie 等认证请求头 @monkeyWie (#1581)\r\n- fix(settings): 将设置表单弹窗的主按钮文案统一为“保存” @wufeng5702 (#1571)\r\n- fix(ui): 平滑显示任务进度条变化，并遵循系统动画设置 @monkeyWie (#1532)\r\n- fix(http): 从 HTTP 206 响应的 `Content-Range` 获取完整资源大小，并校验部分响应的范围 @learnr-reader (#1545)\r\n- fix(ui): 优化窄屏布局、文件列表浏览、标签页滑动及分类路径控件，并恢复 macOS Command+W 快捷键 @monkeyWie (#1518)\r\n- fix(bt): 创建已解析的种子任务时正确应用文件选择 @monkeyWie (#1523)\r\n- fix(archive): 解压前校验并规范化归档条目路径，防止路径穿越 @AAtomical (#1526)\r\n- fix(ios): 修复切换设置后持续处理任务无法恢复的问题 @UltraGeek0102 (#1519)\r\n- fix(flutter): 保持等待中任务的进度指示器静止 @monkeyWie (#1516)\r\n- fix(extension): 修复通过 Deep Link 安装扩展的问题 @monkeyWie (#1510)\r\n- fix(ui): 支持选择任务详情中的文本，并精简扩展统计信息布局 @monkeyWie (#1511)\r\n- fix(ui): 根据扩展设置的数据类型使用对应控件 @monkeyWie (#1509)\r\n- fix(ui): 为总大小未知的任务显示已下载字节数 @monkeyWie (#1508)\r\n- fix(ui): 保留移动端首页路由，并在 Android 退出时显示确认提示 @monkeyWie (#1507)\r\n- fix(ui): 调整历史记录搜索框占位文字对齐，避免文字被裁切 @monkeyWie (#1506)\r\n- fix(ui): 确保移动端创建任务按钮位于安全区域内 @monkeyWie (#1504)\r\n- fix(ui): 优化应用更新对话框的布局与滚动体验 @monkeyWie (#1503)\r\n- fix(ui): 解析文件面板复用创建任务按钮，优化统计信息的自适应布局，并迁移文件分类图标资源 @monkeyWie (#1500)\r\n- fix(settings): 脚本设置复用统一的文件路径选择组件 @monkeyWie (#1496)\r\n- fix(macos): 启用下载通知时正确请求系统通知权限 @monkeyWie (#1498)\r\n- fix(windows): 使用应用内置 PNG 资源作为通知标题图标 @monkeyWie (#1499)\r\n- fix(android): 恢复启动时的通知权限请求 @monkeyWie (#1497)\r\n- fix(platform): 将各平台的应用及窗口标题统一为 Gopeed @monkeyWie (#1494)\r\n- fix(create): 优化移动端创建任务面板的响应式布局 @monkeyWie (#1488)\r\n- fix(macos): 防止已经关闭的创建任务窗口被重新打开 @monkeyWie (#1492)\r\n- fix(android): 改进浏览器接管和分享 Intent 的处理 @monkeyWie (#1489)\r\n- fix(android): 创建任务页面已打开时，正确接收并刷新新的浏览器下载链接 @monkeyWie (#1493)\r\n- fix(ipc): 升级至线程竞争安全的 `dart_ipc` 实现 @monkeyWie (#1479)\r\n- fix(desktop): 防止运行状态更新导致桌面窗口和平台监听器失效 @monkeyWie (#1483)\r\n- fix(ui): 根据不同平台提供正确的文本输入和上下文菜单行为 @monkeyWie (#1477)\r\n- fix(create): 创建任务时默认折叠高级选项，同时保留预填参数 @monkeyWie (#1481)\r\n- fix(flutter): 首次启动时递归创建日志目录，避免应用无法启动 @monkeyWie (#1478)\r\n- fix(windows): 防止通知服务不可用时发生崩溃 @monkeyWie (#1472)\r\n- fix(http): 恢复文件大小未知的分段下载 @monkeyWie (#1467)\r\n- fix(http): 在 Range 接管成功之前保留 Resolve 响应 @monkeyWie (#1465)\r\n- fix(http): 顺序下载重试后重新探测 Range 支持 @Pseudoataraxia (#1464)\r\n- fix(http): 恢复下载时重置已丢弃的预取进度 @monkeyWie (#1462)\r\n- fix(http): 服务器忽略 Range 请求时启用回退机制 @Pseudoataraxia (#1459)\r\n- fix: 持久保存下载目录的更改 @copilot-swe-agent (#1352)\r\n\r\n## 🔧 性能优化\r\n\r\n- fix(windows): 及时释放 FFmpeg 内存，并记录原生崩溃 @monkeyWie (#1668)\r\n- perf(http): 使用可复用的超时计时器替代每次读取创建的协程，并避免超时读取继续写入已复用的缓冲区 @Arpit-Khandelwal (#1597)\r\n- perf(http): 使用 64 KiB 连接读取缓冲区，降低 HTTP 下载的 CPU 开销 @Arpit-Khandelwal (#1588)\r\n- perf(extensions): 并行加载扩展商店摘要与已安装扩展，后台检查更新，并缓存列表和详情请求 @monkeyWie (#1583)\r\n\r\n## 🧪 测试\r\n\r\n- test: 提高 Webhook 同步和本地 Cookie 导航测试的稳定性 @monkeyWie (#1671)\r\n- test(bt): 将共享分片清理测试与临时分片文件自动转正逻辑隔离，提高回归测试稳定性 @monkeyWie (#1531)\r\n- test: 强制执行异步扩展 API 契约 @monkeyWie (#1452)\r\n\r\n## 🧰 维护调整\r\n\r\n- chore(deps): 更新存在已知漏洞的依赖模块 @silasmariusz (#1612)\r\n\r\n## 🚀 持续集成与发布\r\n\r\n- fix(ci): 将 Docker 的 latest 标签保留给正式版镜像 @monkeyWie (#1645)\r\n- fix(ci): 恢复启用构建测试选项时向 Release 上传 Windows 安装包的行为 @monkeyWie (#1605)\r\n- fix(ci): 定位 Windows 运行库时选择 PATH 中的第一个编译器 @monkeyWie (#1604)\r\n- fix(ci): 通过所选编译器定位 Windows AMD64 运行库 DLL，避免依赖固定的 Git 安装路径 @monkeyWie (#1603)\r\n- fix(ci): 通过限定作用范围的 MSVC 兼容设置恢复 Windows ARM 构建 @monkeyWie (#1586)\r\n- ci: 修复 Windows 构建产物上传问题 @monkeyWie (#1326)\r\n\r\n## 🌎 国际化\r\n\r\n- feat(i18n): 新增斯洛伐克语（`sk`）本地化 @doctor-martin-sowa (#1541)\r\n- feat(i18n): 新增阿塞拜疆语（`az`）本地化 @jamalkamaladdin (#1490)\r\n- feat(i18n): 完善繁体中文本地化 @nrps9909 (#1431)\r\n- i18n: 新增韩语（ko）翻译 @moduvoice (#1408)\r\n- feat(lang): 更新日语翻译 @ScratchBuild (#1344)\r\n- feat(lang): 新增阿拉伯语 @OtakuArab (#1332)\r\n- feat(lang): 更新加泰罗尼亚语文案 @kayron8 (#1322)",
-          "downloadURL": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-ios.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Gopeed/Gopeed-v2.0.0-ios.ipa",
           "size": 41142054,
           "minOSVersion": "13.0"
         }
@@ -152,7 +152,7 @@
       "version": "2.0.0",
       "versionDate": "2026-11-25T23:38:28Z",
       "size": 41142054,
-      "downloadURL": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-ios.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Gopeed/Gopeed-v2.0.0-ios.ipa",
       "minOSVersion": "13.0"
     },
     {
@@ -165,18 +165,18 @@
       "tintColor": "#60CDFF",
       "versions": [
         {
-          "version": "3.2.1",
-          "date": "2026-11-29T15:39:47Z",
-          "localizedDescription": "# HGhubX v3.2.1\n\nHGhubX 3.2.1 维护更新：新增 OLED 防烧屏保护、全屏长按默认加速（可选保留左半屏慢放）与系统默认字体切换，并修复竖屏播放自动或手动切横屏时跳成别的视频（#337）；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS。\n\n## 新增与优化\n1. **OLED 防烧屏保护（#343）**：在「设置 → 播放」新增「OLED 防烧屏」开关（默认关闭）；开启后播放视频 15 秒无操作自动淡化非全屏静态 HUD/底栏，每 60 秒对静态导航与操作栏做 `±2px` 微像素位移（不移动 `<video>` 本体），仅在无活跃在播视频且静止 3 分钟后渐入纯黑暗屏遮罩，正常播放期间绝不黑屏，轻触或按键即刻唤醒。\n2. **全屏长按默认加速，可选保留左半屏慢放（#342）**：在移动端「设置 → 播放」新增「长按左半屏减速」开关（默认关闭）；默认下屏幕任意位置长按均起手 `2×` 加速并沿 `1.5×–6×` 无感调速，开启后恢复左半屏 `0.5×` 慢放与 `0.5×–6×` 跨中线滑轨，顶部倍速胶囊与首次引导层同步联动。\n3. **使用系统字体开关（#345）**：在「设置 → 外观」新增「使用系统字体」开关（默认关闭），开启后首帧即切为系统默认字体栈（`system-ui`）并停用应用内置具名字体回退链。\n\n## 修复\n1. **竖屏播放自动或手动切横屏跳成别的视频（#337、#341）**：竖屏刷到第 2 条及以上视频后，自动旋转或手动点「全屏」进入横屏时旋转回调曾按已缩小或已归零的 `scrollTop / clientHeight` 反算索引导致跳片 -> 移除旋转回调里的索引反算并加入全屏态同步与 `ResizeObserver` 高度变化重锚，横竖屏切换稳定保持当前视频。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 `.rpm`；Android 提供按 ABI 分包签名 APK（`versionCode=3002001`）；iOS 提供已 ad-hoc 签名的 `.ipa`（需自行重签侧载安装）；HarmonyOS 提供未签名的 `HGhubX_3.2.1_ohos_arm64_unsigned.hap`（需自行签名后安装）。\n- 支持从 `v3.0.0`–`v3.2.0` 直接覆盖安装，所有已导入的视频源、收藏、观看记录与偏好设置均予保留。\n\n## 致谢\n- 感谢 @zxsos 与问题反馈者 `fanwenwow-wow`。\n\n## 验证\n- 本地通过 `make check`（Rust 编译与单测、前端构建、i18n、文档链接、尺寸预算、版本同步 `3.2.1` / `versionCode=3002001` 与纯壳检查）、`make test-tv`、`pnpm test:smoke`（`24/24`）及 `pnpm test:playback` 核心场景；GitHub Actions `Release` 工作流执行全平台构建与发布。",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
-          "size": 5324985,
+          "version": "3.3.0",
+          "date": "2026-11-30T22:01:11Z",
+          "localizedDescription": "# HGhubX v3.3.0\n\n这次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\n\n## 新增与优化\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按用途重新分组，「启动时打开的页面」归入「通用」。统一设置弹窗、搜索栏和常用操作样式；首页「导入视频源」和「关于 HGhubX」可加入 TG 反馈群，导入页另提供项目 GitHub Issues 入口。\n\n## 修复\n1. **横屏或进出全屏时误切到其他视频（#270、#337、#350）**：手动切换全屏或旋转屏幕后继续播放当前视频，不跳到列表中的其他条目。\n2. **桌面切集与切换视频混淆（#361）**：开启「上下划切集」时，底栏按钮、右侧箭头、方向键和滚轮按实际选集顺序切换；选集尚未取得时留在当前视频，不跳到下一部。\n3. **安卓子页的系统返回误退到桌面（#361）**：系统重建应用窗口后，从设置等子页使用系统左缘滑动或三键返回，回到上一层而不是直接退到桌面。\n4. **自定义镜像输入错误与更新弹窗排版（#360）**：错误地址在输入框下方提示；更新弹窗按标题、段落和列表展示发布说明。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包和便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 x86_64 `.rpm`。\n- Android 提供按 `arm64`、`arm`、`x86_64` 分包的签名 APK，`versionCode=3003000`。从标准版 `v3.2.1` 使用同签名的标准版包直接覆盖升级，原有视频源、收藏、观看记录和设置保留；不需要先卸载。\n- iOS 的 IPA 需自行重签后侧载；HarmonyOS 的 HAP 未签名，需自行签名后安装。Android TV 独立发布，TV APK 不在本次标准版安装包中。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp，以及问题反馈者 `enjue`、`fanwenwow-wow`、`leeikaros`、`SuperBlackWednesday`。\n\n## 验证\n- [整合预览标准版 CI #46508163493](https://github.com/zxsos/HGhubX/actions/runs/46508163493)：前端构建、Rust、浏览器冒烟及两组播放回归通过。\n- [桌面定向播放回归 #46507925809](https://github.com/zxsos/HGhubX/actions/runs/46507925809)：现有场景 1 项通过、0 项失败，覆盖开启切集时滚轮切集及关闭后底栏切换视频。\n- [整合预览打包 #46512004244](https://github.com/zxsos/HGhubX/actions/runs/46512004244)：Windows、macOS、Linux、Android、iOS 与 HarmonyOS 六个平台均构建通过。预览版 DEB 和三星手机 arm64 APK 已覆盖安装并校验。\n- [安卓修复预览打包 #46508145220](https://github.com/zxsos/HGhubX/actions/runs/46508145220)：Android 15 模拟器在冷启动及系统重建窗口后，真实左缘滑动和三键返回四组均通过。Android 12 用于复现旧版问题，未用于修正版复测。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.3.0_ios.ipa",
+          "size": 5341310,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.2.1",
-      "versionDate": "2026-11-29T15:39:47Z",
-      "size": 5324985,
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
+      "version": "3.3.0",
+      "versionDate": "2026-11-30T22:01:11Z",
+      "size": 5341310,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.3.0_ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -192,7 +192,7 @@
           "version": "1.3.1-6",
           "date": "2026-11-13T05:33:07Z",
           "localizedDescription": "## 1.3.1 (build 6)\n\n- 修复无码站打不开：无码站的域名会不定期更换，原来的自动发现方式已经失效，导致一直连不上；现在改成每次从官方的跳转页现取最新域名，换域名也能自动跟上，发现不了时提示里会说清楚卡在哪一步\n- 其余功能同 1.3.0 (5)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.1-6/Insav-unsigned.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/INSAV/Insav-unsigned.ipa",
           "size": 1634598,
           "minOSVersion": "16.0"
         }
@@ -200,7 +200,7 @@
       "version": "1.3.1-6",
       "versionDate": "2026-11-13T05:33:07Z",
       "size": 1634598,
-      "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.1-6/Insav-unsigned.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/INSAV/Insav-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -213,18 +213,18 @@
       "tintColor": "#FA5371",
       "versions": [
         {
-          "version": "1.0.0-release",
-          "date": "2026-11-30T06:52:18Z",
-          "localizedDescription": "### i短剧 v1.0.0 正式版\n\n全新 `1.0.0` 正式起点：应用本体为**纯净插件驱动空壳**（不内置任何第三方片源、漫画源、音乐源或 `.idjplugin` 预装包），所有内容能力均由用户自行导入插件、书源或自定义源驱动。\n\n#### 核心能力\n- **纯净空壳与多协议插件生态（双端）**\n  - 支持 `idj1` 插件格式（短剧 / 视频 / 漫画 / 音乐，支持文件导入、URL 安装、订阅列表一键安装、插件内登录态与受控 `cookieShare` 共享）。\n  - 音乐模块支持 `idj1` 音乐插件、**洛雪音乐（LX Music）音源脚本**（含高品质/无损/Hi-Res/Master 音质与多平台映射）以及 **MusicFree 插件协议**（支持单插件 JS 与 `plugins.json` 订阅源）。\n  - 小说模块完整兼容「阅读 Legado」书源（含发现好书、正文净化、JS 规则、目录瞬时跳转与多翻页模式）。\n- **TVBox & 苹果 CMS 可选配置与 Android JAR 安全隔离**\n  - 底部 TVBox 入口与苹果 CMS 源默认关闭，可在「我的 → 片源与模块管理」按需开启。\n  - Android 端默认关闭第三方 TVBox `.jar` 代码执行，开启后强制运行于 `SandboxedJarContext` 隔离笼，并默认拦截内置 `.so` / ELF 二进制的 JAR，提供一键清理隔离笼与历史 `.so` 残留工具。\n- **跨平台同步、备份与体验打磨（双端）**\n  - 支持 WebDAV 同步与无损 `.idjbackup` 备份/恢复（覆盖收藏、播放进度、已安装插件与源配置）。\n  - 统一优化双端播放器、同系列剧集季数识别排序、内容过滤词表用户自定义，以及平板大屏自适应布局。\n  - Android 端恢复应用内检查更新，版本以 `1.0.0`（`versionCode 100`）作为全新起点。\n\n> **升级提示**：本次正式版将 Android `versionCode` 重置为 `100`；若设备曾安装旧版 `1.5/1.6` 测试包，请先在旧版导出 `.idjbackup` 备份并卸载旧版，再安装 `v1.0.0-release` 导入恢复数据。\n\n---\n包内版本为 1.0.0 build 1。IPA 未签名（最低 iOS 16），请自行重签侧载。\n\n请选择 Assets 中的 APK / IPA，不要下载 Source code。SHA-256 见附件。\n构建源码：cf83fb8792ec44b50df1edf2ba50054bdc9822b8\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46367039446",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.0-release/STV-1.0.0b1-unsigned.ipa",
-          "size": 58198343,
+          "version": "1.0.4-release",
+          "date": "2026-11-30T15:15:22Z",
+          "localizedDescription": "### i短剧 v1.0.4\n\n本版本全面重构并修复了 **PC 桌面端（macOS / Windows）** 与 **移动端（iOS / Android）** 的跨端体验，重点解决了移动端 `.idjbackup` 备份无法导入 PC、播放偶发黑屏与残帧、音乐与漫画交互短板、以及移动端频道排序与插件 WebView 登录等问题。\n\n#### 跨端核心修复与升级\n- **`.idjbackup` 备份 100% 跨端互通**：\n  - 修复 PC 端原先误用 Zlib 帧头导致 iOS / Android（RFC 1951 raw deflate）导出的 `.idjbackup` 无法导入的问题；同时兼容旧版 PC v1.0.3 备份与无后缀内容嗅探。\n  - 对齐 Apple 参考时间戳（`Double`）、`pluginSubscriptions` / `homeHidden` 键名，并完整互通 **四协议个人 NAS 配置** 与移动端音乐收藏，仍 100% 原样保留移动端小说等独立字段。\n  - 修复 macOS 原生文件选择器（`NSOpenPanel`）将 `.idjbackup` / `.idjplugin` 灰显不可选的问题。\n- **全局播放与弹幕偏好（四端统一）**：\n  - PC / iOS / Android 均新增全局默认视频倍速与弹幕默认设置（字号、透明度、速度、区域等），打开任意剧集自动生效。\n- **首次安装新手引导（四端覆盖）**：\n  - PC 端 3 步交互引导 + iOS / Android 首次安装引导弹窗，支持一键跳转导入插件订阅或直接还原 `.idjbackup` 跨端备份。\n\n#### PC 桌面端（macOS / Windows）全面升级\n- **短剧与短视频播放稳定性**：\n  - 修复偶发黑屏（`hwdec=auto-copy` + 软解自动回退）、切剧残留上一部画面、播放后窗口无法拖动（`WindowDragSurface`）以及 `soop` 等 fMP4/HLS 源黑屏 0 进度问题。\n  - 统一 Win / Mac 下两集智能预缓冲（可配置预载 0–3 集与一键清缓存），切集秒开不转圈。\n  - 修复弹幕乱飞与小窗边缘卡滞问题，改为固定防重叠弹道 + 内置开源思源黑体 / JetBrains Mono 固定字体（默认 20px 高清字号）。\n- **窗口管理、托盘与顶栏效率**：\n  - 新增 Windows 原生风格右上角最小化/最大化/关闭栏与跨平台系统托盘（支持「关闭最小化到托盘」、老板键静音隐藏与右键菜单）。\n  - 顶部片源栏支持滚轮直接横滑 + 左右快捷按钮 + 「管理」置顶/拖拽排序/收起弹窗。\n  - 慢网导入源显示实时耗时与进度提示；全站异步按钮补齐 loading 防连点反馈。\n- **译梦音乐台 & 四协议个人 NAS 重构**：\n  - 播放页全面升级为一体化工作台：旋转黑胶/封面切换、自动跟随滚动的多时间戳同步歌词、7 段 `libmpv` 音效均衡器（EQ）、播放模式与音量、可点击歌手/专辑跳转、快捷歌单、可拖拽排序与移除的队列。\n  - 底部 Mini Bar 支持自由拖拽位置与一键收起为边缘悬浮胶囊，看漫画绝不遮挡。\n  - 音源添加改为弹窗并补全 **Navidrome / Emby / Jellyfin / 飞牛音乐（fnOS）** 四协议直连、连通性测试与完整曲库浏览。\n  - 所有支持登录的插件统一开放账号卡片（头像 / VIP / UID / 会话数）与「扫码 + 浏览器 Cookie 导入」双登录方式。\n- **漫画、直播与表单体验重构**：\n  - 漫画阅读器改为可视区按需懒加载 + 固定占位高度（彻底消除整本闪屏剧透），新增返回、沉浸全屏（`F`）、自动滚屏（`Space`）与方向键翻页。\n  - TVBox 直播新增沉浸剧场模式（`F` 全屏、`↑↓` 换台、`C` 频道抽屉）与多直播源切换/删除。\n  - 插件/订阅/采集站、插件独立配置（参数 + 镜像域名白名单）、直播源导入统一改为清晰弹窗表单；全站页面切换增加柔和过渡动画，切 Tab 保活 + 256MB 封面图片缓存告别重复加载。\n\n#### 移动端（iOS / Android）重点修复\n- **频道管理拖拽排序重构**：移除冗余的 `↑ / ↓ / ⤒` 按钮，完整展示频道名称，支持按住右侧 `≡`（及 Android 长按整行）直接流畅拖动排序。\n- **插件登录兼容修复**：修复新版部分插件 WebView 登录页 OAuth 跳转被拦截、弹窗无法打开及父域 Cookie 未完整回传导致登录失败的问题。\n\n---\n- **iOS**：包内版本 1.0.4 build 5（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：11ce02b020d6dfe9d65b5a62b32855ca52099ea6\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46442893804",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.4b5-unsigned.ipa",
+          "size": 58406958,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.0-release",
-      "versionDate": "2026-11-30T06:52:18Z",
-      "size": 58198343,
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.0-release/STV-1.0.0b1-unsigned.ipa",
+      "version": "1.0.4-release",
+      "versionDate": "2026-11-30T15:15:22Z",
+      "size": 58406958,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.4b5-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -237,18 +237,18 @@
       "tintColor": "#3F8DF5",
       "versions": [
         {
-          "version": "1.0.50",
-          "date": "2026-11-29T10:12:39Z",
-          "localizedDescription": "**弹幕**\n\n- 修复弹幕闪烁：画面尺寸、弹幕样式或规则变化时，屏上的弹幕原地换到新位置，不再整屏清掉重来；切清晰度、换线路时等新画面出来再继续。\n- 暂停、缓冲、拖动进度后，弹幕不再来回抽动。\n- 弹幕提前加载下一段，失败会自动重试。\n- 被撤回、被屏蔽的弹幕立即消失。\n- 切换账号后，离线视频的弹幕会重新读取。\n\n**输入**\n\n- 修复微信输入法语音转文字说一个字就被打断的问题（评论、动态、私信、弹幕和直播间）。\n- 修复直播间用拼音输入时，没选完的字被改写的问题。\n- 输入栏贴键盘更紧，不再躲到键盘后面。\n\n**直播间**\n\n- 点一条留言，操作改成贴着那一行弹出的菜单：回复、复制、主页、屏蔽、举报，不再弹出整页。点飞行中的弹幕只停住那一条。\n- 写弹幕时聊天跟着输入栏一起上移，不再闪到旧消息，聊天较长时也不再往回滚。\n\n**视频页**\n\n- 按官方调整评论排版：时间和属地移到名字下面，赞、踩、分享、回复排成一行，正文行距加大；评论数字小一号，标签栏收矮。\n- 「赞助」等标签与标题放在同一行。\n- iPad 和 iPhone Duo：点作者时，面板从右栏滑入，播放器下的简介不再消失，左上角「返回视频」可以关掉；列表里有日期、播放和弹幕数。\n- 修复评论滚动时，点赞、点踩图标偶尔从上方掉下来的问题。\n- 竖屏视频发弹幕、看评论时，画面缩放跟着输入栏走，不再缩过头又弹回，弹幕也不再闪一下。\n\n**我的**\n\n- 头像收进灵动岛的动画重做，松手时会顺势收起或展开。\n- 去掉下拉刷新：打开页面自动更新，每张卡片有自己的刷新按钮。\n- 从首页点头像进来时先回到顶部。\n- 修复 iOS 18 上等级和 UID 没有对齐的问题。\n\n**其他**\n\n- 下拉刷新需要拉的距离缩短：圆环画满时震动一下，松手就刷新。\n- iPad 和 iPhone Duo：首页和动态的顶栏改成浮在卡片上的玻璃块，两端与卡片对齐；半折时左右各对齐自己那一半。\n- iPhone Duo 外屏：「我的」页头像和名字不再随顶栏收起、展开跳动。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
-          "size": 29162122,
+          "version": "1.0.52",
+          "date": "2026-11-30T22:51:54Z",
+          "localizedDescription": "**播放**\n\n- 点开视频更快：详情、上次看到的位置和播放地址同时请求，从列表点进去时提前准备好。\n- 修复「弹幕速度」对横屏视频不生效：拖动后正在滚动的弹幕马上变速。\n- 隔空播放（AirPlay）改为经本机在局域网内转发，修复电视停在「载入中」；手机和电视要在同一个局域网。\n- 播放器「更多」里点「稍后再看」「加入待播」「保存封面」，提示改在上方弹出，不再像没反应。\n- 横屏面板滚动时，内容不再透到标题下面。\n\n**直播间**\n\n- 修复部分直播间声音断续。\n\n**稍后再看与收藏**\n\n- 稍后再看左滑移除直接生效：不再先消失又弹回来，也不再出现第一次删不掉。\n- 收藏夹、观看历史、消息等列表左滑删除时，这一行不再先消失再回来；收藏夹的确认就在那一行旁边。\n- 删除或移动之后停在原处，不再回到第一页。\n- 收藏夹「播放全部」「分享」的图标不再看不见、间距过宽。\n\n**我的与搜索**\n\n- 「我的」下半页精简合并，常用入口排成一行，不常用的收进账号管理和设置。\n- 第一次打开搜索页更快：键盘提前在首页备好。\n\n**iPhone Duo、iPad**\n\n- Duo：半折全屏时，下半屏显示画面的倒影，模糊和明暗随折叠角度变化；在播放设置里可以关掉。\n- Duo、iPad：「我的」左右分栏重做，切到这一页时左栏不再抽动，右栏的搜索框对齐，各二级页的列表样式统一。\n\n**外观与 iOS 18 等旧系统**\n\n- 「深色模式使用纯黑背景」关掉后真的换成深灰底，不再始终纯黑。\n- iOS 18：进视频页时底栏跟着上一页一起移走、返回时跟着回来，不再在画面上闪一下。\n- 「卡片一镜到底」收起时封面不再闪黑。\n- 评论区完全展开后，顶部不再露出一条滑块。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.52-unsigned.ipa",
+          "size": 34346227,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.50",
-      "versionDate": "2026-11-29T10:12:39Z",
-      "size": 29162122,
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
+      "version": "1.0.52",
+      "versionDate": "2026-11-30T22:51:54Z",
+      "size": 34346227,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.52-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -264,7 +264,7 @@
           "version": "4.7.0",
           "date": "2026-11-28T23:53:24Z",
           "localizedDescription": "# What's New in Mori 4.7.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Multi-Link Destination Resolver**: Upgraded resolver into universal Link Resolver supporting Safelinku (`sfl.gl`, `sfl.ink`), Move2Link (`move2link.co`, `move2link.com`), Boost.ink, and generic `.ink` shortlinks with instant direct extraction and client-side base64 decoding.\r\n* **Images to PDF Tool (`img2pdf`)**: Combine multiple photos (JPG, PNG, WebP) into a single PDF with Fit (Original) and A4 presets via `pdf-lib`.\r\n* **PDF to Images Tool (`pdf2img`)**: Render PDF document pages into high-resolution JPG or PNG images with 1.5x and 2.0x HD scale presets via `pdf.js`.\r\n* **Offline Video Compressor Tool**: 100% client-side video compressor using Canvas 2D downscaling and MediaRecorder bitrate regulation (Low, Medium, High, and Custom presets) with zero WASM/FFmpeg dependencies and accurate MP4/WebM duration header patching (`patchMediaDuration`).\r\n* **Offline Video FPS Converter Tool**: Hardware-accelerated video frame rate converter supporting 15, 24, 30, 60, and custom 1–120 FPS via canvas stream recording with Web Audio API pass-through.\r\n* **Copy Caption Button**: Added `#copyCaptionBtn` next to result title to copy full raw post captions/titles (including hashtags and emojis) directly to clipboard with visual checkmark feedback.\r\n* **Central Kurdish (ckb) Localization (#34)**: Added Central Kurdish (کوردی / Sorani) translation across 680+ keys with full RTL (Right-to-Left) layout support.\r\n\r\n### Bug Fixes & Scraper Repairs\r\n\r\n* **TikTok Server 1 (TikTokIO) Endpoint**: Migrated deprecated TikTokIO endpoint `/api/v1/tk/html` to new `/api-tik/html`.\r\n* **Facebook SnapSave Parser**: Removed render row filtering in SnapSave scraper so direct download links with class `render` are properly extracted.\r\n* **YouTube Server 2 (ytmp3.gl) HTTP 403**: Updated Server 2 default API key to resolve 403 authorization error.\r\n* **Settings & Language Dropdown Viewport Clipping (#33)**: Added maximum height limit with scrollable container to language dropdown to prevent off-screen flip and layout clipping.\r\n\r\n### Performance & Reliability\r\n\r\n* **Scrapers Bundle v8**: Upgraded core scrapers bundle with browser CORS preflight headers sanitization and live hot-reload support.\r\n* **Duration Header Injection**: Native seekable duration header patching (`patchMediaDuration`) for MP4 (`mvhd`/`tkhd`/`mdhd`) and WebM (EBML Segment Info Duration) ensuring proper seekable metadata in system galleries and video players.\r\n\r\n**Full Changelog**: https://github.com/coflyn/Mori/compare/v4.6.1...v4.7.0",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.7.0-iOS-Unsigned.ipa",
           "size": 2257092,
           "minOSVersion": "14.0"
         }
@@ -272,7 +272,7 @@
       "version": "4.7.0",
       "versionDate": "2026-11-28T23:53:24Z",
       "size": 2257092,
-      "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.7.0-iOS-Unsigned.ipa",
       "minOSVersion": "14.0"
     },
     {
@@ -288,7 +288,7 @@
           "version": "1.7.1-22",
           "date": "2026-11-04T16:15:28Z",
           "localizedDescription": "## 1.7.1 (build 22)\n\n- 修复：开着系统「旋转锁定」时，视频全屏只显示半截画面\n- 改进：竖屏视频进全屏不再被强制转成横屏，全屏画面上多了「横 / 竖」小按钮，点一下就能切换\n- 新增：搜索结果里同一个合集的多期折成一行「共 N 期」，点开展开\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
-          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.1-22/One-unsigned.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/One/One-unsigned.ipa",
           "size": 1692085,
           "minOSVersion": "16.0"
         }
@@ -296,32 +296,8 @@
       "version": "1.7.1-22",
       "versionDate": "2026-11-04T16:15:28Z",
       "size": 1692085,
-      "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.1-22/One-unsigned.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/One/One-unsigned.ipa",
       "minOSVersion": "16.0"
-    },
-    {
-      "name": "Reloc",
-      "bundleIdentifier": "dev.reloc.ios",
-      "developerName": "Reukix",
-      "subtitle": "本机虚拟外设定位模拟工具",
-      "localizedDescription": "本机虚拟外设定位模拟：地图选点、WGS-84 坐标与海拔注入，支持 GCJ-02 纠偏与后台保活。安装前需对 IPA 签名。",
-      "iconURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Reloc/icon.png",
-      "tintColor": "#0A84FF",
-      "versions": [
-        {
-          "version": "1.0.7",
-          "date": "2026-11-29T08:58:46Z",
-          "localizedDescription": "## Reloc v1.0.7\r\n\r\n### 更新\r\n\r\n- **内部地图方向箭头跟随**：Apple 地图与自绘瓦片地图（OSM / ArcGIS / 卫星）在轨迹模拟、虚拟摇杆及中段起跑预览时自动切换为可旋转方向箭头标点，实时随轨迹前进航向旋转（Apple 地图双指旋转视角时同步保持方向锁定）。\r\n- **手绘轨迹支持续画与分段撤销**：单指画完一节后支持保留绘图态，双指平移或缩放地图后可从蓝色终点磁吸续接下一节（靠近最初绿色起点松手自动闭合绕圈），退出绘图后也提供独立「续画」入口，撤销升级为最多 20 层分段撤销栈。\r\n- **轨迹模拟自由调节配速**：步行与跑步模式下支持按配速（步进 `5s/km`）直接滑动及 `-` / `+` 微调；点击配速或速度胶囊可在模拟前与模拟中途实时打开自由配速面板，支持精确到 1 秒的「分 / 秒」调节、常用配速一键切换及 `km/h` 直接输入。\r\n- **页面内一键切换预设路线**：轨迹卡片新增横向已保存预设快捷栏，一键切换已保存路线及对应配速、循环与停靠目标配置，标题栏右侧新增独立书签按钮快速保存当前路线。\r\n- **拟真卫星遥测与 EGM96 大地水准面**：在 `$GPGGA` / `$GPRMC` 报文中引入随时间自然缓慢波动的卫星数、HDOP、微漂移速度/航向与内置 EGM96 全球大地水准面起伏值，并新增 Stash 防回弹代理规则支持。\r\n- **新增阿拉伯语支持与动态 RTL 排版**：新增完整阿拉伯语（`ar`）界面与系统权限本地化（现共支持 6 种语言），修复阿拉伯语与其他语言动态切换后界面及画中画引导页未及时反转排版方向的问题；同步提供中 / 英 / 日 / 阿四语 README 与完整常见问题说明。\r\n\r\n---\r\n\r\n### What's New\r\n\r\n- **Directional Heading Arrow on Internal Maps**: Both Apple Maps and custom Web Mercator tile maps (OSM / ArcGIS / Satellite) now switch to a smoothly rotating directional arrow puck during trajectory simulation, joystick roaming, and mid-route start previews, staying aligned with movement bearing (including when rotating Apple Maps).\r\n- **Freehand Stroke Continuation & Multi-Segment Undo**: Stay in drawing mode after finishing a stroke to pan/zoom with two fingers and magnetically continue drawing from the blue tail dot (or return to the green start dot to close a loop), plus a dedicated Continue button on the route card and a 20-step segment undo stack.\r\n- **Free Pace & Speed Adjustment**: Walking and running modes now use a pace-native slider (`5s/km` steps) with `-` / `+` fine-step buttons; tap the pace/speed pill before or during live simulation to open the custom pace editor with 1-second minute/second controls, quick pace chips, and direct `km/h` input.\r\n- **In-Page One-Tap Preset Switcher**: Added a horizontal saved-presets strip directly inside the route card to switch saved routes (along with their pace, loop, and goal settings) in one tap, plus a direct bookmark button in the card header.\r\n- **Realistic NMEA Telemetry & EGM96 Geoid**: Synthesizes smoothly varying satellite counts, HDOP, subtle velocity/course drift, and accurate EGM96 geoid separation in `$GPGGA` / `$GPRMC` sentences, and adds Stash proxy rules for anti-snapback.\r\n- **Arabic Localization & Dynamic RTL/LTR Switching**: Added full Arabic (`ar`) localization (6 languages total) with live RTL/LTR layout switching across both the app UI and PiP refresh guide, plus synchronized Chinese, English, Japanese, and Arabic READMEs with expanded FAQs.",
-          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
-          "size": 4749498,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "1.0.7",
-      "versionDate": "2026-11-29T08:58:46Z",
-      "size": 4749498,
-      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
-      "minOSVersion": "17.0"
     },
     {
       "name": "RubyReel",
@@ -336,7 +312,7 @@
           "version": "1.3.0",
           "date": "2026-11-28T06:46:29Z",
           "localizedDescription": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/mengangs/RubyReel/main/docs/images/icon.png\" width=\"108\" alt=\"Ruby\">\n</p>\n\n> *Every Story, Every Heartbeat.*\n>\n> **RubyReel v1.3.0** 围绕「私人观影档案」与「沉浸式交互细节」进行了全面扩展。在不打破一屏静谧黑金秩序的前提下，全新引入纯本地观影回顾、3D 观影记忆馆、实体影院票根、详情页内联剧评与 120Hz 实时弹幕预览引擎。\n\n### 全新体验\n\n**观影回顾 · 私人月度与年度档案**\n- **纯本地观影账本**：按日、时段、来源、画质与倍速静默记录真实有效观看时长，100% 离线存储于本机，首次升级自动归档既有观影进度，并无缝接入「存储与备份」导出恢复。\n- **暗夜杂志级数据呈现**：无描边暗调微倾斜剧照首屏、可交互海报月历（轻点日期直览当日片单并一键续播）、正片与刷一刷双源每日时长柱状图、6 格无框瑞士风本月洞察，以及 53 周整数像素对齐的纯平红宝石年度足迹热力点阵。\n- **暗夜典藏分享画报**：一键生成 `3×` 高清全出血影院风月度回顾长图，支持直接保存相册或系统分享。\n\n**观影记忆馆 · 时光轴、海报墙与黑白胶片**\n- **3D 透视时光轴与机械刻度拨盘**：120Hz 透视层叠海报流与底部精密横向刻度尺 1:1 双向联动，跨越剧目附带清脆机械触感反馈，背景随焦点剧目防抖柔暗渐变。\n- **全出血不对称杂志海报墙**：严格保持 `3:4` 竖版构图比例的极细纯黑窄缝拼贴网格，沉浸展现每一部看过的剧集。\n- **黑白银盐胶片「回忆」放映**：全屏黑幕淡入淡出切入高对比黑白三列漂移胶片墙，以纪实字幕节拍回放属于你的观影里程碑。\n- **实体影院观影票根**：在「观影记忆馆」与「我的收藏」轻点剧目即可展开暗夜双段式电影票根，内置冲孔撕裂线、确定性票号、三列观影排期与低调烫银矢量条形码。\n\n**详情页「选集 | 剧评」同行双 Tab**\n- 详情页新增零额外网络延迟的综合评分与精选剧评，采用「选集 | 剧评」同行平滑切换，既保留首屏即点选集的利落节奏，又支持原地完整展开长评并按热度或最新重排；轻点首屏暖香槟金评分可直达剧评区并自动避让吸顶导航栏。\n\n### 重构与精修\n- **「我的」页档案无损升级**：完整保留黑金红宝石塔罗卡片与静谧留白，新增无框「观影回顾」入口，并将卡片底沿「追剧 / 收藏 / 历史 / 缓存」全面升级为本页专属高定子视图（在追与完结典藏、纯粹海报收藏墙、观影记忆馆、离线缓存空间管理）。\n- **120Hz 弹幕实时效果预览**：彻底重构播放器与设置页的弹幕预览视窗，实现轨道密度（2 / 4 / 6 轨）、滚动速度、显示区域与字幕避让、不透明度、总开关以及自定义屏蔽词的 6 维实时联动。\n- **视觉一致性提纯**：统一新模块原生无衬线排版层级，清零暗底卡片描边与冗余装饰图标，优化空月份默认态与离线列表交互细节。\n\n### 平台说明与安装校验\n- **支持平台**：目前仅提供 **iOS 版本（需 iOS 26.0 及以上，暂不支持旧版 iOS）**；后续将持续打磨体验并推出 **tvOS** 版本。\n- **安装方式**：本版本提供纯净无签名 `.ipa` 分发包，兼容 **AltStore / SideStore / Sideloadly / 全能签** 等常规自签工具安装。\n- **赞助支持（爱发电）**：[https://afdian.com/a/mengangs](https://afdian.com/a/mengangs)\n\n| 资产文件 | 大小 | SHA-256 |\n| :--- | :--- | :--- |\n| `RubyReel-v1.3.0-unsigned.ipa` | `17.41 MB` | `c867eece8db6fd3fce78be3a55c86763718ab7c0f759d7d83ef0b4df70ec3f5a` |",
-          "downloadURL": "https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/RubyReel/RubyReel-v1.3.0-unsigned.ipa",
           "size": 18250626,
           "minOSVersion": "26.0"
         }
@@ -344,7 +320,7 @@
       "version": "1.3.0",
       "versionDate": "2026-11-28T06:46:29Z",
       "size": 18250626,
-      "downloadURL": "https://github.com/mengangs/RubyReel/releases/download/v1.3.0/RubyReel-v1.3.0-unsigned.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/RubyReel/RubyReel-v1.3.0-unsigned.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -360,18 +336,18 @@
       "tintColor": "#1E8FC7",
       "versions": [
         {
-          "version": "0.9.31",
-          "date": "2026-11-28T15:25:42Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.31\n\nChange permissions in Get Info, Import as Backup works on iOS 27.2.1, and a clearer \"Backup was edited\" warning.\n\n## New\n\n- **Change permissions:** in the file browser, long-press an item → **Get Info** → tap **Permissions**. Turn **Read**, **Write** and **Execute** on or off for **Owner**, **Group** and **Everyone**, or tap the top row and type a value like `644` or `755`.\n  - Taking read or write away from the owner (or execute, for a folder) asks first: the app the item belongs to, and WQ Files itself, may no longer be able to use it.\n  - Only the owner of an item can change its permissions, so most system files can't be changed; WQ Files says so.\n  - Links, app containers, the folders above them, and WQ Files' backups are never changed. Where the file browser is read-only, the Permissions row is too.\n- **\"Backup was edited\" names the files:** new app backups keep a list of their files. When a backup no longer matches what was saved, the warning names up to three files per folder that were changed, removed or added, and the Log lists all of them with their sizes. Backups made with earlier versions have no list, so the warning says that instead.\n\n## Fixed\n\n- **Import as Backup on iOS 27.2.1** ([#72](https://github.com/kolbicz/WQFiles/issues/72)): every import of an Apps Manager backup (and of any ZIP holding an app's container metadata file) failed with \"Operation not permitted\", because iOS refuses to create a file with that name. WQ Files now unpacks it under another name and still uses it to check that the backup belongs to the app you tapped.\n- **No message after an import** ([#72](https://github.com/kolbicz/WQFiles/issues/72)): when an import finished while the Files sheet was still closing, its result (success or error) was never shown, so nothing seemed to happen. The message now appears once the sheet has closed.\n\n## Known issue\n\n- **Import as Backup → Folder** still doesn't return the picked folder on some devices ([#72](https://github.com/kolbicz/WQFiles/issues/72)). Picking a ZIP or `.adbk` file with **File** works.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Translations: iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to truongtv22 for tracking down the Import as Backup failure on device and for the first fix ([#79](https://github.com/kolbicz/WQFiles/pull/79)), and to everyone who sent screenshots and Logs. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `ea22834e373c020305f639b6ca683ddf45a813963a9f47652096b5f517d48db8`",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
-          "size": 2291693,
+          "version": "0.9.32",
+          "date": "2026-11-30T11:23:15Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.com/kolbicz/WQFiles/issues/78)). In **Apps**, tap an app → **App Groups… (n)** to see the groups it probably uses, with their sizes.\n  - Each group has **Back Up Data**, **Restore Backup**, **Share Latest Backup (AirDrop…)**, **Open Data Folder** and **Copy Identifier**. **Back Up All** backs up every group of the app at once.\n  - Group backups appear in **App Backups** under the group's identifier, with the same checks as app backups: a content hash, the file list, the \"Backup was edited\" warning, and a backup of the current data before every restore.\n  - Restoring a group asks first and names the installed apps that probably use it, since they all see the change. Close those apps before restoring.\n  - Group backups are separate from the app's own backup: back up both when you need everything.\n  - iOS doesn't record which app owns a group, so groups are matched by name: groups named after the app, and other groups from the same developer. A group named unlike its app isn't listed; open it from the App Groups folder instead.\n- **Release notes in the app:** **Settings** → **Release Notes** lists every version, newest first, and shows its notes without a connection ([#75](https://github.com/kolbicz/WQFiles/issues/75)). In the classic design the row is in the tools list on the start screen. The notes are in English.\n\n## Fixed\n\n- **Language in LiveContainer:** the language picked in **Settings** → **Language** had no effect when WQ Files ran inside LiveContainer, so the app could stay in a language you couldn't change ([#77](https://github.com/kolbicz/WQFiles/issues/77)). WQ Files now loads the picked language itself. Not yet confirmed in LiveContainer: if it still doesn't switch, please send the Log.\n  - **System Default** still follows the language iOS starts the app in. If that is the wrong one in LiveContainer, pick a language from the list.\n- **File actions while searching:** with the search field open in the file browser, **Share as ZIP**, **Share**, **Rename**, **Delete** and the other actions that open a sheet or ask first did nothing, and their messages weren't shown. They now work from search results, and closing a progress window no longer closes the search.\n- **\"Backup was edited\" for older backups:** backups made before 0.9.31 have no file list, so the warning now says plainly that it can't name the changed files, instead of listing nothing.\n\n## Changed\n\n- **Clearer restore errors:** when a restore stops because its copy of the backup doesn't match the backup (\"The copied tree could not be verified\"), the message now names the first file that differs, and the Log lists up to 20 differences with sizes and permissions. If the backup itself changed during the restore, it says that instead. Nothing is changed in either case. If you see this, please send the Log.\n\n## Known issue\n\n- **Import as Backup → Folder** does nothing when WQ Files was installed directly over USB with `ios-deploy` or `ideviceinstaller`: iOS then doesn't hand the picked folder back to the app ([#72](https://github.com/kolbicz/WQFiles/issues/72), found by truongtv22 on iOS 27.2.1). Install with AltStore, SideStore or another tool from [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) instead, or zip the folder and pick the ZIP with **File**. See [Troubleshooting](https://github.com/kolbicz/WQFiles#troubleshooting).\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Translations: iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to everyone who asked for App Group backups and sent screenshots and Logs. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `00a1f4dbae9adcd63c358d1ed0d3db5b4b5150dcfbd8fd3481e0f85a2801e3a6`",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
+          "size": 2368670,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.31",
-      "versionDate": "2026-11-28T15:25:42Z",
-      "size": 2291693,
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+      "version": "0.9.32",
+      "versionDate": "2026-11-30T11:23:15Z",
+      "size": 2368670,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -387,7 +363,7 @@
           "version": "0.4",
           "date": "2026-11-23T18:36:43Z",
           "localizedDescription": "穷图 v0.4：iOS、Mac、安卓三个版本一起发。\n\n> ⚠️ **安卓版没有在真机上测过**：只在电脑上的模拟器里跑过，AI 功能也只用模拟服务器试过，可能有问题。\n\n## 新增\n- **Mac 版**（第一次发）：界面按电脑上的修图软件重新排过：\n  - 左边是抽屉式工具栏，中间是画布，右边是属性面板，另有常驻、可折叠的图层和历史记录面板。\n  - 打开文件或把图片拖进窗口就能编辑；RAW 文件自动进 RAW 冲洗；一次拖进多张截图自动拼接。\n  - 切换工具时自动应用当前的修改，点\"取消\"才放弃。\n  - ⌘Z / Ctrl+Z 随时撤销；点历史记录的某一步就回到那一步。\n  - 图层面板可以新建透明图层、改混合模式和不透明度。\n  - 放大镜：单击放大、⌥单击缩小、左右拖动缩放。\n  - 底部状态栏显示 AI 服务商、Key 状态和累计花费。\n- **文字竖排**：在\"排版\"里打开\"竖排\"，字从上往下写，一列写完换到左边一列，标点换成竖排的写法；行距用来调列和列之间的距离。\n- **文字框可以拉边**：横排拖右边改宽窄，竖排拖下边改高矮，字排满了自动换行或换列。\n- **输入文字时回车换行**（竖排就是换列），写完点\"完成\"。\n- **美体\"AI 补背景\"开关**（在背景保护旁边）：打开后让 AI 去掉人、补出后面的背景，人让出来的地方用它填（计一次费）；关掉就用本机的做法。\n- **自动拼图拼完进拼接页**：截图和裁剪位置已经摆好，接缝没对上的地方可以拖把手手动对齐。\n\n## 修复\n- 美体背景保护：背景在人的边缘附近会平滑过渡，不再出现两张图叠在一起的重影和糊成一片的颜色。拉得很厉害时，建议打开 AI 补背景。\n\n## 下载\n- `Qiongtu-v0.4.ipa`：iOS 17+。用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。\n- `Qiongtu-mac-v0.4.zip`：macOS 14+。解压后把\"穷图\"拖进\"应用程序\"。这个版本没有经过苹果公证，第一次打开如果提示无法验证开发者，在\"应用程序\"里右键点它，选\"打开\"。\n- `Qiongtu-android-v0.4.apk`：Android 10+，64 位手机。调试签名的测试版，可以直接覆盖安装之前的 v0.1 / v0.3。",
-          "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.4/Qiongtu-v0.4.ipa",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/%E7%A9%B7%E5%9B%BE/Qiongtu-v0.4.ipa",
           "size": 23151649,
           "minOSVersion": "17.0"
         }
@@ -395,21 +371,65 @@
       "version": "0.4",
       "versionDate": "2026-11-23T18:36:43Z",
       "size": 23151649,
-      "downloadURL": "https://github.com/iam567/qiongtu/releases/download/v0.4/Qiongtu-v0.4.ipa",
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/%E7%A9%B7%E5%9B%BE/Qiongtu-v0.4.ipa",
       "minOSVersion": "17.0"
     }
   ],
   "news": [
     {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "LiLite 1.0.52 · 30 Nov 2026",
+      "identifier": "LiLite-release-v1.0.52",
+      "caption": "LiLite 1.0.52 is available.",
+      "date": "2026-11-30T22:51:54Z",
+      "tintColor": "#3F8DF5",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.52"
+    },
+    {
+      "appID": "com.hghubx.app",
+      "title": "HGhubX 3.3.0 · 30 Nov 2026",
+      "identifier": "HGhubX-release-v3.3.0",
+      "caption": "HGhubX 3.3.0 is available.",
+      "date": "2026-11-30T22:01:11Z",
+      "tintColor": "#60CDFF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.3.0"
+    },
+    {
+      "appID": "app.bamboo3965.leo5976",
+      "title": "APP 3.0.1 · 30 Nov 2026",
+      "identifier": "APP-release-3.0.1",
+      "caption": "APP 3.0.1 is available.",
+      "date": "2026-11-30T17:23:42Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.0.1"
+    },
+    {
       "appID": "com.local.STV",
-      "title": "i短剧 1.0.0-release · 30 Nov 2026",
-      "identifier": "i短剧-release-v1.0.0-release",
-      "caption": "i短剧 1.0.0-release is available.",
-      "date": "2026-11-30T06:52:18Z",
+      "title": "i短剧 1.0.4-release · 30 Nov 2026",
+      "identifier": "i短剧-release-v1.0.4-release",
+      "caption": "i短剧 1.0.4-release is available.",
+      "date": "2026-11-30T15:15:22Z",
       "tintColor": "#FA5371",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
       "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.0-release"
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.4-release"
+    },
+    {
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.32 · 30 Nov 2026",
+      "identifier": "WQ Files-release-v0.9.32",
+      "caption": "WQ Files 0.9.32 is available.",
+      "date": "2026-11-30T11:23:15Z",
+      "tintColor": "#1E8FC7",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.32"
     },
     {
       "appID": "wow.caicai.coda",
@@ -423,50 +443,6 @@
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4"
     },
     {
-      "appID": "app.bamboo3965.leo5976",
-      "title": "APP 2.9.7 · 29 Nov 2026",
-      "identifier": "APP-release-2.9.7",
-      "caption": "APP 2.9.7 is available.",
-      "date": "2026-11-29T17:45:38Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/2.9.7"
-    },
-    {
-      "appID": "com.hghubx.app",
-      "title": "HGhubX 3.2.1 · 29 Nov 2026",
-      "identifier": "HGhubX-release-v3.2.1",
-      "caption": "HGhubX 3.2.1 is available.",
-      "date": "2026-11-29T15:39:47Z",
-      "tintColor": "#60CDFF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.2.1"
-    },
-    {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.50 · 29 Nov 2026",
-      "identifier": "LiLite-release-v1.0.50",
-      "caption": "LiLite 1.0.50 is available.",
-      "date": "2026-11-29T10:12:39Z",
-      "tintColor": "#3F8DF5",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
-      "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.50"
-    },
-    {
-      "appID": "dev.reloc.ios",
-      "title": "Reloc 1.0.7 · 29 Nov 2026",
-      "identifier": "Reloc-release-v1.0.7",
-      "caption": "Reloc 1.0.7 is available.",
-      "date": "2026-11-29T08:58:46Z",
-      "tintColor": "#0A84FF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Reloc/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
-    },
-    {
       "appID": "com.mori.downloader",
       "title": "Mori 4.7.0 · 28 Nov 2026",
       "identifier": "Mori-release-v4.7.0",
@@ -476,17 +452,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Mori/images/news.png",
       "notify": true,
       "url": "https://github.com/coflyn/Mori/releases/tag/v4.7.0"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.31 · 28 Nov 2026",
-      "identifier": "WQ Files-release-v0.9.31",
-      "caption": "WQ Files 0.9.31 is available.",
-      "date": "2026-11-28T15:25:42Z",
-      "tintColor": "#1E8FC7",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.31"
     },
     {
       "appID": "com.example.RubyReel",
