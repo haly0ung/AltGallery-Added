@@ -1,0 +1,49 @@
+# altgen config for the JavDB AltStore source.
+# Run: uvx altgen -c config.toml
+# JavDB: javdb.com official app — online database of adult videos
+# (Censored, Uncensored, Western, Anime, FC2), with magnet links.
+#
+# NOTE: this app lives in added/ (not apps/) — small-source-only.
+# Only the added-apps workflow regenerates and merges it into added-apps.json.
+# NOTE: the release IPA is UNSIGNED — sign with your own certificate in your
+# signer before installing.
+# NOTE: upstream also ships an official alt.json, but it is stale (v1.9.29,
+# bundle ID com.example.astarte-prod3); the current release IPA carries
+# com.javdb6.com, which is what this config uses (verified against the
+# 1.9.43 IPA).
+
+[github]
+repo = "bdvajstudio/javdb"
+
+[source]
+name = "JavDB"
+subtitle = "JavDB AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for JavDB"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/JavDB/icon.png"
+website = "https://github.com/bdvajstudio/javdb"
+tint_color = "#c026c0"
+
+[app]
+name = "JavDB"
+bundle_identifier = "com.javdb6.com"
+developer_name = "javdb"
+subtitle = "Online Information source for adult movies."
+description = "JavDB, the most comprehensive online database of adult videos — search and view all of adult videos in Japan with Censored, Uncensored, Western, Anime and FC2. 安装前需对 IPA 签名。"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/JavDB/icon.png"
+tint_color = "#c026c0"
+min_os_version = "15.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# asset_pattern is a regex (not glob): each iOS release ships
+# jdb_official_v<version>.<build>.ipa alongside the .apk — match only the .ipa.
+asset_pattern = 'jdb_official_v.*\.ipa$'
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/JavDB/images/news.png"
+
+[output]
+path = "apps.json"
