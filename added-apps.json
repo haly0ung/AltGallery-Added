@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.0.1",
-          "date": "2026-11-30T17:23:42Z",
-          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：HDR色彩\r\n\r\n```\r\n<img width=\"1320\" height=\"973\" alt=\"image\" src=\"https://github.com/user-attachments/assets/6beb3753-8f3a-468b-a21d-7408a4119def\" />\r\n<img width=\"1320\" height=\"1257\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0e4a9f4d-8b66-4cc5-9e6c-11c8ad052dcb\" />",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.0.1.ipa",
-          "size": 73405377,
+          "version": "3.0.4",
+          "date": "2026-12-01T16:22:11Z",
+          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.解决：打开HDR，ipa预览图正常；关闭HDR，预览图图片倒了。\r\n2.新增：设置页-字体-系统字体\r\n\r\n```",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.0.4.ipa",
+          "size": 73321393,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.0.1",
-      "versionDate": "2026-11-30T17:23:42Z",
-      "size": 73405377,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.0.1.ipa",
+      "version": "3.0.4",
+      "versionDate": "2026-12-01T16:22:11Z",
+      "size": 73321393,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.0.4.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -167,7 +167,7 @@
         {
           "version": "3.3.0",
           "date": "2026-11-30T22:01:11Z",
-          "localizedDescription": "# HGhubX v3.3.0\n\n这次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\n\n## 新增与优化\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按用途重新分组，「启动时打开的页面」归入「通用」。统一设置弹窗、搜索栏和常用操作样式；首页「导入视频源」和「关于 HGhubX」可加入 TG 反馈群，导入页另提供项目 GitHub Issues 入口。\n\n## 修复\n1. **横屏或进出全屏时误切到其他视频（#270、#337、#350）**：手动切换全屏或旋转屏幕后继续播放当前视频，不跳到列表中的其他条目。\n2. **桌面切集与切换视频混淆（#361）**：开启「上下划切集」时，底栏按钮、右侧箭头、方向键和滚轮按实际选集顺序切换；选集尚未取得时留在当前视频，不跳到下一部。\n3. **安卓子页的系统返回误退到桌面（#361）**：系统重建应用窗口后，从设置等子页使用系统左缘滑动或三键返回，回到上一层而不是直接退到桌面。\n4. **自定义镜像输入错误与更新弹窗排版（#360）**：错误地址在输入框下方提示；更新弹窗按标题、段落和列表展示发布说明。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包和便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 x86_64 `.rpm`。\n- Android 提供按 `arm64`、`arm`、`x86_64` 分包的签名 APK，`versionCode=3003000`。从标准版 `v3.2.1` 使用同签名的标准版包直接覆盖升级，原有视频源、收藏、观看记录和设置保留；不需要先卸载。\n- iOS 的 IPA 需自行重签后侧载；HarmonyOS 的 HAP 未签名，需自行签名后安装。Android TV 独立发布，TV APK 不在本次标准版安装包中。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp，以及问题反馈者 `enjue`、`fanwenwow-wow`、`leeikaros`、`SuperBlackWednesday`。\n\n## 验证\n- [整合预览标准版 CI #46508163493](https://github.com/zxsos/HGhubX/actions/runs/46508163493)：前端构建、Rust、浏览器冒烟及两组播放回归通过。\n- [桌面定向播放回归 #46507925809](https://github.com/zxsos/HGhubX/actions/runs/46507925809)：现有场景 1 项通过、0 项失败，覆盖开启切集时滚轮切集及关闭后底栏切换视频。\n- [整合预览打包 #46512004244](https://github.com/zxsos/HGhubX/actions/runs/46512004244)：Windows、macOS、Linux、Android、iOS 与 HarmonyOS 六个平台均构建通过。预览版 DEB 和三星手机 arm64 APK 已覆盖安装并校验。\n- [安卓修复预览打包 #46508145220](https://github.com/zxsos/HGhubX/actions/runs/46508145220)：Android 15 模拟器在冷启动及系统重建窗口后，真实左缘滑动和三键返回四组均通过。Android 12 用于复现旧版问题，未用于修正版复测。",
+          "localizedDescription": "# HGhubX v3.3.0\r\n\r\n本次更新把手机播放手势、视频源管理和设置界面整理到一起，并修复横屏错切、桌面切集及安卓返回问题。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版。\r\n\r\n## 新增与优化\r\n1. **手机播放手势（#358）**：双击画面左侧／右侧后退／前进 10 秒，双击中间暂停／播放。长按后左右滑动调节 1.5 至 3 倍速；滑入画面上方区域后松手即可锁定，松手前滑出则取消待锁定。顶部半透明倍速提示适配横竖屏，点按已锁定的倍速提示即可解锁。\r\n2. **播放控件闲置后先淡化、再隐藏（#353）**：在「设置 → 播放」可调整淡化透明度，全屏和非全屏均可使用。手机首页播放时，底栏与播放控件一起淡化和隐藏，轻点画面恢复；OLED 防烧屏仍保留静止待机时的暗屏保护。\r\n3. **视频源置顶、备注、分组和检测（#348）**：在「设置 → 视频源与连接 → 视频源」可置顶常用源、编辑备注或分组，也可以一键检测已安装的源并查看最近结果。\r\n4. **分类预览和横向视频卡片（#349、#356）**：预览数量和「更多」去向随视频源配置，保留既有分类布局与帖子入口。横向卡片补回播放量并区分连载与完结；帖子列表移除与图文无关的分栏和重复的小标题。\r\n5. **设置整理与反馈入口（#352、#359、#360）**：设置按用途重新分组，「启动时打开的页面」归入「通用」。统一设置弹窗、搜索栏和常用操作样式；首页「导入视频源」和「关于 HGhubX」可加入 TG 反馈群，导入页另提供项目 GitHub Issues 入口。\r\n\r\n## 修复\r\n1. **横屏或进出全屏时误切到其他视频（#270、#337、#350）**：手动切换全屏或旋转屏幕后继续播放当前视频，不跳到列表中的其他条目。\r\n2. **桌面切集与切换视频混淆（#361）**：开启「上下划切集」时，底栏按钮、右侧箭头、方向键和滚轮按实际选集顺序切换；选集尚未取得时留在当前视频，不跳到下一部。\r\n3. **安卓子页的系统返回误退到桌面（#361）**：系统重建应用窗口后，从设置等子页使用系统左缘滑动或三键返回，回到上一层而不是直接退到桌面。\r\n4. **自定义镜像输入错误与更新弹窗排版（#360）**：错误地址在输入框下方提示；更新弹窗按标题、段落和列表展示发布说明。\r\n\r\n## 安装与兼容提示\r\n- Windows 提供 NSIS 安装包和便携压缩包；macOS 提供 Universal DMG；Linux 提供 amd64 `.deb` 与 x86_64 `.rpm`。\r\n- Android 提供按 `arm64`、`arm`、`x86_64` 分包的签名 APK，`versionCode=3003000`。从标准版 `v3.2.1` 使用同签名的标准版包直接覆盖升级，原有视频源、收藏、观看记录和设置保留；不需要先卸载。\r\n- iOS 的 IPA 需自行重签后侧载；HarmonyOS 的 HAP 未签名，需自行签名后安装。Android TV 独立发布，TV APK 不在本次标准版安装包中。\r\n\r\n## 致谢\r\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp，以及问题反馈者 `enjue`、`fanwenwow-wow`、`leeikaros`、`SuperBlackWednesday`。\r\n\r\n## 验证\r\n- [整合预览标准版 CI #46508163493](https://github.com/zxsos/HGhubX/actions/runs/46508163493)：前端构建、Rust、浏览器冒烟及两组播放回归通过。\r\n- [桌面定向播放回归 #46507925809](https://github.com/zxsos/HGhubX/actions/runs/46507925809)：现有场景 1 项通过、0 项失败，覆盖开启切集时滚轮切集及关闭后底栏切换视频。\r\n- [整合预览打包 #46512004244](https://github.com/zxsos/HGhubX/actions/runs/46512004244)：Windows、macOS、Linux、Android、iOS 与 HarmonyOS 六个平台均构建通过。预览版 DEB 和三星手机 arm64 APK 已覆盖安装并校验。\r\n- [安卓修复预览打包 #46508145220](https://github.com/zxsos/HGhubX/actions/runs/46508145220)：Android 15 模拟器在冷启动及系统重建窗口后，真实左缘滑动和三键返回四组均通过。Android 12 用于复现旧版问题，未用于修正版复测。",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.3.0_ios.ipa",
           "size": 5341310,
           "minOSVersion": "15.0"
@@ -213,18 +213,18 @@
       "tintColor": "#FA5371",
       "versions": [
         {
-          "version": "1.0.4-release",
-          "date": "2026-11-30T15:15:22Z",
-          "localizedDescription": "### i短剧 v1.0.4\n\n本版本全面重构并修复了 **PC 桌面端（macOS / Windows）** 与 **移动端（iOS / Android）** 的跨端体验，重点解决了移动端 `.idjbackup` 备份无法导入 PC、播放偶发黑屏与残帧、音乐与漫画交互短板、以及移动端频道排序与插件 WebView 登录等问题。\n\n#### 跨端核心修复与升级\n- **`.idjbackup` 备份 100% 跨端互通**：\n  - 修复 PC 端原先误用 Zlib 帧头导致 iOS / Android（RFC 1951 raw deflate）导出的 `.idjbackup` 无法导入的问题；同时兼容旧版 PC v1.0.3 备份与无后缀内容嗅探。\n  - 对齐 Apple 参考时间戳（`Double`）、`pluginSubscriptions` / `homeHidden` 键名，并完整互通 **四协议个人 NAS 配置** 与移动端音乐收藏，仍 100% 原样保留移动端小说等独立字段。\n  - 修复 macOS 原生文件选择器（`NSOpenPanel`）将 `.idjbackup` / `.idjplugin` 灰显不可选的问题。\n- **全局播放与弹幕偏好（四端统一）**：\n  - PC / iOS / Android 均新增全局默认视频倍速与弹幕默认设置（字号、透明度、速度、区域等），打开任意剧集自动生效。\n- **首次安装新手引导（四端覆盖）**：\n  - PC 端 3 步交互引导 + iOS / Android 首次安装引导弹窗，支持一键跳转导入插件订阅或直接还原 `.idjbackup` 跨端备份。\n\n#### PC 桌面端（macOS / Windows）全面升级\n- **短剧与短视频播放稳定性**：\n  - 修复偶发黑屏（`hwdec=auto-copy` + 软解自动回退）、切剧残留上一部画面、播放后窗口无法拖动（`WindowDragSurface`）以及 `soop` 等 fMP4/HLS 源黑屏 0 进度问题。\n  - 统一 Win / Mac 下两集智能预缓冲（可配置预载 0–3 集与一键清缓存），切集秒开不转圈。\n  - 修复弹幕乱飞与小窗边缘卡滞问题，改为固定防重叠弹道 + 内置开源思源黑体 / JetBrains Mono 固定字体（默认 20px 高清字号）。\n- **窗口管理、托盘与顶栏效率**：\n  - 新增 Windows 原生风格右上角最小化/最大化/关闭栏与跨平台系统托盘（支持「关闭最小化到托盘」、老板键静音隐藏与右键菜单）。\n  - 顶部片源栏支持滚轮直接横滑 + 左右快捷按钮 + 「管理」置顶/拖拽排序/收起弹窗。\n  - 慢网导入源显示实时耗时与进度提示；全站异步按钮补齐 loading 防连点反馈。\n- **译梦音乐台 & 四协议个人 NAS 重构**：\n  - 播放页全面升级为一体化工作台：旋转黑胶/封面切换、自动跟随滚动的多时间戳同步歌词、7 段 `libmpv` 音效均衡器（EQ）、播放模式与音量、可点击歌手/专辑跳转、快捷歌单、可拖拽排序与移除的队列。\n  - 底部 Mini Bar 支持自由拖拽位置与一键收起为边缘悬浮胶囊，看漫画绝不遮挡。\n  - 音源添加改为弹窗并补全 **Navidrome / Emby / Jellyfin / 飞牛音乐（fnOS）** 四协议直连、连通性测试与完整曲库浏览。\n  - 所有支持登录的插件统一开放账号卡片（头像 / VIP / UID / 会话数）与「扫码 + 浏览器 Cookie 导入」双登录方式。\n- **漫画、直播与表单体验重构**：\n  - 漫画阅读器改为可视区按需懒加载 + 固定占位高度（彻底消除整本闪屏剧透），新增返回、沉浸全屏（`F`）、自动滚屏（`Space`）与方向键翻页。\n  - TVBox 直播新增沉浸剧场模式（`F` 全屏、`↑↓` 换台、`C` 频道抽屉）与多直播源切换/删除。\n  - 插件/订阅/采集站、插件独立配置（参数 + 镜像域名白名单）、直播源导入统一改为清晰弹窗表单；全站页面切换增加柔和过渡动画，切 Tab 保活 + 256MB 封面图片缓存告别重复加载。\n\n#### 移动端（iOS / Android）重点修复\n- **频道管理拖拽排序重构**：移除冗余的 `↑ / ↓ / ⤒` 按钮，完整展示频道名称，支持按住右侧 `≡`（及 Android 长按整行）直接流畅拖动排序。\n- **插件登录兼容修复**：修复新版部分插件 WebView 登录页 OAuth 跳转被拦截、弹窗无法打开及父域 Cookie 未完整回传导致登录失败的问题。\n\n---\n- **iOS**：包内版本 1.0.4 build 5（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：11ce02b020d6dfe9d65b5a62b32855ca52099ea6\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46442893804",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.4b5-unsigned.ipa",
-          "size": 58406958,
+          "version": "1.0.8-release",
+          "date": "2026-12-01T17:11:26Z",
+          "localizedDescription": "### i短剧 v1.0.8\n\n本版本全面重构了 **三端顶部 Tab（Telegram 风格文件夹分组 + 长按/右键快捷菜单）**、**搜索页秒选片源（拼音首字母瞬时筛选 + `@片源` 语法 + 文件夹范围并发搜）** 与 **多片源测速治理**，将 **「小说」模块提升至底部一级导航栏（与「音乐」平级）**，并修复了小说缓存抽屉深色主题变黑与番茄书源 120 次/分限流残留问题。\n\n#### 顶部 Tab 文件夹分组与长按/右键快捷菜单（iOS / Android / Desktop）\n- **独立 Tab 与文件夹混排**：支持把多个短剧、影视或采集站片源归入自定义文件夹（支持图标、数量角标与 Face ID 隐私锁），点击文件夹自动进入上次浏览的片源并在下方展示轻量组内片源胶囊条。\n- **TG 风格长按（移动端）/ 右键（PC）菜单**：\n  - 文件夹支持：编辑文件夹、增删片源、仅搜此文件夹、整组停用片源（暂停参与搜剧）、开启/关闭隐私锁、置顶、无损解散文件夹（绝不误删插件）。\n  - 单个片源支持：置顶、加入/新建文件夹、修改顶栏短别名、刷新缓存、仅从顶栏收起（保留全局搜剧）、停用或卸载。\n- **跨端配置与 `.idjbackup` 同步**：文件夹、显示别名与搜索星标片源纳入 `HomePrefs` 自动归一化同步。\n\n#### 搜索秒选片源与多片源治理减负\n- **搜索页精简智能条 + 秒筛快选面板**：告别几十上百个片源横滑盲找；支持「全站并发 / 顶栏文件夹范围搜 / `★` 星标常用源 / 指定片源（支持汉字与拼音首字母如 `dd` / `lz` 秒筛）」，并支持搜索框直接输入 `@片源名 剧名` 键盘直达。\n- **「我的 → 片源管理」设置页瘦身**：将 18+ 插件与采集站长列表收拢为单行摘要入口与独立可搜索二级抽屉，不再挤压播放与弹幕设置。\n- **采集站分组折叠与一键测速清死源**：支持按来源折叠抽屉、一键并发测速标出延迟（ms / 失效）、一键停用全部失效源与按速度排序。\n\n#### 小说模块升格底部一级导航 & 真机 Bug 修复\n- **小说移至底部一级导航栏（平板侧栏同步）**：与「音乐」平级，彻底告别首页“搜剧框变搜书框、横滑片源撞进书架”的套娃割裂感；可在「片源管理 / 频道开关」自由开关底部「小说」入口。\n- **修复深色主题下拉满小说「缓存与下载」抽屉文字变黑**：隔离小说阅读器局部纸张配色防止传染至 `.sheet` 抽屉，并锁定抽屉深浅色同步。\n- **修复番茄书源「每分钟最多 120 次请求」报错一直不消**：将 iOS/Android 插件网络层硬抛错升级为 360 次/分平滑令牌桶等待，并补齐下载器限流退避重试、临时报错自动过期及清除入口。\n\n---\n- **iOS**：包内版本 1.0.8 build 9（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：c51d61b5074a2dd9a2f7d6d0284b7713b391e24a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/46695236842",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.8b9-unsigned.ipa",
+          "size": 59531288,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.4-release",
-      "versionDate": "2026-11-30T15:15:22Z",
-      "size": 58406958,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.4b5-unsigned.ipa",
+      "version": "1.0.8-release",
+      "versionDate": "2026-12-01T17:11:26Z",
+      "size": 59531288,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.8b9-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -237,18 +237,18 @@
       "tintColor": "#3F8DF5",
       "versions": [
         {
-          "version": "1.0.52",
-          "date": "2026-11-30T22:51:54Z",
-          "localizedDescription": "**播放**\n\n- 点开视频更快：详情、上次看到的位置和播放地址同时请求，从列表点进去时提前准备好。\n- 修复「弹幕速度」对横屏视频不生效：拖动后正在滚动的弹幕马上变速。\n- 隔空播放（AirPlay）改为经本机在局域网内转发，修复电视停在「载入中」；手机和电视要在同一个局域网。\n- 播放器「更多」里点「稍后再看」「加入待播」「保存封面」，提示改在上方弹出，不再像没反应。\n- 横屏面板滚动时，内容不再透到标题下面。\n\n**直播间**\n\n- 修复部分直播间声音断续。\n\n**稍后再看与收藏**\n\n- 稍后再看左滑移除直接生效：不再先消失又弹回来，也不再出现第一次删不掉。\n- 收藏夹、观看历史、消息等列表左滑删除时，这一行不再先消失再回来；收藏夹的确认就在那一行旁边。\n- 删除或移动之后停在原处，不再回到第一页。\n- 收藏夹「播放全部」「分享」的图标不再看不见、间距过宽。\n\n**我的与搜索**\n\n- 「我的」下半页精简合并，常用入口排成一行，不常用的收进账号管理和设置。\n- 第一次打开搜索页更快：键盘提前在首页备好。\n\n**iPhone Duo、iPad**\n\n- Duo：半折全屏时，下半屏显示画面的倒影，模糊和明暗随折叠角度变化；在播放设置里可以关掉。\n- Duo、iPad：「我的」左右分栏重做，切到这一页时左栏不再抽动，右栏的搜索框对齐，各二级页的列表样式统一。\n\n**外观与 iOS 18 等旧系统**\n\n- 「深色模式使用纯黑背景」关掉后真的换成深灰底，不再始终纯黑。\n- iOS 18：进视频页时底栏跟着上一页一起移走、返回时跟着回来，不再在画面上闪一下。\n- 「卡片一镜到底」收起时封面不再闪黑。\n- 评论区完全展开后，顶部不再露出一条滑块。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.52-unsigned.ipa",
-          "size": 34346227,
+          "version": "1.0.54",
+          "date": "2026-12-01T17:46:10Z",
+          "localizedDescription": "**播放**\n\n- 定时关闭：到点会执行选的动作（暂停、退出等），倒计时中途也能改；离开视频不再误触发，直播间同样有效（#18）。\n- 倍速设置后立即生效，暂停和缓冲中设置也算数（#19）。\n- 三连的圆圈在点赞、投币、收藏上一致。\n- 后台绘制、离开页面、画中画交接时的几处崩溃。\n- 弹幕开关图标重画，视频页、直播间、全屏面板用同一个。\n\n**弹层**\n\n- 更多、定时关闭、长按评论、直播设置等弹层重做，按钮和间距统一。\n- 评论详情的阴影改轻；评论的长按菜单打开时不再和下面的评论叠在一起，按住再滑不再闪细线。\n- 分享到 QQ、微信等改为视频链接。\n- 硬币和经验页恢复成之前的样子。\n\n**直播**\n\n- 折叠屏展开时侧栏铺满，不再有黑边和黑线；弹幕区顶部渐隐。\n\n**iOS 17、iOS 18**\n\n- 底栏下滑收起改成小圆钮的样式，弹键盘时不再跟着上移。\n- 导航栏的「⋯」统一成圆钮，按下时不再被切平；弹层右上角的按钮不再叠两层。\n- 宽屏下设置、离线缓存等页面的边距。\n\n附件为未签名 IPA，需要自行签名安装；`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.54-unsigned.ipa",
+          "size": 34765259,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.52",
-      "versionDate": "2026-11-30T22:51:54Z",
-      "size": 34346227,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.52-unsigned.ipa",
+      "version": "1.0.54",
+      "versionDate": "2026-12-01T17:46:10Z",
+      "size": 34765259,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.54-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -378,14 +378,36 @@
   "news": [
     {
       "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.52 · 30 Nov 2026",
-      "identifier": "LiLite-release-v1.0.52",
-      "caption": "LiLite 1.0.52 is available.",
-      "date": "2026-11-30T22:51:54Z",
+      "title": "LiLite 1.0.54 · 01 Dec 2026",
+      "identifier": "LiLite-release-v1.0.54",
+      "caption": "LiLite 1.0.54 is available.",
+      "date": "2026-12-01T17:46:10Z",
       "tintColor": "#3F8DF5",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
       "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.52"
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.54"
+    },
+    {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.0.8-release · 01 Dec 2026",
+      "identifier": "i短剧-release-v1.0.8-release",
+      "caption": "i短剧 1.0.8-release is available.",
+      "date": "2026-12-01T17:11:26Z",
+      "tintColor": "#FA5371",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.8-release"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.0.4 · 01 Dec 2026",
+      "identifier": "APP-release-3.0.4",
+      "caption": "APP 3.0.4 is available.",
+      "date": "2026-12-01T16:22:11Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.0.4"
     },
     {
       "appID": "com.hghubx.app",
@@ -397,28 +419,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
       "notify": true,
       "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.3.0"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.0.1 · 30 Nov 2026",
-      "identifier": "APP-release-3.0.1",
-      "caption": "APP 3.0.1 is available.",
-      "date": "2026-11-30T17:23:42Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.0.1"
-    },
-    {
-      "appID": "com.local.STV",
-      "title": "i短剧 1.0.4-release · 30 Nov 2026",
-      "identifier": "i短剧-release-v1.0.4-release",
-      "caption": "i短剧 1.0.4-release is available.",
-      "date": "2026-11-30T15:15:22Z",
-      "tintColor": "#FA5371",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
-      "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.4-release"
     },
     {
       "appID": "cz.kolbi.wqfiles",
