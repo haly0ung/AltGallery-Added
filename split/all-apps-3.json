@@ -1,0 +1,529 @@
+{
+  "name": "AltGallery 3",
+  "subtitle": "Curated AltStore sources for open-source iOS apps on GitHub",
+  "description": "AltStore sources generated from GitHub Releases by AltGallery",
+  "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/assets/icon.png",
+  "website": "https://github.com/bebound/AltGallery",
+  "tintColor": "#3B82F6",
+  "identifier": "com.haly0ung.altgallery-split-3",
+  "sourceURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-3.json",
+  "apps": [
+    {
+      "name": "Swift C001APK",
+      "bundleIdentifier": "app.asxw.s001.ios",
+      "developerName": "AsrielXuwu",
+      "subtitle": "原生 iOS SwiftUI 酷安客户端",
+      "localizedDescription": "原生 SwiftUI 开发的第三方酷安客户端，支持 Liquid Glass 液态玻璃界面、实况/HDR 图片、私信、收藏夹同步与关键词过滤。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/feed.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/feed-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/partition.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/favorites.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swift-C001APK/images/profile.webp"
+      ],
+      "tintColor": "#0FC060",
+      "category": "social",
+      "versions": [
+        {
+          "version": "2.2.5",
+          "date": "2026-12-02T20:54:48Z",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.5\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.5`\n- **Commit**：`76e35b2` — 重写图片加载方式，缓存清理机制，修复部分话题/板块进入后无限加载的问题\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.5-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.3...v2.2.5",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa",
+          "size": 14720338,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "2.2.5",
+      "versionDate": "2026-12-02T20:54:48Z",
+      "size": 14720338,
+      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.5/Swift-C001APK-v2.2.5-unsigned.ipa",
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "nekohasekai",
+      "subtitle": "The universal iOS automation platform",
+      "localizedDescription": "Swipt automates this iPhone or iPad with JavaScript swiplets. It bundles a TypeScript SDK built on CoreDevice and the accessibility services, plus an MCP-compatible API for driving and debugging swiplets from your computer.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/swiplets.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/developer.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swipt/images/pair.webp"
+      ],
+      "tintColor": "#455A64",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-01T13:56:58Z",
+          "localizedDescription": "* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data grid components\n* Remove the guards against bad values from Swiplets\n* Add stream actions and the process API\n* Fix lifecycle and concurrency bugs\n* Simplify loopback VPN setup\n* Fix cancellation and validation bugs\n* Follow the Apple Style Guide in the CLI strings\n* Allow sideload install to downgrade Swipt\n* Fix fetch crashing in Swiplet interfaces\n* Clean up legacy designs\n* Pause services and the API while the device is unavailable\n* Replace the background audio with the developer service\n* Fix slow detection of unsupported networks\n* Resolve DNS with the system configuration on iOS\n* Detect the foreground app right after connecting\n* Connect touch input before the first tap\n* Send input without checking the lock state\n* Split the CLI commands into one file each\n* Fix the detection of the foreground app\n* Download swiplet updates on demand and show progress\n* Number enumerations with iota\n* Skip unchanged builds in dev install\n* Reformat code\n* Fix the position of the repository loading indicator\n* Fix choosing VPN addresses that do not loop back\n* Generate the CLI's Protobuf code as TypeScript\n* Move the CLI to TypeScript\n* Generate Protobuf code with buf\n* Version releases automatically and publish packages on release\n* Use the stable official swiplets feed in stable builds\n* Replace outdated Developer Disk Images\n* Fix tunnel uploads stalling on large TLS records\n* Fix loopback setup not advancing after the tunnel is found\n* Merge the release workflow into the build workflow\n* Fix publishing when the new draft is not listed yet\n* Reject outdated swiplets\n* Add available() and minimum iOS versions for swiplets\n* Support iOS 17.4\n* Fix calls hanging when their results can't be converted\n* Fix accessibility snapshots failing on infinite frames\n* Refactor the screen API\n* Cancel Vision requests when the call is aborted\n* Accept only file handles as files\n* Track the foreground app without accessibility and close idle accessibility connections\n* Fix setup failing to open Swipt\n* Fix slow device list\n* Fix screen-viewing notification dismissal\n* Add CONTRIBUTING.md\n* Fix leaked accessibility connections\n* Check the API level against the last stable release\n* Improve accessibility reads and taps\n* Add HTTP APIs\n* Restore missing localizations\n* Detect loopback VPNs with IPv6 addresses\n* Add swiplet API levels and an updates sheet\n* Add Tailscale support\n* Improve Cloudflare tunnel setup\n* Preserve error causes\n* Show that cellular data is unsupported in setup\n* Recover automation from dropped device connections\n* Update outdated Developer Disk Images\n* Add basic vphone support\n* Separate the app intents API and match the system dialogs\n* Move graphics to Objective-C in cgo\n* Fix setup failing while Swipt relaunches\n* Share the install flow between sideload and dev\n* Fix missing Developer Disk Image in IPA\n* Share the bundle identifier between sideload and dev builds\n* Preserve the swiplet order in swiplets.json\n* Add sideload setup command\n* Persist the simulated location\n* Add the official swiplet repository\n* Move preferredLocalizations to @swipt/api/localization\n* Remove the expo-localization shim from extensions\n* Add place search to swiplets\n* Add expo-maps to swiplets\n* Fix database change events firing before commit\n* Close the screen feed sooner when idle\n* Fix the swiplet runtime without the dev menu\n* Fix element taps and their timeline events\n* Fix updating Swipt on a locked device\n* Print API URLs after sideloading\n* Cache sideload downloads\n* Re-provision when the signing certificate is revoked\n* Add skills update workflow\n* Build only what changed\n* Localize the CLI\n* Add CLI translations\n* Move documentation to swipt.io\n* Fix sideload masking device errors\n* Clean up documentation content\n* Imprve the pairing guide\n* Fix pairing expiring in the background\n* Fix swipt-server published to GitHub releases\n* Localize the documentation\n* Add initial documentation\n* Add documentation site\n* Open Settings when the developer is not trusted\n* Reuse the ExpoModulesJSI build in the app\n* Improve CI caching and reliability\n* Only list sideloaded devices for update and uninstall\n* Add sideload command\n* Add app icon\n* Update DeveloperDiskImage\n* Add CLI REPL server\n* Format with bun fmt\n* Move simple development commands back to the Makefile\n* Add golangci-lint and fix lint issues\n* Fix the Swipt package versions in new projects\n* Fix the missing installed build check\n* Fix the REPL output format\n* Fix expo-sqlite missing APIs\n* Fix per-iteration let bindings in Swiplet interfaces\n* Fix bad values from Swiplets crashing Swipt\n* Build ExpoModulesCore from source\n* Give Swiplet interfaces the web APIs of extensions\n* Isolate Swiplet interfaces from each other\n* Support import in the REPL\n* Fix crypto.subtle missing algorithms\n* Fix TextDecoder missing legacy encodings\n* Load parts of the runtime on demand\n* Fix web APIs that didn't follow their standards\n* Remove the network APIs\n* Remove expo-file-system\n* Give each Swiplet and the REPL a cache directory\n* Fix native bindings leaking to Swiplets\n* Reduce the memory used by ASCII scripts\n* Choose the install device by name or UDID\n* Rework networking for Swiplets\n* Update frontend dependencies\n* Add SQLite support for Swiplets\n* Fix the CI build\n* Build and install the app with one command\n* Organize the CLI by what each command operates on\n* Make the SDK usable without helper scripts\n* Refactor onboarding UI\n* Add swiplet info, reordering and database tables\n* Hold taps for a millisecond and drop the hold option and the rest after drags\n* Add accessibility.tap, which taps an element once a tap would reach it\n* Retry a launch when the previous process is still exiting\n* Reopen the swiplet behind an error notification and give interfaces reportError\n* Localize the App Shortcuts phrases with strings files\n* Skip screen probes while the region keeps changing and trace recording.find\n* Recognize text at the density its minimum height needs\n* Fix touch moves dropped by the device\n* Share one downscaled frame between screen comparisons\n* Keep the input connection when unlocking an unlocked device\n* Keep the screen geometry while its orientation holds\n* Tell the foreground app from the device's process states\n* Trace screen matching, input and the screen feed\n* Give the REPL a data directory\n* Find matches in screen recordings\n* Localize the app and swiplets\n* Add screen.find\n* Align recording frames with the event clock\n* Recognize text in the device languages by default\n* Use the Remote Desktop mode for the screen feed\n* Cache the lock state for input\n* Replace accessibility locators with find and element actions\n* Add README\n* Report swiplet interface errors and logs\n* Fix the swiplet archive layout\n* Use a standard alert to confirm swiplet deletion\n* Support worklets in swiplet interfaces\n* Rebuild the runtime bundle when shared sources change\n* Apply Metro transforms in swiplet builds\n* Improve CI caching\n* Show swiplet interfaces full screen and snapshot the front app by default\n* Fix the publish check ignoring the CLI\n* Refactor the CLI\n* Import swiplets only as .swiplet files and simplify the swiplet list\n* Merge the Go CLI into the npm CLI\n* Describe sources in package.json\n* Publish packages only when they change\n* Localize repository names\n* Align repository rows with the add row\n* Fix URL fields\n* Add repository icons\n* Put Add Repository first\n* Copy the license when publishing\n* List swiplets relative to the source by default\n* Add swiplet repositories\n* Fix nightly package publishing\n* Add .swiplet files and the npm API packages\n* Restructure swiplet SDK and add shared file system API\n* Fix loopback VPN prompt\n* Move protobuf to internal/proto\n* Add swiplet\n* Separate local and Cloudflare MCP servers\n* Fix setText not registering as an edit in text views\n* Add Cloudflare tunnel for MCP server\n* Replace slog with sing logger\n* Fix workflow file list paths\n* Move workflow editor bar to keyboard accessory\n* Advertise MCP server via Bonjour and show local host name\n* Move automatic unlock to its own page and apply changes live\n* Simplify server start and stop with MCP\n* Init commit",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 48264251,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-01T13:56:58Z",
+      "size": 48264251,
+      "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "TDrive",
+      "bundleIdentifier": "com.jeetraj.tdrive",
+      "developerName": "ndgthuan",
+      "subtitle": "Turn your private Telegram storage into a cloud drive",
+      "localizedDescription": "TDrive turns your private Telegram storage into a drive you can browse, search, preview, share and mount, with an AI assistant, automatic photo backup and client-side encryption. Requires Telegram API credentials from my.telegram.org.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_01_home_drive_switcher.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_02_home_shared_drives.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_03_account_folder.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TDrive/images/shared_04_account_drives.webp"
+      ],
+      "tintColor": "#20A0E0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.9",
+          "date": "2026-11-02T07:08:10Z",
+          "localizedDescription": "# TDrive v3.1.9\n\nThis release changes how Android folder import handles a file that already\nexists on the drive under the same name. Instead of skipping or renaming it\nsilently, TDrive asks what to do. It also creates the folder you picked even\nwhen that folder is empty. Bản phát hành này thay đổi cách nhập thư mục trên\nAndroid khi một tệp đã có trên drive với cùng tên. Thay vì bỏ qua hoặc đổi tên\nâm thầm, TDrive sẽ hỏi bạn muốn làm gì. Thư mục bạn chọn cũng được tạo ngay cả\nkhi thư mục đó trống.\n\n## Highlights\n\n- Same name, different size: before anything is sent, TDrive asks whether to\n  Replace the file on the drive, Keep both, or Skip. Skip is the default, and\n  canceling the question sends nothing. With several clashes, one choice can be\n  applied to all of them.\n- Replace moves the old file to Trash, where you can restore it. The new copy\n  is confirmed on the drive before the old one is moved, and then it takes the\n  original name.\n- Keep both saves the new file as the first free name, such as `photo_1.jpg`.\n  The name also avoids folders that the same import is about to create.\n- An empty folder you pick is created on the drive, even when nothing goes into it.\n- The Transfers entry notes how many files were replaced, kept or skipped.\n\n## Known limits\n\n- Replace uses Trash, so the old file can be restored, but it is not a\n  Telegram revision.\n- A file whose size is unknown, or whose drive check fails, is uploaded as a\n  copy without asking.\n- Retrying a failed import does not carry your clash answers, so the question\n  can appear again.\n- A file name that contains a backslash makes its whole upload batch fail.\n- The Transfers row title can cut off the replaced and kept counts. The full\n  text is in the history and notification.\n- The Android build was tested on an x86_64 emulator with automated tests. The\n  ARM64 release APK was not run on a phone.\n\n## Downloads\n\n| Platform | File | Notes |\n| --- | --- | --- |\n| Windows 10/11 (64-bit) | `TDrive-v3.1.9-windows-amd64-setup.exe` | Installer. A portable `TDrive-v3.1.9-windows-amd64.zip` is also attached. |\n| macOS (Apple silicon) | `TDrive-v3.1.9-macos-arm64.zip` | Unzip and drag TDrive to Applications. |\n| Linux (64-bit) | `TDrive-v3.1.9-x86_64.AppImage` | `chmod +x` it, then run it. Needs glibc 2.35 or newer. |\n| Android 7.0 or newer (ARM64) | `TDrive-v3.1.9-android-arm64.apk` | Allow installs from your browser or file manager when Android asks. |\n| iPhone / iPad (iOS 16 or newer) | `TDrive-v3.1.9-ios-unsigned.ipa` | Not signed. Install with TrollStore, Sideloadly or AltStore. |\n\n## Integrity\n\n- `checksums.txt` lists SHA-256 digests for the downloadable packages.\n- `checksums.txt.sig` authenticates that manifest for the desktop updater using the embedded Ed25519 trust keys.\n- Android release certificate SHA-256: `A8:F4:4A:72:E0:56:E1:79:DE:19:4C:F3:E3:10:84:9D:5C:B6:BA:5A:58:EC:5F:A6:AD:BA:DD:29:FB:DC:22:92`.\n\n## Credits\n\nOriginal TDrive by [Jeetraj](https://github.com/jeetrex17/TDrive), MIT License. This fork is maintained by [Nguyễn Dương Gia Thuận](https://github.com/ndgthuan/tdrive).\n\n**Full changelog:** https://github.com/ndgthuan/tdrive/compare/v3.1.8...v3.1.9",
+          "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.9/TDrive-v3.1.9-ios-unsigned.ipa",
+          "size": 36249723,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "3.1.9",
+      "versionDate": "2026-11-02T07:08:10Z",
+      "size": 36249723,
+      "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.9/TDrive-v3.1.9-ios-unsigned.ipa",
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "subtitle": "基于 SwiftUI 的第三方百度贴吧客户端",
+      "localizedDescription": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端。未登录访客即可浏览首页推荐、进吧与吧内列表、帖子详情与楼中楼、搜索、图片缩放与视频播放；登录后支持消息、关注与粉丝、收藏帖子（与官方客户端同步）、每日签到、点赞与发帖回复。另有关键词/用户/贴吧屏蔽、浏览历史与阅读位置恢复、iPad 双栏布局，以及 `tiebapure://` 深链接。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/search.webp"
+      ],
+      "tintColor": "#708070",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.4.15",
+          "date": "2026-10-10T06:07:37Z",
+          "localizedDescription": "## What's included\n\n- Stabilizes Home tab reselection and refresh behavior after scrolling.\n- Returning from a thread or search now closes that screen first; the next Home tap refreshes the feed.\n- A Home tap during an in-flight refresh returns to the top without creating a duplicate request.\n- Bumps the app and Open In extension to version `1.4.15` (build `59`).\n\n## Download\n\n`TiebaPure-v1.4.15-unsigned.ipa` is an intentionally unsigned arm64 IPA for local installation/signing.\n\n- Minimum iOS: `16.4`\n- Commit: `5a87225190d6a79b1e3ad3b7d846edd407d416c7`\n- SHA-256: `28fbe31e673b1f2769043456324521afd87d04ade8d92d33832e967c19c31123`\n\nCI `ci-ok` passed on PR #86, including unit tests, iOS compatibility checks, UI smoke tests, iPad layout tests, and the Release build.",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "size": 9347637,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "1.4.15",
+      "versionDate": "2026-10-10T06:07:37Z",
+      "size": 9347637,
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+      "minOSVersion": "16.4"
+    },
+    {
+      "name": "Tsumiru",
+      "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
+      "developerName": "Suwayomi",
+      "subtitle": "Native manga & manhwa reader for Suwayomi-Server",
+      "localizedDescription": "Tsumiru is a native client for reading manga & manhwa from a Suwayomi-Server instance, built for long webtoon binges. Offline downloads with an on-device catalog, a rebuilt continuous-scroll webtoon reader, incognito mode, and 13 built-in themes.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/list.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/update.webp"
+      ],
+      "tintColor": "#7c7bff",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2026-12-02T17:52:32Z",
+          "localizedDescription": "A manga and webtoon reader for your [Suwayomi](https://suwayomi.org/) server.\n\n### ✨ New Features\n\n- Added a **Page gap** slider to **Long strip with gaps**, saved per series and shared with WebUI (@aaronbamblett)\n- Added support for both iPhone Duo displays (@saralilyb)\n\n### ⚙️ Changes\n\n- Made **Open in browser** on Browse covers open the source page (@aaronbamblett)\n- Made finishing a chapter also mark its copies from other groups as read (@aaronbamblett)\n\n### 🚀 Improvements\n\n- Made the library appear sooner after launch (@yohanim)\n- Made the app settle on a server address within 2 seconds at launch, even on mobile data (@yohanim, @aaronbamblett)\n- Made long strip remember your position inside tall pages across devices (@yohanim)\n- Made **Split tall images** use less memory (@yohanim)\n- Made covers stay on the device after switching between the local and external server addresses (@yohanim)\n- Made the series header backdrop clearer and faster to draw (@aaronbamblett)\n\n### 🧩 Fixes\n\n- Fixed the library stuttering right after it loads (@yohanim)\n- Fixed the app picking a local address where your Suwayomi server isn't running (@yohanim)\n- Fixed every screen reloading when the app switches between the local and external server addresses (@yohanim)\n- Fixed the app retrying endlessly when the network drops (@yohanim)\n- Fixed the app getting stuck on **Tsumiru couldn't start** when no account is signed in (@saralilyb)\n- Fixed the failed updates count next to **Update** not refreshing after a library update (@aaronbamblett)\n- Fixed empty lists showing a blank screen instead of their message (@aaronbamblett)\n- Fixed **Server was updated** showing on every launch (@yohanim)\n- Fixed new-chapter notifications missing chapters after restarting the app or switching server addresses (@yohanim)\n- Fixed new-chapter notifications ignoring a series' custom cover (@yohanim)\n- Fixed wide and square covers not filling their tiles in Browse on desktop and tablet (@Kythros)\n- Fixed blurry covers in Library and Browse grids (@Kythros)\n- Fixed tall long-strip pages making the reader jump as they load (@aaronbamblett)\n- Fixed **WebView** on the series page failing when the web UI is turned off (@aaronbamblett)\n- Fixed lists jumping to the top when you select items on tablets and narrow desktop windows (@aaronbamblett)\n- Fixed going back to an earlier page not updating your reading progress (@yohanim)\n- Fixed the reader ignoring **Preferred groups** (@aaronbamblett)\n- Fixed the reader opening two copies of the same chapter in a row (@aaronbamblett)\n- Fixed the mouse wheel needing Shift to scroll the legacy continuous horizontal modes (@aaronbamblett)\n- Fixed the app taking several seconds to close on Windows (@KatoSred, @aaronbamblett)\n- Fixed the window flashing at the wrong size at launch on Windows (@KatoSred, @aaronbamblett)\n\n*Thanks to our Weblate translators: Constantin Piber for German, Damien O'Neil for French, Kisnov for Catalan and js850604 for Traditional Chinese.*\n\n## Install\n\nYou'll need a running Suwayomi server. See [Getting started](https://tsumiru.app/docs/guides/getting-started).\n\n### Mobile\n\n**Android:** download the universal APK below and open it to install. Smaller APKs for specific chip types are also attached.\n\n**iOS:** the `…-ios.ipa` below is unsigned and has to be sideloaded. Add `https://tsumiru.app/apps.json` as a source in [SideStore](https://sidestore.io/) or [AltStore](https://altstore.io/) to install it and get later releases as updates.\n\n<details>\n<summary>Which sideloading tool should I use?</summary>\n\n- **[SideStore](https://sidestore.io/)** signs and refreshes the app on the device itself, with no computer needed after setup. Best for most people.\n- **[AltStore](https://altstore.io/)** expires every 7 days and only refreshes while a computer running AltServer is switched on and on the same Wi-Fi as your phone.\n- **[TrollStore](https://ios.cfw.guide/installing-trollstore/)** installs permanently with no expiry, but only works on older iPhones and iOS versions with the required vulnerability.\n\nWith SideStore or AltStore the app is re-signed periodically, which those tools automate. There is no App Store build.\n</details>\n\n### Desktop\n\n**Windows:** download `…-windows-x64.zip`, extract it anywhere, and run `tsumiru.exe`.\n\n**macOS:** download `…-macos-universal.zip`, extract it, and move the app to Applications. If macOS blocks the first launch, approve it under System Settings → Privacy & Security.\n\n**Linux:** the Flatpak is recommended and auto-updates.\n\n```sh\nflatpak remote-add --if-not-exists tsumiru https://flatpak.tsumiru.app/index.flatpakrepo\nflatpak install tsumiru app.tsumiru.Tsumiru\n```\n\nExisting Flatpak installs keep receiving updates under `io.github.aaronbamblett.tsumiru`; no data, settings or logins move. AppImage/deb also keep that ID.\n\nFor a portable option, download `…-linux-x86_64.AppImage`, mark it executable with `chmod +x`, and run it.\n\n### Web\n\nDownload `…-web.zip` and serve its contents with any static web server.\n\n[Full documentation](https://tsumiru.app/)",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
+          "size": 17582268,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.6.6",
+      "versionDate": "2026-12-02T17:52:32Z",
+      "size": 17582268,
+      "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "Inuka Asith",
+      "subtitle": "Use your iPhone and your computers as one desk",
+      "localizedDescription": "TwinDesk turns your iPhone or iPad and your Mac, Windows PC or Linux computer into one desk: the computer's screen mirrored or used as a second display, files, clipboard, notifications, sound, camera and remote control, over Wi-Fi, USB or Bluetooth. It needs the TwinDesk desktop app on the computer.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-4.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/images/screen-6.webp"
+      ],
+      "tintColor": "#5E5CE6",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.3.1",
+          "date": "2026-12-03T01:37:06Z",
+          "localizedDescription": "## TwinDesk 3.3.1: Mesh mode reimagined, a reworked File Shelf, TwinDesk TV and more\r\n\r\n### 🩹 What 3.3.1 fixes\r\n\r\n- **Android 17 phones couldn't connect over Wi-Fi** (#403, #405). Phones weren't found, sessions stayed on Bluetooth, QR and address pairing timed out, and screens failed. Update the phone app (and TwinDesk TV).\r\n- **Deck: OBS Connect did nothing in Multi-device** (#394), on the Mac, Windows and Linux.\r\n- **Deck: a new Go to page tile turned into a Label** (#394). It now waits with *Choose a page*.\r\n- **Deck brightness on Windows laptops** (#395): the built-in display is also found through Windows' own brightness control.\r\n- **The Cursor portals card shows on the Mouse page** (#398, #399 by @pengusto), in Multi-device on the Mac and on every Windows and Linux Mouse page. The Jump to a device card is translated (#400 by @pengusto).\r\n- **Shortcuts from Logi Options+, Stream Deck and similar tools keep their modifiers** when they go to another computer from a Mac (#396, #397 by @hughesyadaddy).\r\n- **Windows: the pointer keeps up with fast moves** on the fast input lane (#392, #393 by @hughesyadaddy).\r\n\r\nEverything else is 3.3.0, below.\r\n\r\nhttps://twin-desk.vercel.app\r\n\r\n![TwinDesk 3.3](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v33-hero.jpg)\r\n\r\n3.3 rebuilds **Multi-device** around what each device can do. Every screen goes where you drag it, a shortcut jumps the pointer to any monitor, a manager computer looks after the others, and your phone unlocks them. The **File Shelf** holds files on their way somewhere, the **Deck** becomes a desk dashboard, and **controllers**, **photos** and the **phone's internet** can now be shared too.\r\n\r\n### ⬇️ Download\r\n\r\n#### TwinDesk Standard Edition\r\n\r\n| Device | Download |\r\n|---|---|\r\n| **Windows** | [x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-Setup-3.3.1.exe) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-Setup-3.3.1-arm64.exe) |\r\n| **Mac** | [Apple silicon](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.dmg) \\| [Intel](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-x64_Intel.dmg) \\| Homebrew: `brew install --cask inukaasith/twindesk/twindesk` |\r\n| **Android** | [Full](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-full.apk) (notification access, SMS, Accessibility) \\| [Limited](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1.apk) \\| [Android TV](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-TV-3.3.1.apk) |\r\n| **iPhone and iPad** | [TwinDesk.ipa](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa) (sideload) |\r\n| **Linux** | .deb: [amd64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-amd64.deb) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.deb) \\| AppImage: [x86_64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-x86_64.AppImage) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.AppImage), or our [APT repository](https://inukaasith.github.io/twindesk-apt) |\r\n| **Any browser** | Turn on **TwinDesk Web** on a computer, then open `twindesk.local` |\r\n\r\n#### TwinDesk Pro\r\n\r\nEverything in Standard, and the mouse and keyboard also reach UAC prompts, the lock screen, Ctrl+Alt+Del and, with System-wide, the login screen, through a system service. It adds biometric unlock from your phone and can be a mesh manager. It installs over Standard, so a computer has one or the other. Free.\r\n\r\n| Device | Download |\r\n|---|---|\r\n| **Windows** | [x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-Setup-3.3.1.exe) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-Setup-3.3.1-arm64.exe) |\r\n| **Linux** | .deb: [amd64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-3.3.1-amd64.deb) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-3.3.1-arm64.deb) \\| AppImage: [x86_64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-3.3.1-x86_64.AppImage) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-FullKVM-3.3.1-arm64.AppImage) |\r\n\r\n#### TwinDesk Portable\r\n\r\nRuns without installing. Run normally it does everything that needs no administrator; run as administrator it also does the firewall, folder sharing and Wake on LAN.\r\n\r\n| Device | Download |\r\n|---|---|\r\n| **Windows** | [x64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-Portable-3.3.1.exe) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-Portable-3.3.1-arm64.exe) |\r\n| **Linux** (AppImage) | [x86_64](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-x86_64.AppImage) \\| [ARM](https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk-3.3.1-arm64.AppImage) |\r\n\r\nUpdate every device you pair. A newer TwinDesk still talks to an older one, and a new feature switches on only when both sides have it.\r\n\r\n## ✨ Highlights\r\n\r\n### 🕸️ Multi-device, reimagined\r\n- **Share screen map**: this computer's screens on the left, every device on the right with its own monitors as they're arranged. Drag a screen onto the monitor it should fill. One screen can go to several devices, two screens can share one monitor, and **Sharing now** lists every share with Stop all.\r\n- **Several virtual displays**: add up to ten virtual screens (720p to 4K) and drag each to a different computer.\r\n- **Every feature per device**: sound both ways, microphone, camera, clipboard, notifications and files with each device at once, by each pair's own choices. **Who shares what** shows the whole mesh in one grid, and **Notifications › Across devices** sets who shows whose notifications.\r\n- **Pages follow the device**: pick a TV or a browser and the pages it can't use stay one click away, under **With** the computer that can.\r\n- **Activity** on every device, a laptop's **battery** on every Overview, and **ReZume** asks which device.\r\n\r\n![Share screen: this Mac's screen shared to a Linux computer, with an Android tablet on the same map](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v33-share.jpg)\r\n\r\n### ⌨️ Jump to a monitor with a shortcut\r\nClick a device on the map and record a shortcut of 2 to 4 keys. Pressing it puts the pointer straight on that device's screen, even while you're driving another computer. This computer can have one too, to bring everything home.\r\n\r\n### 🛡️ Mesh managers\r\nA TwinDesk Pro computer or any Mac can manage the others: each computer joins only once it accepts on its own screen, then the manager can lock, sleep, restart or shut it down. Revoke on the managed computer drops everything. From the phone, Overview › Multi-device wakes, locks or restarts any computer, approves new devices and moves them in the layout, with your fingerprint first.\r\n\r\n![Mesh manager: a Linux computer that accepted this Mac, with Lock, Sleep, Restart and Shut down](https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v33-mgr.jpg)\r\n\r\n### 🔓 Unlock with your phone\r\nYour phone's fingerprint, Face ID or Touch ID unlocks a TwinDesk Pro computer's lock screen, and its login screen too. Waking the lock screen asks the phone by itself. A Mac with Touch ID or a PC with Windows Hello can unlock other computers as well. Each unlock is a fresh signature the computer checks itself. **Lock when the phone disconnects** does the opposite.\r\n\r\n### 🗂️ File Shelf\r\nA place for files on their way somewhere: drop or paste files in, drag them out one at a time or all at once, or Copy to and Move to. With **Shake to open**, shake a file while dragging it and a shelf opens under the pointer. Received files land there too, ready to drag into another app.\r\n\r\n<img src=\"https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v33-shelf.jpg\" width=\"300\" alt=\"The File Shelf holding five files\">\r\n\r\n### 🎛️ A better Deck\r\nReady-made Media, Development, Gaming and Streaming pages, and a look you set yourself: tile style, opacity, text size, spacing, corners, wallpaper dimming and blur, previewed live. The Deck becomes a desk dashboard with **coding agents** (Claude Code and Codex sessions, working or waiting for you), **agent usage** with reset times, **build status** from GitHub Actions and a **volume mixer**. Share a page or the whole Deck as a file, and pin a page to the phone's Overview.\r\n\r\n### 📤 More ways to share\r\n- **Send with TwinDesk** from Finder's Quick Actions, Explorer's first right-click menu, or any file manager, to one device or several.\r\n- **Phone's internet**: this computer's browsers and apps go through the phone's mobile data, Wi-Fi or VPN, with no hotspot setup or root.\r\n- **iPhone over USB**: an iPhone on a computer's cable shows its screen and takes real touches, from any computer of the mesh.\r\n- **TwinDesk TV**: your phone and computers on an Android TV.\r\n\r\n### 🎮 Controller sharing\r\nShare this computer's controllers with other computers, several at once in Multi-device. Games on the receiving Windows or Linux computer see an Xbox 360 or DualShock 4 controller, at about 7 KB/s while playing.\r\n\r\n### 🖼️ Photo backup\r\nPick the phone's albums and they're copied into a folder on the computer, each album in a folder of its own, new photos following whenever the phone connects over USB or Wi-Fi. Videos and mirroring deletions are your choice. While it's off, nothing of it runs.\r\n\r\n## 📝 Everything in 3.3.0\r\n\r\nhttps://github.com/InukaAsith/TwinDesk/blob/main/CHANGELOG.md",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
+          "size": 4283611,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "3.3.1",
+      "versionDate": "2026-12-03T01:37:06Z",
+      "size": 4283611,
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.1/TwinDesk.ipa",
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "osy",
+      "subtitle": "Virtual machines for iOS",
+      "localizedDescription": "UTM is a full featured virtual machine host for iOS. In short, it allows you to run Windows, Android, and more on your iPhone and iPad.\n\nThis version requires using AltJIT. Install UTM SE for slower emulation without JIT.\n\nMore information at https://getutm.app/\n\nFeatures:\n\n• Emulate any Processor\n30+ processors supported by qemu including x86_64, ARM64, and RISC-V\n• Run any Operating System\nWindows, Linux, and more natively and securely on iOS within an App\n• Fast Emulation\nPara-virtualization with SPICE and JIT compilation with TCG\n• High Compatibility\niOS 14+ supported. Works on iPhone and iPad. No jailbreak needed\n• Free and Open Source\nUTM and its dependencies are all free and open source\n• Easy to Use\nConfigure and customize your VM in a native UI",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/settings.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/display.webp"
+      ],
+      "tintColor": "#1a2cc2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "5.0.9-2",
+          "date": "2026-11-18T09:03:04Z",
+          "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to each other with new networking modes.\n* (macOS) **Smoother displays**: VMs now follow your display's refresh rate, so motion is fluid at up to 120 Hz on ProMotion displays.\n* **More reliable USB**: Fast external SSDs can now be shared with a VM, and disconnecting a drive no longer freezes UTM. On macOS, drives are safely unmounted before they are handed to a VM.\n* (iOS) **Better touch controls**: Gestures respond immediately, with new middle-click and right-drag actions and a new drag-to-scroll touch mode.\n* (iOS) **iPhone Duo**: Fold your iPhone Duo like a laptop, and the bottom half becomes a keyboard or touchpad for your VM.\n\n## Notes\n* Suspended VMs may not resume correctly after updating. We recommend shutting down all VMs before you update UTM.\n* The minimum supported versions are now macOS 12 and iOS 15.\n* (macOS) Check out [UTM Games Database](https://db.getutm.app/) to see and report game compatibility for the experimental 3D driver. Re-install the Windows guest tools to get the latest driver.\n* We now have a [development blog](https://blog.getutm.app)! Follow us for in-depth technical deep dives such as how we brought DirectX to QEMU.\n* (macOS) To use the new graphics driver for Windows 11, we recommend a fresh install because the driver is still experimental and its use could lead to instability in the system. During the install of the guest tools, you will be prompted to select the experimental graphics driver. If you wish to install the new driver on a system that already is running the older display only driver, you need to run the uninstall script provided on the guest tools install ISO first.\n* (macOS) Apple CoreGL backend does not support Vulkan or DirectX.\n* Linux desktop rendering in Vulkan does not work due to lack of support for indirect draws for geometry shaders. Please configure your guest to use the older VirGL Gallium driver.\n* SCSI drives on ARM64 virtual machines now use a VirtIO SCSI controller. A VM with a SCSI drive that was suspended, or has a snapshot with saved state, from an earlier version cannot resume it: delete the saved state and start the VM again.\n\n## Changes (v5.0.9)\n* (macOS 14) Display: Reverted the fix for VM windows being limited to 60 fps on ProMotion displays, because it could crash a VM at startup (#8204) and blurred Retina mode (#8191). VM windows still run at 120 Hz on a ProMotion display, unless a slower external display is the main display (added 2026-11-18)\n* Fixed Windows games hanging at startup while compiling shaders, in-game videos stalling after the first frame, and a failed 3D command resetting the guest's display (#7984)\n* Fixed X11 apps under Xwayland not displaying with Vulkan on Linux\n* Updated the virglrenderer, MoltenVK and DXMT graphics backends\n* Security: Fixed memory corruption issues that could allow a malicious guest to gain sandboxed code execution in the isolated rendering process (thanks Xusheng Li at Vector 35 Inc)\n* Home: VM notes now render Markdown (#3547) (thanks @pingu-the-penguin)\n* Home: Fixed the confirmation for Clone, Stop or Move not appearing the second time it was requested for the same VM (thanks @ianplusplus)\n* Home: Fixed the screenshot in the VM details being covered by a flat color on iOS 26, macOS 26 and visionOS 26\n* Home: The size shown in the VM details now updates after the settings are closed (#7923)\n* Home: A VM on an external drive that is listed as unavailable now stays available after its .utm is opened again (#7762)\n* Home: Fixed one unreadable saved entry making every VM lose its saved location, window state and external drives\n* Config: SCSI drives on ARM64 virtual machines now use a VirtIO SCSI controller, so guests without an LSI driver such as Rocky Linux and RHEL can see them (#7712)\n* Config: Fixed PowerPC VMs created with the default settings failing to start because of too many CPU cores\n* Config: Fixed the default devices of the Heathrow PowerMac (g3beige) machine keeping the VM from starting (#7803)\n* Config: Fixed the default configuration of the Sam460ex machine failing to start (#7603)\n* Config: Fixed new PowerPC VMs such as pseries defaulting to a network card that the machine rejects (#7592)\n* Config: Fixed saving a VM failing after adding a TPM on RISC-V and LoongArch\n* Config: Fixed a crash opening the terminal window of a VM whose configuration has no terminal settings\n* Config: Fixed the host port of port forwards being replaced by the guest port when migrating a UTM 3 configuration\n* QEMU: Guests with a VirtIO GPU now use the host display's refresh rate instead of always 75 Hz (#7820) (thanks @dragoshont)\n* QEMU: Fixed saving a VM state that takes longer than 10 seconds being reported as \"Timed out waiting for RPC\" (#8052)\n* QEMU: Fixed networking and the guest agent stalling once QEMU holds about a thousand open files, such as with a busy shared directory or 3D acceleration (#7624)\n* QEMU: Fixed the display modes missing from the Monitors control panel of Mac OS guests on the mac99 machine (thanks @giovariot)\n* QEMU: Fixed sound in Mac OS 9 and a hang at startup in its sound driver (#8033)\n* QEMU: Fixed Mac OS 9 restarting to a black screen (#7999)\n* QEMU: Fixed sound crackling and dropping out while the host is busy\n* QEMU: Fixed Windows showing \"Display output is not active.\" for several seconds on every boot with GPU acceleration\n* QEMU: Fixed wrong colors in Windows programs that run in exclusive fullscreen with a 10-bit display format\n* QEMU: Fixed a newly created VM not writing its debug log until UTM was restarted\n* SPICE: Fixed sound staying silent until UTM was restarted after the guest stopped playing audio (#8148)\n* CocoaSpice: Fixed a VM restored from a saved state showing a black screen until the guest draws again (#8050)\n* CocoaSpice: Fixed a crash when a VM's screenshot was redrawn after the guest changed resolution or the VM stopped (#7745)\n* Guest Agent: Fixed a guest being able to crash UTM through the guest agent port (#7684)\n* USB: Fixed sharing 10 Gbps (USB 3.2 Gen 2) devices such as external SSDs and NVMe enclosures (#7530) (thanks @giovariot)\n* USB: Fixed UTM freezing when a USB 3 drive is disconnected from a running VM (#5851)\n* USB: Fixed USB audio devices playing slowly and stuttering (#8028) (thanks @gitwillsky)\n* Downloader: Fixed the guest tools never updating after the first download when UTM runs in a language other than English (#7978)\n* Downloader: VMs downloaded from a link now show the same warning about custom QEMU arguments as imported VMs (#7733)\n* Downloader: Fixed some ZIP files importing as an empty VM\n* Shortcuts: Fixed \"Pause Virtual Machine\" with Save State not saving the state\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS 15) Fixed a crash on launch\n* (iOS) Fixed the state saved by \"Auto save on background\" being lost when iOS ends UTM (#8051)\n* (iOS) Home: Fixed a crash when selecting a VM whose configuration failed to load\n* (iOS) Home: Fixed the settings closing right away when editing a VM while the list is in edit mode (#7939)\n* (iOS SE) QEMU: Fixed wrong results from vector comparisons in guests (#7722)\n* (macOS) Fixed a VM never starting, and blocking every later start, when it is started while UTM is hidden (#4091, #7988)\n* (macOS) Fixed D3DMetal being selected on Apple Silicon Macs running macOS 27 without Rosetta (#8002) (thanks @pingu-the-penguin)\n* (macOS) Fixed Windows 3D acceleration on Intel Macs by no longer selecting D3DMetal there (#8040) (thanks @nightness)\n* (macOS) Updated the D3DMetal graphics backend with fixes for corrupted geometry and GPU hangs in games\n* (macOS 12) Fixed the Virtual Machine menu having no title in the menu bar (#8117)\n* (macOS 14) ~~Display: Fixed VM windows being limited to 60 fps on ProMotion displays when connected to an external display (thanks @dragoshont)~~\n* (macOS) Display: Holding a key now repeats it in guests that use a PS/2 keyboard, such as DOS and Windows 98 (#7766)\n* (macOS) Display: Fixed clicks from automation, accessibility tools and touch displays landing at the previous pointer position\n* (macOS) Toolbar: The USB, drives, shared folder, windows and keyboard shortcut menus now open under their button instead of at the pointer\n* (macOS 12) Wizard: Fixed the summary page renaming the library window to \"Summary\"\n* (macOS) Wizard: Going back to the hardware page no longer discards the machine, memory, cores and storage that were chosen\n* (macOS 26) Settings: Fixed the Input pane being cut off at both edges of the settings window (#7990, #8022)\n* (macOS) Settings: Fixed the Display and Input panes of a VM being cut off in languages with long labels (#7782)\n* (macOS) Settings: Fixed number fields with steppers not lining up with the rest of the form (#7702)\n* (macOS) Settings: Fixed a click not selecting a port forward (#7600)\n* (macOS) Settings: Fixed a crash in the keyboard shortcut editor after deleting a shortcut (thanks @namoen0301)\n* (macOS) QEMU: Better performance and steadier sound for x86_64 guests on Intel Macs, with new \"Interrupt remapping\" and \"Lock guest memory\" options under QEMU → Tweaks that are on by default (#8046) (thanks @nightness)\n* (macOS) QEMU: Fixed GPU-accelerated VMs crashing at startup on Intel Macs (#8036)\n* (macOS) QEMU: Fixed multi-core VMs hanging after the guest reboots (#8009)\n* (macOS) QEMU: Fixed Windows VMs crashing on reboot or shutdown with the 3D graphics driver (#7981)\n* (macOS) SPICE: Fixed a crash while sharing the clipboard with the guest (#8106)\n* (macOS) USB: A drive's volumes are now unmounted before it is connected to a VM, which avoids the \"Disk Not Ejected Properly\" warning (#5650) (thanks @giovariot)\n* (macOS) USB: A device set to \"Auto connect on start\" is now connected again when it is plugged back in while the VM runs (thanks @giovariot)\n* (macOS) AVF: Fixed Linux guests having no sound output (#8105)\n* (macOS) AVF: Clones now get new MAC addresses when \"Regenerate MAC addresses on clone\" is on (#7895)\n* (macOS) AVF: Say that the disk is full when a macOS install fails because the Mac ran out of space (#7958)\n* (macOS) AVF: Side mouse buttons are no longer sent to Linux guests as a middle click (#7739)\n* (macOS) AVF: Fixed a crash when taking a screenshot of a VM window with no size (#7650)\n* (macOS) Scripting: New `capture screen` and `install guest tools` commands, a `file` property for the location of a VM, and `start … environment` to pass environment variables to QEMU, also as `utmctl start --env` (#5341, #6933)\n* (macOS) Scripting: More QEMU options and the sound devices can be set in the configuration, and `guest size` now grows an existing drive\n* (macOS) Scripting: The input commands and `capture screen` now work with Apple VMs, and a macOS VM can be created and installed without supplying an IPSW\n* (macOS) Scripting: `get configuration` now returns the `source` of each drive (#7743)\n* (macOS) Scripting: Suspending with save state now leaves the VM running when its state can't be saved, instead of leaving it paused (#7934)\n* (macOS) Scripting: Fixed scripting and utmctl finding no VMs when UTM is launched hidden without its main window (#7949)\n* (macOS) Scripting: Fixed a removable drive set from a script on an Apple VM failing on the first start (#8129)\n* (macOS) Scripting: Fixed `protocol:TCP` being rejected in a port forward\n* (macOS) Scripting: A failed `update configuration` or `duplicate` no longer leaves its unsaved changes behind\n* (macOS) utmctl: Commands now exit with a failure status when they fail (#7933)\n* (macOS) utmctl: `exec` now waits for the guest process to finish and returns its exit status (#7932)\n* (macOS) utmctl: Removed the `attach` command and `start --attach`, which never worked (#7987)\n\n## Changes (v5.0.8)\n* Fixed several changes listed for v5.0.7 being left out of that build by mistake.\n* (macOS) Fixed Windows 3D acceleration on Apple Silicon Macs without Rosetta by falling back to DXMT\n* (macOS) QEMU: Fixed Windows installs from the USB CD drive stalling repeatedly, which made them much slower in v5.0.7 (#7970)\n\n## Changes (v5.0.7)\n* Updated the virglrenderer, MoltenVK and DXMT graphics backends with fixes for Windows 3D acceleration\n* ~~QEMU: Windows guests now use the host display's refresh rate instead of always 60 Hz, which also fixes 3D acceleration failing on displays faster than 125 Hz (#7820)~~ This was dropped and will be included in the next update.\n* QEMU: Fixed VirtIO GPU stalls that hung Windows at shutdown, stalled 3D benchmarks on Linux, and could leave the Windows 3D driver without a display\n* Snapshots: Fixed saving and restoring the state of VMs with compressed disks (#7916)\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS 27.1) Support for iPhone Duo: the VM toolbar sits in the outer display's camera strip, and a new laptop mode turns the bottom half of the folded screen into a keyboard or touchpad\n* (macOS) Fixed headless VMs keeping the Mac from sleeping after they were paused or stopped\n* (macOS) Closing a VM window or quitting UTM while a VM runs now confirms with \"Close\" or \"Quit\" instead of \"OK\"\n* (macOS) Fixed shaders using instancing or integer vertex attributes drawing incorrectly with the Apple Core OpenGL backend (#7944)\n* (macOS) Updated the D3DMetal graphics backend with fixes for DirectX 12\n* (macOS) Display: The option to use the area beside the camera housing in full screen is now available on macOS 12 and later (#6183)\n* (macOS) Wizard: Fixed the Name field's focus ring being clipped on the summary page (thanks @dnicolson)\n* (macOS 15) QEMU: Better performance on Apple Silicon with the Hypervisor.framework built-in interrupt controller\n* (macOS) Scripting: Force stopping a paused VM is now allowed\n* (macOS 27) AVF: Explain when a USB device such as a webcam or phone can't be passed through, instead of showing \"VZErrorDomain error -6\" (#7914)\n* (macOS) Guest Agent: Fixed an issue where clipboard sharing fails upon suspend-resume in macOS guests (you need to re-install the latest guest tools) (#7717)\n\n## Changes (v5.0.6)\n* Raised the minimum supported versions to macOS 12 and iOS 15 (#7758)\n* Updated the DXMT and MoltenVK graphics backends\n* Updated the KosmicKrisp Vulkan driver, which now requires macOS 26 or iOS 26\n* Home: The welcome screen now offers to open an existing VM instead of linking to the gallery\n* Snapshots: New Snapshots tab to save, overwrite, restore, rename and delete snapshots of QEMU and Apple VMs. Requires iOS 26 on iOS and macOS 27 for Apple VMs (#5484)\n* Settings: Custom QEMU arguments moved to their own page, and the full command line is shown as read-only text that can be copied (#489, #7604)\n* SPICE: Fixed microphone audio quality (#7751)\n* SPICE: Fixed display and input freezing when audio playback hangs under memory pressure (thanks @evan314159)\n* CocoaSpice: Fixed typing into the built-in serial terminal (#7814)\n* Terminal: Updated SwiftTerm with a new Metal renderer, and only web links printed by the guest can be opened\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS) Fixed the VM toolbar and external display on iOS 26 and iOS 27\n* (iOS 26) Reclaim Space, Compress, Resize and converting imported drives to qcow2 are now available on iOS (#4774)\n* (iOS 27) Confirm before closing the window of a running VM on iPad\n* (iOS) Display: Long press and pan gestures respond immediately, touches at the screen edges reach the guest, new middle click and right/middle drag actions, and a new \"Touch mode (drag to scroll)\" (#4738)\n* (iOS) Display: Redesigned the keyboard accessory bar to match the iOS 26 keyboard\n* (iOS) Input: Game controller Options and Home buttons can now be mapped\n* (iOS) Settings: Fixed selecting the KosmicKrisp Vulkan driver\n* (macOS) VoiceOver now announces file browse fields by their name (thanks @lprazdnik)\n* (macOS) Terminal: Added a find bar (Cmd-F)\n* (macOS 27) Display: New option to use the area beside the camera housing in full screen (#6183)\n* (macOS 27) Display: Hot Corners are turned off while a VM is in full screen\n* (macOS) Settings: Improved the notes field\n* (macOS 26) Settings: The \"New…\" device menu now matches the sidebar\n* (macOS) AVF: Sound input and output can be enabled separately, so \"Output Only\" no longer switches Bluetooth headphones to headset mode (#7875)\n* (macOS 26) AVF: New \"Shared Network (VM to VM)\" and \"Host Only\" networking modes (#6975, #7480) (thanks @lovon-spec)\n* (macOS 27) AVF: USB passthrough, also available from scripting and utmctl (#3778, #7777)\n* (macOS 27) AVF: Run without saving changes (#4201, #7326)\n* (macOS 27) AVF: Secure Boot option for UEFI guests (#7874)\n* (macOS) Scripting: Snapshots are now scriptable objects, and utmctl gains `snapshot` and `discard-state` commands\n* (macOS) Scripting: Create and install macOS VMs on the Apple backend (#6092) (thanks @meisenbarth)\n* (macOS 27) Scripting: Set up the user account, automatic login and Remote Login of a new macOS VM on first boot (#7757)\n* (macOS) Scripting: Fixed shared directories set with `update registry` failing to open on Apple VMs (thanks @atkinsam)\n* (macOS) Scripting: Fixed a crash when starting a VM after removing its displays with `update configuration` (#7882)\n\n## Changes (v5.0.5)\n* ~~Reverted minimum version requirement imposed by v5.0.4: once again we support versions down to macOS 11.3 and iOS 14.0. However, DirectX support is still limited to macOS 13.0 and iOS 16.0.~~\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* Config: For ARM64 configs, GICv3 is now selected by default. Previously this was only the case for > 8 vCPUs. This improves performance for higher vCPU counts < 8.\n* Downloader: Path traversal and symlink checks added when unpacking downloaded ZIP files\n* Wizard: scaling is now default to \"nearest\" when a \"classic\" computer emulation is created in the wizard and \"linear\" otherwise. Previously it was \"nearest\" for all configurations which led to poor scaling filter for anything with higher resolutions.\n* (iOS) Support DirectX 11 with DXMT. Note that due to older iOS version (which supports TrollStore + Hypervisor), compatibility of DirectX titles is worse than macOS.\n* (iOS) QEMU: Fixed MMIO BAR bug which prevented large hostmem window from working\n* (iOS) Config: Improved RAM limit detection\n* (macOS) DirectX 12 is now supported with D3DMetal backend (when available). You must (re)install the latest UTM guest tools experimental 3D graphics driver.\n* (macOS) Support holding down Caps Lock key when input capture is enabled (#7840) (thanks @lprazdnik)\n* (macOS) Settings: new options to gracefully power down all running VMs on exit (#7829) (thanks @vectorseven)\n* (macOS) Settings: support Cmd<->Opt swapping (#7837) (thanks @lprazdnik)\n* (macOS) Scripting: add snapshots commands to scripting interface (#7832) (thanks @naveenrajm7)\n* (macOS) AVF: Better error message when macOS guest version is too high (#7806) (thanks @sigitkusuma)\n\n## Changes (v5.0.4)\n* (macOS) Added support for Neptune backend in virglrenderer for DirectX support\n* Localization: Updated German (thanks @Benjamin123-tech)\n* Scripting: new reload config and VLAN commands (#7710, #7711) (thanks @GregOriol)\n* SPICE: Fixed various bugs in renderer that leads to performance and tearing issues\n* SPICE: Fixed a memory leak that could result in large amount of memory use by UTM\n* Updated USB icon (#7718) (thanks @tan9)\n* Fixed crash in UTMRegistry and memory leak in AVF installer (#7701) (thanks @Casey)\n\n## Changes (v5.0.3)\n* Fixed regression in GRUB rendering time due to new graphics backend\n* Fixed Vulkan issues on latest Wayland\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* Home: Confirm delete when using swipe left (#3086)\n* Home: Prevent duplicate VMs from appearing (#7533) (thanks @DevSecTim)\n* AVF: Fixed CPU spike and mic loss due to two audio devices (thanks @matapo)\n* Scripting: Added ability to get IP address from AVF machines (#7643) (thanks @hellcastter)\n* Scripting: Fixed \"update registry\" for AVM backend (#7664) (thanks @EkkoG)\n* Scripting: Improve USB device matching logic (thanks @TronickDev)\n\n## Changes (v5.0.2)\n* Environment variables are now logged when debug log is enabled\n* Fixed a regression in GL acceleration where desktop might not render correctly (#7626)\n* Added geometry shaders support to MoltenVK to enable DXVK (thanks @Anducalliew433) (#7575)\n* (iOS) Fixed an issue where EAGL backend boots into a black screen (#7587)\n* (iOS) Fixed a crash on iOS 15 due to incompatible symbols (#7593)\n* (iOS) Fixed verbose logging for graphics backend\n* (iOS) Fixed a crash when GL is enabled due to missing support for glDrawElementsInstancedBaseVertex (#7596)\n* (macOS) Fixed an issue when after resizing a window if the guest outputs a different resolution size, the wrong texture resolution is used leading to misaligned cursor and warped graphics (#5781)\n* (macOS) Fixed an issue where the window resizes to 0x0 when native scaling is enabled\n\n## Changes (v5.0.1)\n* CocoaSpice: Reworked Metal renderer to be faster and have lower latency\n* Fixed an issue where a BIOS file with a comma in the filename will fail to load\n* Default FPS will now be the maximum refresh rate of the display on macOS and iPadOS (iPhone with ProMotion will still have 60Hz as the default rate but can be overridden to 120Hz through settings)\n* (macOS) Fixed issue causing `HV_UNSUPPORTED` on startup with Vulkan enabled (#7579)\n* (iOS) Fixed resolution issue on external displays (#6040)\n* (iOS) Pinch to zoom will turn off automatically updating zoom from the guest (until reset with the resize button)\n* (iOS) Fixed external display menu not updating\n* (iOS) Fixed incorrect scale on external displays and connecting an external display will now automatically scale to fit\n* (iOS) Fixed an issue where powering off the VM will show the home screen but not terminate UTM in the background\n\n## Changes (v5.0.0)\n* Add Venus support for Vulkan (#4551)\n* Add Apple Core OpenGL support for OpenGL 4.1 (#4285) (thanks @startergo)\n\n## Issues\nPlease check the full list on [Github](https://github.com/utmapp/UTM/issues) and help report any bug you find that is not listed.\n\n## Installation\n\n* [iOS](https://docs.getutm.app/installation/ios/)\n* [macOS](https://docs.getutm.app/installation/macos/)\n\n| File | Description | Installation | JIT | Hypervisor | USB |\n|------|------------|--------------|-----|-----------|-----|\n| UTM.deb | Jailbroken iOS version | Open in Cydia, dpkg, or Sileo | Yes | Yes(1) | Yes |\n| UTM.dmg | macOS version | Mounting and copying UTM.app to /Applications | Yes | Yes | Yes |\n| UTM.ipa | Non-jailbroken iOS version (sideloading) | AltStore, etc (see guide) | Yes(2) | No | No |\n| UTM-HV.ipa | Non-jailbroken iOS version (TrollStore) | TrollStore | Yes | Yes(1) | Yes |\n| UTM-SE.ipa | Non-jailbroken iOS version (sideloading) | AltStore, enterprise signing, etc | No | No | No |\n| UTM-Remote.ipa | Remote client | Any | No | No | No |\n\n1. Hypervisor on iOS requires an M1 iPad or newer.\n2. Enabling JIT may require a separate JIT enabler such as [Jitterbug][2] or Jitstreamer.\n\n### Verification (macOS)\n\nThe macOS release (`UTM.dmg`) is notarized by Apple. To verify the download, run `xcrun stapler validate UTM.dmg`. To verify the install, run `spctl -a -vv /Applications/UTM.app` and check that it is notarized and signed by `Turing Software, LLC (WDNLXAD4W8)`. This needs a network connection, so it cannot run from a sandbox that blocks outgoing connections.\n\n[1]: https://getutm.app/install/\n[2]: https://github.com/osy/Jitterbug",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+          "size": 150730029,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "5.0.9-2",
+      "versionDate": "2026-11-18T09:03:04Z",
+      "size": 150730029,
+      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "VeneraNext",
+      "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+      "developerName": "CyrilPeng",
+      "subtitle": "跨平台漫画阅读器",
+      "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源，支持 Android、iOS、Windows、Linux、macOS 平台。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/search.webp"
+      ],
+      "tintColor": "#2090E0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.19.0",
+          "buildVersion": "256",
+          "date": "2026-12-03T05:31:37Z",
+          "localizedDescription": "### 新增\n\n- 支持在应用内下载新版本安装包，按平台、架构和手机／TV 版本选择。安装包下载遇到连接问题时自动使用公益 CDN，并用官方摘要验证文件。Android 可进入系统覆盖安装流程，Windows 安装版会先保存数据并退出，再启动安装程序。\n- 每次启动检查新版本，自动提醒默认开启，每个本地日历日最多提醒一次。可在「设置 → 关于」关闭自动提醒，手动检查随时可用。\n- 更新弹窗显示目标版本的更新内容，默认折叠；展开后可滚动查看，安装和取消按钮保持可见。\n- 连续与瀑布流阅读支持按本书手动裁剪左右白边，也可隔页交换两侧裁剪量，适配白边严格交替的扫描件。升级后停用旧自动裁剪设置（#139）。\n- 官网提供《春日车票》大窗试读，展示瀑布流、连续、画廊和跨页拆分，支持五种语言及示例漫画下载。\n\n### 改进\n\n- 应用和官网的赞助名单统一为「单独鸣谢」「集体鸣谢」，只显示昵称，去掉金额和皇冠。保留加粗与当前置顶权益，按首次赞助时间排序；集体鸣谢支持昵称搜索，改名、续费和小额赞助继续沿用同一账号的鸣谢记录。\n- 完善赞助者改名和爱心档同步，赞助名单通过 GitHub Pages 更新；应用、官网及项目说明统一采用自愿赞助口径。\n- 官网完善手机排版、安装说明和滚动转场，支持系统的「减少动态效果」偏好。\n\n### 修复\n\n- 修复详情页封面被首张正文图片或源站默认图标替换的问题，从列表打开时沿用列表封面（#221）。\n- 修复空章节黑屏和异常页码，显示暂无图片提示并允许重试（#223）。\n- 修复源站短暂返回空内容后封面持续加载失败的问题。已有的空缓存会在再次加载时清除（#233）。\n- 修复从首页「历史」打开本地漫画并返回后封面悬浮残留的问题（#216）。\n- 修复 Android 外链或文本分享拉起重复引擎，导致 SQLite 数据库锁冲突的问题（#209）。\n- 修复官网 Linux 安装说明错位、长文本挤占布局，以及封面越界遮挡内容的问题。\n- 鸿蒙更新提醒统一使用正式版本称呼，并明确覆盖升级需要沿用原签名密钥。\n\n鸿蒙安装指南 / HarmonyOS installation: [简体中文](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.zh.md) · [English](https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/doc/distribution/harmonyos-reader.en.md)",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
+          "size": 22073920,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "version": "1.19.0",
+      "versionDate": "2026-12-03T05:31:37Z",
+      "size": 22073920,
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.19.0/VeneraNext-ios-1.19.0%2B256.ipa",
+      "minOSVersion": "14.0"
+    },
+    {
+      "name": "VRCM",
+      "bundleIdentifier": "io.github.vrcmteam.vrcm",
+      "developerName": "vrcm-team",
+      "subtitle": "Bring your VRChat social life to your phone",
+      "localizedDescription": "VRCM is a cross-platform VRChat companion focused on social connection and convenience. Explore your social circles, remember time spent together, and move smoothly from shared links to worlds, interactions, and real-world meetups.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Friend-Network.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Gallery-Mobile.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Meetup-Card.webp"
+      ],
+      "tintColor": "#6451f1",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-11-16T13:50:14Z",
+          "localizedDescription": "## 新增\n\n- Android 和 iOS 支持通过相机或相册扫描 VRChat 链接，图片包含多个二维码时可选择识别结果。\n- 支持扫码审批 VRChat 设备登录，展示请求时间和来源地区；Android 新增扫一扫桌面快捷方式。\n- 新增独立“我的二维码”页面，支持个人主页码、样式切换和分享卡片。\n- 统计数据支持 SQLite 导入导出，可导入 VRCM 或 VRCX 数据库，预览导入内容并去重合并。\n- 设置按账号安全、外观、通知、隐私与数据等分类，集中管理已保存账号的切换和登出。\n- 好友动态新增名字和模型变更记录，并提供独立的模型筛选分类。\n\n## 优化\n\n- 群组房间支持邀请自己，世界详情加载来源房间，展开的房间卡片可打开房主主页。\n- 资料编辑适配 VRChat 新接口，保存简介、社交链接和语言后同步刷新状态。\n\n## 修复\n\n- 后台登录会话失效时自动恢复，避免好友与动态更新长期中断。\n- 修复玩家批量清理在列表刚加载完时点击无响应，以及登录续期后剩余请求中断的问题；避免迟到的续期通知覆盖已成功的语音开关状态。\n- 修复 Android 大型统计快照读取、系统文件选择器导入和导出文件句柄释放问题。\n- 应用内更新遇到包名或签名不匹配的 APK 时停止更新，避免继续换源重试。\n- 修复 Windows 渐进背景模糊导致的卡死、群组代表状态跨资料页不同步，以及模型列表的平台支持标记错误。\n\n****************\n\n## New Features\n\n- Scan VRChat links with the camera or from photos on Android and iOS, and choose a result when an image contains multiple QR codes.\n- Approve VRChat device sign-ins by scanning a code, with the request time and source region shown; Android also adds a launcher shortcut to the scanner.\n- Added a separate My QR Code page with a profile code, appearance options, and a shareable card.\n- Import and export statistics as SQLite files, with support for VRCM and VRCX databases, an import preview, and duplicate merging.\n- Settings are organized into account security, appearance, notifications, privacy and data, and other categories, with saved-account switching and sign-out in one place.\n- Friend activity now includes display-name and avatar changes, with a dedicated avatar filter.\n\n## Optimizations\n\n- Invite yourself to group instances, load the source instance in world details, and open the owner's profile from an expanded instance card.\n- Profile editing follows VRChat's updated API and refreshes the saved bio, social links, and languages consistently.\n\n## Bug Fixes\n\n- Automatically restore expired background sessions to resume friend and activity updates.\n- Fixed bulk player cleanup ignoring clicks just after loading or interrupting remaining requests after session renewal; delayed renewal notifications no longer overwrite successful mute or unmute actions.\n- Fixed large statistics snapshots, imports through Android document providers, and file-handle cleanup after exports.\n- In-app updates stop when an APK has a mismatched package name or signature instead of retrying other mirrors.\n- Fixed Windows freezes caused by progressive backdrop blur, group representation falling out of sync across profiles, and incorrect platform-support indicators in avatar lists.\n\n详情 / Details: <https://github.com/vrcm-team/VRCM/tree/main/docs/releases/1.1.6.md>",
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
+          "size": 23232985,
+          "minOSVersion": "15.3"
+        }
+      ],
+      "version": "1.1.6",
+      "versionDate": "2026-11-16T13:50:14Z",
+      "size": 23232985,
+      "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.6/VRCM-v1.1.6.ipa",
+      "minOSVersion": "15.3"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "File manager for iOS 26 and 27 (worse_query)",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/images/home.webp"
+      ],
+      "tintColor": "#1E8FC7",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.32",
+          "date": "2026-11-30T11:23:15Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.32\n\nBack up an app's App Groups, release notes in the app, file actions that work while searching, and restore errors that name the file.\n\n## New\n\n- **Back up App Groups:** many apps keep most of their data in an App Group rather than in their own folder (WhatsApp keeps its chats and media there, see [#78](https://github.com/kolbicz/WQFiles/issues/78)). In **Apps**, tap an app → **App Groups… (n)** to see the groups it probably uses, with their sizes.\n  - Each group has **Back Up Data**, **Restore Backup**, **Share Latest Backup (AirDrop…)**, **Open Data Folder** and **Copy Identifier**. **Back Up All** backs up every group of the app at once.\n  - Group backups appear in **App Backups** under the group's identifier, with the same checks as app backups: a content hash, the file list, the \"Backup was edited\" warning, and a backup of the current data before every restore.\n  - Restoring a group asks first and names the installed apps that probably use it, since they all see the change. Close those apps before restoring.\n  - Group backups are separate from the app's own backup: back up both when you need everything.\n  - iOS doesn't record which app owns a group, so groups are matched by name: groups named after the app, and other groups from the same developer. A group named unlike its app isn't listed; open it from the App Groups folder instead.\n- **Release notes in the app:** **Settings** → **Release Notes** lists every version, newest first, and shows its notes without a connection ([#75](https://github.com/kolbicz/WQFiles/issues/75)). In the classic design the row is in the tools list on the start screen. The notes are in English.\n\n## Fixed\n\n- **Language in LiveContainer:** the language picked in **Settings** → **Language** had no effect when WQ Files ran inside LiveContainer, so the app could stay in a language you couldn't change ([#77](https://github.com/kolbicz/WQFiles/issues/77)). WQ Files now loads the picked language itself. Not yet confirmed in LiveContainer: if it still doesn't switch, please send the Log.\n  - **System Default** still follows the language iOS starts the app in. If that is the wrong one in LiveContainer, pick a language from the list.\n- **File actions while searching:** with the search field open in the file browser, **Share as ZIP**, **Share**, **Rename**, **Delete** and the other actions that open a sheet or ask first did nothing, and their messages weren't shown. They now work from search results, and closing a progress window no longer closes the search.\n- **\"Backup was edited\" for older backups:** backups made before 0.9.31 have no file list, so the warning now says plainly that it can't name the changed files, instead of listing nothing.\n\n## Changed\n\n- **Clearer restore errors:** when a restore stops because its copy of the backup doesn't match the backup (\"The copied tree could not be verified\"), the message now names the first file that differs, and the Log lists up to 20 differences with sizes and permissions. If the backup itself changed during the restore, it says that instead. Nothing is changed in either case. If you see this, please send the Log.\n\n## Known issue\n\n- **Import as Backup → Folder** does nothing when WQ Files was installed directly over USB with `ios-deploy` or `ideviceinstaller`: iOS then doesn't hand the picked folder back to the app ([#72](https://github.com/kolbicz/WQFiles/issues/72), found by truongtv22 on iOS 27.2.1). Install with AltStore, SideStore or another tool from [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) instead, or zip the folder and pick the ZIP with **File**. See [Troubleshooting](https://github.com/kolbicz/WQFiles#troubleshooting).\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Translations: iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to everyone who asked for App Group backups and sent screenshots and Logs. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `00a1f4dbae9adcd63c358d1ed0d3db5b4b5150dcfbd8fd3481e0f85a2801e3a6`",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "size": 2368670,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.9.32",
+      "versionDate": "2026-11-30T11:23:15Z",
+      "size": 2368670,
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具",
+      "localizedDescription": "面向 iOS 26.2+ / iOS 27.x 的零依赖、100% 物理只读沙盒逃逸检测引擎、Mach-O 静态二进制审计与多端固件 CVE 防护系统",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/dashboard.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/firmware.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQGuard/images/ipa.webp"
+      ],
+      "tintColor": "#00C7A5",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.6",
+          "date": "2026-11-20T07:45:40Z",
+          "localizedDescription": "## WQGuard v1.3.6 (Build 27)\n\n### Highlights / 更新摘要\n\n#### 1. Engine 2 Real-World IPA ZIP Compatibility Fix (Issue #2)\nResolved two real-world IPA scanning failures reported in [Issue #2](https://github.com/Kianuni/WQGuard/issues/2) while keeping strict archive integrity and anti-tampering checks enforced:\n- **Streaming `GPFlag` bit-3 (`0x0008`) without trailing Data Descriptor**: App Store / IPA repackagers frequently keep bit 3 set in Local File Headers even after populating Central Directory sizes and CRCs without emitting a trailing Data Descriptor (`descLen == 0`). `NativeZIPArchiveReader` now supports `descLen == 0` alongside 12/16/20/24-byte descriptors while continuing to reject contradictory non-zero Local Header bit-3 fields (`corruptHeader`).\n- **Deflated empty directories & NUL alignment padding**: Added support for `method == 8` empty directory entries (`uncompSize == 0`, `compSize <= 16`) and up to 64 KB of `0x00` alignment padding between entries.\n- **Uncompacted `.appex` / orphan local header isolation (`isOrphanLocalEntry`)**: Superseded or unreferenced `0x04034b50` local headers in archive gaps are isolated from the primary bundle lookup, `hasArchiveMobileProvision`, and Pass 1/Pass 2 scans, yet any unreferenced Mach-O or `.dylib` payloads remain audited in **Pass 2b** and flag `Unreferenced ZIP Local Header` seal tampering on otherwise Apple-signed packages.\n- **iOS `/var` vs `/private/var` Zip Slip false-positive elimination**: Lexical path standardization (`lexicalStandardizedPath`, introduced in `v1.3.4+` and verified end-to-end in `v1.3.6`) prevents iOS sandbox `/private/var` symlink differences from triggering false Zip Slip errors on valid entries (e.g., `Payload/Stremio.app/de.lproj/`).\n\n#### 2. Strict Concurrency Cleanup in `MachOParser`\n- Eliminated the remaining `#SendableClosureCaptures` warnings in `Sources/WQGuardCore/MachO/MachOParser.swift` by capturing immutable chunk slices (`immutableChunks`) and collecting parallel scan outputs through an `@unchecked Sendable` result box (`ChunkResultsBox`).\n\n---\n\n### Verification & Checksums / 验证与校验\n\n- **XCTest Suite (`-strict-concurrency=complete`)**: **50 suites / 1,020 tests passed**, 0 failures, 0 skipped, **0 warnings in `Sources/WQGuardCore`**\n- **CLI Self-Audit**: `wqguard-cli --ipa WQGuard_v1.3.6.ipa --format json` → `\"riskTier\" : \"KNOWN_TOOL\"`, exit code `0`\n- **`WQGuard_v1.3.6.ipa`** (`2,788,591` bytes / `2.7M`)\n  - **SHA-256**: `1a85d5d4ac1cd9fafbd0c9d92bbd3c85793878465216efaefab00702b498806f`\n\n### Release Assets / 发布附件\n\n1. `WQGuard_v1.3.6.ipa` — Unsigned/ad-hoc sideloadable iOS IPA (`Build 27`)\n2. `WQGuard-Brotli-Shield.sgmodule` — Surge Shield Module (`#!version=1.3.6`)\n3. `WQGuard-Brotli-Shield.module` — Shadowrocket Shield Module (`#!version=1.3.6`)\n4. `WQGuard-Brotli-Shield.conf` — Quantumult X Shield Config (`#!version=1.3.6`)\n5. `WQGuard-Brotli-Shield.plugin` — Loon Shield Plugin (`#!version=1.3.6`)\n6. `WQGuard-Brotli-Shield.stoverride` — Stash Shield Override (`#!version=1.3.6`)",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+          "size": 2788591,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.3.6",
+      "versionDate": "2026-11-20T07:45:40Z",
+      "size": 2788591,
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "subtitle": "无需越狱的 App 数据备份与缓存清理工具",
+      "localizedDescription": "一款面向 iOS 26+ 的开源 App 数据管理、备份与单应用缓存清理工具，无需越狱。可把某个 App 的数据目录打包成可校验的备份并写回原 App，也能只清理所选 App 的缓存与临时目录。所有数据都在本机处理，没有账号、没有统计、没有云端。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/apps.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/cleaner.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/history.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/images/settings.webp"
+      ],
+      "tintColor": "#242529",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.6.2",
+          "date": "2026-12-01T15:15:00Z",
+          "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "size": 1137838,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.6.2",
+      "versionDate": "2026-12-01T15:15:00Z",
+      "size": 1137838,
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "WQToolkit",
+      "bundleIdentifier": "com.zhangfuhao.wqtoolkit",
+      "developerName": "MchinaMd57764",
+      "subtitle": "File browser and maintenance panel for your own app containers",
+      "localizedDescription": "An iOS toolkit built on an App Group container-query primitive: browse, clean and inspect your own app data containers without a jailbreak. Includes a file browser, cache scan, device info, a MobileGestalt cache panel and data lenses, with a bilingual UI and iPhone/iPad layouts.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/files.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/settings.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQToolkit/images/tweaks.webp"
+      ],
+      "tintColor": "#6090D0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-11T22:59:56Z",
+          "localizedDescription": "iOS 27 only. Unsigned build - it contains no signing material, no profile and no team ID.\n\n**Assets**\n- `WQToolkit-unsigned.ipa` - 4.6 MB. Re-sign it with your own developer identity and an App Group entitlement before installing.\n- `WQToolkit_source.tar.gz` - source snapshot (Xcode project included).\n\nNo jailbreak, no Mac at runtime. The app only reaches its own containers and its own App Groups; cross-app access is out of scope.\n\nTested on iPhone 15 Pro Max, iOS 27.3.",
+          "downloadURL": "https://github.com/MchinaMd57764/WQToolkit/releases/download/v1.0/WQToolkit-unsigned.ipa",
+          "size": 4819436,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-11-11T22:59:56Z",
+      "size": 4819436,
+      "downloadURL": "https://github.com/MchinaMd57764/WQToolkit/releases/download/v1.0/WQToolkit-unsigned.ipa",
+      "minOSVersion": "27.0"
+    },
+    {
+      "name": "WrapPin",
+      "bundleIdentifier": "com.suversal.wrappin",
+      "developerName": "suversal",
+      "subtitle": "本机虚拟定位与步行路线测试工具",
+      "localizedDescription": "WrapPin 是 Sean Howarth 原项目 Roam Control 的非官方社区中文分支，可通过设备配对在 iPhone 上选择固定位置、模拟步行或驾车路线，并在停止时恢复真实位置。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/fixed-location.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/walking-active.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/settings.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/privacy.webp"
+      ],
+      "tintColor": "#1060F0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.29",
+          "date": "2026-11-30T13:16:28Z",
+          "localizedDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `4e50863757114cf4a3bc01fdca99affa11b523ada76c5e62b72fdad896753748`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `2b00230736444015236743df295fbc38e25e0549cca20e8975b2c8042fa5b689`",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
+          "size": 7310602,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "1.0.29",
+      "versionDate": "2026-11-30T13:16:28Z",
+      "size": 7310602,
+      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
+      "minOSVersion": "18.0"
+    },
+    {
+      "name": "YouProEXTRA",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "alibusut",
+      "subtitle": "YouTube mod with customizable tweaks",
+      "localizedDescription": "YouPro mod of YouTube for iOS. Includes no ads, background playback, downloads, iSponsorBlock, PiP, and a host of customizable tweaks.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/list.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/play.webp"
+      ],
+      "tintColor": "#FF0000",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "21.33.6",
+          "buildVersion": "21.33.6",
+          "date": "2026-11-23T00:34:29Z",
+          "localizedDescription": "### iOS16+ Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🆕 `YTLowContrastMode` tweak, enabled by default.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa2/YouProExtra_21.33.6_1.3.4.ipa",
+          "size": 126259311,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "21.33.6",
+      "versionDate": "2026-11-23T00:34:29Z",
+      "size": 126259311,
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa2/YouProExtra_21.33.6_1.3.4.ipa",
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "ZhihuMinusMinus",
+      "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "subtitle": "轻量、纯净的第三方知乎客户端",
+      "localizedDescription": "基于 React Native (Expo) 构建的轻量级第三方知乎客户端，无广告，支持多账号切换、游客模式、全局主题色自定义与深色模式，可查看热榜、推荐、回答、文章、想法与评论区，并支持从 GitHub Releases 自动更新。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/hot.webp"
+      ],
+      "tintColor": "#0084ff",
+      "category": "social",
+      "versions": [
+        {
+          "version": "0.10.1",
+          "date": "2026-11-25T07:00:41Z",
+          "localizedDescription": "uiux小调整；安卓低版本登录修复与性能优化；安卓14+预测性返回（可关闭）；ios 换 xcode27 打包。\r\n\r\n### What's Changed\r\n\r\n* Android 单栏预测性返回与设备圆角（v0.10.1） by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/212\r\n* fix(android): 修复回答横滑误返回，让预览从起手侧露出 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/218\r\n* 增加可切换的信息流性能模式，并记录 Android 8.1 实测 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/223\r\n* 修复 Windows 本地 Release 包冷启动时的 Sentry 模块缺失 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/220\r\n* 修复 Android 8 平板冷启动后无法恢复登录的问题 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/221\r\n* 修复 Android 8 登录恢复，优化正文加载与信息流滚动 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/222\r\n* 固定「最近发布」顶栏并简化翻页控件 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/224\r\n* 统一自绘顶栏返回按钮，补齐文章和游客预览的返回入口 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/225\r\n* 调整回答详情顶栏显隐，增加滚动条越界压缩效果 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/226\r\n* 支持整张底部面板下拉关闭，优化弹出动效 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/227\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.0...v0.10.1",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "size": 14916202,
+          "minOSVersion": "15.1"
+        }
+      ],
+      "version": "0.10.1",
+      "versionDate": "2026-11-25T07:00:41Z",
+      "size": 14916202,
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+      "minOSVersion": "15.1"
+    },
+    {
+      "name": "红果独立版",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "developerName": "OOIUa",
+      "subtitle": "在 iPhone 上发现好剧，随时接着看",
+      "localizedDescription": "基于 SwiftUI 与 AVFoundation 构建的原生 iOS 短剧客户端。请求签名、媒体解密、缓存与播放均在本机完成，无需部署服务器或配置 API key。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
+      ],
+      "tintColor": "#E8463F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.36",
+          "date": "2026-12-02T14:58:12Z",
+          "localizedDescription": "### 优化\n- 优化分集播放，优先使用单集接口，并校验返回的片源是否属于所选分集。\n- 统一播放和推荐请求中的设备信息，减少不同接口之间的参数差异。\n\n### 修复\n- 修复部分短剧在首集或切换到后续分集时提示未返回片源、无法播放的问题。\n- 修复片源为空时重复注册设备、掩盖原始错误的问题。遇到限流时按服务端要求等待。",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.36/Hongguo-iOS-0.1.36-unsigned.ipa",
+          "size": 2604323,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.1.36",
+      "versionDate": "2026-12-02T14:58:12Z",
+      "size": 2604323,
+      "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.36/Hongguo-iOS-0.1.36-unsigned.ipa",
+      "minOSVersion": "17.0"
+    }
+  ],
+  "news": []
+}
