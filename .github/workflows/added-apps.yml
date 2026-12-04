@@ -24,6 +24,7 @@ on:
       - 'added/LiLite/**'
       - 'added/RubyReel/**'
       - 'added/JavDB/**'
+      - 'added/LiveContainer-Ultimate/**'
       - 'assets/added-merge.toml'
       - 'tools/**'
       - '.github/workflows/added-apps.yml'
@@ -44,7 +45,7 @@ jobs:
       - name: Regenerate the added app sources
         run: |
           set -euo pipefail
-          for dir in apps/Gopeed apps/Cloudn apps/WQFiles apps/One apps/INSAV apps/Mori apps/Erosion-CN apps/Camlo apps/APP apps/iDuanJu apps/Qiongtu  added/HGhubX added/Coda added/LiLite added/RubyReel added/JavDB; do
+          for dir in apps/Gopeed apps/Cloudn apps/WQFiles apps/One apps/INSAV apps/Mori apps/Erosion-CN apps/Camlo apps/APP apps/iDuanJu apps/Qiongtu  added/HGhubX added/Coda added/LiLite added/RubyReel added/JavDB added/LiveContainer-Ultimate; do
             echo "==> Updating $dir"
             (cd "$dir" && uvx altgen -c config.toml)
           done
@@ -52,7 +53,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Merge into added-apps.json
-        run: uvx altgen merge -c assets/added-merge.toml apps/Gopeed/apps.json apps/Cloudn/apps.json apps/WQFiles/apps.json apps/One/apps.json apps/INSAV/apps.json apps/Mori/apps.json apps/Erosion-CN/apps.json apps/Camlo/apps.json apps/APP/apps.json apps/iDuanJu/apps.json apps/Qiongtu/apps.json added/HGhubX/apps.json added/Coda/apps.json added/LiLite/apps.json added/RubyReel/apps.json added/JavDB/apps.json
+        run: uvx altgen merge -c assets/added-merge.toml apps/Gopeed/apps.json apps/Cloudn/apps.json apps/WQFiles/apps.json apps/One/apps.json apps/INSAV/apps.json apps/Mori/apps.json apps/Erosion-CN/apps.json apps/Camlo/apps.json apps/APP/apps.json apps/iDuanJu/apps.json apps/Qiongtu/apps.json added/HGhubX/apps.json added/Coda/apps.json added/LiLite/apps.json added/RubyReel/apps.json added/JavDB/apps.json added/LiveContainer-Ultimate/apps.json
       # Mirror the release IPAs into this repo so download links no longer
       # depend on upstream: if an author deletes their release assets (as
       # Reloc did in 2026-11, discontinuing the project), the source keeps
