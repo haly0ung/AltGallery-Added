@@ -1,0 +1,50 @@
+name: Update split AltGallery sources
+
+# Wei's signing client only displays 50 apps per source, so the upstream
+# AltGallery all-apps.json is split into 50-app sources under split/
+# (see tools/split_all_apps.py). Regenerated on the same 6-hour cadence
+# as added-apps.yml; the two workflows commit disjoint paths.
+on:
+  schedule:
+    - cron: '30 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - 'tools/split_all_apps.py'
+      - '.github/workflows/split-sources.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Split upstream all-apps.json into 50-app sources
+        run: python3 tools/split_all_apps.py
+
+      - name: Check for changes
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain split/)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No changes to commit"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add split/
+          git commit -m "chore: update split AltGallery sources"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
