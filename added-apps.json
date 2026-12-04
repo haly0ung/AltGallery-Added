@@ -165,18 +165,18 @@
       "tintColor": "#60CDFF",
       "versions": [
         {
-          "version": "3.4.0",
-          "date": "2026-12-04T18:09:06Z",
-          "localizedDescription": "# HGhubX v3.4.0\n\n本版引入可自定义的 Android 自适应播放轮盘、首页长按快捷切源、MP4 直链分段播放与跨源媒体 403 自动恢复，并全面加固多端容错边界、冷启动线路同步、iPhone Duo 折叠交互与发布产物校验。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.4.0` 发布）。\n\n## 新增与优化\n1. **Android 自适应播放轮盘与 3.3.1 回退开关（#398）**：长按画面呼出可自定义动作扇区的玻璃轮盘，支持屏幕边缘／角落自适应贴边扇形、连续滑控、横竖屏联动与分界抓手调节；在「设置 → 播放 → 播放控件」支持关闭轮盘恢复 3.3.1 经典长按倍速，并可独立管理画面按钮显示。\n2. **多端首页快捷切源**：移动端长按底栏「首页」、桌面端长按或右键侧栏「首页」（及键盘菜单键）可直接呼出「切换视频源」浮层一键切源，底部保留「管理视频源」直达设置。\n3. **Android 外部 JSON 文件导入与源管理增强（#377、#391、#392）**：支持直接从系统文件管理器或分享面板用 HGhubX 打开 JSON 视频源；应用内选文件免二次确认直接导入，在「设置 → 视频源」导入或切源后保留设置页不跳回主页；新增单源分享口令复制、按检测状态筛选与「清理未通过」批量清理。\n4. **长滚动页快速回顶／置底按钮与日志上限清理**：为首页发现、分类、标签、专题、搜索、帖子、排行、关注、个人与设置等长列表补齐图标式回顶／置底按钮；在「设置 → 诊断与日志」支持设置日志体积上限与一键清理。\n5. **收藏详情快照秒开与默认系统字体（#386、#389、#406）**：冷启动「我的」优先从按源与账号隔离的本地快照渲染收藏卡片再后台刷新，显著缩短大收藏量首屏等待；默认采用系统字体栈并移除多余字体切换开关。\n6. **运行期错误边界与发布供应链校验（#409、#410）**：全端接入组件级 `ErrorBoundary` 与 Rust `panic` 脱敏落盘，异常时支持原地重试、返回或重载而不再整页白屏；正式发布起附带 `SHA256SUMS.txt` 校验清单与 SLSA 构建溯源证明，并新增 GitHub Bug 反馈表单。\n\n## 修复\n1. **MP4 直链分段播放与跨源媒体 403 自动恢复（#394、#411）**：直链 MP4 视频源改由 `/seg` 配合 2 MiB 有界 `Range` 透传原生播放，不再误入 HLS 管线；当第三方外链 CDN 拒收站点 `Referer` 返回 HTTP `403` 时自动去 `Referer` 重试并短时记忆，兼顾防盗链站点与无 `Referer` 外链媒体源。\n2. **冷启动源／线路分裂与可见性切回同步风暴（#408）**：`line.json` 记录所属源 ID，冷启动过滤其他源残留线路并按 `capabilities.account` 门控账号启动同步；对可见性切回同步加 300ms 防抖与 5 秒冷却，遇不支持账号的源自动熔断，消除切回设置页卡顿。\n3. **跨源重定向诊断与错误分类清晰化（#377、#390）**：网络诊断与源沙箱逐跳校验重定向，准确区分跨源跳转（`NET_REDIRECT`）与安全策略拒绝（`SEC_POLICY`），防止 URL 关键字误导归类。\n4. **iPhone Duo 折叠几何、移动端转屏安全区、画面增强与锁屏焦点（#373、#375、#380、#393、#399、#400、#403）**：修正 Duo 浅色主题控制台、坐姿半折图文与停靠侧栏避让及原生折痕坐标；保护 Android 首帧安全区与退出全屏方向防回弹；修复画面增强生命周期与跨域显示、锁屏解锁钮键盘焦点保留与定时提示。\n5. **桌面／移动端交互细节与老 WebView 兼容（#410）**：为 `:focus-visible`／`:hover` 伪类加兼容保护，修复帖子分类与快捷切源失败误显空态、扫码配对焦点陷阱与忙碌态防误关、轮盘抓手指针捕获丢失误提交及非 Android 端隐藏无效画面按钮选项。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携压缩包（`x64`）；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 `arm64`、`arm`、`x86_64` 分包的签名 APK，`versionCode=3004000`。沿用相同签名证书，可从 `v3.3.x` 直接覆盖升级，保留已导入视频源、收藏、观看记录与偏好设置。\n- iOS 的 IPA 与 HarmonyOS 的 HAP 为未签名包，需自行签名后安装。Android TV 独立发布（见 `tv-v3.4.0`）。\n- 本版发布资产附带 `SHA256SUMS.txt` 与 GitHub SLSA 构建溯源证明，可用于核验下载完整性。\n\n## 致谢\n- 感谢代码贡献者 @zxsos，以及问题反馈者 `530734346`、`haodayitiaolong`、`enjue`。\n\n## 验证\n- [标准版 CI #47390565818](https://github.com/zxsos/HGhubX/actions/runs/47390565818)：`Frontend build`（`49s`）、`Rust check and test`（`3m22s`）、`Browser smoke`（`5m4s`）、`Playback (core)`（`2m11s`）、`Playback (extended)`（`2m17s`）全部通过。\n- [TV CI #47390565224](https://github.com/zxsos/HGhubX/actions/runs/47390565224)：TV 构建、遥控器验收与 TV 回归（`1m36s`）通过。\n- 本地 `make docs budget purity i18n workflows release-check`、标准版 `pnpm build` 与 TV 版 `make test-tv` 全部通过（exit `0`）。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.4.0_ios.ipa",
-          "size": 5519253,
+          "version": "3.4.1",
+          "date": "2026-12-04T23:11:15Z",
+          "localizedDescription": "# HGhubX v3.4.1\n\n本版升级移动端播放交互、向桌面端开放「平衡音量」、补齐 iOS／HarmonyOS 原生体验与全平台外部源文件直接导入，并加入首页快捷切源、MP4 直链播放及多端稳定性修复。覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.4.0`）。\n\n## 新增与优化\n1. **移动端播放交互与画面按钮自定义（#418、#423）**：支持长按画面加速并单手上滑锁速、顶栏点击 `HD/SD` 切换清晰度；竖屏、全屏与 iPhone Duo 统一接入「更多」快捷控制中心；全移动端可在「设置 → 播放 → 播放控件」自定义画面按钮显隐。\n2. **桌面端开放「平衡音量」（#419）**：Windows 与 macOS 桌面端现与移动端一致开放「平衡音量」。\n3. **iOS 与 HarmonyOS 原生体验补齐（#420、#421）**：接入原生触觉震动反馈，支持全屏沉浸隐藏系统栏及 HarmonyOS 原生横竖屏旋转。\n4. **全平台外部源文件直接打开与源管理增强（#377、#391、#392、#422）**：支持在桌面全平台与 iOS／Android 直接从系统文件管理器或分享面板打开 `.json`／`.hgsrc` 视频源（不抢占默认 JSON 编辑器）；应用内选文件免二次确认，导入后留在设置页，并新增分享口令复制与「清理未通过」。\n5. **快捷切源、回顶／置底与启动加速（#386、#389、#406）**：长按或右键「首页」呼出快捷切源；长列表新增回顶／置底按钮；「我的」收藏优先从本地快照秒开；默认采用系统字体。\n6. **容错保护、日志清理与反馈入口（#409、#410、#417）**：全端接入错误边界（异常可原地重试／返回）；支持日志体积上限与一键清理；「关于与反馈」提供 Telegram 反馈群与 GitHub 反馈表单；发布资产附带 `SHA256SUMS.txt` 与 SLSA 构建溯源证明。\n\n## 修复\n1. **播放与媒体加载（#394、#411）**：修复 MP4 直链视频源无法播放的问题；跨源媒体遇 `403` 自动去 `Referer` 重试并短时记忆。\n2. **启动线路同步与卡顿（#408）**：修复切源冷启动保留旧源线路及切回应用高频同步导致的设置页卡顿。\n3. **跨源诊断与多端交互（#373、#375、#377、#380、#390、#410）**：清晰区分跨源重定向与安全拦截；修复 iPhone Duo 布局与折痕、转屏安全区、画面增强、锁屏焦点、老 WebView 兼容及窄屏／浅色显示问题。\n4. **构建与告警清理（#424、#425、#426）**：清理跨平台构建、打包与 CI 告警。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包与便携包（`x64`）；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3004001`），可从 `v3.3.x` 直接覆盖升级，保留全部本地数据。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 见独立 `tv-v3.4.0`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos，以及问题反馈者 `530734346`、`haodayitiaolong`、`enjue`。\n\n## 验证\n- [标准版 CI #47441465143](https://github.com/zxsos/HGhubX/actions/runs/47441465143) 与 [TV CI #47441465111](https://github.com/zxsos/HGhubX/actions/runs/47441465111) 全量通过。\n- [Release · v3.4.1 #47442579826](https://github.com/zxsos/HGhubX/actions/runs/47442579826) 六平台构建与发布全部通过。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.4.1_ios.ipa",
+          "size": 5519883,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.4.0",
-      "versionDate": "2026-12-04T18:09:06Z",
-      "size": 5519253,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.4.0_ios.ipa",
+      "version": "3.4.1",
+      "versionDate": "2026-12-04T23:11:15Z",
+      "size": 5519883,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.4.1_ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -276,6 +276,30 @@
       "minOSVersion": "17.0"
     },
     {
+      "name": "LiveContainer-Ultimate",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "123huaiyy",
+      "subtitle": "LiveContainer + SideStore + StikDebug/StikJIT 三合一增强版",
+      "localizedDescription": "LiveContainer 3.8.14 + 补丁版 SideStore 0.7.0（简体中文汉化）+ 内置 StikDebug/StikJIT 三合一增强版：系统游戏模式、三项内存权限保留、本机无线自配对、零额外 App ID。安装前需对 IPA 签名，安装/刷新时选择「保留扩展」。",
+      "iconURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/icon.png",
+      "tintColor": "#0050FF",
+      "versions": [
+        {
+          "version": "3.8.14-ultimate",
+          "date": "2026-12-04T17:16:42Z",
+          "localizedDescription": "# LiveContainer 3.8.14 Ultimate（精简双版本发行）\n\n基于官方 **LiveContainer 3.8.14 (`f7965ef`)** + 补丁版 **SideStore `0.7.0+044bd72a`** + 内置 **StikDebug 3.2.2 / StikJIT 2.0.1** 三合一单槽位增强版（严格保持 4 个原生 `.appex`，零额外 App ID 消耗）。两个版本基于同一份核心源码归档构建，**Ultimate 主力版完整包含全部回环覆写、完整汉化与内置 JIT 功能**，唯一区别在于 `Ultimate-ThemeMod` 额外原生内嵌了主题与 Mod 模块。\n\n---\n\n## 下载列表（2 个正式版本）\n\n| 文件名 | 大小 | 说明 | SHA-256 |\n| :--- | :---: | :--- | :--- |\n| **`LiveContainer-SideStore-3.8.14-Ultimate.ipa`** | **42.46 MB** | **Ultimate 主力版（纯净原版界面）**：三合一内置 JIT + 完整中文 SideStore + 代理回环优先 / 一键无损覆写 / LocalDevVPN 兜底 + 无线自配对 + 内存权限保留 + 游戏模式 | `9e1caf346cb01da8812fa02219f9257d3198576774a04eaa622425cca7de82e9` |\n| **`LiveContainer-SideStore-3.8.14-Ultimate-ThemeMod.ipa`** | **45.14 MB** | **Ultimate 内置主题 + Mod 零闪烁版**：在主力版基础上原生内嵌 [`LCAnimeTheme v1.3.9`](https://github.com/123huaiyy/LCAnimeTheme/releases/tag/v1.3.9)（自带要乐奈默认主题 `KanameRana_Default.lctheme`）与 [`LCModHub v1.5.1`](https://github.com/123huaiyy/LCModHub/releases/tag/v1.5.1)，**启动第 1 帧直接进入美化界面、无原版闪烁**，设置页可随时无损切回原版界面或隐藏 Mod 悬浮球 | `448b6ffa90aca5289bb26bc748d66360f716b1d03c6dcf176b895d06de477a4e` |\n| **`SHA256SUMS.txt`** | **229 B** | 官方 SHA-256 完整性校验文件 | — |\n\n---\n\n## 最新修复内容（内置 `LCAnimeTheme v1.3.9`）\n\n### 1. 修复点搜索框再点 X 取消后桌面应用全部消失\n- 排除 iOS 26/27 `UISearchController` 全屏搜索容器/蒙层视图误匹配，强制约束顶栏 `top` 与导航栏坐标在安全范围内，新增搜索框底部坐标变化追踪与退出搜索后的文本清空/重排同步，彻底避免布局栏与应用网格被顶出屏幕外。\n\n### 2. 修复「星海 / 绯夜 / 翡翠 / 幻蝶」4 套深色主题重启后图标错误变深色、切设置回来又变浅色\n- 改为严格遵循 LiveContainer 设置中的 **「深色模式图标」(`darkModeIcon`)** 开关（不再随主题 `isDark` 强行改深色），并在同步渲染前优先读取匹配模式的缓存图标，同时实时响应设置页开关变化。\n\n### 3. 此前已包含的核心优化与修复\n- **皮肤版切原版修复 + 主题设置预览卡修复**：移除顶栏冲突的「原版」按钮、统一从设置页切换原版并完整恢复应用列表与导航栏；修复 `LCATLivePreviewHeader` 零宽度 `CGRectNull` 导致的顶部大片空白。\n- **SideStore 0.7.0 完整简体中文汉化**：原生 `ibtool` 编译全部 8 个 Storyboard / XIB 至 `zh-Hans.lproj/` + 1,270 条词条 + 10 个 SwiftUI 设置子页。\n- **一键无损代理本地回环覆写（ClashMi / Stash / Loon / Surge / Karing）**：修复按钮排版，补全小火箭/Quantumult X 兼容说明。\n\n---\n\n## 安装与升级提示\n- 安装或覆盖刷新时，若弹窗询问是否保留扩展，**务必选择「保留扩展（Keep App Extensions）」**。\n- 此前在 `Tweaks/` 目录手动放入过 `LCAnimeTheme.dylib` / `LCModHub.dylib` 的用户，升级至 **`Ultimate-ThemeMod.ipa`** 后可移除 `Tweaks/` 中的重复文件。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.14-Ultimate.ipa",
+          "size": 44519625,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "3.8.14-ultimate",
+      "versionDate": "2026-12-04T17:16:42Z",
+      "size": 44519625,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.14-Ultimate.ipa",
+      "minOSVersion": "15.0"
+    },
+    {
       "name": "Mori",
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
@@ -285,18 +309,18 @@
       "tintColor": "#27282A",
       "versions": [
         {
-          "version": "4.7.0",
-          "date": "2026-11-28T23:53:24Z",
-          "localizedDescription": "# What's New in Mori 4.7.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Multi-Link Destination Resolver**: Upgraded resolver into universal Link Resolver supporting Safelinku (`sfl.gl`, `sfl.ink`), Move2Link (`move2link.co`, `move2link.com`), Boost.ink, and generic `.ink` shortlinks with instant direct extraction and client-side base64 decoding.\r\n* **Images to PDF Tool (`img2pdf`)**: Combine multiple photos (JPG, PNG, WebP) into a single PDF with Fit (Original) and A4 presets via `pdf-lib`.\r\n* **PDF to Images Tool (`pdf2img`)**: Render PDF document pages into high-resolution JPG or PNG images with 1.5x and 2.0x HD scale presets via `pdf.js`.\r\n* **Offline Video Compressor Tool**: 100% client-side video compressor using Canvas 2D downscaling and MediaRecorder bitrate regulation (Low, Medium, High, and Custom presets) with zero WASM/FFmpeg dependencies and accurate MP4/WebM duration header patching (`patchMediaDuration`).\r\n* **Offline Video FPS Converter Tool**: Hardware-accelerated video frame rate converter supporting 15, 24, 30, 60, and custom 1–120 FPS via canvas stream recording with Web Audio API pass-through.\r\n* **Copy Caption Button**: Added `#copyCaptionBtn` next to result title to copy full raw post captions/titles (including hashtags and emojis) directly to clipboard with visual checkmark feedback.\r\n* **Central Kurdish (ckb) Localization (#34)**: Added Central Kurdish (کوردی / Sorani) translation across 680+ keys with full RTL (Right-to-Left) layout support.\r\n\r\n### Bug Fixes & Scraper Repairs\r\n\r\n* **TikTok Server 1 (TikTokIO) Endpoint**: Migrated deprecated TikTokIO endpoint `/api/v1/tk/html` to new `/api-tik/html`.\r\n* **Facebook SnapSave Parser**: Removed render row filtering in SnapSave scraper so direct download links with class `render` are properly extracted.\r\n* **YouTube Server 2 (ytmp3.gl) HTTP 403**: Updated Server 2 default API key to resolve 403 authorization error.\r\n* **Settings & Language Dropdown Viewport Clipping (#33)**: Added maximum height limit with scrollable container to language dropdown to prevent off-screen flip and layout clipping.\r\n\r\n### Performance & Reliability\r\n\r\n* **Scrapers Bundle v8**: Upgraded core scrapers bundle with browser CORS preflight headers sanitization and live hot-reload support.\r\n* **Duration Header Injection**: Native seekable duration header patching (`patchMediaDuration`) for MP4 (`mvhd`/`tkhd`/`mdhd`) and WebM (EBML Segment Info Duration) ensuring proper seekable metadata in system galleries and video players.\r\n\r\n**Full Changelog**: https://github.com/coflyn/Mori/compare/v4.6.1...v4.7.0",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.7.0-iOS-Unsigned.ipa",
-          "size": 2257092,
+          "version": "4.8.0",
+          "date": "2026-12-04T23:22:24Z",
+          "localizedDescription": "# What's New in Mori 4.8.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Redesigned Home Screen**: Left-aligned header with quick Settings (top left) and History (top right) buttons, loading spinner next to the Mori title, outlined \"Media link\" input, and a bottom-left menu with a dropup for Gallery, Tools, and the Downloads bubble (red dot while downloads are active).\r\n* **Split Paste / Analyze FAB**: A single 52px Paste button when the input is empty; once a link is entered, Paste shrinks into a 40px compact button above the Analyze button.\r\n* **Rename Title (#36)**: Pencil button next to Copy Caption turns the title into an inline input (Enter/blur or ✓ to save, Esc to cancel). The new title is used for filenames (single, Download All, PDF), copy caption, and History.\r\n* **SoundCloud Support**: Direct scraper with `on.soundcloud.com` shortlink resolving, dynamic `client_id` extraction, `api-v2.soundcloud.com/resolve`, progressive MP3 first, then HLS audio merged into `.m4a` with per-segment progress.\r\n* **Weibo Support**: Direct scraper via `m.weibo.cn` (with `$render_data` fallback) for MP4 videos and multi-photo posts including retweets, plus Weibo TV (`/tv/show/<oid>`) through `h5.video.weibo.com` without login. Mori now supports **18 platforms**.\r\n* **8 Color Palettes**: Material You style palettes in Settings → Appearance (default, mint, olive, rose, ocean, lavender, amber, slate), each with light and dark previews.\r\n* **Diagnostics Page**: Platform/version/viewport summary, connection, storage and history count, active network config, native bridge status, health check for 22 endpoints (GitHub OTA plus all scrapers with S1/S2), the 10 latest errors, and a Copy diagnostics report (JSON) button.\r\n* **History Multi-Select**: Checkboxes in Edit mode with a sticky Delete (N) button to remove several items in one confirmation.\r\n* **Batch Modal Selection & Retry**: Per-item checkboxes before Download all (N), plus a Retry failed button that re-analyzes only failed links.\r\n* **Unread History Indicator**: Red dot on the History icon when a new download is saved, cleared once History is opened.\r\n* **Privacy Lock Scope**: Choose to lock Gallery & History, Gallery only, or History only.\r\n* **New Download Settings**: Clean Filename, Skip Duplicate URL, and Download Notifications toggles, plus Concurrent Downloads 10 and 20 at once.\r\n* **Android Download Notification**: Progress bar, size and speed info, silent updates, tap to open Mori, and a Cancel action that also clears the bubble and progress UI.\r\n* **Request Feature**: Report a Bug and Request Feature in About & Help can be sent through GitHub Issues or WhatsApp.\r\n\r\n### UI & Design\r\n\r\n* **Full-Screen Pages**: History, Settings, Tools, and Gallery open full screen with a Back button. Settings slides in from the left (→ back on the right), History from the right, Tools/Gallery from the bottom.\r\n* **Settings Reorganized**: 8 main items. Storage & Download split into Downloads and Storage, Diagnostics added, lists grouped with section dividers, and Hide Progress Bar moved to Downloads.\r\n* **Softer Dark Mode**: Warm charcoal palette with a new `--card-border` token, so borders no longer form bright white boxes.\r\n* **Consistent Styling**: User Guide, Choose Server, confirm dialogs, Batch modal, History buttons, Gallery toolbar, Download Bubble, update popup, and the share sheet (Quick Save) now use the Home design tokens.\r\n* **Sentence Case**: Removed ALL-CAPS styling across the UI and converted uppercase strings in 5 locales.\r\n* **Matching Skeleton**: The analyze skeleton now mirrors the real result card.\r\n* **Updated Guides**: User Guide, How to Use, and About Mori refreshed for the new layout in all 11 languages, with a warning about long (30+ minute) videos.\r\n* Removed the Show Gallery Tab and Show Tools Tab toggles.\r\n\r\n### Bug Fixes & Scraper Repairs\r\n\r\n* **TikTokIO Downloads Hanging**: Dedicated headers without `Range`, plus connect/read timeouts so stuck downloads time out and fall back.\r\n* **Instagram Routing**: Server 1 tries direct embed extraction before falling back, validates token expiry (`k_exp`), detects more URL variants (`instagr.am`, `ddinstagram.com`), and the SaveVid/SnapSave label is renamed to FastDL.\r\n* **Bandcamp Direct Extraction**: Reads `data-tralbum` straight from `*.bandcamp.com` before falling back to bandcampdownloader.app.\r\n* **History Audio Leak**: Video/audio no longer keeps playing after closing a History modal with the Back button; page swipes are blocked while a modal or the gallery viewer is open.\r\n* **History Scrolling**: Fixed cards being clipped by WebKit during fast scrolling.\r\n* **Duplicate History Items**: Items sharing the same URL can now be selected and deleted individually.\r\n* **Gallery Dialogs**: Confirm dialogs no longer appear behind the Gallery viewer.\r\n* **RTL Layout**: Fixed Arabic & Kurdish layout for the new Home, share sheet, and controls.\r\n* **Weibo Previews**: Fixed image previews on native (no proxy, Weibo Referer, base64 responses).\r\n* Fixed Video/Music Path backgrounds overriding Settings lists, dropup icons staying highlighted, and the download bubble now fills to 100% before showing Saved (✓).\r\n\r\n### Performance & Reliability\r\n\r\n* **Instant Theme Switching**: Transitions are paused while switching dark mode or palettes, so changes apply without lag.\r\n* **Live Background**: Particles no longer reset when the keyboard opens, and pointer events on inputs/buttons are ignored.\r\n* **i18n Cleanup**: Removed 26 unused keys and added new Home/Settings keys across all 11 locales.\r\n* Scrollbars are hidden globally while scrolling still works.\r\n\r\n**Full Changelog**: https://github.com/coflyn/Mori/compare/v4.7.0...v4.8.0",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.8.0-iOS-Unsigned.ipa",
+          "size": 2289238,
           "minOSVersion": "14.0"
         }
       ],
-      "version": "4.7.0",
-      "versionDate": "2026-11-28T23:53:24Z",
-      "size": 2257092,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.7.0-iOS-Unsigned.ipa",
+      "version": "4.8.0",
+      "versionDate": "2026-12-04T23:22:24Z",
+      "size": 2289238,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.8.0-iOS-Unsigned.ipa",
       "minOSVersion": "14.0"
     },
     {
@@ -401,6 +425,28 @@
   ],
   "news": [
     {
+      "appID": "com.mori.downloader",
+      "title": "Mori 4.8.0 · 04 Dec 2026",
+      "identifier": "Mori-release-v4.8.0",
+      "caption": "Mori 4.8.0 is available.",
+      "date": "2026-12-04T23:22:24Z",
+      "tintColor": "#27282A",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Mori/images/news.png",
+      "notify": true,
+      "url": "https://github.com/coflyn/Mori/releases/tag/v4.8.0"
+    },
+    {
+      "appID": "com.hghubx.app",
+      "title": "HGhubX 3.4.1 · 04 Dec 2026",
+      "identifier": "HGhubX-release-v3.4.1",
+      "caption": "HGhubX 3.4.1 is available.",
+      "date": "2026-12-04T23:11:15Z",
+      "tintColor": "#60CDFF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.4.1"
+    },
+    {
       "appID": "cz.kolbi.wqfiles",
       "title": "WQ Files 0.9.40 · 04 Dec 2026",
       "identifier": "WQ Files-release-v0.9.40",
@@ -423,17 +469,6 @@
       "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.61"
     },
     {
-      "appID": "com.hghubx.app",
-      "title": "HGhubX 3.4.0 · 04 Dec 2026",
-      "identifier": "HGhubX-release-v3.4.0",
-      "caption": "HGhubX 3.4.0 is available.",
-      "date": "2026-12-04T18:09:06Z",
-      "tintColor": "#60CDFF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.4.0"
-    },
-    {
       "appID": "com.ios151.one",
       "title": "One 1.7.2-23 · 04 Dec 2026",
       "identifier": "One-release-v1.7.2-23",
@@ -454,6 +489,17 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
       "notify": true,
       "url": "https://github.com/pxx917144686/APP/releases/tag/3.0.7"
+    },
+    {
+      "appID": "com.kdt.livecontainer",
+      "title": "LiveContainer-Ultimate 3.8.14-ultimate · 04 Dec 2026",
+      "identifier": "LiveContainer-Ultimate-release-v3.8.14-ultimate",
+      "caption": "LiveContainer-Ultimate 3.8.14-ultimate is available.",
+      "date": "2026-12-04T17:16:42Z",
+      "tintColor": "#0050FF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
+      "notify": true,
+      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.14-ultimate"
     },
     {
       "appID": "com.local.STV",
@@ -487,17 +533,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Coda/images/news.png",
       "notify": true,
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4"
-    },
-    {
-      "appID": "com.mori.downloader",
-      "title": "Mori 4.7.0 · 28 Nov 2026",
-      "identifier": "Mori-release-v4.7.0",
-      "caption": "Mori 4.7.0 is available.",
-      "date": "2026-11-28T23:53:24Z",
-      "tintColor": "#27282A",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Mori/images/news.png",
-      "notify": true,
-      "url": "https://github.com/coflyn/Mori/releases/tag/v4.7.0"
     },
     {
       "appID": "com.example.RubyReel",
