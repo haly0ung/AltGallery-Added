@@ -1,0 +1,49 @@
+# altgen config for the LiveContainer-Ultimate AltStore source.
+# Run: uvx altgen -c config.toml
+# LiveContainer-Ultimate: LiveContainer + patched SideStore + built-in
+# StikDebug/StikJIT three-in-one enhanced build by 123huaiyy.
+#
+# NOTE: this app lives in added/ (not apps/) — small-source-only.
+# Only the added-apps workflow regenerates and merges it into added-apps.json.
+# NOTE: the release IPA is UNSIGNED (no embedded.mobileprovision) — sign
+# with your own certificate in your signer before installing.
+# NOTE: upstream ships two editions per release, Ultimate (main) and
+# Ultimate-ThemeMod; asset_pattern matches only the main Ultimate edition.
+# Bundle ID com.kdt.livecontainer and min iOS 15.0 verified against the
+# v3.8.14-ultimate IPA (SHA-256 matches the release page).
+
+[github]
+repo = "123huaiyy/LiveContainer-Ultimate"
+
+[source]
+name = "LiveContainer-Ultimate"
+subtitle = "LiveContainer-Ultimate AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for LiveContainer-Ultimate"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/icon.png"
+website = "https://github.com/123huaiyy/LiveContainer-Ultimate"
+tint_color = "#0050FF"
+
+[app]
+name = "LiveContainer-Ultimate"
+bundle_identifier = "com.kdt.livecontainer"
+developer_name = "123huaiyy"
+subtitle = "LiveContainer + SideStore + StikDebug/StikJIT 三合一增强版"
+description = "LiveContainer 3.8.14 + 补丁版 SideStore 0.7.0（简体中文汉化）+ 内置 StikDebug/StikJIT 三合一增强版：系统游戏模式、三项内存权限保留、本机无线自配对、零额外 App ID。安装前需对 IPA 签名，安装/刷新时选择「保留扩展」。"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/icon.png"
+tint_color = "#0050FF"
+min_os_version = "15.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# asset_pattern is a regex (not glob): match only the main Ultimate edition
+# (LiveContainer-SideStore-<version>-Ultimate.ipa), not -Ultimate-ThemeMod.ipa.
+asset_pattern = 'LiveContainer-SideStore-.*-Ultimate\.ipa$'
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png"
+
+[output]
+path = "apps.json"
