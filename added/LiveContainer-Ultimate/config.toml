@@ -39,6 +39,9 @@ include_prereleases = false
 # asset_pattern is a regex (not glob): match only the main Ultimate edition
 # (LiveContainer-SideStore-<version>-Ultimate.ipa), not -Ultimate-ThemeMod.ipa.
 asset_pattern = 'LiveContainer-SideStore-.*-Ultimate\.ipa$'
+# Tag is v3.8.14-ultimate but IPA internal version is 3.8.14; SideStore
+# rejects install on version mismatch, so take version from Info.plist.
+version_source = "ipa"
 
 [news]
 title_template = "{name} {version} · {date}"
