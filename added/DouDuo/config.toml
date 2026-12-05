@@ -1,0 +1,48 @@
+# altgen config for the DouDuo AltStore source.
+# Run: uvx altgen -c config.toml
+#
+# NOTE: this app lives in added/ (not apps/) — small-source-only.
+# Only the added-apps workflow regenerates and merges it into added-apps.json.
+# NOTE: the release IPA is UNSIGNED (no embedded.mobileprovision and no
+# _CodeSignature) — sign with your own certificate before installing.
+# Bundle ID me.rrmm.douduo, version 2.0.8 and min iOS 26.0 verified
+# against the v2.0.8 IPA.
+
+[github]
+repo = "81199000/DouDuo"
+
+[source]
+name = "DouDuo"
+subtitle = "DouDuo AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for DouDuo"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/icon.png"
+website = "https://github.com/81199000/DouDuo"
+tint_color = "#FE2C55"
+
+[app]
+name = "DouDuo"
+bundle_identifier = "me.rrmm.douduo"
+developer_name = "81199000"
+subtitle = "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad"
+description = "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/home.png",
+]
+tint_color = "#FE2C55"
+min_os_version = "26.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# asset_pattern is a regex (not glob): each release ships a single
+# DouDuo-<version>-unsigned.ipa.
+asset_pattern = 'DouDuo-.*-unsigned\.ipa$'
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png"
+
+[output]
+path = "apps.json"
