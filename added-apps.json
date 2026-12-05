@@ -285,7 +285,7 @@
       "tintColor": "#0050FF",
       "versions": [
         {
-          "version": "3.8.14-ultimate",
+          "version": "3.8.14",
           "date": "2026-12-04T17:16:42Z",
           "localizedDescription": "# LiveContainer 3.8.14 Ultimate（精简双版本发行）\n\n基于官方 **LiveContainer 3.8.14 (`f7965ef`)** + 补丁版 **SideStore `0.7.0+044bd72a`** + 内置 **StikDebug 3.2.2 / StikJIT 2.0.1** 三合一单槽位增强版（严格保持 4 个原生 `.appex`，零额外 App ID 消耗）。两个版本基于同一份核心源码归档构建，**Ultimate 主力版完整包含全部回环覆写、完整汉化与内置 JIT 功能**，唯一区别在于 `Ultimate-ThemeMod` 额外原生内嵌了主题与 Mod 模块。\n\n---\n\n## 下载列表（2 个正式版本）\n\n| 文件名 | 大小 | 说明 | SHA-256 |\n| :--- | :---: | :--- | :--- |\n| **`LiveContainer-SideStore-3.8.14-Ultimate.ipa`** | **42.46 MB** | **Ultimate 主力版（纯净原版界面）**：三合一内置 JIT + 完整中文 SideStore + 代理回环优先 / 一键无损覆写 / LocalDevVPN 兜底 + 无线自配对 + 内存权限保留 + 游戏模式 | `9e1caf346cb01da8812fa02219f9257d3198576774a04eaa622425cca7de82e9` |\n| **`LiveContainer-SideStore-3.8.14-Ultimate-ThemeMod.ipa`** | **45.14 MB** | **Ultimate 内置主题 + Mod 零闪烁版**：在主力版基础上原生内嵌 [`LCAnimeTheme v1.3.9`](https://github.com/123huaiyy/LCAnimeTheme/releases/tag/v1.3.9)（自带要乐奈默认主题 `KanameRana_Default.lctheme`）与 [`LCModHub v1.5.1`](https://github.com/123huaiyy/LCModHub/releases/tag/v1.5.1)，**启动第 1 帧直接进入美化界面、无原版闪烁**，设置页可随时无损切回原版界面或隐藏 Mod 悬浮球 | `448b6ffa90aca5289bb26bc748d66360f716b1d03c6dcf176b895d06de477a4e` |\n| **`SHA256SUMS.txt`** | **229 B** | 官方 SHA-256 完整性校验文件 | — |\n\n---\n\n## 最新修复内容（内置 `LCAnimeTheme v1.3.9`）\n\n### 1. 修复点搜索框再点 X 取消后桌面应用全部消失\n- 排除 iOS 26/27 `UISearchController` 全屏搜索容器/蒙层视图误匹配，强制约束顶栏 `top` 与导航栏坐标在安全范围内，新增搜索框底部坐标变化追踪与退出搜索后的文本清空/重排同步，彻底避免布局栏与应用网格被顶出屏幕外。\n\n### 2. 修复「星海 / 绯夜 / 翡翠 / 幻蝶」4 套深色主题重启后图标错误变深色、切设置回来又变浅色\n- 改为严格遵循 LiveContainer 设置中的 **「深色模式图标」(`darkModeIcon`)** 开关（不再随主题 `isDark` 强行改深色），并在同步渲染前优先读取匹配模式的缓存图标，同时实时响应设置页开关变化。\n\n### 3. 此前已包含的核心优化与修复\n- **皮肤版切原版修复 + 主题设置预览卡修复**：移除顶栏冲突的「原版」按钮、统一从设置页切换原版并完整恢复应用列表与导航栏；修复 `LCATLivePreviewHeader` 零宽度 `CGRectNull` 导致的顶部大片空白。\n- **SideStore 0.7.0 完整简体中文汉化**：原生 `ibtool` 编译全部 8 个 Storyboard / XIB 至 `zh-Hans.lproj/` + 1,270 条词条 + 10 个 SwiftUI 设置子页。\n- **一键无损代理本地回环覆写（ClashMi / Stash / Loon / Surge / Karing）**：修复按钮排版，补全小火箭/Quantumult X 兼容说明。\n\n---\n\n## 安装与升级提示\n- 安装或覆盖刷新时，若弹窗询问是否保留扩展，**务必选择「保留扩展（Keep App Extensions）」**。\n- 此前在 `Tweaks/` 目录手动放入过 `LCAnimeTheme.dylib` / `LCModHub.dylib` 的用户，升级至 **`Ultimate-ThemeMod.ipa`** 后可移除 `Tweaks/` 中的重复文件。",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.14-Ultimate.ipa",
@@ -293,7 +293,7 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.8.14-ultimate",
+      "version": "3.8.14",
       "versionDate": "2026-12-04T17:16:42Z",
       "size": 44519625,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.14-Ultimate.ipa",
@@ -492,9 +492,9 @@
     },
     {
       "appID": "com.kdt.livecontainer",
-      "title": "LiveContainer-Ultimate 3.8.14-ultimate · 04 Dec 2026",
+      "title": "LiveContainer-Ultimate 3.8.14 · 04 Dec 2026",
       "identifier": "LiveContainer-Ultimate-release-v3.8.14-ultimate",
-      "caption": "LiveContainer-Ultimate 3.8.14-ultimate is available.",
+      "caption": "LiveContainer-Ultimate 3.8.14 is available.",
       "date": "2026-12-04T17:16:42Z",
       "tintColor": "#0050FF",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
