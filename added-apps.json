@@ -88,18 +88,18 @@
       "tintColor": "#EC4949",
       "versions": [
         {
-          "version": "0.1.4",
-          "date": "2026-11-29T19:36:07Z",
-          "localizedDescription": "### 新增\r\n\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 播放页常亮」：开启后停留在播放页时屏幕不会自动锁定，默认关闭。\r\n- iOS 与 iPadOS 新增「设置 → 杂项 → 允许与其他应用同时播放」：开启后 Coda 与其他应用的声音可同时播放，锁屏、控制中心与车载将不显示播放的歌曲，默认关闭。\r\n- 「设置 → 自定义音源」新增「检测延迟」：显示每个已启用音源从请求播放地址到收到音频数据的时间，检测失败时说明原因；也可在音源的右键或长按菜单中单独检测。\r\n- 「设置 → 关于」新增「交流群」入口，欢迎大家加入Coda的[Telegram 交流群](https://t.me/+pn4N_e-CBCZiMTc9)。\r\n\r\n### 修复\r\n\r\n- 修复 QQ 音乐歌曲无法播放或一直加载的问题：播放地址不再被改成未经验证的协议；弱网下个别节点拒绝时不再误判为整首不可播；登录凭证失效时自动续期并重试一次；播放失败后会重新获取地址而不是复用失效地址。\r\n- 修复自定义音源在其他应用可用、在 Coda 中无法播放的问题：目标音质不可用时逐档降级；加长脚本、搜索与取地址的等待时间；支持含中文与空格的地址；修复多首歌同时首次加载音源时误报未加载。\r\n- 修复 iOS 与 iPadOS 上音频服务器连不上时一直缓冲、不会切换到其他音源的问题；备用音源打不开时会继续尝试下一个，而不是直接跳过歌曲。\r\n- 修复 Mac 上官方音频流中断后直接跳过、不尝试其他音源的问题。\r\n- 修复 iOS 与 iPadOS 上「设置 → 自定义音源 → 从文件导入」时点击音源文件没有反应、无法选中的问题：文件选择改用系统文档选择器，任意文件均可选中，选好后点右上角「打开」确认，选中的文件会先复制到应用内再读取；同时支持一次导入多个音源。\r\n- 修复播放页歌词有时闪烁、突然放大、消失的问题：开始播放、拖动进度与重新校准时不再重建当前行；逐字歌词激活前后使用同一套排版，不会重新折行；Mac 上滑出的歌词行不再提前消失；播放时钟的微小抖动不再让歌词来回跳行。\r\n- 修复播放页歌词换行与逐字动画掉帧的问题：逐字动画提高到每秒 60 帧，只重绘正在变化的文字；换行动画不再从错误的位置起步。\r\n\r\n### 改进\r\n\r\n- 网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐统一为同一条播放链路：官方音源 → 自定义音源 → 其他平台 → 试听片段；汽水音乐登录失效等情况也会继续尝试其他音源。\r\n- 播放失败时逐项说明原因，例如登录已失效、需要会员、连接超时、音源脚本返回的错误等，不再只提示「无法播放」。\r\n- 重做播放详情页背景的律动：取色与画面沿用此前由专辑封面多层旋转、融合而成的流动效果；音乐频谱细分为 6 个频段（底鼓、贝斯、中低频、人声、高中频、空气感），各自驱动画面中的一块区域，以局部放大、扭转、椭圆形变与外移表现节奏，底鼓与贝斯带动画面整体舒张；频段只改变形状，不再叠加颜色与提亮；底鼓与旋律起音的放大约为此前的四成，扭曲与微转约为此前的六成，且在数帧内渐入而非一帧跳到最大，减轻此前背景随节奏一闪一跳的刺眼感；暂停时形变缓缓回落而不是突然消失。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Coda/Coda-iOS-0.1.4.ipa",
-          "size": 8940737,
+          "version": "0.1.5",
+          "date": "2026-12-05T12:31:45Z",
+          "localizedDescription": "### 新增\r\n\r\n- QQ 音乐、酷狗音乐、汽水音乐、波点音乐的「我喜欢」歌单封面改为与网易云一致的样式：以歌单第一首歌的封面为底，中间显示白色爱心。\r\n- 新增聚合模式：Coda 同时使用所有已登录并启用的平台（网易云音乐、QQ 音乐、酷狗音乐、汽水音乐、波点音乐），首页、探索、搜索、侧边栏歌单与音乐库按启用的账号合并展示；账号卡片改为开关，单击启用或关闭，每个平台同时只能启用一个账号，移除账号改到右键或长按菜单。\r\n- 聚合首页按平台依次展示歌曲、歌单、专辑与歌手；首行「每日推荐」等渐变卡片会缓慢流动，窗口不可见、开启「减弱动态效果」或低电量模式时保持静止；汽水音乐「听歌模式」并入首页，按情绪使用 14 组配色，并缓存上次的列表以加快打开。\r\n- 新增聚合搜索：分为「综合」与各已登录平台，「综合」同时搜索所有平台，并将同一首歌、同一张专辑、同一位歌手合并为一条（区分 Live、伴奏、Remix 等版本，不合并翻唱与仿冒歌手）；右键或长按可选择播放平台或在其他平台中查看。\r\n- 探索页聚合所有已启用平台：同类歌单合并为一个货架并统一分类名称（如「国语」并入「华语」、「电音」并入「电子」），各平台轮流排列；新增「排行榜」货架汇总各平台榜单，排行榜页按平台分为两行横向货架，点平台标题可查看该平台的全部榜单。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「播放平台」：可将当前歌曲在队列中原位切换为其他平台的同一首歌，并接着当前进度播放；没有这首歌的平台显示「暂无此歌曲」。\r\n- 歌手页与专辑页的更多菜单新增「切换平台」，可直接切换到其他平台的同一位歌手或同一张专辑。\r\n- 「最近播放」新增本地记录：所有平台（包括 QQ 音乐）的播放都会保存在本机，最多 500 首，无需登录或联网；默认显示本地记录，可通过播放按钮左侧的按钮切换到各平台的云端记录，本地记录可在更多菜单中清空。\r\n- 云盘聚合网易云音乐、酷狗音乐与 QQ 音乐（QQ 音乐仅可查看），默认「全部云盘」混排并标注平台，可通过播放按钮左侧的按钮切换平台；上传移入更多菜单，在「全部云盘」下上传时可选择目标平台。\r\n- 重构「我的收藏」：合并各平台收藏的专辑与关注的歌手，同名专辑跨平台合并，竖屏为专辑墙并可按平台筛选；网易云收藏专辑与关注歌手不再只显示前 500 条；iPhone 新增「我的收藏」入口，「音乐库」页新增「收藏的专辑」。\r\n- 新增Cover Flow：iPhone 横屏时，音乐库、收藏专辑、歌单与专辑详情以带倒影的封面流浏览，中间卡片右上角可直接播放，底部保留迷你播放栏；打开歌单或专辑时以 iPod 式翻转过渡，滚动经过每张封面时有轻微触感反馈；iPad 与 Mac 可在收藏专辑中切换到封面流，Mac 支持滚轮、触控板与方向键。\r\n- iPhone 设置「杂项」新增「摇一摇切换横竖屏」：开启后摇动手机即可在竖屏与横屏之间切换，系统开启竖排方向锁定时同样有效；未锁定方向时转动手机仍按系统方向旋转，关闭开关后恢复跟随系统方向。\r\n- 下载新增音质选项：设置「存储空间」新增「下载音质」，可选跟随播放音质、标准、高品质、无损或高解析度无损；菜单中的「下载」与「下载全部」改为音质子菜单（标注当前默认音质），单曲下载按钮与「下载全部」按钮的右键或长按菜单同样可选，可单次按指定音质下载而不改变设置。\r\n- 下载单首歌曲时先打开「选择下载音源」：同时查询所有已启用的自定义音源在各平台、各音质下的结果，逐条显示实际音质、格式、文件大小、码率与响应时间（查不到时显示原因），并标出最佳结果；点按任一结果即从该音源下载，失败重试时仍使用同一音源，也可选择「自动选择音源」按原方式下载。\r\n- 播放详情页与 Mac 底部播放栏的更多菜单新增「音源优选」：并排列出官方音源的各档音质与所有自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间），点按任一结果即从当前进度切换到该音源播放，并标出最佳音源；可开启「播放时自动优选」，每首歌开始播放时自动比对官方与自定义音源，自定义音源音质更高时自动切换，已下载的歌曲不受影响。\r\n- 设置新增「主题」：可选择跟随系统、浅色或深色（iOS 位于「杂项」，Mac 位于「外观」），仅对当前设备生效。\r\n- 设置「账号管理」新增「排序」：拖动账号卡片（或在右键、长按菜单中上移、下移）调整平台顺序，首页卡片、侧边栏与音乐库歌单、搜索结果的平台顺序都随之变化；播放任意页面的歌曲时，优先使用排在前面且有这首歌、可直接播放的平台（最多查找 2.5 秒，找不到则用原平台），原平台无法播放时也按此顺序更换平台。\r\n\r\n### 修复\r\n\r\n- 修复扫码添加 QQ 音乐账号后只显示「QQ 音乐用户 + 账号 ID」、没有头像的问题：添加时会读取账号昵称与头像，已添加的账号在打开账号列表时自动补全。\r\n- 修复 iOS 单设备扫码登录（截图后到官方 App 相册识别）在官方 App 确认后回到 Coda 无反应的问题：从设置打开的登录窗口在切到后台时会被重建，回来后跳回第一个平台并换成新二维码，现在保持所选平台与原二维码；回到前台立即重新查询扫码状态，切走期间被挂起的请求不再卡到超时；酷狗音乐改为读取正确的二维码状态，确认中的状态不再被当作过期；QQ 扫码按官方登录页补上登录签名，避免已确认的二维码被判定为失效。\r\n- 修复 Mac 底部迷你播放栏的「更多」按钮在浅色模式下为白色、与旁边图标颜色不一致的问题。\r\n\r\n### 改进\r\n\r\n- 下载失败时，任务下方的提示会附带具体错误（如「URL -1005」「HTTP 403」「invalidAudio」），便于排查原因；音源返回非音频内容时改为提示「音源拒绝了下载请求」，不再显示为音频校验失败。\r\n- 五个平台的扫码登录合并为同一个界面（设置「登录账号」与首次启动引导页共用）：顶部可直接切换网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐，切换后即显示该平台的登录二维码，无需返回重新选择平台；保存账号期间暂不能切换或关闭。\r\n- 重构音乐库顶部账号区：缩小头像，左侧为已登录平台的头像堆叠（点按或左右滑动切换），右侧依次显示平台单色图标、当前平台用户名，以及云盘、最近、下载与更多四个圆形图标按钮；头像与右侧信息上下对齐。\r\n- 平台图标统一为单色样式并跟随文字颜色；封面左上角的平台角标按官方位置与比例随封面大小缩放。\r\n- 多个自定义音源改为同时查找：仍优先使用列表中靠前的音源，靠前的音源 8 秒内没有结果时，直接使用已找到的音源，不再逐个等待。\r\n- Mac 播放与预加载改为先查缓存：已缓存且音质满足设置的歌曲直接播放，不再先请求平台或自定义音源；联网但所有音源都无法播放时，改为播放已有的缓存。\r\n- 底部标签栏与侧边栏的「我的」「账户」更名为「音乐库」并使用新图标，「探索」改用指南针图标；侧边栏图标默认为黑白色、选中时为红色，与 iPhone 底部标签栏一致。\r\n- 侧边栏账号切换弹层改为与设置页账号卡片一致的渐变风格。\r\n- 搜索无需登录：搜索结果页始终包含全部五个平台的「综合」结果与各平台分页，不再受账号启用状态影响；搜索结果中的歌曲、歌手与专辑不再显示平台图标，仍可在右键或长按菜单中切换平台。\r\n- 横向滚动的歌曲列表在首页、歌手热门歌曲、专辑、搜索结果与听歌排行中统一列宽。\r\n- 歌单、专辑、每日推荐、最近播放、云盘与已下载页面的按钮与列表间距收紧；搜索结果改用更紧凑的行高。\r\n- 更多菜单中的排序方式统一为二级菜单。\r\n- 播放时歌词时钟不再在每次刷新时完整比对整份歌词，播放进度时间标签改用更轻量的格式化，减少播放页主线程占用；移除多处未使用的代码与图片资源。\r\n- 降低 Mac 播放时的 CPU 占用：播放进度条按进度实际移动的速度刷新，不再让整个窗口每帧重新布局（播放时停留在首页约从 12% 降到 2%）；播放页尺寸计算不再每帧遍历整个视图树，逐字歌词改用 8 位绘制缓冲，播放页主线程占用约降至原来的三分之一。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Coda/Coda-iOS-0.1.5.ipa",
+          "size": 10058226,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.1.4",
-      "versionDate": "2026-11-29T19:36:07Z",
-      "size": 8940737,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Coda/Coda-iOS-0.1.4.ipa",
+      "version": "0.1.5",
+      "versionDate": "2026-12-05T12:31:45Z",
+      "size": 10058226,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Coda/Coda-iOS-0.1.5.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -115,18 +115,18 @@
       "tintColor": "#FE2C55",
       "versions": [
         {
-          "version": "2.0.8",
-          "date": "2026-12-03T17:02:47Z",
-          "localizedDescription": "# DouDuo 2.0.8 · 长视频快进修复 · 点赞同步 · 沉浸播放优化\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- 修复长视频拖动进度条后可能卡住、不继续播放的问题。\n- 关闭听书模式时，退出 App 会立即停止推荐页直播卡的播放，不再继续留声。\n- 沉浸模式播放时隐藏状态栏和操作界面，暂停后恢复；刷到直播卡时保持沉浸，并保留进入直播间的按钮。\n- 环境光改用画面边缘实时延展，减少黑边带来的突兀感。\n\n## 喜欢与私信\n- 点赞以服务端确认为准；成功后同步红心与「我的喜欢」，刚取消的作品不会被尚未同步的旧列表加回来。\n- 从私信打开作品时，点击作者头像可进入主页。\n\n## 设置\n- 换成更清晰的分组布局和图标样式。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.0.8-unsigned.ipa",
-          "size": 22076053,
+          "version": "2.0.9",
+          "date": "2026-12-05T16:44:16Z",
+          "localizedDescription": "# DouDuo 2.0.9 · 沉浸按钮 · 弹幕调节 · 震动反馈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- 长按视频面板即可进入设置，入口位置固定，不用再到处找。\n- 默认模式的右侧栏新增沉浸按钮，一键进入沉浸播放。\n- 自动连播开关现在打开或关闭后立即生效。\n- 滑回已经播完的上一条视频时，会先回到开头再播放，不再卡住。\n- 从视频页切到消息页更流畅，不再卡顿掉帧。\n\n## 评论\n- 楼中楼回复会清楚显示回复的是谁。\n\n## 私信与消息\n- 聊天列表里可以删除聊天好友，删除后不会再被同步加回来。\n- 修复消息里的图文内容背景音乐不播放的问题。（#96，感谢 @TastSong）\n\n## 直播\n- 未拉伸模式下，直播间画面右侧不再出现黑条。\n\n## 下载与分享\n- 下载和分享完成时会有震动提示。\n- 分享时要等联系人列表加载完成后才能点击发送，避免误发给别人。\n\n## 设置\n- 弹幕设置新增字体大小和透明度滑块，可按喜好调节。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.0.9-unsigned.ipa",
+          "size": 22084386,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.0.8",
-      "versionDate": "2026-12-03T17:02:47Z",
-      "size": 22076053,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.0.8-unsigned.ipa",
+      "version": "2.0.9",
+      "versionDate": "2026-12-05T16:44:16Z",
+      "size": 22084386,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.0.9-unsigned.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -197,18 +197,18 @@
       "tintColor": "#EE3B45",
       "versions": [
         {
-          "version": "1.1.6",
-          "date": "2026-12-02T17:16:31Z",
-          "localizedDescription": "# GuoDuo 1.1.6 · 半折叠触控板 + 双指手势\n\n## 半折叠（iPhone Duo / 折叠屏桌面模式）\n- **下半屏改成触控板**：双指上下滑切集，双指左滑进剧集详情，双指右滑返回；单指左右滑快进快退，左半边上下调亮度、右半边调音量。\n- 常用按钮常驻在触控板上，不用再点「更多」。播放时按钮几秒后自动淡出，暂停时回来。\n\n## 手势\n- **双指右滑 = 返回上一层**：推荐页回首页，从别处进的播放页回原处，详情页里回视频。\n- **沉浸式默认打开**，只留一个开关按钮；沉浸式下也显示弹幕。\n- 每次打开 App 第一次看视频时，会弹一张手势提示卡，几秒后自动消失。\n\n## 修复\n- 白天模式下「更多」面板不再是浅字浅底，看得清了。\n- 静音保活只在连着蓝牙耳机时启用，用扬声器 / 有线耳机时不再多耗电。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.1.6-unsigned.ipa",
-          "size": 8225246,
+          "version": "1.1.7",
+          "date": "2026-12-05T16:42:50Z",
+          "localizedDescription": "# GuoDuo 1.1.7 · 播放更稳 + 设置焕新\n\n## 播放\n- **播放时屏幕不再自动熄灭**，重新开始播放后也会保持常亮。\n- **本季播完自动接下一季**；如果下一季还没上线，会给出提示。\n\n## 详情\n- 还没有分集的季显示「待上线」，不能再点进去。\n\n## 设置\n- **设置页换成苹果设置的风格**：分组底色、灰色图标，开关用绿色。\n- 菜单里当前选中的值改为中性灰，只有开关保留强调色，界面更清爽。\n\n## 修复\n- 切到微信等其他 App 再切回来，看剧不会再黑屏。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.1.7-unsigned.ipa",
+          "size": 8258168,
           "minOSVersion": "18.4"
         }
       ],
-      "version": "1.1.6",
-      "versionDate": "2026-12-02T17:16:31Z",
-      "size": 8225246,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.1.6-unsigned.ipa",
+      "version": "1.1.7",
+      "versionDate": "2026-12-05T16:42:50Z",
+      "size": 8258168,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.1.7-unsigned.ipa",
       "minOSVersion": "18.4"
     },
     {
@@ -317,18 +317,18 @@
       "tintColor": "#3F8DF5",
       "versions": [
         {
-          "version": "1.0.61",
-          "date": "2026-12-04T18:25:32Z",
-          "localizedDescription": "### 界面\n\n- 新增「顶栏渐变模糊」（设置 › 外观与布局，默认开启）：首页顶栏的头像、搜索、消息和分区标签悬浮在内容上方，下面的内容向上逐渐模糊淡出；动态页顶栏同样处理。不喜欢可以在设置里关掉，回到原来的样子。\n- iOS 17/18：动态页顶栏上方的状态栏位置不再透出列表内容。\n- iPad：调整了首页和动态顶栏给顶部标签栏让位的方式，针对横屏来回切换「首页 / 动态」时首页顶栏跳一下的问题。\n\n### 播放\n\n- 播放内核选 AVPlayer 时最高 2 倍速：AVPlayer 超过 2 倍会卡成幻灯片、没有声音。倍速面板、长按加速、键盘和设置里的倍速列表都只到 2 倍，设成更高时按 2 倍播放；换回 mpv 后恢复原来设置的倍速。\n- 竖屏视频流的长按加速触发时间从 0.38 秒缩短到 0.25 秒，和普通播放器一致。\n\n### 评论\n\n- 修复图片按钮在所有评论区都是灰的、发不了带图评论的问题，视频截图工具也恢复可用。\n- 回复评论时不再显示图片按钮；只有图片没有文字时，发送前就提示要写点文字；修改文字后上一次的错误提示会消失。\n- iPhone Duo 外屏的评论输入面板铺满整个宽度，文字不会钻到时钟和 Wi‑Fi 图标下面。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.61-unsigned.ipa",
-          "size": 35316205,
+          "version": "1.0.63",
+          "date": "2026-12-05T11:58:51Z",
+          "localizedDescription": "### 新功能\n\n- 按等级屏蔽评论：设置 › 内容与推荐 › 评论设置 › 按等级屏蔽。打开后隐藏所选等级及以下账号的评论和回复，可选 0 级到 5 级，打开时默认 2 级及以下。UP 主、置顶评论和你自己的评论不受影响。默认关闭。\n\n### 修复\n\n- 扫一扫：同一个网页登录二维码第二次扫时，也能进入登录确认页。\n- WebDAV 备份改存到轻哩自己的目录（`LiLite/lilite_settings_phone.json`，iPad 上是 `lilite_settings_pad.json`），不再读写 PiliPlus 的备份文件，PiliPlus 不会再因为恢复了轻哩的备份而打不开。以前轻哩的备份写在 PiliPlus 的文件里，新版不再读取，升级后请重新备份一次。\n- 自签安装时，从文件恢复设置、导入字体、字幕、黑名单、证书等，选完文件没有反应的问题。\n- 动态页点「全部」「分类」来回切换或左右滑动时，卡片不再忽宽忽窄地抽动。\n- 动态页冷启动后第一次左右滑动，起手时不再卡一下。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.63-unsigned.ipa",
+          "size": 35833118,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.61",
-      "versionDate": "2026-12-04T18:25:32Z",
-      "size": 35316205,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.61-unsigned.ipa",
+      "version": "1.0.63",
+      "versionDate": "2026-12-05T11:58:51Z",
+      "size": 35833118,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.63-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -342,16 +342,16 @@
       "versions": [
         {
           "version": "3.8.14",
-          "date": "2026-12-04T17:16:42Z",
-          "localizedDescription": "# LiveContainer 3.8.14 Ultimate（精简双版本发行）\n\n基于官方 **LiveContainer 3.8.14 (`f7965ef`)** + 补丁版 **SideStore `0.7.0+044bd72a`** + 内置 **StikDebug 3.2.2 / StikJIT 2.0.1** 三合一单槽位增强版（严格保持 4 个原生 `.appex`，零额外 App ID 消耗）。两个版本基于同一份核心源码归档构建，**Ultimate 主力版完整包含全部回环覆写、完整汉化与内置 JIT 功能**，唯一区别在于 `Ultimate-ThemeMod` 额外原生内嵌了主题与 Mod 模块。\n\n---\n\n## 下载列表（2 个正式版本）\n\n| 文件名 | 大小 | 说明 | SHA-256 |\n| :--- | :---: | :--- | :--- |\n| **`LiveContainer-SideStore-3.8.14-Ultimate.ipa`** | **42.46 MB** | **Ultimate 主力版（纯净原版界面）**：三合一内置 JIT + 完整中文 SideStore + 代理回环优先 / 一键无损覆写 / LocalDevVPN 兜底 + 无线自配对 + 内存权限保留 + 游戏模式 | `9e1caf346cb01da8812fa02219f9257d3198576774a04eaa622425cca7de82e9` |\n| **`LiveContainer-SideStore-3.8.14-Ultimate-ThemeMod.ipa`** | **45.14 MB** | **Ultimate 内置主题 + Mod 零闪烁版**：在主力版基础上原生内嵌 [`LCAnimeTheme v1.3.9`](https://github.com/123huaiyy/LCAnimeTheme/releases/tag/v1.3.9)（自带要乐奈默认主题 `KanameRana_Default.lctheme`）与 [`LCModHub v1.5.1`](https://github.com/123huaiyy/LCModHub/releases/tag/v1.5.1)，**启动第 1 帧直接进入美化界面、无原版闪烁**，设置页可随时无损切回原版界面或隐藏 Mod 悬浮球 | `448b6ffa90aca5289bb26bc748d66360f716b1d03c6dcf176b895d06de477a4e` |\n| **`SHA256SUMS.txt`** | **229 B** | 官方 SHA-256 完整性校验文件 | — |\n\n---\n\n## 最新修复内容（内置 `LCAnimeTheme v1.3.9`）\n\n### 1. 修复点搜索框再点 X 取消后桌面应用全部消失\n- 排除 iOS 26/27 `UISearchController` 全屏搜索容器/蒙层视图误匹配，强制约束顶栏 `top` 与导航栏坐标在安全范围内，新增搜索框底部坐标变化追踪与退出搜索后的文本清空/重排同步，彻底避免布局栏与应用网格被顶出屏幕外。\n\n### 2. 修复「星海 / 绯夜 / 翡翠 / 幻蝶」4 套深色主题重启后图标错误变深色、切设置回来又变浅色\n- 改为严格遵循 LiveContainer 设置中的 **「深色模式图标」(`darkModeIcon`)** 开关（不再随主题 `isDark` 强行改深色），并在同步渲染前优先读取匹配模式的缓存图标，同时实时响应设置页开关变化。\n\n### 3. 此前已包含的核心优化与修复\n- **皮肤版切原版修复 + 主题设置预览卡修复**：移除顶栏冲突的「原版」按钮、统一从设置页切换原版并完整恢复应用列表与导航栏；修复 `LCATLivePreviewHeader` 零宽度 `CGRectNull` 导致的顶部大片空白。\n- **SideStore 0.7.0 完整简体中文汉化**：原生 `ibtool` 编译全部 8 个 Storyboard / XIB 至 `zh-Hans.lproj/` + 1,270 条词条 + 10 个 SwiftUI 设置子页。\n- **一键无损代理本地回环覆写（ClashMi / Stash / Loon / Surge / Karing）**：修复按钮排版，补全小火箭/Quantumult X 兼容说明。\n\n---\n\n## 安装与升级提示\n- 安装或覆盖刷新时，若弹窗询问是否保留扩展，**务必选择「保留扩展（Keep App Extensions）」**。\n- 此前在 `Tweaks/` 目录手动放入过 `LCAnimeTheme.dylib` / `LCModHub.dylib` 的用户，升级至 **`Ultimate-ThemeMod.ipa`** 后可移除 `Tweaks/` 中的重复文件。",
+          "date": "2026-12-05T15:32:30Z",
+          "localizedDescription": "LiveContainer 3.8.14 Ultimate (Pure + Built-in LCAnimeTheme & LCModHub Editions) + Patched & zh-Hans Localized SideStore 0.7.0 + Built-in StikDebug 3.2.2 / StikJIT 2.0.1 + Loopback-First Proxy Detection & One-Tap Overrides.",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.14-Ultimate.ipa",
-          "size": 44519625,
+          "size": 78908526,
           "minOSVersion": "15.0"
         }
       ],
       "version": "3.8.14",
-      "versionDate": "2026-12-04T17:16:42Z",
-      "size": 44519625,
+      "versionDate": "2026-12-05T15:32:30Z",
+      "size": 78908526,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.14-Ultimate.ipa",
       "minOSVersion": "15.0"
     },
@@ -481,6 +481,61 @@
   ],
   "news": [
     {
+      "appID": "me.rrmm.douduo",
+      "title": "DouDuo 2.0.9 · 05 Dec 2026",
+      "identifier": "DouDuo-release-v2.0.9",
+      "caption": "DouDuo 2.0.9 is available.",
+      "date": "2026-12-05T16:44:16Z",
+      "tintColor": "#FE2C55",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.9"
+    },
+    {
+      "appID": "me.rrmm.hongguo",
+      "title": "GuoDuo 1.1.7 · 05 Dec 2026",
+      "identifier": "GuoDuo-release-v1.1.7",
+      "caption": "GuoDuo 1.1.7 is available.",
+      "date": "2026-12-05T16:42:50Z",
+      "tintColor": "#EE3B45",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.1.7"
+    },
+    {
+      "appID": "com.kdt.livecontainer",
+      "title": "LiveContainer-Ultimate 3.8.14 · 05 Dec 2026",
+      "identifier": "LiveContainer-Ultimate-release-v3.8.14-ultimate",
+      "caption": "LiveContainer-Ultimate 3.8.14 is available.",
+      "date": "2026-12-05T15:32:30Z",
+      "tintColor": "#0050FF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
+      "notify": true,
+      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.14-ultimate"
+    },
+    {
+      "appID": "wow.caicai.coda",
+      "title": "Coda 0.1.5 · 05 Dec 2026",
+      "identifier": "Coda-release-v0.1.5",
+      "caption": "Coda 0.1.5 is available.",
+      "date": "2026-12-05T12:31:45Z",
+      "tintColor": "#EC4949",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Coda/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "LiLite 1.0.63 · 05 Dec 2026",
+      "identifier": "LiLite-release-v1.0.63",
+      "caption": "LiLite 1.0.63 is available.",
+      "date": "2026-12-05T11:58:51Z",
+      "tintColor": "#3F8DF5",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.63"
+    },
+    {
       "appID": "com.mori.downloader",
       "title": "Mori 4.8.0 · 04 Dec 2026",
       "identifier": "Mori-release-v4.8.0",
@@ -514,17 +569,6 @@
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.40"
     },
     {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.61 · 04 Dec 2026",
-      "identifier": "LiLite-release-v1.0.61",
-      "caption": "LiLite 1.0.61 is available.",
-      "date": "2026-12-04T18:25:32Z",
-      "tintColor": "#3F8DF5",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
-      "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.61"
-    },
-    {
       "appID": "com.ios151.one",
       "title": "One 1.7.2-23 · 04 Dec 2026",
       "identifier": "One-release-v1.7.2-23",
@@ -547,17 +591,6 @@
       "url": "https://github.com/pxx917144686/APP/releases/tag/3.0.7"
     },
     {
-      "appID": "com.kdt.livecontainer",
-      "title": "LiveContainer-Ultimate 3.8.14 · 04 Dec 2026",
-      "identifier": "LiveContainer-Ultimate-release-v3.8.14-ultimate",
-      "caption": "LiveContainer-Ultimate 3.8.14 is available.",
-      "date": "2026-12-04T17:16:42Z",
-      "tintColor": "#0050FF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
-      "notify": true,
-      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.14-ultimate"
-    },
-    {
       "appID": "com.local.STV",
       "title": "i短剧 1.0.13-release · 04 Dec 2026",
       "identifier": "i短剧-release-v1.0.13-release",
@@ -569,28 +602,6 @@
       "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.13-release"
     },
     {
-      "appID": "me.rrmm.douduo",
-      "title": "DouDuo 2.0.8 · 03 Dec 2026",
-      "identifier": "DouDuo-release-v2.0.8",
-      "caption": "DouDuo 2.0.8 is available.",
-      "date": "2026-12-03T17:02:47Z",
-      "tintColor": "#FE2C55",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.8"
-    },
-    {
-      "appID": "me.rrmm.hongguo",
-      "title": "GuoDuo 1.1.6 · 02 Dec 2026",
-      "identifier": "GuoDuo-release-v1.1.6",
-      "caption": "GuoDuo 1.1.6 is available.",
-      "date": "2026-12-02T17:16:31Z",
-      "tintColor": "#EE3B45",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.1.6"
-    },
-    {
       "appID": "com.javdb6.com",
       "title": "JavDB 1.9.43 · 01 Dec 2026",
       "identifier": "JavDB-release-v1.9.43",
@@ -600,17 +611,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/JavDB/images/news.png",
       "notify": true,
       "url": "https://github.com/bdvajstudio/javdb/releases/tag/v1.9.43"
-    },
-    {
-      "appID": "wow.caicai.coda",
-      "title": "Coda 0.1.4 · 29 Nov 2026",
-      "identifier": "Coda-release-v0.1.4",
-      "caption": "Coda 0.1.4 is available.",
-      "date": "2026-11-29T19:36:07Z",
-      "tintColor": "#EC4949",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Coda/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4"
     },
     {
       "appID": "com.example.RubyReel",
