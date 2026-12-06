@@ -9,6 +9,35 @@
   "sourceURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-2-proxy.json",
   "apps": [
     {
+      "name": "Iridium",
+      "bundleIdentifier": "software.iridium",
+      "developerName": "intraducine",
+      "subtitle": "Experimental Windows-game runtime for iPhone and iPad",
+      "localizedDescription": "An experimental iPhone and iPad Windows-game runtime, with a native game library and touch, keyboard, mouse, and controller integration. Requires iOS 18+, JIT, and your own game files; compatibility varies by game and device.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/images/all-games.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Iridium/images/settings.webp"
+      ],
+      "tintColor": "#1C1C1E",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-10-04T02:20:31Z",
+          "localizedDescription": "# Iridium 0.2.0\n\nDownload your Steam games directly in Iridium, manage repairs and updates, and try the updated Windows runtime. Game support remains experimental.\n\n## Download\n\n**[Download Iridium (.ipa)](https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa)**\n\nRequires **iOS or iPadOS 18+**, JIT, and games you own. You only need the IPA to install; supply your own game files or download owned games from Steam.\n\n## Install\n\n1. Sign and install the IPA and helper with a compatible sideloading tool, or import it into LiveContainer using its supported JIT setup.\n2. Open Iridium and configure JIT in **Launch Support**.\n3. Open **Downloads → Steam** to sign in and queue a game, or use **Add Game** to import a game folder. Choose its executable, add it to your library, then press **Play**.\n\nFor standalone installation, preserve `com.apple.developer.kernel.increased-memory-limit=true` in both Iridium's final app signature and provisioning profile. The anonymous ad-hoc carrier alone grants no installation or memory rights. In LiveContainer, the container process's signature, profile, and JIT setup determine effective rights; importing the guest IPA does not grant them. Both routes still need device validation.\n\nBack up your saves before updating. Update the existing app or LiveContainer entry without deleting its data. Steam repairs and updates keep older installations; saves stored inside an older game folder may need to be copied manually to the new one. Keep that older folder until you have checked your saves.\n\n## What's new\n\n- **Steam downloads in the app.** Sign in with a password or QR code, with Steam Guard support, browse your library, and choose download language, unprotected branch, 32/64-bit files, and owned DLC.\n- **A download queue with verification and repair.** Pause, resume, retry, and prioritize downloads. Check for updates or repair downloaded files while keeping the previous installation.\n- **Clearer storage warnings.** Download checks use the space available to Iridium and account for verified partial files. **Download Anyway** can bypass an estimated-space warning for one attempt; file verification and real out-of-space errors remain enforced.\n- **Updated Windows runtime.** Includes 32-bit WoW64 support and D3D9/D3D12 updates. Support still varies by game and device.\n- **Game prerequisite installers.** Run supported setup steps included with a game, or choose **Game Options → Run Installer** for an EXE or MSI installer you provide. Some installers need interaction. Closing the player requests cancellation; Iridium keeps observing the runtime's exit and reports when a restart is required.\n- **Reduced duplicate runtime data.** Identical Windows runtime files share one packaged copy. The main app's anonymous ad-hoc signature carries only the increased-memory-limit request; helpers remain unsigned until you sign them.\n\n## Known issues\n\n- Physical-device compatibility for these changes has not been established. Some games may fail to launch or have graphics, video, audio, input, save, or shutdown problems. Skyrim speech and mouse attack issues remain unverified.\n- Keep Iridium open while downloading. Downloads pause when the app goes into the background and need to be resumed. Real-account downloads and recovery after Wi-Fi or network loss still need device testing.\n- Steam Cloud, Workshop, Steam Families library discovery, password-protected branches, and desktop Steam services are not included. Games that require Steamworks/DRM, anti-cheat, or other unsupported runtime features may not launch after downloading.\n- Updates keep older game copies and need extra storage. **Download Anyway** does not create free space; exhausting device storage can also prevent other apps from saving.\n- JIT and available memory depend on your device and signing setup; LiveContainer and standalone results can differ. Built-in JIT requires standalone Iridium, debugging permission, a valid pairing file, and LocalDevVPN. Hosted Iridium uses external JIT. Recipient signing, LiveContainer hosting, and game prerequisite success still need device testing.\n\n<details>\n<summary>Source code, licenses, and build details</summary>\n\n## Source and licenses\n\nThe other release files are for source access, rebuilding, and download verification:\n\n- Download both `Iridium-corresponding-source.tar.gz.part01` and `.part02` for the complete matching source package.\n- `Iridium-source-guide.zip` contains license notices, source records, and build/relink instructions.\n- `SHA256SUMS` verifies the IPA, both source parts, and the source guide.\n\nDownload all five release files into one folder, then run:\n\n```sh\nshasum -a 256 -c SHA256SUMS\ncat Iridium-corresponding-source.tar.gz.part01 Iridium-corresponding-source.tar.gz.part02 > Iridium-corresponding-source.tar.gz\nunzip Iridium-source-guide.zip\nshasum -a 256 -c Iridium-source-guide/ASSEMBLED-SHA256SUMS\n```\n\nThe source guide includes the assembled archive's checksum and rebuild instructions. Keep the matching source and guide beside the IPA at this versioned release URL. GitHub's automatic repository ZIP does not contain all required dependency sources.\n\nSource commit: b7e24f9fb4dd17f5d940c4763123f2b00d0e121f\nBuild run: https://github.com/intraducine/iridium/actions/runs/37142663989\n\nApp and helper version: **0.2.0 (115.1)**, minimum iOS **18.0**, confirmed in the actual delivered Info.plist files. The IPA is **399,916,792 bytes**; SHA-256 `1934922a1fcf1509e305a29d6f0d26579a4318ba95dfcf5b406d5e38f88c9763`.\n\nSource checks, Steam native/simulator checks, the full app build, and final binary/package checks passed. Independent IPA inspection confirmed the exact anonymous XML/DER entitlement carrier with no CMS payload or team identity, eight unsigned non-main native binaries, strict bundle verification, runtime hashes, and ZIP modes and symlinks. Unchanged runtime component outputs were reused after provenance checks. These checks do not establish real-account login, owned-game downloads, game compatibility, recipient signing, or physical-device behavior.\n\nApple compiler-runtime notice uncertainty and unsigned-IPA contractual authorization remain documented risks. Retain the license guide in `Iridium-source-guide.zip`.\n\n</details>",
+          "downloadURL": "https://gh-proxy.com/https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa",
+          "size": 399916792,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2026-10-04T02:20:31Z",
+      "size": 399916792,
+      "downloadURL": "https://gh-proxy.com/https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa",
+      "minOSVersion": "18.0"
+    },
+    {
       "name": "iTorrent",
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
@@ -57,19 +86,19 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.13-release",
-          "buildVersion": "14",
-          "date": "2026-12-04T12:05:11Z",
-          "localizedDescription": "### i短剧 v1.0.13\n\n本版本带来 **三端分片增量同步 Sync v2**、**Android TV 交互全面升级**、**三端详情页跨源换源与桌面端全屏**、**红果协议 v4 (74732) 单集优先与高清流回退合并**，并集中修复播放器回退、局域网直播直连与小说阅读等多项核心问题，同时完成四端核心架构模块化拆分。\n\n#### 三端分片增量同步 Sync v2 与历史保序（#81 / #83）\n- **内容寻址分片增量同步（Sync v2）**：iOS、Android（含 TV 端）、Desktop 全端接入分片增量同步引擎，未变更分片免重复传输，支持备份幂等写入与恢复后首页指纹精准刷新。\n- **跨端兼容性与稳定性加固**：修复桌面端 WebDAV 多级目录逐级 `MKCOL`、v1/v2 混用基线门禁，以及跨端插件 `extraDomains` 与 `prefs` 稳定序列化。\n- **云端观看历史保序**：修复三端合并无时间戳云端账号历史时误用当前时间兜底，避免历史排序反转或旧记录覆盖本机最新播放进度。\n\n#### Android TV 体验升级与双端互切（#71 / #74 / #82）\n- **高对比度焦点光晕与低版本兼容**：修复 Android 6 电视盒无限动画卡死导致遥控器焦点框不可见问题，升级三层高对比度焦点高亮、返回焦点记忆与骨架屏加载；修复低版本 Android AVIF 封面解码异常。\n- **局域网扫码输入与播放菜单**：新增局域网手机扫码推送文字输入（搜索与 WebDAV 配置免遥控器逐字输入）、TV 播放浮层控制菜单（选集/线路/清晰度/倍速）及手机/TV 界面模式自由互切；修复 TV 搜索失焦锁键与 `TvSource` 重建状态丢失。\n\n#### 跨源换源、插件域名自动授权与桌面端全屏（#75 / #78 / #79）\n- **三端详情页「换源」**：详情页支持一键聚合已启用片源按剧名匹配备选源，切换片源时自动继承当前播放集数。\n- **插件域名自动白名单与一键放行**：自动将插件声明的 `homepage` / `loginUrl` 等入口域名纳入网络白名单；运行期拦截新域名时支持弹窗一键放行并重试，隔离未授权跨站 Cookie 同时兼容子域登录态导入。\n- **桌面端全屏播放**：PC 桌面端播放器新增全屏按钮、双击画面与 `F` / `F11` / `Esc` 快捷键切换全屏，退出播放或窗口最小化时自动安全还原。\n\n#### 红果协议升级、播放器回退与阅读修复（#63 / #73 / #77 / #80 / #84）\n- **红果协议 v4（74732）与高清流合并**：升级 `74732` 单集优先解析通道，针对仅返回 ByteVC2 编码的剧集自动回退合并可用 H.264 / HEVC 1080p 高清流，消除播放失败与画质跌落。\n- **自动模式无缝回退 MPV 与手势统一（#63 / #84）**：修复 iOS 自动模式下 `AVPlayer` 首帧看门狗超时、连接超时、`Range` 异常响应及丢视频轨时未同源回退 `MPVKit` 的问题，消除 MPV 切集竞态与倍速卡顿；双端播放器统一为左 20% 亮度、中 60% 控制/切集、右 20% 音量手势分区；修复 Android 窄屏/大字号下竖屏播放器底部横屏全屏按钮被挤压消失问题（#77）。\n- **Android TVBox 局域网直播直连（#80）**：强制私网地址绕过系统代理并绑定物理局域网卡，修复开启 VPN 或蜂窝网络抢路由导致局域网源导入与直播播放失败，补齐 Android 17 `ACCESS_LOCAL_NETWORK` 权限声明。\n- **小说阅读与番茄插件修复（#73）**：修复 Android 本地 TXT 小说无法恢复阅读进度及多书互相覆盖问题，修复阅读器左右点按翻页与缓存一致性；内置番茄小说插件升级至 `v1.0.1`（改走 App 正文接口与密钥解密，修复后段章节仅返回第一页问题）。\n- **四端工程模块化瘦身**：按领域全面拆分 iOS、Android、Rust、Flutter 四端超长核心控制器与视图模块，补充增量静态检查与 Git Hooks 工程规范。\n\n---\n- **iOS**：包内版本 1.0.13 build 14（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f945f73e01e5f8900a7c864d7853927cf0515c8a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47327199691",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
-          "size": 60525586,
+          "version": "1.0.15-release",
+          "buildVersion": "16",
+          "date": "2026-12-06T08:59:51Z",
+          "localizedDescription": "### i短剧 v1.0.15\n\n本版本为热修版本，重点修复 **WebDAV Sync v2 大体积书源/附件同步时触发 OOM（`本机同步段无法生成：Failed to allocate ... until OOM`）** 与峰值内存放大问题。\n\n#### Sync v2 同步内存优化与 OOM 修复（Android / iOS）\n- **消除 `prefs` 段全量深拷贝**：修复 Android `SyncV2Archive.prefsOf()` 与 iOS `Sync2Archive.prefsData()` 先序列化整份含数十 MB Base64 书源/插件/附件的归档再删字段导致的巨额单次连续内存分配，改为仅按顶层 `prefs` 键浅拷贝后规范化编码。\n- **压低 Android 双向同步峰值堆内存**：\n  - `SyncV2Flow` 按阶段拆分协程帧，完成远端合并恢复后立即释放云端 `remote.root`，完成分段后立即释放本机归档 `root`，避免多份大附件同时常驻堆内。\n  - `SyncMergeSession.localDoc()` 仅提取三方合并所需字段，跳过未读取的插件/小说/TVBox 附件；Sync v2 导出直接跳过默认排除的 `novel-local.txt` 与 TVBox `.jar` 文件（本地手动 `.idjbackup` 备份不受影响）。\n  - `IdjsFileSet.encode()` 改为预先计算精确字节数并一次性分配单个输出缓冲区，消除大文件集写入时的反复翻倍扩容拷贝。\n  - 为 Android 清单启用 `android:largeHeap=\"true\"`，提高重度书源与多插件用户的同步内存余量。\n\n---\n- **iOS**：包内版本 1.0.15 build 16（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：1079a25dfdc1d99ea4c38d9c86298290d755f64a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47628585730",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
+          "size": 60637483,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.13-release",
-      "versionDate": "2026-12-04T12:05:11Z",
-      "size": 60525586,
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.13-release/STV-1.0.13b14-unsigned.ipa",
+      "version": "1.0.15-release",
+      "versionDate": "2026-12-06T08:59:51Z",
+      "size": 60637483,
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.15-release/STV-1.0.15b16-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -91,18 +120,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.4.7",
-          "date": "2026-11-26T05:31:42Z",
-          "localizedDescription": "- 修复 Linux 平台偶发的崩溃问题 (@Predidit)\r\n- 修复 windows 平台偶发的崩溃问题 (#2876) (@Predidit)\r\n- 修复部分规则来源下载只能下载到首个片段的问题 (#2886) (@wanxinlei1)\r\n- 修复桌面平台调整窗体大小时图片闪烁的问题 (@LiggMax)\r\n- 优化 windows/Linux 平台超分辨率性能 (@Predidit)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
-          "size": 30376353,
+          "version": "2.4.8",
+          "date": "2026-12-06T14:02:10Z",
+          "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "size": 30473508,
           "minOSVersion": "13.0"
         }
       ],
-      "version": "2.4.7",
-      "versionDate": "2026-11-26T05:31:42Z",
-      "size": 30376353,
-      "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+      "version": "2.4.8",
+      "versionDate": "2026-12-06T14:02:10Z",
+      "size": 30473508,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
       "minOSVersion": "13.0"
     },
     {
@@ -121,18 +150,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.1.6",
-          "date": "2026-12-05T11:38:27Z",
-          "localizedDescription": "**交流群：** <https://t.me/kazumiswift>\n\n### 优化\n\n- 播放器时间标签恢复按实际文字宽度排列，短视频不再在进度条旁留出大段空档；横屏进度条两侧仍按是否满一小时保留最小宽度\n- 第三方许可证页同步移除已不再随包分发的许可条目\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>",
-          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
-          "size": 21472249,
+          "version": "3.1.7",
+          "date": "2026-12-06T14:49:48Z",
+          "localizedDescription": "### 优化\n\n- 改追番状态时界面立即生效，不再等 Bangumi 返回；「自动同步追番」开着时改为后台推送，推送期间切到后台也会继续完成\n- 推送失败时自动把状态改回修改前的样子，并提示具体原因；收藏页同步期间那颗按钮会变淡\n- 推荐页「开始观看」按钮改为进入番剧详情页并自动弹出选源面板，以减少轮播封面尺寸变化；不再按观看历史直接跳到播放器\n- 推荐页轮播优先加载当前页与左右相邻封面，其余封面按顺序加载，切页时不再先看到空图\n- 海报格子按自身显示尺寸解码，不再统一按较大尺寸处理\n\n### 修复\n\n- 修复 HLS 视频在分片较多时频繁新建连接导致的卡顿：恢复默认的持久连接，保留短超时与断线重连，并兼容后缀与实际格式不符的源\n- 修复播放器续播位置在总时长还没就绪时就跳转、导致续播失效的问题\n\n### 调整\n\n- 片尾不再弹出「下一集 / 取消」提示，与片头一致，统一走「跳过 + 撤销」倒计时；仍按播放设置里的「自动连播」决定播完是否切下一集\n- 图片磁盘缓存上限由 120MB 放宽到 300MB\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
+          "size": 21460605,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.1.6",
-      "versionDate": "2026-12-05T11:38:27Z",
-      "size": 21472249,
-      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+      "version": "3.1.7",
+      "versionDate": "2026-12-06T14:49:48Z",
+      "size": 21460605,
+      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.7/Kazumi_ios_v3.1.7_no_sign.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -241,18 +270,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.64",
-          "date": "2026-12-06T04:49:53Z",
-          "localizedDescription": "### 新功能\n\n- 签名到期提醒（自签安装）：设置 › 关于与支持 › 版本与更新 › 签名到期提醒，默认开启。可以看到签名类型和到期时间。免费 Apple ID 签名从到期前两天起每天提醒，最后一天每隔几小时提醒一次；其他证书从到期前一周起每天提醒。用 AltStore / SideStore 装的，点提醒可以直接打开它们刷新。\n- 巨魔（TrollStore）安装可以在应用内直接更新：点「立即更新」交给 TrollStore 下载安装。越狱等其他安装方式会先试 TrollStore，没有的话在 Safari 里下载安装包。\n- 「发现新版本」弹窗重做：显示应用图标和版本变化，更新说明按标题、列表排好，太长时可以滚动。\n- 直播小窗可以甩到或拖到屏幕两侧收起，声音照常播放；点边上的把手或往里拉就放出来。点播小窗不变。\n\n### 改进\n\n- 播放器里选的「画面尺寸」只对当前视频有效，换视频后回到设置里的「视频比例」。全屏「更多」里「画面尺寸」挪到了「播放方式」前面。\n- 顶栏渐变模糊在深色模式下不再发灰发脏；设置等二级页面的标题栏也改成逐渐淡出的柔和边缘。\n- 推入、返回子页面时，标题和搜索框跟着页面一起滑动，不再原地淡入淡出。\n- 从链接打开视频时提前请求视频详情；mpv 内核从头播放时少一次多余的定位，起播更快。\n- 观看记录、离线缓存合集和播放器进度预览更流畅。\n\n### 修复\n\n- 评论区「删除这条评论？」的确认框从这条评论的 ⋮ 旁边弹出，不再跑到列表顶上或左上角。\n- AVPlayer 内核：「自动画中画」关着时，回桌面不再自己进小窗，和 mpv 内核一致。\n- AVPlayer 内核：「更多 → 画中画」按钮恢复可用。\n- 全屏面板里的「隔空播放」不再自己闪出一个高亮框。\n- 换回默认主题后，「我的」等分组列表的卡片之间不再露出白条；主题页「使用中」那一行的分隔线补全。\n- 观看记录、关注等带搜索框的页面，从左边缘滑动返回又取消后，不再变成大标题。\n- iOS 17 上首页长按卡片弹菜单时，如果卡片已经不在屏幕上，不再闪退。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.64/LiLite-1.0.64-unsigned.ipa",
-          "size": 35911770,
+          "version": "1.0.66",
+          "date": "2026-12-06T15:00:56Z",
+          "localizedDescription": "### 新功能\n\n- 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n- 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n- iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n### 改进\n\n- iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n- 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n### 修复\n\n- iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n- 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。\n- iPad 开「改用侧边栏」后，横屏显示左下角竖栏时，系统顶部标签栏不再一起出现；在视频页上转屏，顶栏也不会盖到视频页上。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
+          "size": 35999434,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.64",
-      "versionDate": "2026-12-06T04:49:53Z",
-      "size": 35911770,
-      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.64/LiLite-1.0.64-unsigned.ipa",
+      "version": "1.0.66",
+      "versionDate": "2026-12-06T15:00:56Z",
+      "size": 35999434,
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.66/LiLite-1.0.66-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -612,18 +641,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.1.1",
-          "date": "2026-12-05T23:12:45Z",
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.1`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **订阅卡片更简洁**：三端统一收起卡片底部按钮，搜索、文件、详情、编辑、暂停或恢复、取消订阅均可通过长按菜单操作。\n- **订阅上线时间一目了然**：显示电影上映日期或当前首个缺集的播出日期，区分即将上线、今天、已过和待定；支持剧集组、跳集和洗版进度，下拉刷新同步更新排期。\n- **三端文件管理补齐**：支持新建文件夹、文件识别、刮削、整理、批量智能重命名和删除，完善多实例隔离与操作反馈。\n- **Android 插件管理完善**：补齐原生管理菜单，修复多行配置保存和草稿丢失；插件仪表盘与自定义「我的」模块整合，移除四项展示限制。\n- **播放与电视操作修复**：修复 Android / iOS MPV 跳转、Android 章节缩略图和电视详情页遥控器焦点问题，以及鸿蒙章节缩略图鉴权续期。\n- **设置与模块布局同步**：三端遵循服务端全局功能策略，鸿蒙持久化「发现」与「我的」模块编排；修复 iOS Access OAuth 请求头和 Android 前台更新检查。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.1.1` | `MoviePilot-2.1.1-ios-unsigned.ipa` | 需要 **iOS 16+**（小组件需 iOS 17+），下载后使用个人或企业证书重签安装（重签小组件请保持一致的 App Groups）。 |\n| **Android（推荐）** | `2.1.1` | `MoviePilot-2.1.1-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.1` | `MoviePilot-2.1.1-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.1` | `MoviePilot-2.1.1-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `47`（Android 版本代码 `2010147`，HarmonyOS 版本代码 `2010147`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[9e4ecd58624670ef7b09237a7396adcb96e0e774](https://github.com/jxxghp/MoviePilot-App/commit/9e4ecd58624670ef7b09237a7396adcb96e0e774)。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
-          "size": 53676485,
+          "version": "2.1.2",
+          "date": "2026-12-06T09:23:56Z",
+          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.1.2`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **三端播前多版本选择与起播透传**：iOS、Android 与 HarmonyOS 均支持在媒体服务器电影与剧集详情页播前切换版本、音轨与字幕；点击多版本分集未预先确认版本时自动弹出版本选择，并将所选 `media_source_id` 完整透传至起播接口。\n- **修复 iPad 登录后卡死闪退与 3D 勋章渲染崩溃**：修复 iPad 宽屏下发现页嵌套 `LazyVStack` 与未约束高度占位触发的主线程无限布局循环，推迟悬浮助手独立窗口挂载与状态发布并适配分屏窗口边界，同时统一社区 3D 勋章 Metal 纹理为标准 8-bit sRGB RGBA8 格式。\n- **Android 插件自动刷新与登录体验优化**：插件配置保存及自定义动作执行成功后自动刷新原生详情与数据页；规范登录验证码输入并明确多因素认证错误提示。\n- **三端设置与服务器更新页重构**：将「服务器更新」统一归入「服务与账号」分组，服务器更新页收敛为单张聚合卡片与统一检测按钮，主程序与站点资源均有更新时支持同时下载并在一次重启中合并安装。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.1.2` | `MoviePilot-2.1.2-ios-unsigned.ipa` | 需要 **iOS 16+**（小组件需 iOS 17+），下载后使用个人或企业证书重签安装（重签小组件请保持一致的 App Groups）。 |\n| **Android（推荐）** | `2.1.2` | `MoviePilot-2.1.2-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.2` | `MoviePilot-2.1.2-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.2` | `MoviePilot-2.1.2-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `48`（Android 版本代码 `2010248`，HarmonyOS 版本代码 `2010248`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[e9c35c23ed92fc7fa95cbf41cd169ba2f4f06fa5](https://github.com/jxxghp/MoviePilot-App/commit/e9c35c23ed92fc7fa95cbf41cd169ba2f4f06fa5)。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
+          "size": 53718920,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.1.1",
-      "versionDate": "2026-12-05T23:12:45Z",
-      "size": 53676485,
-      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.1/MoviePilot-2.1.1-ios-unsigned.ipa",
+      "version": "2.1.2",
+      "versionDate": "2026-12-06T09:23:56Z",
+      "size": 53718920,
+      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.2/MoviePilot-2.1.2-ios-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -1491,36 +1520,6 @@
       "size": 2881745,
       "downloadURL": "https://gh-proxy.com/https://github.com/ishtiaq156/stats/releases/download/v0.3.27/Stats-v0.3.18-iOS.ipa",
       "minOSVersion": "17.0"
-    },
-    {
-      "name": "StikDebug",
-      "bundleIdentifier": "com.stik.stikdebug",
-      "developerName": "StikDebug",
-      "subtitle": "On-device JIT enabler and device toolbox.",
-      "localizedDescription": "An on-device debugger and developer toolbox for iOS versions 17.4+ powered by idevice. Note: requires LocalDevVPN and cannot be used inside LiveContainer to enable JIT for that same LiveContainer.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
-      "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/home.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
-      ],
-      "tintColor": "#3B86F7",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "3.2.2",
-          "date": "2026-11-08T22:05:57Z",
-          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
-          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-          "size": 16924687,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "version": "3.2.2",
-      "versionDate": "2026-11-08T22:05:57Z",
-      "size": 16924687,
-      "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-      "minOSVersion": "17.4"
     }
   ],
   "news": []
