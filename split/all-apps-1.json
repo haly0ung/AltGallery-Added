@@ -540,18 +540,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.1.2",
-          "date": "2026-12-01T15:26:28Z",
-          "localizedDescription": "## 📝 更新日志\n## [v3.1.2]\n\n### 功能更新\n\n- 手机端书架筛选新增「网格列数」设置，支持选择自动或固定每行 2 / 3 / 4 / 5 列\n- 阅读器章节选择弹窗支持点击遮罩关闭，手机端支持下滑关闭\n\n### 修复\n\n- 修复开启插件同步后导致同步失败的问题\n- 修复搜索图源选择与聚合搜索中仍显示已禁用插件的问题\n- 修复阅读器顶栏返回按钮缺失的问题\n- 修复平板端侧边导航栏未避开顶部状态栏安全区的问题\n- 修复底部安全区重复留白及插件商店、评论区底部背景未铺到底的问题\n- 修复漫画详情页元数据标签胶囊与可点击标签高度未对齐的问题\n\n### 优化\n\n- 移动端界面接入按屏幕尺寸自适应的字号、图标与控件尺度，改善观感与触控体验\n\n### ui调整\n\n- 统一首页、云收藏与书架的顶栏及下划线标签栏样式，并对调发现页顶部搜索与排序按钮位置\n\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.2.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/windows-installer-v3.1.2.exe) |\n| **macOS** | [Breeze-macOS-v3.1.2.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-macOS-v3.1.2.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.2.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/app-arm64-v8a-release-v3.1.2.apk) |\n| **iOS** | [Breeze-iOS-v3.1.2.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa) |\n| **Linux** | [breeze-v3.1.2.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/breeze-v3.1.2.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.2_amd64-v3.1.2.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/breeze_3.1.2_amd64-v3.1.2.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.2.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-ohos-arm64-v3.1.2.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
-          "size": 27840901,
+          "version": "3.1.3",
+          "date": "2026-12-06T05:42:29Z",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.3]\n\n### 功能更新\n\n- 漫画列表筛选面板新增固定「跳转页面」功能，支持直接输入页码跳转\n- 漫画下载支持批量选章与指定目标文件夹，下载任务页支持按漫画分组展示\n- 漫画封面新增本地收藏星标，可在外观设置中通过「封面收藏标记」开关控制显示\n- 阅读器章节选择弹窗新增正序 / 倒序切换\n- 阅读设置新增「章节衔接卡片」开关，并优化卡片在不同屏幕下的视觉适配\n- 鸿蒙端新增图像超分（waifu2x）支持\n\n### 修复\n\n- 修复标题栏与阅读页页数弹窗的文字显示错误\n- 修复书架文件夹选择器与书架列表显示顺序不一致的问题\n- 修复关于页版本加载会等待贡献者列表网络请求的问题\n- 修复手机底部弹窗与筛选面板的底部安全区、导航遮罩及拖动关闭问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复发现页账号头像内缩与顶部状态栏色差问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复搜索框聚焦跳动、书架就地编辑搜索词与空文件夹下多选工具栏不可用等问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 漫画详情页的章节已读状态改为实时刷新，阅读返回后即刻更新\n- 多选悬浮操作栏改为单行可横向滚动布局，避免窄屏下换行遮挡内容\n- 优化平板端侧边导航栏尺寸与触控热区\n- 优化插件调用与本地数据读写性能\n\n### ui调整\n\n- 默认主题色调整为「晴空」（本次升级会自动切为晴空主题并关闭动态取色，可在外观设置中随时重新修改）\n- 优化漫画详情页排版，去除多层卡片嵌套、改进桌面端宽屏双栏展示，并将收藏按钮文案统一为「收藏」与「云收藏」\n- 为简略与详情模式下的漫画卡片及文件夹卡片统一添加投影效果\n- 调整搜索结果栏、插件管理卡片、下拉框与标签指示线等界面细节 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.3.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/windows-installer-v3.1.3.exe) |\n| **macOS** | [Breeze-macOS-v3.1.3.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-macOS-v3.1.3.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.3.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/app-arm64-v8a-release-v3.1.3.apk) |\n| **iOS** | [Breeze-iOS-v3.1.3.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa) |\n| **Linux** | [breeze-v3.1.3.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze-v3.1.3.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.3_amd64-v3.1.3.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze_3.1.3_amd64-v3.1.3.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.3.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-ohos-arm64-v3.1.3.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
+          "size": 28853719,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.1.2",
-      "versionDate": "2026-12-01T15:26:28Z",
-      "size": 27840901,
-      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
+      "version": "3.1.3",
+      "versionDate": "2026-12-06T05:42:29Z",
+      "size": 28853719,
+      "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -901,18 +901,18 @@
       "category": "social",
       "versions": [
         {
-          "version": "2.0.9",
-          "date": "2026-12-05T16:44:16Z",
-          "localizedDescription": "# DouDuo 2.0.9 · 沉浸按钮 · 弹幕调节 · 震动反馈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 播放\n- 长按视频面板即可进入设置，入口位置固定，不用再到处找。\n- 默认模式的右侧栏新增沉浸按钮，一键进入沉浸播放。\n- 自动连播开关现在打开或关闭后立即生效。\n- 滑回已经播完的上一条视频时，会先回到开头再播放，不再卡住。\n- 从视频页切到消息页更流畅，不再卡顿掉帧。\n\n## 评论\n- 楼中楼回复会清楚显示回复的是谁。\n\n## 私信与消息\n- 聊天列表里可以删除聊天好友，删除后不会再被同步加回来。\n- 修复消息里的图文内容背景音乐不播放的问题。（#96，感谢 @TastSong）\n\n## 直播\n- 未拉伸模式下，直播间画面右侧不再出现黑条。\n\n## 下载与分享\n- 下载和分享完成时会有震动提示。\n- 分享时要等联系人列表加载完成后才能点击发送，避免误发给别人。\n\n## 设置\n- 弹幕设置新增字体大小和透明度滑块，可按喜好调节。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
-          "size": 22084386,
+          "version": "2.1.0",
+          "date": "2026-12-05T20:20:01Z",
+          "localizedDescription": "# 抖多 2.1.0 · DouDuo 正式更名抖多 · 删除聊天更稳 · 右侧栏恢复整齐\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 更名\n- DouDuo 现在叫「抖多」：桌面名称、设置、关于页和各类提示里的名字都已更新。\n- 包名、软件源和更新地址不变，直接覆盖安装即可，登录状态、缓存和设置都保留。\n\n## 播放\n- 撤掉默认模式右侧栏的沉浸按钮（2.0.9 加的），它会让右侧栏按钮错位。沉浸模式仍可从「更多」里进入。\n\n## 私信\n- 删除聊天好友改走抖音官方的会话删除接口，之前在消息列表里经常弹「操作未完成」，现在能直接删掉；官方接口没成功时仍会退回原来的方式。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
+          "size": 22087393,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.0.9",
-      "versionDate": "2026-12-05T16:44:16Z",
-      "size": 22084386,
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
+      "version": "2.1.0",
+      "versionDate": "2026-12-05T20:20:01Z",
+      "size": 22087393,
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -1293,18 +1293,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.1.7",
-          "date": "2026-12-05T16:42:50Z",
-          "localizedDescription": "# GuoDuo 1.1.7 · 播放更稳 + 设置焕新\n\n## 播放\n- **播放时屏幕不再自动熄灭**，重新开始播放后也会保持常亮。\n- **本季播完自动接下一季**；如果下一季还没上线，会给出提示。\n\n## 详情\n- 还没有分集的季显示「待上线」，不能再点进去。\n\n## 设置\n- **设置页换成苹果设置的风格**：分组底色、灰色图标，开关用绿色。\n- 菜单里当前选中的值改为中性灰，只有开关保留强调色，界面更清爽。\n\n## 修复\n- 切到微信等其他 App 再切回来，看剧不会再黑屏。",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.7/GuoDuo-1.1.7-unsigned.ipa",
-          "size": 8258168,
+          "version": "1.1.8",
+          "date": "2026-12-05T20:24:48Z",
+          "localizedDescription": "# 果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n## 更名\n- GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n- 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n## 图标\n- 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n## 播放\n- 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n- 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n## 详情与类别\n- 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n- 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+          "size": 10461903,
           "minOSVersion": "18.4"
         }
       ],
-      "version": "1.1.7",
-      "versionDate": "2026-12-05T16:42:50Z",
-      "size": 8258168,
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.7/GuoDuo-1.1.7-unsigned.ipa",
+      "version": "1.1.8",
+      "versionDate": "2026-12-05T20:24:48Z",
+      "size": 10461903,
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
       "minOSVersion": "18.4"
     },
     {
