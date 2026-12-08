@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.0.8",
-          "date": "2026-12-06T10:06:00Z",
-          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：ADIKit 工具链\r\n\r\n```",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.0.8.ipa",
-          "size": 67946056,
+          "version": "3.0.9",
+          "date": "2026-12-06T21:53:18Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.修改：下载页-下载任务-下载曲线UI\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"1241\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0157f5c9-a778-4122-84e4-03bae52b0d72\" />",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.0.9.ipa",
+          "size": 67997673,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.0.8",
-      "versionDate": "2026-12-06T10:06:00Z",
-      "size": 67946056,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.0.8.ipa",
+      "version": "3.0.9",
+      "versionDate": "2026-12-06T21:53:18Z",
+      "size": 67997673,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.0.9.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -115,18 +115,18 @@
       "tintColor": "#FE2C55",
       "versions": [
         {
-          "version": "2.1.1",
-          "date": "2026-12-06T18:53:29Z",
-          "localizedDescription": "# 抖多 2.1.1 · 直播间双击点赞 · 4K/2K 清晰度 · 沉浸弹幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **直播间双击屏幕点赞**：进房后双击画面，在触点冒爱心并发出点赞，可以连点；没登录时会提示先登录。\n- 在直播间点礼物、打开网页后返回，不再把直播间重置。\n- 竖屏放不下时，在线人数换到第二行显示。\n\n## 播放\n- **沉浸模式的弹幕照常显示**，只跟随弹幕设置里的开关，不额外加入口。\n- 直板机的右侧操作栏贴近屏幕右边缘。\n- 弹幕的顶部起点避开标题栏，不再被遮挡。\n- 边下边播时，跳读窗口尾段不足一批的部分也会照常下载。\n\n## 设置\n- 清晰度新增 4K、2K 选项，且不再把 2K、4K 档当成弱网档过滤掉。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.1.1-unsigned.ipa",
-          "size": 22110375,
+          "version": "2.2.0",
+          "date": "2026-12-08T08:26:06Z",
+          "localizedDescription": "# 抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n## 私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n## 刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n## 手势\n- **双指滑动**：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n## 播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n## 互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n- 直播间进房后，顶部按钮避开灵动岛。\n- 离线推荐页的「重试」不再没反应。\n\n## 关于\n- 新增「关注我们」：点「去关注」在抖多里打开無為的抖音主页。\n- 新增「我们的其他 App」：音多、果多、果多 TV。\n- 关于页图标换成抖多自己的图标。\n\n## 感谢贡献者\n- 直播横屏、纯文字弹幕、自动续火花、视频预加载与弱网优化、续火花「对方可见才算成功」和私信卡顿优化，来自 [@linmuxuan](https://github.com/linmuxuan) 的提交（[#102](https://github.com/81199000/DouDuo/pull/102)、[#103](https://github.com/81199000/DouDuo/pull/103)），谢谢！\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.2.0-unsigned.ipa",
+          "size": 22620807,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.1.1",
-      "versionDate": "2026-12-06T18:53:29Z",
-      "size": 22110375,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.1.1-unsigned.ipa",
+      "version": "2.2.0",
+      "versionDate": "2026-12-08T08:26:06Z",
+      "size": 22620807,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.2.0-unsigned.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -197,18 +197,18 @@
       "tintColor": "#EE3B45",
       "versions": [
         {
-          "version": "1.1.8",
-          "date": "2026-12-05T20:24:48Z",
-          "localizedDescription": "# 果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n## 更名\n- GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n- 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n## 图标\n- 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n## 播放\n- 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n- 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n## 详情与类别\n- 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n- 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.1.8-unsigned.ipa",
-          "size": 10461903,
+          "version": "1.2.0",
+          "date": "2026-12-08T07:42:45Z",
+          "localizedDescription": "# 果多 1.2.0 · 弹幕行数与位置 · 关于页关注我们 · 音多上线\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 播放\n- 弹幕设置新增显示行数限制和显示位置（顶部 / 中部 / 底部）。\n- 触控板锁定后界面方向固定，不再随握持姿态旋转。\n- 播放核心升级到绿果 1.2.0。\n\n## 账号\n- 短信二次验证不再重复发请求，验证失效后会停下并提示。\n\n## 关于\n- 新增「关注我们」抖音卡和「我们的其他 App」：音多、抖多、果多 TV。\n- 关于页图标换成果多自己的图标。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.2.0-unsigned.ipa",
+          "size": 10929187,
           "minOSVersion": "18.4"
         }
       ],
-      "version": "1.1.8",
-      "versionDate": "2026-12-05T20:24:48Z",
-      "size": 10461903,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.1.8-unsigned.ipa",
+      "version": "1.2.0",
+      "versionDate": "2026-12-08T07:42:45Z",
+      "size": 10929187,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.2.0-unsigned.ipa",
       "minOSVersion": "18.4"
     },
     {
@@ -221,18 +221,18 @@
       "tintColor": "#60CDFF",
       "versions": [
         {
-          "version": "3.5.7",
-          "date": "2026-12-06T17:36:13Z",
-          "localizedDescription": "# HGhubX v3.5.7\n\n本版继 `v3.5.5` 后正式发布（`v3.5.6` 因 iOS 与 HarmonyOS 打包报错未对外发版），新增视频源插件异步执行、严格 HTTPS 子域通配符与白名单播放请求头，提供全端零权限无痕「浏览源站」兜底窗口，升级完整 Android Material Design 3 动态主题与 Windows NSIS 原地免卸载覆盖安装向导，并修复 iOS 取消静音被动暂停、浅色模式全黑界面系统栏图标发黑、收藏筛选乱序及 iOS/HarmonyOS 构建问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.1`）。\n\n## 新增与优化\n1. **视频源插件异步方法、HTTPS 子域通配符与安全播放请求头（#517）**：QuickJS 插件沙箱支持 `async`/`Promise` 方法在超时窗口内自动解析；`manifest.network.origins` 与 `mediaOrigins` 上限扩至 64 项并支持严格 `https://*.<domain>.<tld>` 通配符；`PlayInfo.headers` 支持白名单 `Referer` 与 `User-Agent`（剥离敏感凭据并在切线、切源时自动隔离）。\n2. **全端零权限无痕「浏览源站」独立窗口兜底（#523）**：针对启用浏览器校验的源站，报错恢复操作栏与「设置 → 视频源」单源更多菜单新增「浏览源站」，在桌面端（Windows / macOS / Linux）与移动端（Android / iOS / HarmonyOS）应用内打开零 IPC 权限、锁死当前源域名白名单且拦截广告弹窗的无痕浏览窗，关闭即清痕且不触碰主界面本地数据。\n3. **Android Material Design 3 完整动态主题与组件形态（#516）**：Android 14+（API 34+）读取系统原生表面容器与轮廓色阶令牌，开启「Material You 动态取色」后同步应用 MD3 圆角形态、交互状态层及各功能浮层配色。\n4. **Windows NSIS 原地免卸载覆盖升级与品牌化卸载向导（#522）**：双击新版 `x64-setup.exe` 升级时直接原地覆盖安装并保留原目录与本地数据（不再默认调起旧卸载器），卸载向导 1:1 补齐品牌图标、2× HiDPI 侧栏与顶栏图、四步向导及简中/繁中/英文语言自动继承。\n\n## 修复\n1. **iOS 播放中取消静音立即暂停（#524）**：iOS 实机静音后再次点开声音触发音频会话自中断导致暂停 -> 静音态停止宿主活跃抢占，取消静音时串行切换宿主 `Playback` 会话并抑制过渡窗被动中断。\n2. **浅色模式下全黑视频页与扫码页系统栏图标发黑（#518）**：Android 与 HarmonyOS 浅色模式停留在首页视频流、播放页或全屏扫码页时状态栏与导航栏图标发黑难辨认 -> 进入全黑媒体或取景界面自动保持浅色系统栏图标，离开或旋转后无损恢复。\n3. **「我的收藏」启用状态筛选后顺序被打乱（#519、#521）**：「我的 → 我的收藏」开启观看状态或连载状态筛选后不再按收藏先后排列 -> 筛选仅按条件过滤条目，严格保持原收藏顺序。\n4. **iOS 与 HarmonyOS 打包构建失败（#527）**：移除 `src-tauri/tauri.conf.json` 中与 Tauri 默认模板重复的 `WebKit` 框架声明，并修正 `SourceBrowserSheet.ets` 中 ArkUI 全局 `DismissDialogAction` 与 `DismissReason` 引用。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3005007`），可从 `v3.5.x`/`v3.4.x` 直接覆盖升级，保留全部本地数据。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 见独立 `tv-v3.5.1`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos；感谢问题反馈者 `enjue`。\n\n## 验证\n- [PR #525 合并树标准版 CI #47677238307](https://github.com/zxsos/HGhubX/actions/runs/47677238307)、[TV CI #47677238299](https://github.com/zxsos/HGhubX/actions/runs/47677238299) 与 [PR #527 CI](https://github.com/zxsos/HGhubX/pull/527)（`Frontend build`、`Rust check and test`、`Browser smoke 1/4–4/4`、`Playback core/extended`、`Validate i18n packs`）全量通过。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.5.7_ios.ipa",
-          "size": 6253778,
+          "version": "3.6.5",
+          "date": "2026-12-08T10:25:59Z",
+          "localizedDescription": "# HGhubX v3.6.5\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），重点修复起播二次转圈与预热脱靶、iOS `v3.6.0`–`v3.6.4` 非静音起播自中断暂停及切后台/换源卡死、非 RFC1918 局域网段识别问题，大幅优化长列表渲染与首屏样式加载，并全面扩充视频源插件加密、并发请求与媒体解包通用能力（Android TV 同步发布 `tv-v3.6.4`）。\n\n## 新增与优化\n1. **视频源插件 `host.crypto` 扩充与并发 `host.fetchAsync`（#592）**：零新增依赖扩充 AES-128/192/256（CBC/ECB/CTR/GCM 及二进制 `aadB64`）、MD5/SHA-1/SHA-384/SHA-512 与对应 HMAC、PBKDF2/HKDF、带 8 MiB 防压缩炸弹上限的 gzip/zlib/raw deflate 及二进制安全编解码；新增单调用最多 8 路并发的 `host.fetchAsync`，完整复用 `host.fetch` 安全边界与取消机制。\n2. **媒体层封面解密、伪装分片解包与内联 HLS 通用性（#593）**：封面 `imageDecrypt` 扩展支持 AES-128/256 CBC/ECB、`xor`、固定去头与魔数扫描，并支持受控 `/img` 防盗链 `Referer`/`User-Agent`；`hlsUnwrap` 新增固定去头与 MPEG-TS `0x47` 同步扫描（兼容伪装图片分片）；`PlayInfo` 支持安全 `Origin` 头及纯内存作用域内联 `playlist`/`hlsKey`（跨全平台一致），同时保持旧版 Ed25519 签名载荷字节级兼容。\n3. **标准版长列表窗口虚拟化与首屏冷路径 CSS 拆分（#591）**：分类、搜索、帖子与「我的」长列表超 48 项自动启用窗口虚拟化（600 项列表 DOM 节点压减 95%–97%），保留滚动恢复与触底加载；开启标准版冷路径样式按需分包，首屏阻塞 CSS 体积下降 43.5%（gzip 下降 42.1%），保持主题与 MD3 层叠顺序不变。\n4. **底层网络依赖统一至 `reqwest 0.13`（#590）**：移除冗余 `reqwest 0.12` 并缩减 12 个依赖包，通过预配置 `rustls(ring)` + `webpki-roots` 保持全平台证书校验一致。\n\n## 修复\n1. **播放起播二次转圈、续播中断首片与多码率预热脱靶（#594）**：此前 `onPlay` 在首帧未就绪时提前隐藏转圈并并发触发下集/下条 API 预拉，1ms 后重回 `waiting` 再次转圈；断点续播/跳过片头二次调用 `hls.startLoad` 中断在途首片；不带 `CODECS=` 的主清单与新建播放器实例绕过预热档位 -> 拆分 `onPlay` 与真实 `onPlaying` 语义、保护在途与已缓冲分片不被重复中止、修复视口分辨率首帧封顶与会话带宽延续，并补齐 Rust 命中 `PL_CACHE` 与单子表主清单预热，预热切集/划切起播耗时压减约 86%–87%。\n2. **iOS `v3.6.0`–`v3.6.4` 非静音「一播放就暂停」与切后台/换源卡死（#587）**：此前音频会话释放后非静音起播未预激活独占会话引发 `mediaserverd` 自中断暂停，退后台与中断通知在主线程同步阻塞 CoreAudio，iOS `ManagedMediaSource` 复用 `Hls` 易引发卡死，且 Tokio 阻塞线程池偏紧 -> 统一 iOS 非静音起播/续播/取消静音的预激活与防误暂停守卫，取消前台暂停退回 `Ambient` 并将后台/中断操作迁至异步队列，iOS 恢复换源重建 `Hls`，并将 Tokio 阻塞池上限放宽至 128。\n3. **非 RFC1918 自定义路由器内网段被「局域网互联」丢弃（#588）**：此前网卡枚举与对端校验仅放行 RFC1918 三段导致 `192.0.0.0/24` 等自定义内网段提示「未检测到局域网 IP」 -> 改按操作系统物理网卡类型、网关与具体子网掩码动态识别并按本机活跃局域网精确直连子网校验对端，继续拦截无关公网 IP。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的 NSIS 安装包与便携包（`x64`），保留应用内自动更新与本机数据；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3006005`），可从 `v3.6.x`/`v3.5.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.6.4`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos。\n\n## 验证\n- `main` 合入后全量推送检查：[标准版 CI #48035365692](https://github.com/zxsos/HGhubX/actions/runs/48035365692)、[TV CI #48035365665](https://github.com/zxsos/HGhubX/actions/runs/48035365665) 与 [Publish i18n Packs #48035365752](https://github.com/zxsos/HGhubX/actions/runs/48035365752) 全部通过。\n- 各单目标 PR 11/11 CI 全绿记录：[PR #594 CI #48034774239](https://github.com/zxsos/HGhubX/actions/runs/48034774239)、[PR #593 CI #48033835213](https://github.com/zxsos/HGhubX/actions/runs/48033835213)、[PR #592 CI #48033060953](https://github.com/zxsos/HGhubX/actions/runs/48033060953)、[PR #587 CI #48032990391](https://github.com/zxsos/HGhubX/actions/runs/48032990391)、[PR #591 CI #48027560463](https://github.com/zxsos/HGhubX/actions/runs/48027560463)、[PR #590 CI #48025607550](https://github.com/zxsos/HGhubX/actions/runs/48025607550)、[PR #588 CI #48021073034](https://github.com/zxsos/HGhubX/actions/runs/48021073034)。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.6.5_ios.ipa",
+          "size": 7031722,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.5.7",
-      "versionDate": "2026-12-06T17:36:13Z",
-      "size": 6253778,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.5.7_ios.ipa",
+      "version": "3.6.5",
+      "versionDate": "2026-12-08T10:25:59Z",
+      "size": 7031722,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.6.5_ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -269,18 +269,18 @@
       "tintColor": "#FA5371",
       "versions": [
         {
-          "version": "1.0.15-release",
-          "date": "2026-12-06T08:59:51Z",
-          "localizedDescription": "### i短剧 v1.0.15\n\n本版本为热修版本，重点修复 **WebDAV Sync v2 大体积书源/附件同步时触发 OOM（`本机同步段无法生成：Failed to allocate ... until OOM`）** 与峰值内存放大问题。\n\n#### Sync v2 同步内存优化与 OOM 修复（Android / iOS）\n- **消除 `prefs` 段全量深拷贝**：修复 Android `SyncV2Archive.prefsOf()` 与 iOS `Sync2Archive.prefsData()` 先序列化整份含数十 MB Base64 书源/插件/附件的归档再删字段导致的巨额单次连续内存分配，改为仅按顶层 `prefs` 键浅拷贝后规范化编码。\n- **压低 Android 双向同步峰值堆内存**：\n  - `SyncV2Flow` 按阶段拆分协程帧，完成远端合并恢复后立即释放云端 `remote.root`，完成分段后立即释放本机归档 `root`，避免多份大附件同时常驻堆内。\n  - `SyncMergeSession.localDoc()` 仅提取三方合并所需字段，跳过未读取的插件/小说/TVBox 附件；Sync v2 导出直接跳过默认排除的 `novel-local.txt` 与 TVBox `.jar` 文件（本地手动 `.idjbackup` 备份不受影响）。\n  - `IdjsFileSet.encode()` 改为预先计算精确字节数并一次性分配单个输出缓冲区，消除大文件集写入时的反复翻倍扩容拷贝。\n  - 为 Android 清单启用 `android:largeHeap=\"true\"`，提高重度书源与多插件用户的同步内存余量。\n\n---\n- **iOS**：包内版本 1.0.15 build 16（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：1079a25dfdc1d99ea4c38d9c86298290d755f64a\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47628585730",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.15b16-unsigned.ipa",
-          "size": 60637483,
+          "version": "1.0.18-release",
+          "date": "2026-12-07T08:37:50Z",
+          "localizedDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.18b19-unsigned.ipa",
+          "size": 60656020,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.15-release",
-      "versionDate": "2026-12-06T08:59:51Z",
-      "size": 60637483,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.15b16-unsigned.ipa",
+      "version": "1.0.18-release",
+      "versionDate": "2026-12-07T08:37:50Z",
+      "size": 60656020,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.18b19-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -317,18 +317,18 @@
       "tintColor": "#3F8DF5",
       "versions": [
         {
-          "version": "1.0.66",
-          "date": "2026-12-06T15:00:56Z",
-          "localizedDescription": "### 新功能\n\n- 竖屏视频和视频详情页之间连贯播放：从详情页点「竖屏」、在竖屏里点「详情」或返回，播放器都不停、不重新加载、不黑屏。在竖屏里滑到别的视频再返回，详情页会接着放那一条。\n- 导航布局：主栏目可以加「消息」和「搜索」。加了「消息」后未读数标在消息上，「搜索」固定在底栏最后。主题包也可以给消息栏目配图标。\n- iPad 和 Duo：设置 › 内容与推荐 › 推荐过滤 里可以选「首页列数」（自动或 2–6 列，窗口变窄时自动减少）。\n\n### 改进\n\n- iPad 默认首页 4 列、动态瀑布流 2 列，原来是 5 列和 3 列。\n- 设置 › 外观与布局 里加回「顶栏渐变模糊」开关。打开后，首页和动态顶栏上的各个按钮各自悬浮，后面的列表渐变模糊。没手动设置过时，iPad 和 Duo 内屏默认打开，手机默认关闭（保持整条磨砂）。\n\n### 修复\n\n- iPad 上顶栏和系统标签栏在同一排时，频道条等横排标签的字不再发糊。\n- 视频页开「播放画面延伸到屏幕边缘」时，顶部阴影从画面最上沿开始画，状态栏下沿不再留一条硬线；返回键和右上角按钮回到同一行。\n- iPad 开「改用侧边栏」后，横屏显示左下角竖栏时，系统顶部标签栏不再一起出现；在视频页上转屏，顶栏也不会盖到视频页上。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.66-unsigned.ipa",
-          "size": 35999434,
+          "version": "1.0.68",
+          "date": "2026-12-08T01:49:12Z",
+          "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.68-unsigned.ipa",
+          "size": 37140992,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.66",
-      "versionDate": "2026-12-06T15:00:56Z",
-      "size": 35999434,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.66-unsigned.ipa",
+      "version": "1.0.68",
+      "versionDate": "2026-12-08T01:49:12Z",
+      "size": 37140992,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.68-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -389,17 +389,17 @@
       "tintColor": "#000000",
       "versions": [
         {
-          "version": "1.7.2-23",
-          "date": "2026-12-04T17:49:08Z",
-          "localizedDescription": "## 1.7.2 (build 23)\n\n- 修复：同一条公告不再每次打开都弹；「有新版本」的提示也只在真有新版时才出现\n- 修复：个别 ASS 外挂字幕加载时会让 App 闪退\n- 修复：个别域名的证书出问题时，不再误报「检测到抓包」，会自动换别的域名重试\n- 改进：服务器临时抽风时更稳，重连失败不再让原本能用的页面跟着失效，也不会反复重试一直卡着\n- 改进：登录账号的令牌、手机号等敏感信息不再以明文留在本机缓存里\n- 新增：游客账号过期（提示「Expired token」）时，自动换一个新账号并重试，换好后弹一句「当前账号已自动更新」\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "version": "2.0.0-24",
+          "date": "2026-12-07T21:33:52Z",
+          "localizedDescription": "## 2.0.0 (build 24)\n\n- 新增：「我的 → 账号」的会员信息里显示会员到期日，过期了会标红\n- 改进：「立即刷新」线上配置时直接读最新内容，改了配置不用再等几分钟\n- 改进：图片域名不通时更快换到备用域名，缓存过的封面滑回来立刻显示，同一张图不再重复下载和解码\n- 改进：下载更稳，服务器限流时更有耐心；续传时服务器上的文件换了会自动重来；在「文件」App 里删掉下载的视频后，回到 One 会自动清掉记录；删除下载任务前先确认\n- 修复：电台和视频不再同时出声；视频起播时没取到地址，现在会出现「重试」，不用退出页面重进；mp4 或本地文件播到一半失败也会给出提示和「重试」\n- 修复：下拉刷新失败后不再清空已有的列表；搜索按时间筛选时翻页中途出错不再丢结果；演员主页和评论刷新失败后能继续往下翻\n- 修复：本机收藏、关注、播放进度里有一条数据损坏时，不再连累整份数据\n- 修复：隐私模式下，口令答对后立刻退到后台不再绕过上锁；口令页还盖着时不再弹截图反馈\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/One/One-unsigned.ipa",
-          "size": 1705590,
+          "size": 1743406,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.7.2-23",
-      "versionDate": "2026-12-04T17:49:08Z",
-      "size": 1705590,
+      "version": "2.0.0-24",
+      "versionDate": "2026-12-07T21:33:52Z",
+      "size": 1743406,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/One/One-unsigned.ipa",
       "minOSVersion": "16.0"
     },
@@ -440,17 +440,17 @@
       "tintColor": "#1E8FC7",
       "versions": [
         {
-          "version": "0.9.40",
-          "date": "2026-12-04T19:39:34Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.40\n\nSee what a restore would change before you run it, restores that no longer give up when the app keeps writing, backups of App Groups that move between devices, three more Shortcuts actions, and a crash report in the Log.\n\n## New\n\n- **Compare a backup with the current data:** the **Restore …?** question has a new button, **Compare with Current Data…**. It lists what changed, was deleted or is new since the backup, so you see what the restore replaces, brings back and removes. It works for apps and App Groups.\n  - Nothing is changed by comparing. **Restore…** on that screen leads back to the restore question.\n  - The screen shows the first 300 items of each list; the Log gets all of them.\n  - A backup made before 0.9.31 has no file list, so comparing it takes longer: its files are read first.\n- **Share any backup:** with more than one backup of an app or App Group, **Share a Backup… (n)** asks which one to share. Before, only the latest could be shared.\n- **Import as Backup for App Groups:** a group's menu (**Apps** → tap an app → **App Groups… (n)** → the group) now has **Import as Backup…**. It takes a group backup shared from WQ Files, as its ZIP or as the unpacked folder, so App Group data can move to another device like app data.\n- **Three more Shortcuts actions** (thirteen in total):\n  - **Back Up App Group** takes a group identifier and gives the backup folder.\n  - **List App Backups** takes an app's bundle ID or a group identifier and gives its backup folders, newest first. It only reads, so it works without **Allow Shortcuts to Change Files**.\n  - **Restore App Backup** takes a backup folder and restores it into its app or App Group. It does not ask, so use it with care: the current data is backed up first and put back if anything fails, as in the app. A backup that is unverified or was changed after it was made is refused; restore those in WQ Files.\n- **Crash report in the Log:** if WQ Files crashes, the next start says so and puts a report into the Log: the exception or signal, the stack, and for an exception the last Log lines before it. Nothing is sent anywhere. If you report a crash, please share the Log.\n\n## Fixed\n\n- **Restore failed when the app kept writing:** before a restore, WQ Files copies the app's current data so it can be put back. If a file changed during that copy, the restore stopped with \"The source changed while it was being copied\". This happened most right after an app was installed or opened (reported for TikTok after a reinstall).\n  - The copy is now tried up to three times, a few seconds apart.\n  - If the data still changes, nothing is touched and WQ Files asks: **Try Again** after closing the app, or **Restore Anyway**. With **Restore Anyway** the copy of the current data is taken as it is; a file being written at that moment may be incomplete in it. Such a copy is labelled \"taken while the app was writing\".\n  - **Back Up Data** stays strict: a backup you make yourself is only saved when nothing changed while it was copied. It also retries three times, and then says to close the app.\n- **Crash in Apps with Show → Backed Up:** pulling down to refresh could crash the app. The Backed Up list also emptied and filled again after every rescan; it now keeps its rows. Not yet confirmed by the reporter: if it still crashes, the new crash report in the Log will say where.\n- **iPad: text hidden under the tab bar:** on an iPad the tab bar floats at the top and covered the line \"Last scanned … · Pull to refresh\" on **Apps** and **Cache Cleaner**. The line is now shown in the list there. The file viewers can still have a line under the tab bar on an iPad.\n- **Import as Backup took an App Group backup for app data:** an app's **Import as Backup…** accepted a group backup whose files include a `Library` folder and would have saved the group's files as the app's data. It is refused now, with a note to import it in the group instead.\n\n## Changed\n\n- **Faster size measuring:** the Apps list, the Cache Cleaner, **Show Folder Sizes** and App Group sizes now read the names, types and sizes of a folder's entries in one call instead of one call per file. On a large folder tree this took about two thirds of the time in a test on a Mac. On an iPad with 241 apps the Apps list was measured in about 4 seconds; there is no measurement of the old code on the same device to compare with.\n- **Sideloadly:** it adds the App Group when it signs with a paid developer account; with a free Apple ID it may not. The README and the source description say so now.\n\n## Known issue\n\n- **Import as Backup → Folder** does nothing when WQ Files was installed directly over USB with `ios-deploy` or `ideviceinstaller`: iOS then doesn't hand the picked folder back to the app ([#72](https://github.com/kolbicz/WQFiles/issues/72), found by truongtv22 on iOS 27.2.1). Install with AltStore, SideStore or another tool from [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) instead, or zip the folder and pick the ZIP with **File**. See [Troubleshooting](https://github.com/kolbicz/WQFiles#troubleshooting).\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Translations: iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to everyone who reported the restore failures and the crash, and sent screenshots. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `c5619cf603edf8874ff43bcca2ce486e8e0609292265b7c7f7ff4a44df33a6f5`",
+          "version": "0.9.50",
+          "date": "2026-12-07T19:05:23Z",
+          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.50\n\nFolder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files, and restores that go through when you chose Restore Anyway.\n\n> [!IMPORTANT]\n> **Shortcuts that read files stop working until you turn on a new switch.** List Folder, Get File and List App Backups now need **Allow Shortcuts to Read Files** in Settings, which is off. Copy and Move need it too, together with **Allow Shortcuts to Change Files**. Shortcuts that only clean caches, back up or restore are not affected.\n\n## New\n\n- **30 new languages:** Bengali, Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Filipino, Finnish, French, Greek, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Latvian, Lithuanian, Malay, Norwegian, Persian, Romanian, Serbian, Slovak, Slovenian, Swedish, Tamil, Ukrainian and Urdu, by Mr3242-Scripter ([#84](https://github.com/kolbicz/WQFiles/pull/84)). WQ Files now comes in 44 languages; pick one in **Settings → Language**.\n- **Shortcuts actions in your language:** the names, descriptions and summaries of WQ Files' actions in the Shortcuts app are translated now. Before, they were always in English.\n- **Allow Shortcuts to Read Files:** a new switch in Settings, off by default ([#85](https://github.com/kolbicz/WQFiles/issues/85)). Up to 0.9.40, any shortcut could list folders and get files from any app's data without asking. A shortcut that can read files can also send them anywhere, so turn it on only if you run shortcuts you trust.\n- **Guide: clean caches with Shortcuts:** a [step-by-step guide](https://github.com/kolbicz/WQFiles/blob/main/docs/clean-caches-with-shortcuts.md) to a shortcut that cleans the caches of the apps you choose, with one tap or every night.\n\n## Fixed\n\n- **\"Size unavailable\" for some apps:** since 0.9.40, some apps (reported for Alipay) and folders showed no size. The faster way of measuring from 0.9.40 fails on some folders; WQ Files now measures those the old way instead of giving up.\n- **Folder sizes after a change:** after deleting, moving or saving in a folder, a measurement that was still running could put the old size back.\n- **Restore Anyway could still fail:** if the app kept writing to a folder during the restore, the restore stopped even after you chose **Restore Anyway**. It now goes through, and so does putting your data back if the restore fails. The folder list is read again for each attempt, so a folder the app creates in the meantime no longer fails them all.\n- **Compare with Current Data** missed folders that the backup doesn't have and the restore empties. They are listed as new now.\n- **Shortcuts could change WQ Files' own files:** changing actions now work only in WQ Files' Documents, not in its other folders. A file moved into its `tmp` was removed at the next start, even with **Allow Deleting** off.\n- **Unsaved changes:** tapping the selected tab while an editor had unsaved changes left without asking. It asks now.\n- **Media playback** could close an unrelated file after a video or audio file failed to open.\n- **Wi-Fi Sharing** pages use the language picked in WQ Files and are laid out right to left in Arabic, Hebrew, Persian and Urdu.\n- **Delete backups:** the message when deleting several backups reads correctly for any number, in every language.\n\n## Changed\n\n- **README:** the Tools section has an overview table and a part for each tool.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Shortcuts read switch: Earth10514TW. Translations: Mr3242-Scripter (30 languages), iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to everyone who reported the missing sizes. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `76ac1bd659c9f110207a5be352b7e670d579fd4b721c80a40dc9d182782e7b69`",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
-          "size": 2411848,
+          "size": 3618141,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.40",
-      "versionDate": "2026-12-04T19:39:34Z",
-      "size": 2411848,
+      "version": "0.9.50",
+      "versionDate": "2026-12-07T19:05:23Z",
+      "size": 3618141,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
       "minOSVersion": "26.0"
     },
@@ -481,26 +481,92 @@
   ],
   "news": [
     {
-      "appID": "me.rrmm.douduo",
-      "title": "DouDuo 2.1.1 · 06 Dec 2026",
-      "identifier": "DouDuo-release-v2.1.1",
-      "caption": "DouDuo 2.1.1 is available.",
-      "date": "2026-12-06T18:53:29Z",
-      "tintColor": "#FE2C55",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.1.1"
-    },
-    {
       "appID": "com.hghubx.app",
-      "title": "HGhubX 3.5.7 · 06 Dec 2026",
-      "identifier": "HGhubX-release-v3.5.7",
-      "caption": "HGhubX 3.5.7 is available.",
-      "date": "2026-12-06T17:36:13Z",
+      "title": "HGhubX 3.6.5 · 08 Dec 2026",
+      "identifier": "HGhubX-release-v3.6.5",
+      "caption": "HGhubX 3.6.5 is available.",
+      "date": "2026-12-08T10:25:59Z",
       "tintColor": "#60CDFF",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
       "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.5.7"
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.6.5"
+    },
+    {
+      "appID": "me.rrmm.douduo",
+      "title": "DouDuo 2.2.0 · 08 Dec 2026",
+      "identifier": "DouDuo-release-v2.2.0",
+      "caption": "DouDuo 2.2.0 is available.",
+      "date": "2026-12-08T08:26:06Z",
+      "tintColor": "#FE2C55",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.2.0"
+    },
+    {
+      "appID": "me.rrmm.hongguo",
+      "title": "GuoDuo 1.2.0 · 08 Dec 2026",
+      "identifier": "GuoDuo-release-v1.2.0",
+      "caption": "GuoDuo 1.2.0 is available.",
+      "date": "2026-12-08T07:42:45Z",
+      "tintColor": "#EE3B45",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.2.0"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "LiLite 1.0.68 · 08 Dec 2026",
+      "identifier": "LiLite-release-v1.0.68",
+      "caption": "LiLite 1.0.68 is available.",
+      "date": "2026-12-08T01:49:12Z",
+      "tintColor": "#3F8DF5",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.68"
+    },
+    {
+      "appID": "com.ios151.one",
+      "title": "One 2.0.0-24 · 07 Dec 2026",
+      "identifier": "One-release-v2.0.0-24",
+      "caption": "One 2.0.0-24 is available.",
+      "date": "2026-12-07T21:33:52Z",
+      "tintColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/One/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ios151/One-releases/releases/tag/v2.0.0-24"
+    },
+    {
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.50 · 07 Dec 2026",
+      "identifier": "WQ Files-release-v0.9.50",
+      "caption": "WQ Files 0.9.50 is available.",
+      "date": "2026-12-07T19:05:23Z",
+      "tintColor": "#1E8FC7",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.50"
+    },
+    {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.0.18-release · 07 Dec 2026",
+      "identifier": "i短剧-release-v1.0.18-release",
+      "caption": "i短剧 1.0.18-release is available.",
+      "date": "2026-12-07T08:37:50Z",
+      "tintColor": "#FA5371",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.18-release"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.0.9 · 06 Dec 2026",
+      "identifier": "APP-release-3.0.9",
+      "caption": "APP 3.0.9 is available.",
+      "date": "2026-12-06T21:53:18Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.0.9"
     },
     {
       "appID": "com.kdt.livecontainer",
@@ -514,50 +580,6 @@
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15-ultimate"
     },
     {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.66 · 06 Dec 2026",
-      "identifier": "LiLite-release-v1.0.66",
-      "caption": "LiLite 1.0.66 is available.",
-      "date": "2026-12-06T15:00:56Z",
-      "tintColor": "#3F8DF5",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
-      "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.66"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.0.8 · 06 Dec 2026",
-      "identifier": "APP-release-3.0.8",
-      "caption": "APP 3.0.8 is available.",
-      "date": "2026-12-06T10:06:00Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.0.8"
-    },
-    {
-      "appID": "com.local.STV",
-      "title": "i短剧 1.0.15-release · 06 Dec 2026",
-      "identifier": "i短剧-release-v1.0.15-release",
-      "caption": "i短剧 1.0.15-release is available.",
-      "date": "2026-12-06T08:59:51Z",
-      "tintColor": "#FA5371",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
-      "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.15-release"
-    },
-    {
-      "appID": "me.rrmm.hongguo",
-      "title": "GuoDuo 1.1.8 · 05 Dec 2026",
-      "identifier": "GuoDuo-release-v1.1.8",
-      "caption": "GuoDuo 1.1.8 is available.",
-      "date": "2026-12-05T20:24:48Z",
-      "tintColor": "#EE3B45",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.1.8"
-    },
-    {
       "appID": "wow.caicai.coda",
       "title": "Coda 0.1.5 · 05 Dec 2026",
       "identifier": "Coda-release-v0.1.5",
@@ -566,7 +588,7 @@
       "tintColor": "#EC4949",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Coda/images/news.png",
       "notify": true,
-      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.5"
+      "url": "https://github.com/Wow-CaiCai/Coda"
     },
     {
       "appID": "com.mori.downloader",
@@ -578,28 +600,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Mori/images/news.png",
       "notify": true,
       "url": "https://github.com/coflyn/Mori/releases/tag/v4.8.0"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.40 · 04 Dec 2026",
-      "identifier": "WQ Files-release-v0.9.40",
-      "caption": "WQ Files 0.9.40 is available.",
-      "date": "2026-12-04T19:39:34Z",
-      "tintColor": "#1E8FC7",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.40"
-    },
-    {
-      "appID": "com.ios151.one",
-      "title": "One 1.7.2-23 · 04 Dec 2026",
-      "identifier": "One-release-v1.7.2-23",
-      "caption": "One 1.7.2-23 is available.",
-      "date": "2026-12-04T17:49:08Z",
-      "tintColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/One/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ios151/One-releases/releases/tag/v1.7.2-23"
     },
     {
       "appID": "com.javdb6.com",
