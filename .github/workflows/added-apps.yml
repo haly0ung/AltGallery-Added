@@ -47,7 +47,10 @@ jobs:
       - name: Regenerate the added app sources
         run: |
           set -euo pipefail
-          for dir in apps/Gopeed apps/Cloudn apps/WQFiles apps/One apps/INSAV apps/Mori apps/Erosion-CN apps/Camlo apps/APP apps/iDuanJu apps/Qiongtu  added/HGhubX added/Coda added/LiLite added/RubyReel added/JavDB added/LiveContainer-Ultimate added/GuoDuo added/DouDuo; do
+          # added/Coda is frozen at 0.1.5: upstream deleted all releases
+          # (2026-12-08), so it is excluded from regen; its committed
+          # added/Coda/apps.json still merges below and the IPA is mirrored.
+          for dir in apps/Gopeed apps/Cloudn apps/WQFiles apps/One apps/INSAV apps/Mori apps/Erosion-CN apps/Camlo apps/APP apps/iDuanJu apps/Qiongtu  added/HGhubX added/LiLite added/RubyReel added/JavDB added/LiveContainer-Ultimate added/GuoDuo added/DouDuo; do
             echo "==> Updating $dir"
             (cd "$dir" && uvx altgen -c config.toml)
           done
