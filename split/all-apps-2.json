@@ -150,18 +150,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.1.8",
-          "date": "2026-12-07T16:28:35Z",
-          "localizedDescription": "### 优化\n\n- 番剧条目加速设为「镜像」时，详情、关联、角色、制作人员、剧集与日历等公开接口也改走镜像，不再只有热门与季度榜单走镜像；带登录状态的请求和镜像端要求应用签名的搜索、评论接口保持直连（[#52](https://github.com/LinkPass888/Kazumi-Swift/issues/52)）\n- 详情页保存封面时跟随「图片加速」设置，与列表、详情页的封面加载走同一条网络设置\n- 播放器进度条新增已缓冲区间，显示在轨道底色和已播放部分之间\n- 全屏顶栏在标题上方显示当前时间；标题过长时先截断，集数始终保留\n\n### 修复\n\n- 修复点击时容易误触拖动：点按不再被拖动抢走，拖动松手也不再补一次点击；加 24pt 方向锁定，斜向拖动不触发调节，起手那段距离不计入进度、亮度与音量，不足 1 秒的调整不提交\n- 修复拖动进度时进度条与时间标签不同步，以及进度条两端和 AniSkip 标记露角的问题\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
-          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
-          "size": 21469654,
+          "version": "3.1.9",
+          "date": "2026-12-08T09:08:42Z",
+          "localizedDescription": "### 新增\n\n- 新增多声道输出：片源带 5.1 / 7.1 声轨时保留原始声道布局，不再混成双声道。证书签名安装时把 bundle id（标识符）改为证书 id，或者直接用 AltStore 等自签，才能够使用耳机的空间音频\n\n### 优化\n\n- 超分辨率改用计算着色器，线条修复在相同档位下开销更低；效率档与质量档的含义不变\n- 重新分配解复用缓存：常规档前向缓存从 1500 MiB 降到 192 MiB，另给 64 MiB 后向缓存；低内存档前向缓存从 2 MiB 升到 16 MiB，后向 4 MiB。慢速源不再一停一停，也不容易撞 iOS 内存上限\n- 弹幕解析与渲染移出主线程，弹幕量大时拖动进度条和切换菜单不再卡顿；登录后注入 Cookie 改为并发写入，站点多时等待明显变短\n- 推荐页轮播卡片的尺寸在封面全部解码完之前按占位比例计算，不再随每张图加载完跳一次；占位比例调整为 3:4，定形时几乎看不出位移\n\n### 修复\n\n- 修复横屏退出全屏时先转竖屏再转回横屏的抖动：改为按退出那一刻的设备方向判断，设备竖着才转竖屏，横着或平放保持横屏；全屏期间开关方向锁定也能正确处理\n- 修复快速切集后被历史续播改回原来那一集\n- 修复弹幕在切换播放倍速时回跳抽搐\n- 修复结尾 5 秒内退出时历史进度被清零：历史页进度条和「已看完」状态恢复准确，下次起播仍从头开始\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
+          "size": 21430046,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.1.8",
-      "versionDate": "2026-12-07T16:28:35Z",
-      "size": 21469654,
-      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.8/Kazumi_ios_v3.1.8_no_sign.ipa",
+      "version": "3.1.9",
+      "versionDate": "2026-12-08T09:08:42Z",
+      "size": 21430046,
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.9/Kazumi_ios_v3.1.9_no_sign.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -270,18 +270,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.67",
-          "date": "2026-12-07T09:32:50Z",
-          "localizedDescription": "### 新功能\n\n- 接力（Handoff）：在 iPhone 上看的视频、番剧、竖屏视频或直播间，可以在 iPad 等另一台设备上从程序坞接着打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n- 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面接着是评论，视频照常播放。iPad 上仍是原地展开标题。\n- 设置 › 详情与播放控制 里加了两个开关：\n  - 「离开视频页时恢复亮度」：默认打开，和以前一样。关掉后，在画面上滑动调的亮度离开视频页后保持不变。\n  - 「界面保持竖屏」：默认关闭，只在手机上有。打开后侧躺时首页等页面不跟着转，全屏播放照常横过来。\n\n### 改进\n\n- 合集面板：正在播放的多 P 视频会把分 P 铺成网格，当前这一 P 高亮并滚到中间。标题里本来就带 P 号的，不再显示成「P1 【P1】…」。\n- 听视频：从视频切到听视频几乎立刻出声，从视频当前的位置接着播。\n- 顶栏渐变模糊：参照系统导航栏的柔和边缘重做。浅色下不再像盖了一层灰，深色下不再发黑。\n\n### 修复\n\n- 投币不再弹「非法访问」。投币需要账号完成过「我的 › 移动端授权」，没授权时会提示先去授权。\n- 非全屏播放时，选了字幕却不显示。\n- 扫一扫：扫电视、平板或第三方客户端的登录二维码后卡住，不跳确认页。\n- 换过应用图标后，再选「默认」换不回来。\n- UP 主空间：标签条固定在顶栏下时，顶栏和「主页 / 动态 / 投稿」之间不再夹着一道模糊横条。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
-          "size": 37003036,
+          "version": "1.0.68",
+          "date": "2026-12-08T01:49:12Z",
+          "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
+          "size": 37140992,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.67",
-      "versionDate": "2026-12-07T09:32:50Z",
-      "size": 37003036,
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
+      "version": "1.0.68",
+      "versionDate": "2026-12-08T01:49:12Z",
+      "size": 37140992,
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -560,6 +560,34 @@
       "minOSVersion": "26.0"
     },
     {
+      "name": "MetricMeasurement",
+      "bundleIdentifier": "com.research.metricmeasurement-poc",
+      "developerName": "abooodix0",
+      "subtitle": "CocoaTop-inspired iOS process monitor",
+      "localizedDescription": "A CocoaTop-inspired process monitor for iPhone, showing live device-wide CPU and RAM usage alongside process snapshots from performance traces. Inspect memory, CPU time, thread states, and I/O counters, and share the latest trace; requires iOS 26.0 or later.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MetricMeasurement/images/main.webp"
+      ],
+      "tintColor": "#90F0D0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-06T01:48:29Z",
+          "localizedDescription": "## Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
+          "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
+          "size": 1333733,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-06T01:48:29Z",
+      "size": 1333733,
+      "downloadURL": "https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
+      "minOSVersion": "26.0"
+    },
+    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -732,18 +760,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.0.3",
-          "date": "2026-10-18T18:19:33Z",
-          "localizedDescription": "## 🎉 Musly v2.0.3\n\n### 📦 Downloads\n\n**Android:**\n- `app-release.apk` (universal APK for all devices)\n\n**iOS:**\n- `musly-ios.ipa` (sideload with AltStore, Sideloadly, or similar — not signed, iOS 15.0+)\n\n**Windows:**\n- `musly-setup.exe` (setup installer, run to install Musly)\n- `musly-windows.zip` (portable version, extract and run)\n\n**macOS:**\n- `musly-macos.dmg` (drag Musly.app to Applications — not notarized)\n\n**Linux:**\n- `*.deb` (Debian, Ubuntu, Linux Mint)\n- `*.rpm` (Fedora, RHEL, openSUSE)\n- `*.pkg.tar.zst` (Arch Linux, Manjaro)\n- `*.AppImage` (Universal AppImage for any distro)\n- `*.flatpak` (Flatpak standalone bundle)\n- `*.snap` (Snap package)\n- `*.tar.gz` (portable standalone tarball)\n\n**Tizen Smart TV:**\n- `*.tpk` (Native version for Tizen 4.0+ / 2018 or newer TVs)\n\n### 📝 Changelog\nSee [CHANGELOG.md](https://github.com/dddevid/Musly/blob/master/CHANGELOG.md)\n\n### 🌍 Translations\nContribute translations at [Crowdin](https://crowdin.com/project/musly)",
-          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.0.3/musly-ios.ipa",
-          "size": 14317899,
+          "version": "2.1.0",
+          "date": "2026-12-08T16:59:41Z",
+          "localizedDescription": "## 🎉 Musly v2.1.0\n\n### 📦 Downloads\n\n**Android:**\n- `app-release.apk` (universal APK for all devices)\n\n**iOS:**\n- `musly-ios.ipa` (sideload with AltStore, Sideloadly, or similar — not signed, iOS 15.0+)\n\n**Windows:**\n- `musly-setup.exe` (setup installer, run to install Musly)\n- `musly-windows.zip` (portable version, extract and run)\n\n**macOS:**\n- `musly-macos.dmg` (drag Musly.app to Applications — not notarized)\n\n**Linux:**\n- `*.deb` (Debian, Ubuntu, Linux Mint)\n- `*.rpm` (Fedora, RHEL, openSUSE)\n- `*.pkg.tar.zst` (Arch Linux, Manjaro)\n- `*.AppImage` (Universal AppImage for any distro)\n- `*.flatpak` (Flatpak standalone bundle)\n- `*.snap` (Snap package)\n- `*.tar.gz` (portable standalone tarball)\n\n**Tizen Smart TV:**\n- `*.tpk` (Native version for Tizen 4.0+ / 2018 or newer TVs)\n\n### 📝 Changelog\nSee [CHANGELOG.md](https://github.com/dddevid/Musly/blob/master/CHANGELOG.md)\n\n### 🌍 Translations\nContribute translations at [Crowdin](https://crowdin.com/project/musly)",
+          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.1.0/musly-ios.ipa",
+          "size": 14410784,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "2.0.3",
-      "versionDate": "2026-10-18T18:19:33Z",
-      "size": 14317899,
-      "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.0.3/musly-ios.ipa",
+      "version": "2.1.0",
+      "versionDate": "2026-12-08T16:59:41Z",
+      "size": 14410784,
+      "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.1.0/musly-ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -935,18 +963,18 @@
       "category": "developer",
       "versions": [
         {
-          "version": "0.1.8",
-          "date": "2026-12-04T06:15:20Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.7...v0.1.8",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.8/Orca-iOS-v0.1.8-unsigned.ipa",
-          "size": 15340743,
+          "version": "0.1.10",
+          "date": "2026-12-08T17:12:32Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
+          "size": 15354937,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.1.8",
-      "versionDate": "2026-12-04T06:15:20Z",
-      "size": 15340743,
-      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.8/Orca-iOS-v0.1.8-unsigned.ipa",
+      "version": "0.1.10",
+      "versionDate": "2026-12-08T17:12:32Z",
+      "size": 15354937,
+      "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -1273,18 +1301,18 @@
       "category": "games",
       "versions": [
         {
-          "version": "1.3.0",
-          "date": "2026-11-25T06:52:08Z",
-          "localizedDescription": "## 谢谢大家\n说好的 1.3 来了。谢谢每一位在玩、在报 bug、在评论区出主意的朋友，这一版等得比较久，谢谢大家的耐心。\n\n1.3 最大的心血是两张古代大地图：大唐长安的「开元盛世」，和北宋汴京的「清明上河」——还有八百里水泊梁山。城墙、楼阁、路人、音乐、小报、小游戏，一样一样全是重新做的。\n\n**这个游戏属于每一位喜欢大富翁4的玩家：永远不收任何费用，也不做任何商业用途，大家尽管拿去玩、拿去分享。**\n\n- **想玩两张新地图，请下载这个页面的 1.3.0 安装包覆盖安装**，存档会保留（保险起见，可以先在「游戏设置 → 存档备份」导出一份）。游戏内更新到的是「1.3.0 simple」版：只有几 MB，不含这两张地图，其他功能（私服、联机等）跟完整版一样，可以和完整版的玩家一起玩。iPhone 要连私服，需要装 1.3.0 安装包。\n- **国内下载慢**：在国内提供下载需要备案，我个人没办法申请，建议挂梯子下载，或者等网盘版。\n- **遇到 bug 或小问题**：可以在 [Issues](https://github.com/iam567/rich4-renew-app/issues) 提交，也可以在 B 站 UP 主 **TrustBox**、**阿姆西_MC** 发布的大富翁4 重制版视频下面留言，各个评论区我都会看，能修的一定会修。\n\n祝大家玩得开心，梁山见！\n\n## v1.3 更新内容\n\n- **两张全新的古代大地图，都在「自制地图」里，音乐、界面、开场动画、小报和卦肆（新闻、命运）、路人全是自己的一套，钱也用「文」：**\n  - **开元盛世（大唐长安）**：贡院答题考状元、斗鸡场下注、驿站快马、博戏坊押大小、发配所，路上还有几十个「小事件」格子，踩上去随机前进后退。\n  - **清明上河（北宋汴京）**：城墙、虹桥、樊楼、大相国寺都立起来了。城外是水泊梁山——坐汴河漕运的船过去，打虎、射野猪、跟燕青摔跤、十字坡看碗，抽 108 张「梁山令」，凑齐一组好汉到聚义厅换奖励。\n  - 清明上河的企业各有各的用处：汴河漕运把人送上梁山，东京车坊收加油费，将作监帮你加盖，官窑卖瓷器，常平仓卖保险；当上董事长还有专属好处。\n- **新增「私服」：想自己架一台给朋友玩的人，可以下载「私服架设包」，一条命令装好。** 派对模式的「局域网房间」改成了「私服房间」，里面有局域网、连线私服和私服列表；输入房间码就会自动连到那台私服。私服可以有公告、活动报名、私信、介绍和横幅，掉线两分钟内回来座位还在。iPhone 要装 1.3 的安装包才能连私服。\n- **新增「游戏节奏」：慢节奏、原版、快节奏三种。** 慢节奏：物价涨得慢、过路费六折、周转不灵可以清算资产；快节奏：物价涨得快，房价地价 1.2 倍。排行榜只收原版节奏。\n- **所有股票都能自由买卖：** 企业的保留股份不用再走到那栋楼才能买，在股市就能直接按市价买；买不了的时候会写明原因。\n- **电脑版的存档改放在游戏目录里的 save 文件夹**（Windows 在 Rich4.exe 旁边，Mac 在「大富翁4」旁边），换电脑直接复制走；原来的存档第一次打开会自动复制过去。标题画面多了「回到桌面」。\n- 新增「状态条」：游戏画面右上角显示现在的状态，例如谁坐牢还剩几天、股市休市还剩几天，可以收起来。\n- 结果窗口：一次影响很多人或很多块地时，列成清单慢慢滚动，相同的合并成一行，镜头不再一个个跑。\n- 冬眠的人轮到时只弹一条消息，镜头不再切过去。\n- 地狱难度：研究所做的道具在商店里变灰，点一下老板会说明不能卖。\n- 嫁祸卡可以再嫁祸：被嫁祸的人可以用自己的免罪卡或嫁祸卡，直到有人没有为止。飞弹、核弹炸到旅馆，里面的客人也会受伤住院。\n- 新闻、命运送的道具，只会是商店里买得到的。\n- 大富豪模式：卡片改成全国共用一池，商店没有常备卡片了。\n- 修正：有些新闻的结果写成「undefined 的 12 支股票」。\n- 修正：创作乐园的地图说明太长时，按钮被挤出画面。\n- 修正：很旧的安卓系统和部分电视停在绿色画面打不开（需要装 1.3 的安装包）。\n- 修正：iPhone 上连点屏幕下方会退回主屏幕；现在要滑两次才会退出。\n- 修正：简体显示里「著称」「毕昇」等字。\n- 1.3 只能和 1.3 的玩家一起玩派对模式。存档可以直接沿用。\n\n### v1.2.5（2026-11-17，游戏内更新）\n- 修正：抢夺卡现在是「用抢夺卡换对方一张卡」。卡片栏满了也不会再要你丢掉一张；抢到对方的抢夺卡，自己手里会留下一张（以前地狱难度下两边的抢夺卡都会不见）。派对模式里有旧版本的玩家一起玩时，按旧规则进行。\n- **新增：排行榜「总榜」。** 地图那一排最前面多了「总榜」，所有地图一起排名，每个成绩下面标出是在哪张地图打的。\n- 星座主题、武侠主题、恐龙主题、城市主题四张地图，名字改成「星座」「武侠」「恐龙」「城市」。\n- 自建地图的物件重新分类：地面、道路、格子、地标、建筑、植被、装饰，地标按洲分，建筑、植被、装饰也各有小分类；原版八张地图里的房子、商店、公园、地标也都可以拿来用了。\n\n## 安装\n- 安卓手机：下载 `rich4-1.3.0.apk`，在手机上打开安装（第一次要允许「安装未知来源的应用」）。\n- 安卓电视／电视盒子：下载 `rich4-1.3.0-androidtv.apk` 安装，桌面上会出现「大富翁4 TV」；用遥控器或手柄玩。手机版的 apk 也能装在电视上（两个是同一个 App，装一个就好）。\n- iPhone：`rich4-1.3.0-unsigned.ipa` 是未签名的安装包，需要自己签名后安装。\n- Windows：下载 `rich4-1.3.0-windows.zip`，解压后打开 `Rich4` 文件夹，双击 `Rich4.exe`。第一次打开如果出现「Windows 已保护你的电脑」，点「更多信息 → 仍要执行」。开局域网房间时如果防火墙询问，请选「允许」。存档在 `Rich4` 文件夹里的 `save`。\n- Windows 7 / 8：下载 `rich4-1.3.0-win7.zip`，用法和上面的 Windows 版一样。Windows 10、11 请用上面的 Windows 版。\n- Mac：下载 `rich4-1.3.0-mac.dmg`，打开后把「大富翁4」拖进「应用程序」（Intel 和 M 芯片都能用）。第一次打开请在「应用程序」里对它按右键 →「打开」。\n- 想自己架私服：下载 `rich4-server.zip`，里面有架设说明（README.md）。\n\n装新版会保留原来的存档。",
-          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.3.0/rich4-1.3.0-unsigned.ipa",
-          "size": 1698625747,
+          "version": "1.4.2",
+          "date": "2026-12-08T15:01:47Z",
+          "localizedDescription": "## 1.4.2 改了什么\n- **先说声抱歉：今天下午的 1.4 更新得比较匆忙，没有仔细检查，出了不少 bug，所以当天临时连着更新了两个版本（1.4.1、1.4.2）。给大家添麻烦了。**\n- **盛世起航：所有船都在海上时，每月 1 号不再弹出银行结算。** 电脑的船不留存款，那张榜除了自己全是 0，没有意义；10% 利息照发，有存款时会有一行「钱庄结息」提示。\n- **修正（1.4.1）：大富翁城赌馆里，扑克牌是一片白，筹码、牌背和按钮的图也没显示。**\n- 这个页面的六个安装包都是 1.4.2，其他内容和 1.4.0 一样。\n- **已经装了 1.4.0、1.4.1 的不用重新下载**：打开游戏，在标题画面点「更新」就是 1.4.2（只下载几 MB）。\n- 1.4.2 可以和 1.4.0、1.4.1 一起玩派对模式。\n\n## 谢谢大家\n1.4 来了。谢谢每一位在玩、在报 bug、在评论区出主意的朋友。\n\n这一版两件大事：\n\n- **新地图「盛世起航」**：大明永乐年间，从南京出发下西洋。这次不买地，改跑船——34 个港口低买高卖，找村庄、当村长、闯关口，第一艘绕完一圈回到南京的船获胜。\n- **大富翁城重做**：整座城只剩赌。拉霸机、轮盘、骰宝、比大小，加上牛牛、21 点、百家乐、德州扑克、炸金花五种赌馆，馆主是真人时可以亲自坐庄。\n\n**这个游戏属于每一位喜欢大富翁4的玩家：永远不收任何费用，也不做任何商业用途，大家尽管拿去玩、拿去分享。**\n\n- **想玩「盛世起航」，请下载这个页面的 1.4.2 安装包覆盖安装**，存档会保留（保险起见，可以先在「游戏设置 → 存档备份」导出一份）。\n- **国内下载慢**：在国内提供下载需要备案，我个人没办法申请，建议挂梯子下载，或者等网盘版。\n- **遇到 bug 或小问题**：可以在 [Issues](https://github.com/iam567/rich4-renew-app/issues) 提交，也可以在 B 站 UP 主 **TrustBox**、**阿姆西_MC** 发布的大富翁4 重制版视频下面留言，各个评论区我都会看，能修的一定会修。\n\n祝大家玩得开心，一路顺风！\n\n## v1.4 更新内容\n\n- **新地图「盛世起航」（大明，郑和下西洋），在「自制地图」里：海商版的大富翁。** 所有人第一天就在南京港的船上，掷骰子沿航线出海：\n  - 34 个港口各有特产，低买高卖跑商赚钱；港口里有交易所、船坞（换船、升级）、钱庄、道具店、行会（接航线任务）。\n  - 沿岸有村庄和发现物，第一个找到的人当村长，可以把村子建成度假村、购物中心或船商渡口。\n  - 海上有海难、要你做选择的遭遇、塘报、游荡的船，还有掌舵过礁石等 4 个小游戏。\n  - 攒声望、买通关文书，解锁西洋关、西域关、东非关；最后在长崎关查验——关口全部解锁、声望 500、总资产 100 万、特产 5 种、到过麻林——第一艘回到南京的船获胜。\n  - 自己的一套界面、场所图、音乐和开场动画。可以 1 个人玩（一个人时村子只能建船商渡口），也可以派对模式、即时制。\n- **大富翁城重做：整座城都是赌。** 银行、命运、新闻、点券、医院、监狱全部拿掉，没有卡片、道具和股票。\n  - 四种格子游戏，对电脑庄家：拉霸机、轮盘、骰宝、比大小。赢的钱从所有人的存款（公共奖池）里出，输的钱进公共奖池；存款锁住不能取。\n  - 拉霸机：五轴 20 条线，图案是游戏里的人物；有免费游戏、财神降临、集元宝转福神转盘、聚宝盆、开宝箱，还有 MINI / MINOR / MAJOR / GRAND 大奖。可以手动一局一局转，也可以开「自动」后回到地图，它在小窗里自己转。有人中大奖，所有人都会看到恭喜画面。\n  - 五种赌馆：牛牛馆、21 点馆、百家乐馆、德州扑克馆、炸金花馆（牛牛馆、炸金花馆是新的，换掉了轮盘馆、骰宝馆）。每种牌有自己的一套扑克牌和豪华牌桌，发牌、翻牌、咪牌、摔牌都有动作和声音。\n  - 买地、盖馆、升级都免费；门票取消，改成「水钱」：在别人的馆里赢了钱，馆主抽两成。钱不够也能下注，输了只扣现金，现金不够就破产。\n  - 馆主是真人时，由馆主自己当庄家操作（开局、要牌、开牌或认输）；派对模式里其他人和围观的人能实时看牌局。\n  - 右上角有「牌局记录」；百家乐有路单。\n  - 大富翁城不能用即时制。\n- 自建地图：大型用地可以从十种建筑里挑五种（原版五种，加上大富翁城的五种赌馆）。\n- 电脑去提款机时会留够买地的现金，不再把钱都存进银行、走到地上买不起。\n- 新闻、命运、遭遇的结果牌多停 1 秒；确认框挪到地图中间偏下，不挡人物。\n- 新出现的提问框在最初一瞬间不接受点击，连点两下不会再误选。\n- 派对模式：头顶的称号不再挡住 GO 按钮。\n- 大富豪模式：小财神、小穷神发钱扣钱改成一个窗口列出，不再一个人弹一次。\n- 修正：武侠地图的除夕送卡，不同设备可能落在不同的日子。\n- 排行榜加强了成绩核实；电脑版关闭了调试入口。\n- 安装包约 1.5 GB。1.4 只能和 1.4 的玩家一起玩派对模式。存档可以直接沿用。\n\n### v1.3.3（2026-11-28，游戏内更新）\n- 修正：自订规则关掉股市后，地狱难度的电脑还会买卖股票。\n- 开元盛世、清明上河的贡院答题：整列都能点选答案，不用对准文字（以前点在两列中间没反应，像是卡住了）。\n- 1.3.3 可以和 1.3.0～1.3.2 一起玩派对模式；房间里有旧版本时，地狱电脑照旧版本的方式行动。\n\n### v1.3.2（2026-11-28，游戏内更新）\n- **派对模式一个人也能直接开局：** 房间里只有你时，选了「电脑补位」（补满 4 人或 8 人）就能马上和电脑开始，不用再等朋友；朋友之后用房间码进来，会接手一台电脑继续玩。\n- 派对房间界面整理：设置名称统一样式，窄屏手机不再一项占两行，整页一屏放得下；「追加玩法」和「自订规则」并排成一行。\n- 协同作战时不再显示「途中加入」那一行，说明文字改短。\n- 1.3.2 和 1.3.1、1.3.0 可以一起玩派对模式。\n\n### v1.3.1（2026-11-28，游戏内更新）\n- **从这个版本起，在线更新连不上时，会自动改从你连过的私服下载更新。** 更新内容都有签名，私服改不了；私服主人可以在管理页关掉「帮玩家转发游戏更新」。\n- **新增「协同作战」（派对模式）：所有玩家一队，对上电脑一队。** 房间码下面切换「普通作战 / 协同作战」，电脑放几台由房主选（最多 8 人），一个人也能开。队友之间不收过路费、不能用害人的卡片道具；快破产时队友可以送钱救人。一队全部破产另一队获胜，到期或投票结算时比两队总资产。电脑那一队会联手对付玩家。\n- **新增「自订规则」：** 新游戏和派对建房都有，可以让指定的卡片、道具、神仙、宝箱、股票整局不出现（电脑也没有），还能关掉股市、道具店、银行贷款、黑市或让银行周末休息。被关掉的股票，它的公司格子路过就是空白格。改了任何一项，那一局不上排行榜。\n- **派对模式可以投票结算：** 玩不下去时发起「立即结算」或「10 天后结算」，过半同意就按总资产出结果。\n- 股票：停在公司格子用原价认购，每家公司一局最多卖 2000 股，卖完只能去股市买。\n- 派对选「电脑补满」时，电脑的角色改成随机，金贝贝、糖糖、乌咪、小丹尼也会出现了。\n- 新游戏的「我的地图」一页最多 8 张，左右翻页，不再把选角色挤出画面。\n- 电脑版记住上次选的全屏或窗口，下次打开自动恢复。\n- 1.3.1 和 1.3.0 可以一起玩派对模式；房间里有 1.3.0 的玩家时，协同作战、自订规则、投票结算不能用。\n\n## 安装\n- 安卓手机：下载 `rich4-1.4.2.apk`，在手机上打开安装（第一次要允许「安装未知来源的应用」）。\n- 安卓电视／电视盒子：下载 `rich4-1.4.2-androidtv.apk` 安装，桌面上会出现「大富翁4 TV」；用遥控器或手柄玩。手机版的 apk 也能装在电视上（两个是同一个 App，装一个就好）。\n- iPhone：`rich4-1.4.2-unsigned.ipa` 是未签名的安装包，需要自己签名后安装。\n- Windows：下载 `rich4-1.4.2-windows.zip`，解压后打开 `Rich4` 文件夹，双击 `Rich4.exe`。第一次打开如果出现「Windows 已保护你的电脑」，点「更多信息 → 仍要执行」。开局域网房间时如果防火墙询问，请选「允许」。存档在 `Rich4` 文件夹里的 `save`。\n- Windows 7 / 8：下载 `rich4-1.4.2-win7.zip`，用法和上面的 Windows 版一样。Windows 10、11 请用上面的 Windows 版。\n- Mac：下载 `rich4-1.4.2-mac.dmg`，打开后把「大富翁4」拖进「应用程序」（Intel 和 M 芯片都能用）。第一次打开请在「应用程序」里对它按右键 →「打开」。\n- 想自己架私服：下载 `rich4-server.zip`，里面有架设说明（README.md）。\n\n装新版会保留原来的存档。",
+          "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa",
+          "size": 1544522042,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.3.0",
-      "versionDate": "2026-11-25T06:52:08Z",
-      "size": 1698625747,
-      "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.3.0/rich4-1.3.0-unsigned.ipa",
+      "version": "1.4.2",
+      "versionDate": "2026-12-08T15:01:47Z",
+      "size": 1544522042,
+      "downloadURL": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -1495,36 +1523,6 @@
       "size": 92284015,
       "downloadURL": "https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
       "minOSVersion": "18.0"
-    },
-    {
-      "name": "Simple Live",
-      "bundleIdentifier": "com.xycz.simple-live",
-      "developerName": "June6699",
-      "subtitle": "支持弹幕与 IPTV 的开源多平台直播聚合播放器",
-      "localizedDescription": "简简单单的看直播（Simple Live）是一款使用 Flutter 开发的开源多平台直播聚合播放器，支持虎牙、斗鱼、哔哩哔哩、抖音、快手等平台的直播与弹幕，并内置公开的 IPTV 直播源。支持关注、标签、历史与弹幕屏蔽词，配置可导入导出，并可通过房间服务、局域网或 WebDAV 同步。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/category.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/settings.webp"
-      ],
-      "tintColor": "#24A7EB",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.13.4",
-          "date": "2026-11-29T09:34:13Z",
-          "localizedDescription": "# Simple Live v1.13.4 更新速览\r\n\r\n更新日期：2026-11-29\r\n\r\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\r\n\r\n追加更新：移动端IPTV无法全屏问题。\r\n\r\n## IPTV 功能全面升级\r\n> [!IMPORTANT]\r\n> \r\n> 注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\r\n> 另外你可以自定义/自建你自己的IP源.\r\n\r\n- 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\r\n- 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\r\n- 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。\r\n- 修复横向选择条无法滑动问题，全平台支持手动滚动，选中项自动平滑居中，桌面端适配鼠标滚轮与拖动。\r\n- 完整保留源作者公告、赞助频道与官方提示，文档标注所有源作者、项目地址与版权声明；自动兼容系统代理。\r\n- 保留频道搜索、收藏、上下切台、配置备份等原有能力。\r\n- 修复双击全屏失效，桌面端仅顶部栏可拖动窗口，播放器手势正常；全链路展示频道所属源名称。\r\n- 央视频道、卫视频道固定置顶，打开即可看到核心央视频道；新增支持自定义命名的用户自建源，账号管理统一管理。\r\n- 跨启用源同名频道自动聚合，每个频道明确列出所有支持的具体源名称与线路数，彻底移除模糊源表述。\r\n- 播放器支持无缝线路切换，内置线路选择列表；完整对齐普通直播控件，包含音量调节、上下切台、完整手势与控制栏。\r\n- 账号管理页展示每个源全部镜像实际链接，支持一键复制；频道页新增手动刷新入口。\r\n- IPTV收藏支持远程同步，可完整还原到对应源的对应频道，支持覆盖/合并导入。\r\n\r\n## 自定义分区管理（社区贡献）\r\n\r\n- 分类页新增自定义分区：直播间链接、分享口令、分区网页链接或手动填写均可添加，抖音分区 ID 自动规范化。\r\n- 分类顶部聚合「自定义分区」分组，支持置顶、编辑、删除与 JSON 导入导出；直播间、子分区页可一键固定当前分区。\r\n- 接入配置包备份与 WebDAV 同步（「同步自定义分区」开关，默认开启）；无图标分区显示关键词绘制的默认图标。\r\n- TV 端分类页同步展示；修复抖音、斗鱼分区识别的接口兼容问题（PR #175，感谢 @unifan）。\r\n- 分区解析加固：抖音分区 ID 须为纯数字、B 站分区链接校验路径合法性，异常输入不再误识别。\r\n\r\n## IPTV 播放稳定性与加载速度\r\n\r\n- 修复 Windows 端 IPTV 频道页顶部出现灰色条块的问题（刷新按钮提示缺少响应式数据依赖导致页面异常）。\r\n- 播放失败或反复缓冲自动切换同频道下一条可用线路，全部线路不可用才提示；TV 端补齐缓冲自动重试。\r\n- 多源并行拉取，首次加载耗时降为最慢单源；频道数据本地缓存，冷启动秒开，源站全部不可达时沿用上次缓存不白屏。\r\n- 线路状态检测结果缓存并去重，进页不再大量重复探测；镜像源重复线路不再重复展示。\r\n- 音量增强开关对 IPTV 生效（最高 300%）；切台优先使用上次手动选择的线路源，线路弹窗显示红黄绿状态。\r\n- 播放器先开播后加载节目单（EPG），加载失败有明确提示；XMLTV 时间解析容错，坏节目不再拖垮整份节目单。\r\n- 修复分组排序比较器不自洽的问题，分组排序结果更稳定。\r\n\r\n## 主页底栏与平台标签显隐（社区贡献）\r\n\r\n- 「主页设置」每行新增显示开关，底栏入口与平台标签均可单独隐藏，排序与显隐即时生效，无需重启。\r\n- 「我的」固定可见，平台至少保留一个（隐藏最后一个时弹窗提示），异常配置自动恢复；隐藏仅作用于首页/分类/搜索，关注页不受影响。\r\n- 排序键跨版本兼容：降级回旧版本不再出现启动灰屏崩溃，降级期间在旧版本里调整过的顺序重新升级后自动保留（PR #176，感谢 @zhonglixun）。\r\n\r\n## 移动端显示适配\r\n\r\n- 修正可能截短 Pixel 等挖孔屏顶部安全区域的兼容处理，保留系统真实的状态栏、导航栏及横屏挖孔区域。\r\n- 设置 → 外观设置，新增顶部、底部额外留白，各 0–80dp，默认 0，支持一键恢复自动。\r\n- 调整只保存在本设备，不随备份或同步迁移；普通页面生效，全屏、画中画及小窗单独处理。\r\n- 修正窄屏手机看不到全屏按钮的问题，按宽度收纳播放器次要操作，保留全屏入口。\r\n- 直播间「更多」菜单支持滚动，修复 Windows 小窗口下末尾项目不可见的问题（discussion #170）。\r\n\r\n## 关注页筛选与操作\r\n\r\n- 关注列表下滚后显示「回到顶部」按钮，保留现有筛选面板与状态提示。\r\n- 标签/分组筛选面板改为随列表滚动的自适应头部，支持折叠并记忆；切换筛选后自动回到顶部（PR #173）。\r\n- 筛选条保留「仅显示开播」「进页自动刷新」一键关闭入口；面板默认展开，主动收起后记忆。\r\n\r\n## 直播间入口与菜单\r\n\r\n- 桌面竖屏保留悬浮「更多」入口，横屏展开侧栏时按钮内嵌到侧栏标题栏；弹层限高 85% 可滚动。\r\n- 播放器播放设置与紧凑操作改用 tune 图标，避免与「更多」图标混淆。\r\n\r\n## 平板横屏灰屏修复\r\n\r\n- 修复平板/大屏横屏（短边 ≥600dp）进入直播间整页灰屏的问题（issue #174）：布局响应式组件在 Android 上未订阅数据源导致构建中断，release 表现为灰色空白。\r\n- 1.13.3 正常，属本版播放器重构引入的回归；手机竖屏与桌面端不受影响。\r\n\r\n## 快速切房与播放兼容性\r\n\r\n- 修复 Windows 端窗口已最大化时进入直播间全屏出现空边、以及退出全屏后取消最大化回不到原窗口尺寸的问题；IPTV 播放页全屏行为与普通直播间对齐。\r\n- Android 优化旧播放器释放与新房间启动的交接，处理迟到请求、清理异常和字幕收尾，异常等待时给出重试提示。\r\n- Windows「硬件解码」与新增的「视频渲染加速」可分别调整；关闭硬解后真正使用软件解码，重新进入直播间后生效。\r\n- Windows GPU 偏好改为通用显卡说明，AMD、NVIDIA、Intel 均适用，修改偏好后需完全重启应用。\r\n- 播放信息和日志补充解码、渲染设置及播放器生命周期诊断。\r\n\r\n## 探活体系升级\r\n\r\n- 线路探活结果持久化：重启后红绿灯与线路排序直接暖启动，不再全部退回灰色「检测中」；存储容量4000条按最旧淘汰。\r\n- 差异化重验：绿/黄线路30分钟内不重复探测，红色失效线路10分钟即复核，探测资源集中在最需要的地方。\r\n- 探测并发从5提升到10，单轮500条线路的反馈时间减半。\r\n- 探活胶囊改为渲染时按最新探活实时排序（绿前黄中红后），修复线路排序在列表上不生效的显示问题；同源多线路序号按当前显示顺序分配。\r\n- 主App搜索框移入AppBar：点放大镜后标题变为搜索输入框，去掉占据整行的灰色搜索条。\r\n\r\n## IPTV 频道排序与交互优化\r\n\r\n- 频道列表排序算法升级：频道层级（央视/卫视/其他）→ 可用性（可用>未探测>全失败，可用数降序）→ CCTV编号 → 名称；探测结果到达时频道与线路两级动态重排，可用多的频道和线路实时靠前。\r\n- 手动刷新改为建议制：按钮始终可点，当日已刷新过时弹确认提示（提示今日更新时间与源站压力），坚持即刷新，不再置灰拦截。\r\n- 桌面端鼠标滚轮可直接横向滚动分组/来源/标签选择条；TV-Windows 同样生效。\r\n- 频道页头部选择区加底色与底部分隔线，滚动内容不再从选择条缝隙透出。\r\n- 收藏模式新增退出按钮；收藏匹配改为任意线路，线路重排后星标不再丢失、同频道不会重复收藏多条。\r\n- 线路选择弹窗展示完整地址，区分同源多条容灾线路。\r\n\r\n## IPTV 源扩容与选源刷新\r\n\r\n- 预置源扩容至 11 个（新增 fanmingming 咪咕/IPv6、hujingguang 实时、zhi35 聚合、hacks.tools 日更、xisohi 全量、iptv-org 国际源），镜像兜底链换为 ghfast.top。\r\n- 刷新可选部分源并记忆选择，未选中源沿用上次结果；聚合缓存按自然日失效，当日刷新后按钮置灰。\r\n- 频道页按分组/按来源双维度浏览；探活胶囊美化并显示可用线路数；线路列表标注延迟；起播自动寻优。\r\n- 自定义源添加三重校验（格式/查重/实拉测试），TV 端新增直播源管理页并修复首页 IPTV 入口。\r\n\r\n## 抖音画质修复\r\n\r\n- 游客态「假原画」自动隐藏：2026-11 改版后游客最高档（原画/蓝光）直链实为 720p 超清流改名，现按实际流标识识别并去虚标，画质列表按真实内容展示，全平台生效。\r\n- 配置抖音 Cookie 后取流携带登录态：真原画（or4 独立流）与「高清」档解锁；登录态请求失败自动回退匿名 ttwid。",
-          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
-          "size": 31996317,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "version": "1.13.4",
-      "versionDate": "2026-11-29T09:34:13Z",
-      "size": 31996317,
-      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
-      "minOSVersion": "13.0"
     }
   ],
   "news": []
