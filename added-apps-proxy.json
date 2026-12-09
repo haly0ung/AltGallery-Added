@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.1.0",
-          "date": "2026-12-08T18:20:22Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：进入和弹出灵动岛UI效果\r\n2.改进：签名页-签名历史，多选\r\n\r\n```",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.1.0.ipa",
-          "size": 68041200,
+          "version": "3.1.1",
+          "date": "2026-12-09T19:58:44Z",
+          "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n```js\r\n\r\n1.下载：重写分段下载的功能。（速度自动均衡；选项为 8/16/32 三档，避免选错了。）\r\n\r\n2.灵动岛的动画：删除操作“吸入灵动岛”效果（下载任务、搜索历史、TF 账号、签名历史）\r\n\r\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2726\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0b0aa5bd-7ed9-4b76-bdd6-f226086b2f3b\" />",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.1.1.ipa",
+          "size": 68125948,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.1.0",
-      "versionDate": "2026-12-08T18:20:22Z",
-      "size": 68041200,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.1.0.ipa",
+      "version": "3.1.1",
+      "versionDate": "2026-12-09T19:58:44Z",
+      "size": 68125948,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.1.1.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -221,18 +221,18 @@
       "tintColor": "#60CDFF",
       "versions": [
         {
-          "version": "3.7.0",
-          "date": "2026-12-08T18:58:15Z",
-          "localizedDescription": "# HGhubX v3.7.0\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增 `hghubx://import` 深链导入预览卡片、统一流级媒体解密管线 `PlayInfo.decrypt`、HTTP 源按需人机验证与分源 Cookie 导入、跨平台深链导入与标签页/作者目录服务端排序，并完成覆盖前端合成、播放管线、本地媒体代理、QuickJS 运行时与多端原生壳的全栈降温降耗与性能优化，同时集中修复 Linux 桌面深链丢参数与 Wayland 窗口切前、Android 12 进设置闪退、Android 9/10 应用内更新签名校验、HarmonyOS 与桌面端浏览器模式验证窗及鸿蒙发布编译问题（Android TV 独立版同步发布 `tv-v3.7.0`）。\n\n## 新增与优化\n1. **`hghubx://import` 深链导入预览卡片与单次拉取暂存（#613）**：通过深链导入视频源时，桌面端居中弹窗、移动端底部抽屉先静默拉取并完成静态清单校验与 Ed25519 验签（不执行插件初始化脚本），清晰呈现源名、版本、已装/可升级状态、作者、签名指纹、能力标签、访问域名与原始链接；多源分享包支持勾选筛选与「仅选新增与更新」，确认导入直接复用内存暂存包，避免重复请求远端地址。\n2. **统一流级声明式媒体解密管线 `PlayInfo.decrypt`（#615）**：统一支持 `hls-key`（单条或多条目/通配 `#EXT-X-KEY` 内存作用域注入与覆写）、`mp4-cenc`（覆盖 `cenc`/`cens`/`cbc1`/`cbcs` 四种方案、多轨道多 KID、任意位置拖动对齐与 HLS-fMP4 跨段共享）以及 `bytes`（`strip-prefix`/`magic-scan`/`png-chunk`/解压/`xor`/`rc4`/`aes` 多步组合，全流 `xor`/`aes-ctr` 支持原生 HTTP `Range` 随机访问）；无解密流走零锁快路径，不影响既有直链与流式转发性能。\n3. **HTTP 源按需人机验证与分源「站点验证与 Cookie」管理（#617）**：普通 `network.mode: \"http\"` 源发起授权同源请求并命中 Cloudflare 等验证拦截时，自动调起六端隔离验证窗完成过检，并将同源 Cookie 与真实 `User-Agent` 回写复用于后续原生请求（严格 TLS 指纹下自动切用浏览器快路径租约）；「设置 → 视频源」单源菜单新增「站点验证与 Cookie」入口，支持主动验证与导入/清空本源 Cookie（仅本地隔离持久化，不随分享短链或局域网互传导出）。\n4. **标签页与作者目录支持视频源服务端排序（#598）**：当视频源声明顶层 `catalog.sorts` 或 `catalog.authorSorts` 时，标签页与作者目录右上角排序菜单直接展示源声明选项并按所选排序键请求服务端列表，保留服务端原始排序顺序；未声明时完全沿用既有行为。\n5. **全栈降温降耗与后台静默节能（#600、#601、#602、#608）**：\n   - 前端与播放：全平台移除视频上方与悬浮控件的 `backdrop-filter` 帧缓冲回读，恢复 Windows WebView2 硬件覆盖层直出，将 MD3 圆形加载与高频动效改为纯 GPU 合成器动画，在页面被遮盖、隐藏或休眠时暂停全部无限动画与无关订阅；标准版启用 `hls.js` 独立 Web Worker 离主线程解封装，代理分片与 `206` 范围响应统一 `no-store` 不再重复写盘，收紧播放期轮询频率、暂停即中止在途预读、续播跳过前两片盲拉，并降低「画面增强」着色器与「平衡音量」闲置开销。\n   - 原生壳与后台：iOS 与 macOS 主 `WKWebView` 首帧后恢复不透明合成，macOS 启用自动显卡切换，Linux 核显提权 VA-API 并在 Optimus 双显卡拓扑隔离空闲独显唤醒，Windows 最小化时降低 WebView2 渲染与内存开销且不中断后台音频；Android 与 HarmonyOS 退后台无后台播放时暂停 JS 定时器，移动端与桌面端隐藏浏览器取页 WebView 补齐 LRU 上限与空闲/退后台自动休眠。\n   - Rust 后台核心：修复局域网 UDP 发现套接字异常时的单核空转并缓存网卡枚举，恢复 QuickJS `host.storage.set()` 防抖落盘与按需 GC，收敛调试与播放日志写盘并优化 APK 流式落盘缓冲。\n6. **全链路渲染、媒体代理与 Rust 运行时性能升级（#603、#604、#605、#606、#607）**：\n   - CSS 与 React 主线程：保持单一主样式表并引入现代/旧版双轨分层打包（现代浏览器主样式体积缩减 27.1% 且消除旧版权重垫片），合并视口与动态取色变量写回；优化虚拟网格、收藏页空闲分批水合、设置分组按需挂载、主标签页 DOM 同步切换与手势节流，消除滚动与切换重排卡顿。\n   - 媒体与 Rust 热点：图片代理升级 16 并发 LIFO 调度优先加载当前可视区封面，大体积解壳/解密与拷贝卸载至阻塞线程池并加速 AES/XOR 批处理；QuickJS 热池扩容至 6 路并采用「先回复后回收」策略，统一单飞 SWR 代理快照缓存，优化 release 热点依赖编译级别。\n   - 原生桥接：异步化 Android 触感反馈、缓存清理、媒体会话更新与鸿蒙封面解码，消除 `mediaSession` 播放期同步视频帧回读，批量合并前端常规诊断日志 IPC。\n7. **精简 CI 预览工作流（#610）**：移除不再维护的 `Test Preview` 与 `Sync Test Branch` 工作流，后续测试打包统一经 `Release` / `TV Release` 手动构建输出 Actions 产物。\n\n## 修复\n1. **Linux 桌面点击 `hghubx://` 一键导入无弹窗且窗口不切回前台（#616）**：此前 `.deb`/`.rpm` 打包的 `/usr/share/applications/HGhubX.desktop` 缺少 `%U`，导致 Chrome / Snap / Flatpak 经 `xdg-desktop-portal` `OpenURI`（或文件管理器「打开方式」）启动时丢弃 `hghubx://` 深链与 `.json`/`.hgsrc` 参数，且单实例 D-Bus 转发丢失 Wayland `XDG_ACTIVATION_TOKEN` -> 为 `.deb`/`.rpm` 接入带 `Exec={{exec}} %U` 与 `StartupNotify=true` 的自托管桌面模板，并在 Linux 单实例转发时透传激活令牌，点选外部深链或文件后窗口自动切回前台并弹出导入界面。\n2. **iOS 与 HarmonyOS 点击 `hghubx://import` 深链无法唤起导入，以及 Android 深链偶发漏单（#599）**：此前 iOS 与 HarmonyOS 未完整接通 `hghubx://` 冷/热启动投递，Android 慢冷启动易丢单 -> 打通 iOS、HarmonyOS 与桌面共享深链投递通道，补齐鸿蒙 `hghubx://import` 协议注册，并将 Android 标准版/TV 改为原子 `takeDeepLink()` 主动拉取消费，忽略历史任务复放。\n3. **Android 12 打开「设置」闪退与 `wry` 多线程拦截竞争（#597）**：此前 `v3.6.5` 开启 CSS 分包导致打开设置页同步插入多份样式表触发部分 Android 12 机型闪退，且 `wry` 生成的 `RustWebViewClient.kt` 在多线程并发拦截时无锁写入 `LinkedHashMap` -> 恢复单一主样式表打包，并在 Android 构建期加固 `RustWebViewClient.kt` 为线程安全 `ConcurrentHashMap` 与 `@Volatile` 字段。\n4. **Android 9 / 10 应用内更新校验失败报「未能打开系统安装界面」（#611）**：此前 API 28–29 读取未安装 APK 仅传 `GET_SIGNING_CERTIFICATES` 导致签名读空 -> 组合传参并回退 `GET_SIGNATURES` 收集证书，保持同包名、同签名、禁降级校验；同时加固系统安装器筛选与多候选顺延，并补充脱敏安装诊断记录。\n5. **HarmonyOS 浏览器模式人机验证关闭后全屏卡死（#609）**：此前隐藏常驻 `CustomDialog` 在 `updateCustomDialog` 切回隐藏时遗漏 `isModal` 导致残留全屏透明模态蒙层拦截触控与返回 -> 改为离屏 `BuilderNode` 托管 `ArkWeb`，仅交互验证时按需挂载单层遮罩模态弹窗并在离开或关闭时彻底释放，补齐 0ms 防裸 HTML 闪现遮罩。\n6. **浏览器模式验证窗闪烁误关、桌面端沉入主窗后方与并发排队提前超时（#612）**：此前挑战过渡空白帧易触发验证窗误关、桌面端验证窗易沉入主窗后方或误点遮罩取消，且高并发排队易提前报 `SRC_TIMEOUT` -> 收紧关闭门控并识别挑战重试导航，桌面端将验证窗挂接主窗并禁用误点遮罩取消，活跃人机验证期自动顺延 QuickJS 排队等待。\n7. **HarmonyOS 发布构建因上游传递依赖漂移编译失败（#595）**：此前 crates.io 上游更新导致引入双份 `ohos-udmf-sys` 触发 `v3.6.5` 漏出鸿蒙 `.hap` -> 在构建补丁中精确锁定全套传递 `ohos-*-sys` 与 `ohos-*-binding` 版本，恢复鸿蒙产物稳定产出。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的 NSIS 安装包与便携包（`x64`），保留应用内自动更新与本机数据；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3007000`），可从 `v3.6.x`/`v3.5.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.7.0`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp。\n\n## 验证\n- `main` 合入全部 PR（含 #615、#616、#617）后全量推送检查：[标准版 CI #48127255749](https://github.com/zxsos/HGhubX/actions/runs/48127255749)、[TV CI #48127255655](https://github.com/zxsos/HGhubX/actions/runs/48127255655) 与 [Publish i18n Packs #48127255506](https://github.com/zxsos/HGhubX/actions/runs/48127255506) 全部通过（含 Rust check/clippy/test、前端构建、4 组 Browser smoke、核心与扩展 Playback 与 TV 验收）。\n- Linux `.deb`/`.rpm` 实编抽包核验：[Release (linux) #48121020968](https://github.com/zxsos/HGhubX/actions/runs/48121020968) 通过，已校验双包内 `HGhubX.desktop` 含 `Exec=hghubx %U` 与 `StartupNotify=true`。\n- 阶段主线全量校验记录：[标准版 CI #48110095548](https://github.com/zxsos/HGhubX/actions/runs/48110095548)、[TV CI #48110095451](https://github.com/zxsos/HGhubX/actions/runs/48110095451)、[主线 CI #48104471598](https://github.com/zxsos/HGhubX/actions/runs/48104471598) 与 [TV CI #48104471441](https://github.com/zxsos/HGhubX/actions/runs/48104471441) 全部通过。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.7.0_ios.ipa",
-          "size": 6956906,
+          "version": "3.7.2",
+          "date": "2026-12-09T17:21:06Z",
+          "localizedDescription": "# HGhubX v3.7.2\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增分类总览的运行时插件分类支持，大幅回落正式版安装包体积，并修复鸿蒙端直链 MP4 播几秒自动跳集以及标准版首页播放地址放久失效、点「重试」无效与随机深页死链问题（Android TV 独立版同步发布 `tv-v3.7.2`）。\n\n## 新增与优化\n1. **分类总览支持运行时插件分类（#628）**：视频源插件现可实现可选方法 `categories()` 返回运行时分类列表；启用 `capabilities.catalog.categories` 时，标准版「分类」页会在频道区块前展示「全部分类」胶囊，点选后直接进入对应频道列表，未实现该方法的既有视频源行为完全不变。\n2. **正式版安装包体积显著回落（#631）**：恢复 `src-tauri/Cargo.toml` 发布配置 `[profile.release]` 为 `opt-level = \"z\"`，撤回 `tokio`、`reqwest`、`hyper`、`h2`、`rustls`、`serde` 等 15 个非纯计算依赖的 `opt-level = 3` 覆写，仅保留 8 个纯 CPU 计算热点 crate（`rquickjs-sys`、`dom_query`、`html5ever`、`serde_json`、`flate2`、`miniz_oxide`、`aes`、`ring`）维持 `opt-level = 3`，消除 `v3.7.0` 以来全端安装包 30%–39% 的体积膨胀。\n\n## 修复\n1. **HarmonyOS 播放直链 MP4 源几秒后无报错直接跳下一集（#630）**：此前鸿蒙 ArkWeb（Chromium）通过 `hg://localhost/seg` 自定义协议请求直链 MP4 时会忽略 `206` 与 `Content-Range`，将媒体总长锁死为首个 512 KiB 分块并在播完几秒后正常触发 `ended` 切集 -> 为鸿蒙原生 `<video>` 启用与 iOS 相同的进程内随机端口 + 256-bit capability 令牌回环 HTTP 通道（支持直链流式透传与 CENC 边拉边解），并在鸿蒙构建期对齐 `media-src` CSP（不放宽其他平台）。\n2. **标准版首页播放地址放久失效、点「重试」无效及频繁抽到深页失效条目（#629）**：此前常驻首页的播放直链缓存无有效期，且「重试」仅原地重载旧 URL，同时随机抽页池过大（120 页）高频落入深页下架区 -> 为标准版 Feed 播放链接增加 3 分钟有效期，切回首页/回前台或过期报错时暂存播放进度并自动刷新 `api.play()`，点「重试」强制清空旧缓存重取签名直链与解密绑定，并将首页默认随机页池收敛至 20 页（置顶标签 15 页）优先在前 8 页分层洗牌。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的 NSIS 安装包与便携包（`x64`），保留应用内自动更新与本机数据；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3007002`），可从 `v3.7.x`/`v3.6.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.7.2`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp。\n\n## 验证\n- PR #631（11/11 CI 全绿）：[标准版 CI #48344957442](https://github.com/zxsos/HGhubX/actions/runs/48344957442)、[TV CI #48344957435](https://github.com/zxsos/HGhubX/actions/runs/48344957435)、[i18n Packs Check #48344957390](https://github.com/zxsos/HGhubX/actions/runs/48344957390)。\n- PR #628 / #629 / #630 合入主线后 CI 全绿：[标准版 CI #48342354479](https://github.com/zxsos/HGhubX/actions/runs/48342354479)、[TV CI #48342354457](https://github.com/zxsos/HGhubX/actions/runs/48342354457)、[Publish i18n Packs #48342355053](https://github.com/zxsos/HGhubX/actions/runs/48342355053)。\n- 发布前本地版本与门禁核验：`node scripts/check-version-sync.mjs --target all`、`node scripts/check-doc-links.mjs`、`node scripts/check-shell-purity.mjs`、`node scripts/check-i18n.mjs`、`node scripts/check-size-budgets.mjs` 全部退出 `0`。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.7.2_ios.ipa",
+          "size": 7395577,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.7.0",
-      "versionDate": "2026-12-08T18:58:15Z",
-      "size": 6956906,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.7.0_ios.ipa",
+      "version": "3.7.2",
+      "versionDate": "2026-12-09T17:21:06Z",
+      "size": 7395577,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.7.2_ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -269,18 +269,18 @@
       "tintColor": "#FA5371",
       "versions": [
         {
-          "version": "1.0.18-release",
-          "date": "2026-12-07T08:37:50Z",
-          "localizedDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.18b19-unsigned.ipa",
-          "size": 60656020,
+          "version": "1.0.19-release",
+          "date": "2026-12-09T04:03:51Z",
+          "localizedDescription": "### i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n#### 全端新增：应用更新检测与自动检测开关\n- **iOS / iPadOS**：在「我的 → 版本与更新」新增应用更新检测、**自动检测更新**开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 `.ipa` 安装包、前往发布页或忽略当前版本。\n- **Android（手机 / 平板 / 电视）**：在「我的」与电视端「片源与更新」新增**自动检测更新**开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n- **PC 桌面端（macOS / Windows）**：在「设置与同步 → 软件更新」新增更新检测、**启动时自动检测更新**开关与更新加速镜像配置，自动匹配 macOS `.dmg` / Windows `.zip` 安装包并支持一键打开下载。\n\n#### PC 桌面端播放与分发修复\n- **本地流代理稳定性修复**：将流令牌表与图片令牌表彻底隔离并改用有序 LRU，消除浏览封面/预载分集时随机淘汰当前播放流令牌导致的 `Failed to open http://127.0.0.1:<port>/stream/....mp4` 报错；新增 CENC MP4 并发下载去重、异步线程解密、上游瞬断/502-504 自动重试、失败原因回传与自动刷新线路重试。\n- **回环代理兜底**：Windows 与 macOS 启动期自动为 `no_proxy` / `NO_PROXY` 补齐 `127.0.0.1,localhost,::1`，防止系统代理劫持本地流媒体服务。\n- **跨端同步与便携包加固**：对齐桌面端 MacCMS 站点 Key 与跨端音乐收藏去重；跟踪 `Cargo.lock` 启用 `--locked` 可复现构建，并在 Windows 便携 ZIP 打包时内置 MSVC 运行时并校验关键 DLL 完整性。\n\n---\n- **iOS**：包内版本 1.0.19 build 20（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：4676e728cabc231981da8603572152fed8634b86\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48222347726",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.19b20-unsigned.ipa",
+          "size": 60729074,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.18-release",
-      "versionDate": "2026-12-07T08:37:50Z",
-      "size": 60656020,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.18b19-unsigned.ipa",
+      "version": "1.0.19-release",
+      "versionDate": "2026-12-09T04:03:51Z",
+      "size": 60729074,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.19b20-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -317,18 +317,18 @@
       "tintColor": "#3F8DF5",
       "versions": [
         {
-          "version": "1.0.68",
-          "date": "2026-12-08T01:49:12Z",
-          "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.68-unsigned.ipa",
-          "size": 37140992,
+          "version": "1.0.70",
+          "date": "2026-12-09T18:18:50Z",
+          "localizedDescription": "### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n  - 主题存放在公开仓库 [LiLite-Themes](https://github.com/liuliuya2333/LiLite-Themes)，那里有制作文档，还有让 AI 帮你做主题的技能。\n- 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n- 主题能改的东西更多了：\n  - 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n  - 视频详情里简介和评论区的底色，列表页的壁纸。\n  - 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n  - 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n  - 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n  - 首页右上角竖屏和扫一扫按钮的图标。\n  - 可以导入只有配色的 theme.json，也能从剪贴板导入。\n- 竖屏刷视频：从右往左滑，进入这个 UP 主的投稿连刷，上下翻看前后的投稿；向右滑或点返回，回到原来的视频。照官方客户端做的。\n- 首页顶栏右上角的按钮可以选：自动、消息中心、竖屏刷视频、扫一扫、搜索或不显示，带实时预览（设置 › 导航布局 › 首页顶栏）。「收起首页搜索框」也能关掉，让搜索框一直显示。\n- GitHub 版能打开 bilibili:// 链接，比如网页里的「打开 App」、别的 App 分享过来的链接。同时装了官方客户端时，由系统决定用哪个打开。\n\n### 改进\n\n- 推荐过滤：「发布时间」现在也筛已关注 UP 主的视频。豁免已关注 UP 主时，只免掉时长、播放量、点赞率和关键词这几项。\n- 首页点「不感兴趣」后，提示改成顶部的提示条，带「撤销」，卡片列表不再被挤下去。\n- 竖屏半屏评论的发评论改成和视频页一样的右下角圆钮：往下读时收起，往上滑时回来。\n- 主题给的卡片颜色和页面底色几乎一样时，卡片会自动调亮一档，分组不会再看不出边缘。\n\n### 修复\n\n- 用主题时：\n  - 动态和消息列表没用上主题颜色。\n  - 「我的」页头像时隐时现、顶部被裁掉。\n  - 点发评论后，视频页和竖屏页被盖成一片灰。\n  - 二级页面的导航栏画成一条实色带，往上滚时顶边没有渐变模糊（iOS 26 起已恢复，iOS 17/18 照旧）。\n- 底栏没有「消息」时，「我的」上有红点却找不到消息入口。现在「我的」列表的第一项是消息中心。\n- 从「回复我的」打开竖屏视频的评论详情时，播放器能跟着缩小了。评论详情的 ✕ 移到了右边。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.70-unsigned.ipa",
+          "size": 37697627,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.68",
-      "versionDate": "2026-12-08T01:49:12Z",
-      "size": 37140992,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.68-unsigned.ipa",
+      "version": "1.0.70",
+      "versionDate": "2026-12-09T18:18:50Z",
+      "size": 37697627,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.70-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -481,26 +481,48 @@
   ],
   "news": [
     {
-      "appID": "com.hghubx.app",
-      "title": "HGhubX 3.7.0 · 08 Dec 2026",
-      "identifier": "HGhubX-release-v3.7.0",
-      "caption": "HGhubX 3.7.0 is available.",
-      "date": "2026-12-08T18:58:15Z",
-      "tintColor": "#60CDFF",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.7.0"
-    },
-    {
       "appID": "com.pxx917144686.App",
-      "title": "APP 3.1.0 · 08 Dec 2026",
-      "identifier": "APP-release-3.1.0",
-      "caption": "APP 3.1.0 is available.",
-      "date": "2026-12-08T18:20:22Z",
+      "title": "APP 3.1.1 · 09 Dec 2026",
+      "identifier": "APP-release-3.1.1",
+      "caption": "APP 3.1.1 is available.",
+      "date": "2026-12-09T19:58:44Z",
       "tintColor": "#52B788",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
       "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.1.0"
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.1.1"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "LiLite 1.0.70 · 09 Dec 2026",
+      "identifier": "LiLite-release-v1.0.70",
+      "caption": "LiLite 1.0.70 is available.",
+      "date": "2026-12-09T18:18:50Z",
+      "tintColor": "#3F8DF5",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.70"
+    },
+    {
+      "appID": "com.hghubx.app",
+      "title": "HGhubX 3.7.2 · 09 Dec 2026",
+      "identifier": "HGhubX-release-v3.7.2",
+      "caption": "HGhubX 3.7.2 is available.",
+      "date": "2026-12-09T17:21:06Z",
+      "tintColor": "#60CDFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.7.2"
+    },
+    {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.0.19-release · 09 Dec 2026",
+      "identifier": "i短剧-release-v1.0.19-release",
+      "caption": "i短剧 1.0.19-release is available.",
+      "date": "2026-12-09T04:03:51Z",
+      "tintColor": "#FA5371",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.19-release"
     },
     {
       "appID": "me.rrmm.douduo",
@@ -525,17 +547,6 @@
       "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.2.0"
     },
     {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.68 · 08 Dec 2026",
-      "identifier": "LiLite-release-v1.0.68",
-      "caption": "LiLite 1.0.68 is available.",
-      "date": "2026-12-08T01:49:12Z",
-      "tintColor": "#3F8DF5",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
-      "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.68"
-    },
-    {
       "appID": "com.ios151.one",
       "title": "One 2.0.0-24 · 07 Dec 2026",
       "identifier": "One-release-v2.0.0-24",
@@ -556,17 +567,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
       "notify": true,
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.50"
-    },
-    {
-      "appID": "com.local.STV",
-      "title": "i短剧 1.0.18-release · 07 Dec 2026",
-      "identifier": "i短剧-release-v1.0.18-release",
-      "caption": "i短剧 1.0.18-release is available.",
-      "date": "2026-12-07T08:37:50Z",
-      "tintColor": "#FA5371",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
-      "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.18-release"
     },
     {
       "appID": "com.kdt.livecontainer",
