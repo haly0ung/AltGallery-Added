@@ -9,6 +9,97 @@
   "sourceURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-2-proxy.json",
   "apps": [
     {
+      "name": "iDeck",
+      "bundleIdentifier": "com.kuschqin.madeira.steamui",
+      "developerName": "kuscholar",
+      "subtitle": "Steam Big Picture on iPhone and iPad",
+      "localizedDescription": "Run Valve’s Steam client in Big Picture and compatible Windows PC games locally on iPhone and iPad through Madeira, Wine, FEX and Metal. Experimental; requires iOS 26+, JIT, and user-provided Steam files.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/images/configuration.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDeck/images/steam-home.webp"
+      ],
+      "tintColor": "#50D0F0",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.3",
+          "buildVersion": "145",
+          "date": "2026-11-06T05:45:57Z",
+          "localizedDescription": "# Steam64 setup, one step at a time\n\n**Experimental prerelease · Build145 · Known issue: Steam can freeze after the third game exit. This update improves setup; it does not fix that stability issue.**\n\n## What’s new\n\n- **Install Steam64 in the launcher:** downloads the matched Steam/browser packages from Valve over HTTPS, verifies sizes/SHA-256 and installs with rollback. Cancel/retry, Verify/Repair and Return to previous environment are available.\n- **Four clear actions:** Install Steam → Connect LocalDevVPN → Pair this device → Enable JIT. Runtime preparation is automatic, signing/address checks remain mandatory, completed steps are checked/skipped and the view follows the next action.\n- **Pair in iDeck:** starts the existing on-device pairing immediately with live instructions/PIN, without hunting through JIT settings. iOS calls the pairing host Madeira. Advanced methods/import/recovery/account/auto-start settings are collapsed.\n- **Data stays yours:** the original environment remains intact; no auth cache, game or save is silently transferred. Use Valve’s own login and Steam Guard yourself.\n\n## Install and test\n\nDownload `iDeck-0.1.3-alpha.6-build145.ipa` and `SHA256SUMS`, verify the hash, then sign/sideload using your own coherent development main/helper profiles. Keep `MadeiraJITHelper.appex` and debugging permission; signing alone does not activate JIT. Back up saves and keep the same app identity when upgrading—uninstalling can erase local data.\n\nOpen iDeck and follow the highlighted setup step; fully close/reopen when prompted after installing Steam64. For on-device pairing use iOS27; iOS26 offers pairing-file import. Activate JIT again for each new app process.\n\nThe IPA includes the local runtime and pinned source-built open support components, **no Valve Steam client/libcef, games, accounts, maintainer profile or pairing file**. The installer acquires the client from Valve. Both source companions, relink, license/audit and inventory/checksum assets accompany this release.\n\n## What was verified\n\nThe user reports Build144 installation can complete. Build145 passed host ordering/skip/restart/signing/VA checks, installer/rollback/privacy regressions, existing JIT integration checks and full Xcode compilation. Its separate Fresh Test version was development-signed, installed/read back and opened on an iPhone15ProMax; original iDeck was preserved. The public ad-hoc IPA was audited (1480files, no findings), and its105-input relink ran with all30TEXT section hashes matching.\n\nThe complete revised145 first-run UI, another-device sideload/JIT, new Steam login and repeated gameplay have **not** received a new acceptance result; the public IPA was not installed again after ad-hoc packaging. iPad, Bluetooth and arbitrary games are not validated by this release. Full independent-machine/offline runtime rebuilding is not claimed.\n\n## Limits that still matter\n\n- **Third game return may freeze Steam.** Report the first failing stage and game-cycle count.\n- Steam64 does **not** enlarge the device’s virtual address space. Unsupported layouts can still fail;32-bit games/helpers may still hit separate limits. Guards remain enabled.\n- The compatibility snapshot is **Steam manifest1769025840 (January22,2026), CEF126**, held to its matched components. It is not the latest Steam/Chromium and has security/compatibility limitations; future snapshots need fresh review.\n- Game support remains limited. No DRM, authentication or anti-cheat bypass is provided. Never post credentials, Steam Guard data, pairing files, profiles or raw personal logs.\n\nSee [the four-step guide](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.6/docs/STEAM64_SETUP.md), [Build145 evidence](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.6/docs/release/BUILD145_RESULTS.md) and the bilingual README.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
+          "size": 173835258,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "0.1.3",
+      "versionDate": "2026-11-06T05:45:57Z",
+      "size": 173835258,
+      "downloadURL": "https://gh-proxy.com/https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
+      "minOSVersion": "26.0"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "下载 App Store 的历史版本与已下架应用",
+      "localizedDescription": "在 iPhone 与 iPad 上搜索、下载并安装你已拥有的应用——包括历史版本与已下架应用，支持区域价格比较与原生安装。支持 iPhone、iPad、Apple TV 与 Mac 应用，提供 11 种语言。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/images/search.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/images/detail.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/images/versions.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/images/prices.webp"
+      ],
+      "tintColor": "#111111",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "localizedDescription": "## iPadn 2.3.5\r\n\r\n**目录 / Contents**：[简体中文](#-核心修复与优化) · [TestFlight 说明与免责](#-testflight-实验性说明与免责声明) · [English](#english) · [TestFlight Notice](#testflight-experimental-notice--disclaimer)\r\n\r\n本次为 **v2.3.5** 稳定性修复与体验升级版：根治 **iOS 16.0–16.2 强链接符号闪退**、**iOS 27.2 beta 2 历史版本加载闪退** 与 **iPadOS 全屏/专业模式导航栏异常**；**TestFlight 现支持切换下载 Apple TV 等多平台测试包**并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放**自定义全部 177 个 Apple 商店地区**（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 `5020`/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\r\n\r\n### 🔧 核心修复与优化\r\n\r\n- **修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常**\r\n  - 移除强链接 iOS 17+/18+ 的 `UnevenRoundedRectangle` 与全部 `.onGeometryChange` 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\r\n  - 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\r\n  - 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\r\n- **TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化**\r\n  - TestFlight 详情页新增多平台切换（如 `iOS` / `Apple TV`），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\r\n  - 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 `tvOS`）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\r\n  - 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 `cryptid` 校验，修正替换 SINF 计数与完整变体（`packages.full`）筛选逻辑。\r\n  - 修复进入 TestFlight 应用详情页时顶部状态栏与封面衔接处出现浅色虚化断层的显示异常，改用不透明模糊与导航栏原生外观平滑衔接。\r\n- **设置开放自定义 177 个商店地区（支持搜索筛选与排序）**\r\n  - 在「设置 › 外观与图标 › 商店地区」开放自定义管理搜索页显示的地区列表，覆盖全部 **177** 个 Apple App Store 商店地区（补齐 `AF`、`LI`）。\r\n  - 支持按中文名称、英文名称或 ISO‑2 地区代码实时搜索筛选（精确匹配代码优先置顶）、点击勾选、拖拽排序、国旗与代码同屏展示及一键「恢复默认」（至少保留 1 个地区）。\r\n- **修复 FairPlay 解密误拒、首次获取旧版报错与批量导入体验**\r\n  - 修复专业模式本机 FairPlay 解密部分高熵插件二进制（如 `_codecs_cn`）时被误判校验失败的问题，补充基于解码后指令特征的放行校验。\r\n  - 完善 App Store 登录诊断与错误文案：记录 `SAPSigner` 失败阶段详情，修正 `5020` 与双重认证提示文案，避免误导。\r\n  - 修复未获取过的免费应用首次「获取」并加载历史版本时因 Apple 许可延迟偶发失败的问题（获取许可后自动清理旧缓存并执行短退避重试）。\r\n  - 修复「应用包」批量导入多个 IPA 时中途自动跳进详情页打断队列的问题，新增实时导入计数（`正在添加安装包（已完成/总数）`）、批量完成提示与可关闭错误横幅。\r\n\r\n---\r\n\r\n### 📢 官方频道与反馈说明\r\n\r\n- **官方 Telegram 频道**：👉 [**https://t.me/ipadn_official**](https://t.me/ipadn_official)\r\n- **GitHub Issues 仅保留只读归档**：新版安装包与源码优先在官方 Telegram 频道发布；使用问题、排障与 Bug 反馈请直接前往频道**对应版本贴文评论区**提交。\r\n\r\n### ⚠️ TestFlight 实验性说明与免责声明\r\n\r\n- **实验性功能提醒**：TestFlight 下载与原生安装为 `v2.3.x` 系列推出的**实验性功能**，受 Apple 服务端策略、账号当前有效 Beta 资格、本地网络/代理与本机配对影响，建议先使用备用 Apple 账号体验，勿分享配对文件、令牌或完整备份；详细用法与排障指南见 [README — TestFlight 实验性新功能](README.md#testflight-实验性新功能)。\r\n- **免责声明**：iPadn 基于 [GPL-2.0-or-later](LICENSE) 开源，仅限个人合法备份、授权测试与技术研究，与 Apple Inc. 无关；因使用本工具带来的账号风控或数据风险由使用者自行承担。\r\n\r\n### 📦 安装包与签名源\r\n\r\n- `iPadn-2.3.5-unsigned.ipa`：标准版，含实时活动（灵动岛、锁屏进度）与桌面小组件扩展，签名需要 2 个 App ID。\r\n- `iPadn-2.3.5-lite-unsigned.ipa`：精简版，移除扩展，只需 1 个 App ID；不提供实时活动或小组件，其他功能完全一致。\r\n- SideStore、AltStore、Feather 等签名工具可添加源：`https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`。\r\n\r\n---\r\n\r\n### English\r\n\r\n**v2.3.5** delivers key stability fixes and highly requested improvements: eliminates **iOS 16.0–16.2 strong-linked symbol crashes**, **iOS 27.2 beta 2 version-history crashes**, and **iPadOS full-screen / Pro mode toolbar & navigation bugs**; adds **multi-platform TestFlight downloads (including Apple TV)** with monochrome client badges, fixes false validation rejections on large/multi-variant games, and polishes the TestFlight detail top blur; opens a searchable, reorderable **177-region Storefront picker** under Settings › Appearance & icon; and resolves FairPlay high-entropy false rejections, login `5020`/2FA messaging, first-time free-app license retries, and multi-IPA batch import interruptions. Both packages are unsigned—sign with your own tool before installing.\r\n\r\n#### Fixes & Improvements Since v2.3.4\r\n\r\n- **Fix iOS 16/27 Crashes & iPadOS Pro Mode Navigation**\r\n  - Removes strong-linked iOS 17+/18+ `UnevenRoundedRectangle` and all `.onGeometryChange` usages in favor of backward-compatible paths and geometry observers, resolving launch and view crashes on iOS 16.0 / 16.0.2 / 16.2.\r\n  - Fixes a crash on iOS 27.2 beta 2 when loading version history on App Detail by stabilizing row layout priorities and shimmer geometry change thresholds.\r\n  - Fixes missing titles, broken navigation, and leaked cross-tab toolbars in iPadOS full-screen & Pro mode by isolating a single active `NavigationStack` per tab.\r\n- **TestFlight Apple TV Support, Validation & Hero Blur Fix**\r\n  - Adds platform switching (`iOS` / `Apple TV`, etc.) on TestFlight detail pages to download Apple TV (tvOS) beta IPAs alongside iOS builds, indexed cleanly per `(bundle, platform)`.\r\n  - Places monochrome platform icons beside the monochrome TestFlight icon across **Downloads**, **Packages**, **Storage**, **Package Info**, and **Decryption Detail**; displays source, client platform, and accurate minimum OS (e.g., `tvOS`) in task & package details; hides the Install button and skips Auto-Install for Apple TV IPAs just like regular App Store Apple TV downloads.\r\n  - Fixes false \"validation failed, cleaned up\" errors on large or multi-variant TestFlight games via streaming Mach-O header prefix reads, FAT 32/64-bit `cryptid` inspection, accurate SINF replacement counting, and `packages.full`-first variant selection.\r\n  - Eliminates the light top-edge blur band on TestFlight detail pages using opaque hero blur and native navigation bar appearance syncing.\r\n- **Customizable 177 Storefront Regions with Search & Reorder**\r\n  - Adds **Settings › Appearance & icon › Storefront Regions** covering all **177** Apple App Store regions (including `AF` and `LI`).\r\n  - Supports instant search by localized name, English name, or ISO‑2 code (with exact ISO‑2 matches ranked first), tap-to-toggle, drag-to-reorder, flag + code display, and one-tap **Reset to Defaults**.\r\n- **FairPlay, Login/License Retry & Batch Import Fixes**\r\n  - Fixes on-device FairPlay decryption falsely rejecting legitimate high-entropy plugin binaries (such as `_codecs_cn`) by accepting verified decrypted instruction streams.\r\n  - Improves App Store sign-in `5020` / 2FA messaging and adds staged `SAPSigner` failure diagnostics.\r\n  - Automatically invalidates stale version caches and performs short backoff retries after acquiring a free app license so first-time older-version fetches no longer fail on transient `9610` delays.\r\n  - Fixes multi-IPA batch import in **Packages** prematurely opening a detail sheet mid-batch, adding live `(done/total)` progress, batch completion toast, and a dismissible error banner.\r\n\r\n#### Official Telegram Channel & GitHub Issues Archive\r\n- **Official Telegram Channel**: [**https://t.me/ipadn_official**](https://t.me/ipadn_official) (new builds & source archives land here first).\r\n- **GitHub Issues Read-Only**: Please post support questions, TestFlight diagnostics, and bug reports under the matching release post in our Telegram channel.\r\n\r\n#### TestFlight Experimental Notice & Disclaimer\r\n- TestFlight download and native installation in `v2.3.x` are **experimental** and depend on Apple server behavior, active per-account invitations, proxy/DNS setup, and device pairing state. Testing with a secondary Apple Account first is recommended, and never share pairing files, tokens, or unencrypted backups (see [README_EN — TestFlight Experimental](README_EN.md#testflight-experimental)).\r\n- Released under [GPL-2.0-or-later](LICENSE) for authorized personal testing, backups, and research; unaffiliated with Apple Inc., with all account or data risks assumed by the user.\r\n\r\n#### Packages\r\n- `iPadn-2.3.5-unsigned.ipa`: Standard build with Live Activities & Widgets (requires 2 App IDs).\r\n- `iPadn-2.3.5-lite-unsigned.ipa`: Lite build without extensions (requires 1 App ID; identical core features).\r\n- AltStore / SideStore / Feather repo: `https://raw.githubusercontent.com/mengangs/ipadn/main/altstore-source.json`.\r\n\r\n更早版本的更新内容见 [Releases](https://github.com/mengangs/ipadn/releases)。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+          "size": 49971723,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "size": 49971723,
+      "downloadURL": "https://gh-proxy.com/https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "iRAM+",
+      "bundleIdentifier": "novadev.iram-plus",
+      "developerName": "NexSideloading",
+      "subtitle": "Enable Increased Memory Limit for sideloaded apps on device",
+      "localizedDescription": "Grant sideloaded apps the Increased Memory Limit and Extended Virtual Addressing entitlements directly on device: sign in with the Apple Account that signed them, pick an app and add the entitlement, then reinstall it. Works only with apps signed by an Apple account, not with enterprise certificates.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/start.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/app.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iRAM-Plus/images/settings.webp"
+      ],
+      "tintColor": "#64BE7E",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-09-18T23:43:28Z",
+          "localizedDescription": "Hey everyone,\r\nSorry for not working on or updating this app in a while, but this release fixes the -80045 sign in issue and other bugs!",
+          "downloadURL": "https://gh-proxy.com/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
+          "size": 4562979,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.3.1",
+      "versionDate": "2026-09-18T23:43:28Z",
+      "size": 4562979,
+      "downloadURL": "https://gh-proxy.com/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
+      "minOSVersion": "16.0"
+    },
+    {
       "name": "Iridium",
       "bundleIdentifier": "software.iridium",
       "developerName": "intraducine",
@@ -86,19 +177,19 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.18-release",
-          "buildVersion": "19",
-          "date": "2026-12-07T08:37:50Z",
-          "localizedDescription": "### i短剧 v1.0.18\n\n本版本为 iOS 界面细节修复版本。\n\n#### iOS 体验修复\n- **移除首页底部 36pt 渐变遮罩层**：去掉 `HomeView` 底部跟随翻页容器宽度的 36pt `LinearGradient` 叠层，消除底部悬浮胶囊导航栏左右两侧露出底色残余的视觉问题，同时保留 `.padding(.bottom, indicator)` 与安全区约束不变。\n\n---\n- **iOS**：包内版本 1.0.18 build 19（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：e2097ad77d8461e6736b6ce77dbe406c5ba1d8da\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47779139088",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
-          "size": 60656020,
+          "version": "1.0.19-release",
+          "buildVersion": "20",
+          "date": "2026-12-09T04:03:51Z",
+          "localizedDescription": "### i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n#### 全端新增：应用更新检测与自动检测开关\n- **iOS / iPadOS**：在「我的 → 版本与更新」新增应用更新检测、**自动检测更新**开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 `.ipa` 安装包、前往发布页或忽略当前版本。\n- **Android（手机 / 平板 / 电视）**：在「我的」与电视端「片源与更新」新增**自动检测更新**开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n- **PC 桌面端（macOS / Windows）**：在「设置与同步 → 软件更新」新增更新检测、**启动时自动检测更新**开关与更新加速镜像配置，自动匹配 macOS `.dmg` / Windows `.zip` 安装包并支持一键打开下载。\n\n#### PC 桌面端播放与分发修复\n- **本地流代理稳定性修复**：将流令牌表与图片令牌表彻底隔离并改用有序 LRU，消除浏览封面/预载分集时随机淘汰当前播放流令牌导致的 `Failed to open http://127.0.0.1:<port>/stream/....mp4` 报错；新增 CENC MP4 并发下载去重、异步线程解密、上游瞬断/502-504 自动重试、失败原因回传与自动刷新线路重试。\n- **回环代理兜底**：Windows 与 macOS 启动期自动为 `no_proxy` / `NO_PROXY` 补齐 `127.0.0.1,localhost,::1`，防止系统代理劫持本地流媒体服务。\n- **跨端同步与便携包加固**：对齐桌面端 MacCMS 站点 Key 与跨端音乐收藏去重；跟踪 `Cargo.lock` 启用 `--locked` 可复现构建，并在 Windows 便携 ZIP 打包时内置 MSVC 运行时并校验关键 DLL 完整性。\n\n---\n- **iOS**：包内版本 1.0.19 build 20（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：4676e728cabc231981da8603572152fed8634b86\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48222347726",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+          "size": 60729074,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.18-release",
-      "versionDate": "2026-12-07T08:37:50Z",
-      "size": 60656020,
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.18-release/STV-1.0.18b19-unsigned.ipa",
+      "version": "1.0.19-release",
+      "versionDate": "2026-12-09T04:03:51Z",
+      "size": 60729074,
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -270,18 +361,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.68",
-          "date": "2026-12-08T01:49:12Z",
-          "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
-          "size": 37140992,
+          "version": "1.0.69",
+          "date": "2026-12-09T05:42:10Z",
+          "localizedDescription": "### 新功能\n\n- 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n- 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n- 竖屏刷视频：\n  - 新增「竖屏播完自动翻页」开关。\n  - 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n  - 评论区会记住看到的楼层，关掉再打开还在原处。\n- 竖屏视频点标题打开的面板照官方客户端重做：\n  - 「简介 / 评论」两个标签，可点也可横滑。\n  - 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n  - 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。\n  - iPad 和折叠屏内屏上放在右侧栏。\n\n### 改进\n\n- 动态页：\n  - 手机头像栏里的直播收进一格，点一下展开或收起。\n  - 有更新的 UP 主排在前面。\n  - 点 UP 主在原地筛选，不再推出新页面。\n- 首页顶栏：搜索放进底栏后，频道上移到头像旁那一行；消息放进底栏后不再显示铃铛。\n- 视频页：从评论打开的楼中楼往上滑时，暂停的播放器会跟着折起来。\n- 评论里楼中楼预览的名字和「共 N 条回复」不再用主题色：名字灰色，年度大会员粉色，和楼主名字一致。\n- 弹幕设置等滑块拖动时跟手不掉帧。\n- 听视频时 App 不再每 8 秒整体重算一次，旧的收听进度会自动迁移。\n\n### 修复\n\n- 画中画：\n  - 竖屏视频进小窗不再灰屏。\n  - mpv 内核横屏视频进小窗时画面不再卡一下。\n  - mpv 内核从小窗回到 App 时不再卡死、被系统关掉。\n  - mpv 内核在小窗里播完、自动连播下一个时，小窗接着放新视频；不再变黑、显示成直播，回到 App 后小窗也不再一直浮着。\n- mpv 内核播 4K 等高负载视频、开高倍速时，从画中画或后台回到 App 不再只有声音、画面一直黑着。\n- 后台连播下一个视频时不再报 audio output initialization failed、没有声音。定时关闭恰好在换视频时到点，也会停下来。\n- iPad、折叠屏内屏上，应用内小窗点还原后不再自己缩回去。\n- 「外观」选浅色时，竖屏、视频页播放器、直播间等黑底页面的状态栏改为白字，不再看不清。\n- 顶栏渐变模糊停在顶部时，不再糊住第一排卡片的上沿。\n- iPad 切回首页时，首页标签不再先跑到顶栏旁边、又掉到下一行。\n- 展开的 Duo 横过来时，视频页下方不再留出一大块空白。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
+          "size": 37302136,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.68",
-      "versionDate": "2026-12-08T01:49:12Z",
-      "size": 37140992,
-      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
+      "version": "1.0.69",
+      "versionDate": "2026-12-09T05:42:10Z",
+      "size": 37302136,
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -1432,96 +1523,6 @@
       "versionDate": "2026-09-23T15:44:54Z",
       "size": 30593765,
       "downloadURL": "https://gh-proxy.com/https://github.com/donbytyqi/scenebox/releases/download/v1.0.4/SceneBox-1.0.4.ipa",
-      "minOSVersion": "18.0"
-    },
-    {
-      "name": "Shirox",
-      "bundleIdentifier": "com.shirox.app",
-      "developerName": "xibrox",
-      "subtitle": "Personal anime and manga library manager for iOS",
-      "localizedDescription": "A free, source-available library manager for iPhone, iPad and Mac. Track what you watch and read, keep it in sync with AniList and MyAnimeList, and play it from the sources you connect.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/icon.webp",
-      "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/detail.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/home.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/library.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Shirox/images/player.webp"
-      ],
-      "tintColor": "#1C1C1E",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.0.6",
-          "date": "2026-10-08T13:11:34Z",
-          "localizedDescription": "Discord: your status now goes out while something plays, not only once you pause, and it has a progress bar that follows seeks and playback speed. Titles played from Simkl show their season (\"Season 2 · Episode 5\"), and manga shows the same TV icon as anime. The status keeps working after the app was away for a while, and two token refreshes at once no longer sign you out of Discord without a word.\n\nSubtitles: every cue on screen is shown at once, so a long sign no longer hides the dialogue under it. Bottom Padding goes up to 400 pt, so subtitles can sit on the picture when you watch in portrait. The units on the Subtitles settings page are translated.\n\nSimkl: episodes of a title opened from Simkl can be downloaded and have their progress reset from their menu, like AniList episodes.\n\nShirox speaks Thai, in Settings › General › Change Language. The Started On and Finished On labels read as dates in every language, and the already downloaded and already queued toasts are translated.\n\nApp icons: Manga, a new home screen icon in Settings › General › App Icon.\n\nAlso: the player's subtitle settings and episode pickers take your accent color, holding the tab bar opens its menu on every tab when the bar minimizes on scroll, and a few spots that could crash on bad input from a server now handle it.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
-          "downloadURL": "https://gh-proxy.com/https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 27327422,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "1.0.6",
-      "versionDate": "2026-10-08T13:11:34Z",
-      "size": 27327422,
-      "downloadURL": "https://gh-proxy.com/https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-      "minOSVersion": "15.0"
-    },
-    {
-      "name": "SideStore",
-      "bundleIdentifier": "com.SideStore.SideStore",
-      "developerName": "SideStore Team",
-      "subtitle": "Untethered alternative app store for iOS",
-      "localizedDescription": "SideStore is an untethered, community-driven alternative app store for non-jailbroken iOS devices. It resigns and installs .ipa files with your personal Apple ID and refreshes them in the background, so sideloading no longer requires AltServer.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/icon.webp",
-      "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/apps.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SideStore/images/browse.webp"
-      ],
-      "tintColor": "#A405FA",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.7.0-20261027.1507+cd260851",
-          "date": "2026-10-27T04:19:42Z",
-          "localizedDescription": "This is an ⚠️ **EXPERIMENTAL** ⚠️ Nightly build for commit [cd260851ae99bf1fc946b123db24e89c8cd21dc6](https://github.com/SideStore/SideStore/commit/cd260851ae99bf1fc946b123db24e89c8cd21dc6).\n\nNightly builds are **extremely experimental builds only meant to be used by developers and beta testers. They often contain bugs and experimental features. Use at your own risk!**\n\n## Build Info\n\nBuilt at (UTC): `Tue Oct 27 04:19:32 2026`\nBuilt at (UTC date): `2026-10-27`\nCommit SHA: `cd260851ae99bf1fc946b123db24e89c8cd21dc6`\nVersion: `0.7.0-20261027.1507+cd260851`\n#### What's Changed:\n- Update SDK to 27.2 and runner to xcode-27\n\n#### Full Changelog: [d97ec133...cd260851](https://github.com/SideStore/SideStore/compare/d97ec133719d79916675bdaf722b82a8d091d545...cd260851ae99bf1fc946b123db24e89c8cd21dc6)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
-          "size": 30681634,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.7.0-20261027.1507+cd260851",
-      "versionDate": "2026-10-27T04:19:42Z",
-      "size": 30681634,
-      "downloadURL": "https://gh-proxy.com/https://github.com/SideStore/SideStore/releases/download/nightly/SideStore.ipa",
-      "minOSVersion": "15.0"
-    },
-    {
-      "name": "Silverphase",
-      "bundleIdentifier": "com.silverphase.editor",
-      "developerName": "akinal5765-byte",
-      "subtitle": "面向 iPhone 与 iPad 的原生胶片与印相模拟器",
-      "localizedDescription": "一张照片要经历相机输入、胶片、显影、放印与扫描。选好胶片与相纸，再用曝光、显影反差、滤镜与画幅尺寸塑造影像，颗粒、光晕与片边都在同一条成像管线中生成。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/icon.webp",
-      "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/canvas.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/panel.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/materials.webp"
-      ],
-      "tintColor": "#FF9F0A",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2026-11-02T16:14:09Z",
-          "localizedDescription": "## English\n\n**Historical iOS / iPadOS 1.1.1 (build 3).** Adds CineStill 800T to the shared catalog, including red halation with 0–8 EV highlight headroom and a new illustrated cover. It reuses the Vision3 500T emulsion data and print calibration with upstream attribution.\n\nThe arm64 IPA in Assets is **unsigned**, requires iOS/iPadOS 18 or later, and needs user-managed signing and provisioning. See `INSTALL.md`, `SHA256SUMS.txt` and the included entitlement file. The 800T simulator checks and public packaging passed; the full mobile smoke check later stopped at a memory limit, and the installed Duo development build was not exercised. [Validation record](https://github.com/akinal5765-byte/Silverphase/blob/0e0d354c6d4813ec7cdbf6a004a3c3c3fde9525a/performance/VALIDATION-CINESTILL-2026-11-02.md)\n\n---\n\n## 简体中文\n\n> **当前两端下载：** [macOS 1.0.1](https://github.com/akinal5765-byte/Silverphase/releases/tag/v1.0.1) · [iOS 1.1.1](https://github.com/akinal5765-byte/Silverphase/releases/tag/v1.1.1)\n\n新增 **CineStill 800T**，已接入 iOS 与 macOS 的共享胶片目录。\n\n- 采用上游的无防光晕背层回反射模型，提供红色光晕和 **0–8 EV 高光余量**控制。\n- 新增按通用提示词生成的包装风格封面；两端卡片短名称统一为 **800T**，列表保留完整名称 **CineStill 800T**。\n- 复用 Vision3 500T 的原始乳剂数据与印相校准，保留 Hanze Qiu、Andrea Volpato 的来源记录及 GPL / CC BY-SA 声明。\n\n两端独立编号：**macOS 1.0.1（2）**、**iOS 1.1.1（3）**。\n\n[PR #2](https://github.com/akinal5765-byte/Silverphase/pull/2) 已合并。安装包来自提交 `0e0d354c6d4813ec7cdbf6a004a3c3c3fde9525a`，其源码树与合并后的 `main` 一致。包内附构建来源与开源声明，公开包不包含个人照片、私有材料或签名凭据。\n\n## 下载与安装\n\n下载 **`Silverphase-1.1.1-iOS-unsigned.ipa`**，适用于 **arm64、iOS / iPadOS 18 及以上**。\n\n这是**未签名 IPA**，需要自行完成设备签名和描述文件配置；请保留 `Silverphase-iOS-RequiredEntitlements.plist` 中的 Increased Memory Limit 能力。包内不提供证书、私钥或设备描述文件。安装方法见附件 `INSTALL.md`；校验值见 `SHA256SUMS.txt`，构建与来源信息见 `ios-build.json`。\n\n## 验证范围\n\n800T 的模拟器专项检查通过，公共 Release 构建与打包通过。完整移动端冒烟检查在后续读取原图细节时因内存不足中止，因此仍属部分覆盖。\n\n签名开发版本已单独覆盖安装到 Duo，保留照片库和编辑记录；安装后未启动应用或操作验证。此版本不新增真机触控、相册权限、内存能力或全分辨率导出的验收结论。\n\n[详细验证记录](https://github.com/akinal5765-byte/Silverphase/blob/0e0d354c6d4813ec7cdbf6a004a3c3c3fde9525a/performance/VALIDATION-CINESTILL-2026-11-02.md)。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
-          "size": 92284015,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "version": "1.1.1",
-      "versionDate": "2026-11-02T16:14:09Z",
-      "size": 92284015,
-      "downloadURL": "https://gh-proxy.com/https://github.com/akinal5765-byte/Silverphase/releases/download/v1.1.1/Silverphase-1.1.1-iOS-unsigned.ipa",
       "minOSVersion": "18.0"
     }
   ],
