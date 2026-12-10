@@ -18,7 +18,7 @@
         {
           "version": "3.1.1",
           "date": "2026-12-09T19:58:44Z",
-          "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n```js\r\n\r\n1.下载：重写分段下载的功能。（速度自动均衡；选项为 8/16/32 三档，避免选错了。）\r\n\r\n2.灵动岛的动画：删除操作“吸入灵动岛”效果（下载任务、搜索历史、TF 账号、签名历史）\r\n\r\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2726\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0b0aa5bd-7ed9-4b76-bdd6-f226086b2f3b\" />",
+          "localizedDescription": "## 大白话：Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n```js\r\n\r\n1.下载：重写分段下载的功能。（速度自动均衡。选项为 8/16/32 ，避免选错了。）\r\n\r\n2.灵动岛的动画：下载页面，删除操作“吸入灵动岛”效果\r\n\r\n3.TF页面：进入页面避免闪现登录界面+登录过期，自动重新认证；\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2726\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0b0aa5bd-7ed9-4b76-bdd6-f226086b2f3b\" />",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.1.1.ipa",
           "size": 68125948,
           "minOSVersion": "17.4"
@@ -221,18 +221,18 @@
       "tintColor": "#60CDFF",
       "versions": [
         {
-          "version": "3.7.2",
-          "date": "2026-12-09T17:21:06Z",
-          "localizedDescription": "# HGhubX v3.7.2\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增分类总览的运行时插件分类支持，大幅回落正式版安装包体积，并修复鸿蒙端直链 MP4 播几秒自动跳集以及标准版首页播放地址放久失效、点「重试」无效与随机深页死链问题（Android TV 独立版同步发布 `tv-v3.7.2`）。\n\n## 新增与优化\n1. **分类总览支持运行时插件分类（#628）**：视频源插件现可实现可选方法 `categories()` 返回运行时分类列表；启用 `capabilities.catalog.categories` 时，标准版「分类」页会在频道区块前展示「全部分类」胶囊，点选后直接进入对应频道列表，未实现该方法的既有视频源行为完全不变。\n2. **正式版安装包体积显著回落（#631）**：恢复 `src-tauri/Cargo.toml` 发布配置 `[profile.release]` 为 `opt-level = \"z\"`，撤回 `tokio`、`reqwest`、`hyper`、`h2`、`rustls`、`serde` 等 15 个非纯计算依赖的 `opt-level = 3` 覆写，仅保留 8 个纯 CPU 计算热点 crate（`rquickjs-sys`、`dom_query`、`html5ever`、`serde_json`、`flate2`、`miniz_oxide`、`aes`、`ring`）维持 `opt-level = 3`，消除 `v3.7.0` 以来全端安装包 30%–39% 的体积膨胀。\n\n## 修复\n1. **HarmonyOS 播放直链 MP4 源几秒后无报错直接跳下一集（#630）**：此前鸿蒙 ArkWeb（Chromium）通过 `hg://localhost/seg` 自定义协议请求直链 MP4 时会忽略 `206` 与 `Content-Range`，将媒体总长锁死为首个 512 KiB 分块并在播完几秒后正常触发 `ended` 切集 -> 为鸿蒙原生 `<video>` 启用与 iOS 相同的进程内随机端口 + 256-bit capability 令牌回环 HTTP 通道（支持直链流式透传与 CENC 边拉边解），并在鸿蒙构建期对齐 `media-src` CSP（不放宽其他平台）。\n2. **标准版首页播放地址放久失效、点「重试」无效及频繁抽到深页失效条目（#629）**：此前常驻首页的播放直链缓存无有效期，且「重试」仅原地重载旧 URL，同时随机抽页池过大（120 页）高频落入深页下架区 -> 为标准版 Feed 播放链接增加 3 分钟有效期，切回首页/回前台或过期报错时暂存播放进度并自动刷新 `api.play()`，点「重试」强制清空旧缓存重取签名直链与解密绑定，并将首页默认随机页池收敛至 20 页（置顶标签 15 页）优先在前 8 页分层洗牌。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的 NSIS 安装包与便携包（`x64`），保留应用内自动更新与本机数据；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3007002`），可从 `v3.7.x`/`v3.6.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.7.2`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp。\n\n## 验证\n- PR #631（11/11 CI 全绿）：[标准版 CI #48344957442](https://github.com/zxsos/HGhubX/actions/runs/48344957442)、[TV CI #48344957435](https://github.com/zxsos/HGhubX/actions/runs/48344957435)、[i18n Packs Check #48344957390](https://github.com/zxsos/HGhubX/actions/runs/48344957390)。\n- PR #628 / #629 / #630 合入主线后 CI 全绿：[标准版 CI #48342354479](https://github.com/zxsos/HGhubX/actions/runs/48342354479)、[TV CI #48342354457](https://github.com/zxsos/HGhubX/actions/runs/48342354457)、[Publish i18n Packs #48342355053](https://github.com/zxsos/HGhubX/actions/runs/48342355053)。\n- 发布前本地版本与门禁核验：`node scripts/check-version-sync.mjs --target all`、`node scripts/check-doc-links.mjs`、`node scripts/check-shell-purity.mjs`、`node scripts/check-i18n.mjs`、`node scripts/check-size-budgets.mjs` 全部退出 `0`。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.7.2_ios.ipa",
-          "size": 7395577,
+          "version": "3.7.3",
+          "date": "2026-12-10T10:48:56Z",
+          "localizedDescription": "# HGhubX v3.7.3\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增通用动态多档画质与多轨内联 HLS 子清单、横屏快捷切线路与亮度/音量手势调节、本地视频源备注名、8 分组精简设置页与按视频源独立记忆线路，并支持 `host.fetch` 二进制请求体 `bodyB64`；同时修复 Android 旧版 System WebView 点击切页闪退与渲染进程自愈、iOS/回环直链切倍速卡顿回跳以及受限 CDN 流式代理 `403` 问题（Android TV 独立版同步发布 `tv-v3.7.3`）。\n\n## 新增与优化\n1. **通用动态多档画质与多轨内联 HLS 子清单（#644）**：视频源现可声明任意档位 `PlayInfo.qualities[]`，并与多码率 HLS Master 统一平滑切换（开启「优先高清」自动取消视口限高并锁定最高可解档，关闭时沿用自动自适应码率，不可播档位自动按代次安全回退）；同时支持流作用域多轨内联 HLS 子清单，100% 向后兼容旧源。\n2. **横屏快捷切线路、左右上下滑调节亮度/音量与分级触觉震动（#644）**：横屏全屏与桌面端在多线路源下提供快捷切线路浮层，无需退出全屏即可切线；横屏视觉左侧上下滑动调亮度、右侧上下滑动调音量（完整兼容移动端旋转全屏），配备防误触边界保护、悬浮指示条与分级触觉反馈。\n3. **本地视频源备注名且升级与局域网同步自动保留（#646）**：在「设置 → 视频源 → 编辑备注名与分组」中支持为视频源自定义最多 40 字的本地备注名与一键恢复原名，全端展示与搜索统一生效，且不修改源清单与 Ed25519 签名，同 ID 更新/覆盖升级与回滚均自动保留，并兼容局域网互联同步与旧版客户端互通。\n4. **设置页重组为 8 组并按视频源独立记忆线路（#642）**：标准版桌面与手机设置页统一精简为 8 个分组，将「播放线路」与「自动选线」迁入「视频源」并在已启用多线路源卡片内嵌切线入口，「网络与安全」收口为代理与严格安全模式；底层 `line.json` 升级至 v3 按视频源分别保存所选线路与自定义镜像，切源再切回互不覆盖。\n5. **`host.fetch` 支持二进制请求体 `bodyB64`（#634）**：视频源插件 `host.fetch` / `host.fetchAsync` 新增可选标准 Base64 请求体字段 `bodyB64`，支持加密二进制 POST 协议站点（与 `body` 同受 256 KiB 上限约束，非法 Base64 明确抛错不静默丢弃）。\n\n## 修复\n1. **Android 旧版 System WebView 点击切页原生闪退与渲染进程崩溃/OOM 恢复（#614、#647）**：此前 Android 11–13 搭载旧版 System WebView（Chromium 85–110，如 92/96）的荣耀、小米等设备点击「设置」等切页按钮时，Blink 在点击收尾阶段因隐藏页面层含 `content-visibility: hidden` 触发 `DisplayLock` `SIGTRAP` 崩溃且宿主未处理渲染进程退出 -> 仅在旧引擎 CSS 轨（`< Chrome 111 / Safari 16.2`）移除 `content-visibility: hidden/auto` 与 `contain-intrinsic-*`（现代 WebView 原样保留性能优化），并在 Android 端覆写 `onRenderProcessGone()` 配合 `WryActivity` 保留 Rust 窗口状态自动安全重建 `RustWebView`（附防死循环熔断）。\n2. **iOS 与回环直链切倍速明显卡顿回退，以及桌面倍速菜单焦点异常（#645）**：此前回环直链 `/seg` 切倍速重锚关键帧时每次重连上游并重跑解密，叠加 `<video>.playbackRate` 重复写入与 `MediaSession` 当帧冲击导致 `1× ↔ 2×` 切换后约 200–300ms 停顿并回退关键帧 -> 在 `media_range` 新增有界滑动窗口缓存（默认 4 MiB）复用近期明文块并优化 CBC 未对齐快退，前端按容差去重 `playbackRate` 写入并防抖 `MediaSession` 同步，同时修复桌面倍速菜单重渲染抢焦点问题。\n3. **Linux / iOS 流式媒体代理在禁 `HEAD` 或限制单次 `Range` 的 CDN 下报 `403`（#644）**：`HEAD` 遇 `400/403/405/501` 自动改为 1 字节 `Range: bytes=0-0` 探测总长与类型，开放区间或无 `Range` `GET` 遇 `403` 时自动回退为 2 MiB 有界分块流式拉取，不再回退整文件下载。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的 NSIS 安装包与便携包（`x64`），保留应用内自动更新与本机数据；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3007003`），可从 `v3.7.x`/`v3.6.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.7.3`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp。\n- 感谢问题反馈者 `blmulang`（#614）。\n\n## 验证\n- 主线合入全部 PR（#634、#642、#644、#645、#646、#647）后 CI 全绿：[标准版 CI #48526037437](https://github.com/zxsos/HGhubX/actions/runs/48526037437)、[TV CI #48526037420](https://github.com/zxsos/HGhubX/actions/runs/48526037420)、[Publish i18n Packs #48525875518](https://github.com/zxsos/HGhubX/actions/runs/48525875518)。\n- Android 12 模拟器（`WebView 96.0.4664.104`）实机复现并完成 `CSSContentVisibility` A/B 红→绿验证，及 `patchWryRenderProcessGone` 对 `wry-0.57.1` 模板的干跑校验。\n- 发布前本地版本与门禁核验：`node scripts/check-version-sync.mjs --target all`、`node scripts/check-doc-links.mjs`、`node scripts/check-shell-purity.mjs`、`node scripts/check-i18n.mjs`、`node scripts/check-size-budgets.mjs` 全部退出 `0`。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.7.3_ios.ipa",
+          "size": 7434351,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.7.2",
-      "versionDate": "2026-12-09T17:21:06Z",
-      "size": 7395577,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.7.2_ios.ipa",
+      "version": "3.7.3",
+      "versionDate": "2026-12-10T10:48:56Z",
+      "size": 7434351,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.7.3_ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -245,17 +245,17 @@
       "tintColor": "#E11D48",
       "versions": [
         {
-          "version": "1.3.1-6",
-          "date": "2026-11-13T05:33:07Z",
-          "localizedDescription": "## 1.3.1 (build 6)\n\n- 修复无码站打不开：无码站的域名会不定期更换，原来的自动发现方式已经失效，导致一直连不上；现在改成每次从官方的跳转页现取最新域名，换域名也能自动跟上，发现不了时提示里会说清楚卡在哪一步\n- 其余功能同 1.3.0 (5)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "version": "1.3.2-7",
+          "date": "2026-12-10T00:49:29Z",
+          "localizedDescription": "## 1.3.2 (build 7)\n\n- 连不上时的提示更清楚了：「安全连接失败（证书）」现在会说明是哪种原因、该怎么办，比如手机系统里的证书名单太旧、需要更新 iOS，或者是代理 / 抓包工具在解密。提示末尾带一个诊断码（形如 -1202），截图发给作者就能看出是哪种\n- 修复：手机系统的证书名单太旧时，原来会误弹「检测到抓包」，让人去关脚本，其实关了也没用；现在不再弹，改成告诉你更新 iOS\n- 其余功能同 1.3.1 (6)\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/INSAV/Insav-unsigned.ipa",
-          "size": 1634598,
+          "size": 1641977,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.3.1-6",
-      "versionDate": "2026-11-13T05:33:07Z",
-      "size": 1634598,
+      "version": "1.3.2-7",
+      "versionDate": "2026-12-10T00:49:29Z",
+      "size": 1641977,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/INSAV/Insav-unsigned.ipa",
       "minOSVersion": "16.0"
     },
@@ -269,18 +269,18 @@
       "tintColor": "#FA5371",
       "versions": [
         {
-          "version": "1.0.19-release",
-          "date": "2026-12-09T04:03:51Z",
-          "localizedDescription": "### i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n#### 全端新增：应用更新检测与自动检测开关\n- **iOS / iPadOS**：在「我的 → 版本与更新」新增应用更新检测、**自动检测更新**开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 `.ipa` 安装包、前往发布页或忽略当前版本。\n- **Android（手机 / 平板 / 电视）**：在「我的」与电视端「片源与更新」新增**自动检测更新**开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n- **PC 桌面端（macOS / Windows）**：在「设置与同步 → 软件更新」新增更新检测、**启动时自动检测更新**开关与更新加速镜像配置，自动匹配 macOS `.dmg` / Windows `.zip` 安装包并支持一键打开下载。\n\n#### PC 桌面端播放与分发修复\n- **本地流代理稳定性修复**：将流令牌表与图片令牌表彻底隔离并改用有序 LRU，消除浏览封面/预载分集时随机淘汰当前播放流令牌导致的 `Failed to open http://127.0.0.1:<port>/stream/....mp4` 报错；新增 CENC MP4 并发下载去重、异步线程解密、上游瞬断/502-504 自动重试、失败原因回传与自动刷新线路重试。\n- **回环代理兜底**：Windows 与 macOS 启动期自动为 `no_proxy` / `NO_PROXY` 补齐 `127.0.0.1,localhost,::1`，防止系统代理劫持本地流媒体服务。\n- **跨端同步与便携包加固**：对齐桌面端 MacCMS 站点 Key 与跨端音乐收藏去重；跟踪 `Cargo.lock` 启用 `--locked` 可复现构建，并在 Windows 便携 ZIP 打包时内置 MSVC 运行时并校验关键 DLL 完整性。\n\n---\n- **iOS**：包内版本 1.0.19 build 20（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：4676e728cabc231981da8603572152fed8634b86\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48222347726",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.19b20-unsigned.ipa",
-          "size": 60729074,
+          "version": "1.0.21-release",
+          "date": "2026-12-10T11:03:27Z",
+          "localizedDescription": "### 更新内容\n\n- **全平台统一发版**：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n- **Windows 安装版 EXE & 自动更新**：新增 Inno Setup 安装版（`*-windows-x64-setup.exe`），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n- **自动更新策略与版本列表**：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n- **首页源分组文件夹修复（iOS / Android）**：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。\n- **iOS 播放器底部小白条自动隐藏**：改为由顶层 `StatusBarHostVC` 与根视图双保险接管，退出播放器自动恢复。\n- **iOS 有声书/听书入架与进度续播（#116）**：修复插件听书与内置有声书不加入书架、不记录播放进度的问题，支持章节与秒级断点续播。\n- **PC 桌面端体验修复（#112 / #118）**：修复 Windows 关闭退出时任务栏托盘图标残留需悬停才消失的问题；修复小窗点击右下角「还原主窗」后 16:9 影院模式被重置为 9:16 竖屏的问题。\n\n---\n- **iOS**：包内版本 1.0.21 build 22（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.21-android（versionCode 121）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a1fbf1ca6c10e8f85e43c213720a11a538f25a33\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48527072932",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.21b22-unsigned.ipa",
+          "size": 60809009,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.19-release",
-      "versionDate": "2026-12-09T04:03:51Z",
-      "size": 60729074,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.19b20-unsigned.ipa",
+      "version": "1.0.21-release",
+      "versionDate": "2026-12-10T11:03:27Z",
+      "size": 60809009,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.21b22-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -293,18 +293,18 @@
       "tintColor": "#c026c0",
       "versions": [
         {
-          "version": "1.9.43",
-          "date": "2026-12-01T05:10:57Z",
-          "localizedDescription": "- 影片封面增加破解可播放標籤\r\n- 「最新」頁在「全部」和「有碼」分類下，篩選列新增「LTX磁鏈」和「LTX可播放」\r\n- 類別篩選新增「可播放(破解)」\r\n- 修正 1.9.42 長按輸入框時整個畫面變空白、沒辦法貼上的問題。\r\n- 修正部分舊機型影片離線下載後合併失敗、或合併後聲音中斷的問題（Android）。\r\n- 修正部分 Android 10 機型（如 Redmi 聯發科機種）影片完全無法播放的問題。\r\n- 修正 iPhone 橫向全螢幕播放時，底部控制列離邊緣太遠、進度條下方露出一條沒變暗的畫面的問題。\r\n- 其他優化和修正。\r\n\r\n⚠️ Android 版系統要求： Android 12+\r\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 sideloadly 和 altstore 工具的側載安裝。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/JavDB/jdb_official_v1.9.43.7.ipa",
-          "size": 14525898,
+          "version": "1.9.44",
+          "date": "2026-12-10T01:11:41Z",
+          "localizedDescription": "1. 影片分享卡片：影片詳情頁右上選單可生成影片卡片，多款模板可選，一鍵保存到相冊\r\n2. 短評卡片：各短評列表都能把短評生成卡片保存分享\r\n3. 清單詳情頁支援「批量移除」影片\r\n4. 近期瀏覽支援多選移除\r\n5. 磁鏈列表新增排序（日期、文件大小、文件數），會記住上次的選擇\r\n6. 找磁鏈結果選單新增「使用Pikpak打開」\r\n7. 影片標題後的「[翻譯]」回來了，可在「我的」設定裡選擇 Bing、Google 或百度翻譯；長按標題可整段選取\r\n8. 啟動公告可選「30 天內不再提醒」，首頁新增「公告」按鈕，更新提示中也能查看公告取得最新網址\r\n9. 關於頁顯示其他可用網址\r\n10. 看短評分頁內容優化\r\n11. 其他優化和BUG修復\r\n\r\n⚠️ Android 版系統要求： Android 10+\r\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 [sideloadly](https://sideloadly.io/) 和 [altstore](https://altstore.io/)工具的側載安裝。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/JavDB/jdb_official_v1.9.44.21.ipa",
+          "size": 14682731,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.9.43",
-      "versionDate": "2026-12-01T05:10:57Z",
-      "size": 14525898,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/JavDB/jdb_official_v1.9.43.7.ipa",
+      "version": "1.9.44",
+      "versionDate": "2026-12-10T01:11:41Z",
+      "size": 14682731,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/JavDB/jdb_official_v1.9.44.21.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -342,16 +342,16 @@
       "versions": [
         {
           "version": "3.8.15",
-          "date": "2026-12-06T17:26:08Z",
-          "localizedDescription": "LiveContainer 3.8.15 Ultimate（纯净版 + 内置 LCAnimeTheme v1.3.9 & LCModHub v1.6.1 双版本）+ 简体中文补丁版 SideStore 0.7.0 (`6c257acf`) + 内置 StikDebug 3.2.2 / StikJIT 2.0.1 + 内置离线 DDI + 代理回环优先与一键覆写。\n\n### 本次 3.8.15 升级与修复亮点\n1. **同步升级上游 LiveContainer 3.8.15 (`5e25b29`)**：\n   - 切换苹果原生 `Security.framework` + `SwiftASN1` 签名器，彻底移除旧版 `ZSign.dylib` 与 `OpenSSL.xcframework`（包体精简近 2 MB，签名与证书校验更原生）；\n   - 内置 SideStore 底部信息栏新增显示当前设备型号；\n   - 手动导入证书时增加 Team ID 匹配校验。\n2. **同步升级内置 SideStore 至 `6c257acf`**：\n   - 合并上游 `iloader` 配对文件自动迁移与兼容性修复（#1799 / #1810）及 URL Scheme 下载 IPA 时的 Bundle ID 校验修复；\n   - 完整保留 `SideSign` 三项内存权限保留补丁、免费账号 Portal 两级回退、一键 `refreshall` 与原生 `ibtool` 编译简体中文汉化。\n3. **完整包含近期体验与 JIT 修复**：\n   - **未开 LocalDevVPN 底部液态玻璃 Tab 零卡顿**：拆分无网络探测的轻量接口，设置页 `NavigationLink` 全面懒加载，回环探测与配对状态完全后台异步化；\n   - **模拟器内检测不到内置 StikDebug / JIT 无法开启修复**：修复客体进程替换 `NSBundle.mainBundle` 后付费证书 / 自定义 Bundle ID 找不到 `LiveProcess.appex` 与离线 DDI 错位问题、修复 iOS 26/27 新进程误注入 `hasTXM() == false`、补齐多任务转发宿主执行 / 旧版 `openURL:` / 宽泛协议参数 / 防重复 `vAttach` 保护，并扩展主流模拟器自动脚本匹配。\n\n### SHA-256 校验值\n```text\n176e792a41d349b16eb1a310a3cf789504f574545fb695afb8b6c99726a196a5  LiveContainer-SideStore-3.8.15-Ultimate.ipa\nc306a5093c61380a2e24165be4343ca56162ccffc949a564db76a5f58a6f7297  LiveContainer-SideStore-3.8.15-Ultimate-ThemeMod.ipa\n```",
+          "date": "2026-12-10T08:38:11Z",
+          "localizedDescription": "### 修复\n- 修复 SideStore 安装的外部应用无法调用内置 StikDebug 的问题：注册 `stikdebug` / `stikjit` URL Scheme，支持冷启动传参及区分宿主与独立版 StikDebug；顶栏 StikDebug 默认使用前台模式（长按可切多开窗口）。\n- 修复主题美化版在搜索状态下先收起输入法再关闭搜索时，顶部搜索/标题区域与分类栏、应用列表布局重叠的问题。\n- 修复主题与悬浮模组后台常驻定时器、默认特效/实时模糊导致的发热与掉电问题。\n- 修复内置 JIT 调试传输断线死循环、RunLoop 退出及包装 URL 解析问题。\n\n### 新增与调整\n- 内置 StikDebug 前台模式新增可拖动贴边悬浮按钮「返回 LC」，点一下即可直接切回 LiveContainer。\n- 内置模块更新至 `LCAnimeTheme v1.4.1` 与 `LCModHub v1.6.2`，默认采用低负载极简桌面网格布局与轻量半透明悬浮入口（特效可在主题设置中自行打开）。\n- 更新 `SHA256SUMS.txt` 与双版本构建校验（`Ultimate` 纯净三合一 + `Ultimate-ThemeMod` 美化模组三合一）。",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-          "size": 77010616,
+          "size": 77058433,
           "minOSVersion": "15.0"
         }
       ],
       "version": "3.8.15",
-      "versionDate": "2026-12-06T17:26:08Z",
-      "size": 77010616,
+      "versionDate": "2026-12-10T08:38:11Z",
+      "size": 77058433,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
       "minOSVersion": "15.0"
     },
@@ -389,17 +389,17 @@
       "tintColor": "#000000",
       "versions": [
         {
-          "version": "2.0.0-24",
-          "date": "2026-12-07T21:33:52Z",
-          "localizedDescription": "## 2.0.0 (build 24)\n\n- 新增：「我的 → 账号」的会员信息里显示会员到期日，过期了会标红\n- 改进：「立即刷新」线上配置时直接读最新内容，改了配置不用再等几分钟\n- 改进：图片域名不通时更快换到备用域名，缓存过的封面滑回来立刻显示，同一张图不再重复下载和解码\n- 改进：下载更稳，服务器限流时更有耐心；续传时服务器上的文件换了会自动重来；在「文件」App 里删掉下载的视频后，回到 One 会自动清掉记录；删除下载任务前先确认\n- 修复：电台和视频不再同时出声；视频起播时没取到地址，现在会出现「重试」，不用退出页面重进；mp4 或本地文件播到一半失败也会给出提示和「重试」\n- 修复：下拉刷新失败后不再清空已有的列表；搜索按时间筛选时翻页中途出错不再丢结果；演员主页和评论刷新失败后能继续往下翻\n- 修复：本机收藏、关注、播放进度里有一条数据损坏时，不再连累整份数据\n- 修复：隐私模式下，口令答对后立刻退到后台不再绕过上锁；口令页还盖着时不再弹截图反馈\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
+          "version": "2.0.1-25",
+          "date": "2026-12-10T03:11:36Z",
+          "localizedDescription": "## 2.0.1 (build 25)\n\n- 改进：去掉直播入口\n\n安装包是未签名的，推荐用 LCSign（https://www.sign.lc）签名安装，也可以用自己的证书 / SideStore 等自签。",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/One/One-unsigned.ipa",
-          "size": 1743406,
+          "size": 1736669,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.0.0-24",
-      "versionDate": "2026-12-07T21:33:52Z",
-      "size": 1743406,
+      "version": "2.0.1-25",
+      "versionDate": "2026-12-10T03:11:36Z",
+      "size": 1736669,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/One/One-unsigned.ipa",
       "minOSVersion": "16.0"
     },
@@ -481,6 +481,72 @@
   ],
   "news": [
     {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.0.21-release · 10 Dec 2026",
+      "identifier": "i短剧-release-v1.0.21-release",
+      "caption": "i短剧 1.0.21-release is available.",
+      "date": "2026-12-10T11:03:27Z",
+      "tintColor": "#FA5371",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.21-release"
+    },
+    {
+      "appID": "com.hghubx.app",
+      "title": "HGhubX 3.7.3 · 10 Dec 2026",
+      "identifier": "HGhubX-release-v3.7.3",
+      "caption": "HGhubX 3.7.3 is available.",
+      "date": "2026-12-10T10:48:56Z",
+      "tintColor": "#60CDFF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.7.3"
+    },
+    {
+      "appID": "com.kdt.livecontainer",
+      "title": "LiveContainer-Ultimate 3.8.15 · 10 Dec 2026",
+      "identifier": "LiveContainer-Ultimate-release-v3.8.15.2-ultimate",
+      "caption": "LiveContainer-Ultimate 3.8.15 is available.",
+      "date": "2026-12-10T08:38:11Z",
+      "tintColor": "#0050FF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
+      "notify": true,
+      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.2-ultimate"
+    },
+    {
+      "appID": "com.ios151.one",
+      "title": "One 2.0.1-25 · 10 Dec 2026",
+      "identifier": "One-release-v2.0.1-25",
+      "caption": "One 2.0.1-25 is available.",
+      "date": "2026-12-10T03:11:36Z",
+      "tintColor": "#000000",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/One/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ios151/One-releases/releases/tag/v2.0.1-25"
+    },
+    {
+      "appID": "com.javdb6.com",
+      "title": "JavDB 1.9.44 · 10 Dec 2026",
+      "identifier": "JavDB-release-v1.9.44",
+      "caption": "JavDB 1.9.44 is available.",
+      "date": "2026-12-10T01:11:41Z",
+      "tintColor": "#c026c0",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/JavDB/images/news.png",
+      "notify": true,
+      "url": "https://github.com/bdvajstudio/javdb/releases/tag/v1.9.44"
+    },
+    {
+      "appID": "com.ios151.insav",
+      "title": "INSAV 1.3.2-7 · 10 Dec 2026",
+      "identifier": "INSAV-release-v1.3.2-7",
+      "caption": "INSAV 1.3.2-7 is available.",
+      "date": "2026-12-10T00:49:29Z",
+      "tintColor": "#E11D48",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/INSAV/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ios151/Insav-releases/releases/tag/v1.3.2-7"
+    },
+    {
       "appID": "com.pxx917144686.App",
       "title": "APP 3.1.1 · 09 Dec 2026",
       "identifier": "APP-release-3.1.1",
@@ -501,28 +567,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
       "notify": true,
       "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.70"
-    },
-    {
-      "appID": "com.hghubx.app",
-      "title": "HGhubX 3.7.2 · 09 Dec 2026",
-      "identifier": "HGhubX-release-v3.7.2",
-      "caption": "HGhubX 3.7.2 is available.",
-      "date": "2026-12-09T17:21:06Z",
-      "tintColor": "#60CDFF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.7.2"
-    },
-    {
-      "appID": "com.local.STV",
-      "title": "i短剧 1.0.19-release · 09 Dec 2026",
-      "identifier": "i短剧-release-v1.0.19-release",
-      "caption": "i短剧 1.0.19-release is available.",
-      "date": "2026-12-09T04:03:51Z",
-      "tintColor": "#FA5371",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
-      "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.19-release"
     },
     {
       "appID": "me.rrmm.douduo",
@@ -547,17 +591,6 @@
       "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.2.0"
     },
     {
-      "appID": "com.ios151.one",
-      "title": "One 2.0.0-24 · 07 Dec 2026",
-      "identifier": "One-release-v2.0.0-24",
-      "caption": "One 2.0.0-24 is available.",
-      "date": "2026-12-07T21:33:52Z",
-      "tintColor": "#000000",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/One/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ios151/One-releases/releases/tag/v2.0.0-24"
-    },
-    {
       "appID": "cz.kolbi.wqfiles",
       "title": "WQ Files 0.9.50 · 07 Dec 2026",
       "identifier": "WQ Files-release-v0.9.50",
@@ -567,17 +600,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
       "notify": true,
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.50"
-    },
-    {
-      "appID": "com.kdt.livecontainer",
-      "title": "LiveContainer-Ultimate 3.8.15 · 06 Dec 2026",
-      "identifier": "LiveContainer-Ultimate-release-v3.8.15-ultimate",
-      "caption": "LiveContainer-Ultimate 3.8.15 is available.",
-      "date": "2026-12-06T17:26:08Z",
-      "tintColor": "#0050FF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
-      "notify": true,
-      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15-ultimate"
     },
     {
       "appID": "wow.caicai.coda",
@@ -600,17 +622,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Mori/images/news.png",
       "notify": true,
       "url": "https://github.com/coflyn/Mori/releases/tag/v4.8.0"
-    },
-    {
-      "appID": "com.javdb6.com",
-      "title": "JavDB 1.9.43 · 01 Dec 2026",
-      "identifier": "JavDB-release-v1.9.43",
-      "caption": "JavDB 1.9.43 is available.",
-      "date": "2026-12-01T05:10:57Z",
-      "tintColor": "#c026c0",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/JavDB/images/news.png",
-      "notify": true,
-      "url": "https://github.com/bdvajstudio/javdb/releases/tag/v1.9.43"
     },
     {
       "appID": "com.example.RubyReel",
@@ -677,17 +688,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Cloudn/images/news.png",
       "notify": true,
       "url": "https://github.com/mengangs/Cloudn/releases/tag/v1.4.2"
-    },
-    {
-      "appID": "com.ios151.insav",
-      "title": "INSAV 1.3.1-6 · 13 Nov 2026",
-      "identifier": "INSAV-release-v1.3.1-6",
-      "caption": "INSAV 1.3.1-6 is available.",
-      "date": "2026-11-13T05:33:07Z",
-      "tintColor": "#E11D48",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/INSAV/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ios151/Insav-releases/releases/tag/v1.3.1-6"
     }
   ],
   "identifier": "com.haly0ung.altgallery-added",
