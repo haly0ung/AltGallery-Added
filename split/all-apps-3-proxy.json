@@ -80,7 +80,7 @@
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/panel.webp",
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Silverphase/images/materials.webp"
       ],
-      "tintColor": "#FF9F0A",
+      "tintColor": "#E08030",
       "category": "photo-video",
       "versions": [
         {
@@ -200,7 +200,7 @@
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/scripts.webp",
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/images/settings.webp"
       ],
-      "tintColor": "#3B86F7",
+      "tintColor": "#4080F0",
       "category": "developer",
       "versions": [
         {
@@ -324,7 +324,7 @@
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/thread.webp",
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TiebaPure/images/search.webp"
       ],
-      "tintColor": "#708070",
+      "tintColor": "#34383C",
       "category": "social",
       "versions": [
         {
@@ -353,7 +353,7 @@
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/list.webp",
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Suwayomi-Tsumiru/images/update.webp"
       ],
-      "tintColor": "#7c7bff",
+      "tintColor": "#5050B0",
       "category": "entertainment",
       "versions": [
         {
@@ -445,7 +445,7 @@
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/settings.webp",
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/UTM/images/display.webp"
       ],
-      "tintColor": "#1a2cc2",
+      "tintColor": "#5080E0",
       "category": "utilities",
       "versions": [
         {
@@ -506,7 +506,7 @@
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Gallery-Mobile.webp",
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/images/Feature-Meetup-Card.webp"
       ],
-      "tintColor": "#6451f1",
+      "tintColor": "#70B0F0",
       "category": "social",
       "versions": [
         {
@@ -628,18 +628,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.7.0",
-          "date": "2026-12-08T09:50:08Z",
-          "localizedDescription": "**全新 UI，备份与记录体验升级**\n\n- 界面焕新：重做应用、备份、清理、记录和设置等页面，优化深浅色显示与操作体验。\n- 流程完善：接通备份与恢复，记录支持查看详情、左滑拷贝和删除。\n- 问题修复：提升备份可靠性，优化系统兼容性，修复多处交互问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次界面重做、问题修复与日常维护的贡献！\n\n**安装**\n\n0.7.0（构建 9），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.0.ipa` | 0.7.0 (build 9)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.0.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.0-dSYM.zip` | 调试符号 |\n\n```\n909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1  WQManager-0.7.0.ipa\n```",
-          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-          "size": 1343436,
+          "version": "0.7.1",
+          "date": "2026-12-10T10:02:06Z",
+          "localizedDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```",
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+          "size": 1725248,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.7.0",
-      "versionDate": "2026-12-08T09:50:08Z",
-      "size": 1343436,
-      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+      "version": "0.7.1",
+      "versionDate": "2026-12-10T10:02:06Z",
+      "size": 1725248,
+      "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -714,7 +714,7 @@
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/list.webp",
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/play.webp"
       ],
-      "tintColor": "#FF0000",
+      "tintColor": "#F02030",
       "category": "entertainment",
       "versions": [
         {
@@ -734,6 +734,36 @@
       "minOSVersion": "16.0"
     },
     {
+      "name": "ZFeed",
+      "bundleIdentifier": "com.mcxen.ZFeed",
+      "developerName": "mcxen",
+      "subtitle": "轻量、纯净的多源 RSS 阅读器",
+      "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
+      ],
+      "tintColor": "#F97316",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.0.4",
+          "date": "2026-12-02T13:37:32Z",
+          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 0ef57326d263d5bfa67963fd9e77e9c6379b57c7 -->\n\n\n\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.3...v0.0.4",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
+          "size": 16381006,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "0.0.4",
+      "versionDate": "2026-12-02T13:37:32Z",
+      "size": 16381006,
+      "downloadURL": "https://gh-proxy.com/https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
+      "minOSVersion": "16.4"
+    },
+    {
       "name": "ZhihuMinusMinus",
       "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
       "developerName": "huamurui",
@@ -745,7 +775,7 @@
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/detail.webp",
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/hot.webp"
       ],
-      "tintColor": "#0084ff",
+      "tintColor": "#0084FF",
       "category": "social",
       "versions": [
         {
@@ -779,18 +809,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.2.0",
-          "date": "2026-12-06T07:13:33Z",
-          "localizedDescription": "### 新增\n- 适配 iOS 16.0，保留沉浸首页与上下滑动切集体验。\n- 新增分集评论面板，支持查看当前分集评论、分页加载与登录后发表评论。\n- 新增定时关闭功能，支持播完本集关闭、常用预设、自定义时长或关闭时刻及计时结束播完当前集。\n- 新增后台播放（息屏听剧）功能，退后台自动解绑视频层保持音频续播并支持锁屏控制。\n- 新增竖屏沉浸模式与「竖屏默认隐藏状态栏」开关，支持双指放大进入、双指捏合退出且切集保持。\n- 新增弹幕屏蔽词功能，支持最多 200 条关键词、批量添加与实时过滤。\n- 新增国际及港澳台手机号区号登录，内置常用区号并支持自定义区号。\n- 新增「新剧上新」日历模块，支持查看官方近 7/14 天上新及账号预约待上线排期倒计时。\n- 新增本地搜索历史记录（保留最近 15 条），支持一键快搜、单条删除与清空。\n\n### 优化\n- 优化竖屏播放页与「更多」面板布局，采用官方风格界面与控制中心式面板。\n- 优化倍速播放人声清晰度，所有播放项启用频谱级时间拉伸算法。\n- 优化预约列表分页同步与预计上线时间补全，按上线时间先后排序。\n\n### 修复\n- 修复画中画（PiP）手动开启超时及与后台播放共存时的冲突问题。\n- 修复收藏列表批量拉取元数据失败导致显示占位剧名与无封面的问题，并增加自动补拉与下拉/手动刷新。\n- 修复收藏写入核对慢、遇风控或拒绝码长期卡在待核对状态及缺少提示的问题。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
-          "size": 3299604,
+          "version": "0.2.1",
+          "date": "2026-12-10T05:01:44Z",
+          "localizedDescription": "### 新增\n- 新增横屏「左 / 中 / 右」三分区手势设置与可视化分区示意图（默认左亮度、中切集、右音量），并支持横屏跟手上下拖拽切集。\n- 新增竖屏横向滑动调节播放进度手势，避让屏幕边缘系统手势区并兼容切集操作。\n- 新增应用内「参与 Beta 版本更新」开关与 gh.monlor 国内加速线路，支持检查预发布测试版与四线路自动切换。\n- 新增「新剧上新」日历「今日上新」筛选与公开「官方预约榜」，支持分页查看及直接预约待上线新剧。\n- 新增搜索页「热门搜剧榜」横滑海报条与更多热搜剧名推荐。\n\n### 优化\n- 优化整体视觉与交互风格，重绘 4 枚圆角矢量底部导航图标，统一发现、搜索、热门榜单（短剧榜与演员榜新增 Top 3 领奖台）及新剧日历的影院编辑风格界面。\n- 优化弹幕设置面板为「样式 / 屏蔽词」双页签布局，新增 5 格可视化屏占比选择、步进滑块与文字效果实时预览。\n- 优化冷启动速度与「猜你喜欢」推荐体验，新增匿名播放/推荐设备身份本地持久化、首页未看推荐缓存秒开、首集直接起播（后台并行补全详情）、延迟启动更新检查，以及推荐会话跨启动续接与曝光过滤上报。\n- 优化播放器自动画质选流策略（最高分辨率优先、同档优先 H.264，并按设备 HEVC 硬解能力智能调度）、右侧栏展示真实收藏数与本集评论数，以及「我的」页继续观看卡片直接续播。\n- 优化短信登录的设备身份加密持久化与单接口校验流程。\n\n### 修复\n- 修复竖屏上滑切集偶尔回弹的问题（#22）。\n- 修复横屏锁定后旋转设备会解除触控锁的问题（#24）。\n- 修复长按临时倍速切换时弹幕清屏的问题（#25）。\n- 修复评论面板展开时点击画面误触播放/暂停，以及退出播放器后详情页选中集数未同步、后台/画中画首帧触发与后台播完误跳下一季的问题。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
+          "size": 3727769,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.2.0",
-      "versionDate": "2026-12-06T07:13:33Z",
-      "size": 3299604,
-      "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
+      "version": "0.2.1",
+      "versionDate": "2026-12-10T05:01:44Z",
+      "size": 3727769,
+      "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
       "minOSVersion": "17.0"
     }
   ],

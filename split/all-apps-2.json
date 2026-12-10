@@ -140,7 +140,7 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/detail.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iTorrent/images/player.webp"
       ],
-      "tintColor": "#F19E69",
+      "tintColor": "#30A0E0",
       "category": "utilities",
       "versions": [
         {
@@ -177,19 +177,19 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.19-release",
-          "buildVersion": "20",
-          "date": "2026-12-09T04:03:51Z",
-          "localizedDescription": "### i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n#### 全端新增：应用更新检测与自动检测开关\n- **iOS / iPadOS**：在「我的 → 版本与更新」新增应用更新检测、**自动检测更新**开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 `.ipa` 安装包、前往发布页或忽略当前版本。\n- **Android（手机 / 平板 / 电视）**：在「我的」与电视端「片源与更新」新增**自动检测更新**开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n- **PC 桌面端（macOS / Windows）**：在「设置与同步 → 软件更新」新增更新检测、**启动时自动检测更新**开关与更新加速镜像配置，自动匹配 macOS `.dmg` / Windows `.zip` 安装包并支持一键打开下载。\n\n#### PC 桌面端播放与分发修复\n- **本地流代理稳定性修复**：将流令牌表与图片令牌表彻底隔离并改用有序 LRU，消除浏览封面/预载分集时随机淘汰当前播放流令牌导致的 `Failed to open http://127.0.0.1:<port>/stream/....mp4` 报错；新增 CENC MP4 并发下载去重、异步线程解密、上游瞬断/502-504 自动重试、失败原因回传与自动刷新线路重试。\n- **回环代理兜底**：Windows 与 macOS 启动期自动为 `no_proxy` / `NO_PROXY` 补齐 `127.0.0.1,localhost,::1`，防止系统代理劫持本地流媒体服务。\n- **跨端同步与便携包加固**：对齐桌面端 MacCMS 站点 Key 与跨端音乐收藏去重；跟踪 `Cargo.lock` 启用 `--locked` 可复现构建，并在 Windows 便携 ZIP 打包时内置 MSVC 运行时并校验关键 DLL 完整性。\n\n---\n- **iOS**：包内版本 1.0.19 build 20（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：4676e728cabc231981da8603572152fed8634b86\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48222347726",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
-          "size": 60729074,
+          "version": "1.0.21-release",
+          "buildVersion": "22",
+          "date": "2026-12-10T11:03:27Z",
+          "localizedDescription": "### 更新内容\n\n- **全平台统一发版**：iOS、Android、macOS（Apple Silicon / Intel）、Windows（安装版 EXE / 便携版 ZIP）合并至同一 GitHub Release，Android 应用内更新器已同步兼容统一 Release。\n- **Windows 安装版 EXE & 自动更新**：新增 Inno Setup 安装版（`*-windows-x64-setup.exe`），支持应用内一键下载、SHA-256 校验、自动覆盖升级与历史版本一键回退。\n- **自动更新策略与版本列表**：自动更新仅限 Windows 安装版与 Android（iOS 与 macOS 移除自动更新弹窗与开关）；四端均新增对应平台的「版本列表」，方便查看历史版本并按需手动升级或回退。\n- **首页源分组文件夹修复（iOS / Android）**：修复顶栏排序中文件夹无法拖动调整位置、置顶失效以及隐私锁不生效的问题；新建/开启隐私锁立即锁定，进入或关闭隐私锁强制验证系统生物识别/锁屏密码，退后台自动重新上锁。\n- **iOS 播放器底部小白条自动隐藏**：改为由顶层 `StatusBarHostVC` 与根视图双保险接管，退出播放器自动恢复。\n- **iOS 有声书/听书入架与进度续播（#116）**：修复插件听书与内置有声书不加入书架、不记录播放进度的问题，支持章节与秒级断点续播。\n- **PC 桌面端体验修复（#112 / #118）**：修复 Windows 关闭退出时任务栏托盘图标残留需悬停才消失的问题；修复小窗点击右下角「还原主窗」后 16:9 影院模式被重置为 9:16 竖屏的问题。\n\n---\n- **iOS**：包内版本 1.0.21 build 22（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.21-android（versionCode 121）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a1fbf1ca6c10e8f85e43c213720a11a538f25a33\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48527072932",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
+          "size": 60809009,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.19-release",
-      "versionDate": "2026-12-09T04:03:51Z",
-      "size": 60729074,
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
+      "version": "1.0.21-release",
+      "versionDate": "2026-12-10T11:03:27Z",
+      "size": 60809009,
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.21-release/STV-1.0.21b22-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -297,7 +297,7 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/search.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kumone/images/featured.webp"
       ],
-      "tintColor": "#EC4949",
+      "tintColor": "#E05040",
       "category": "entertainment",
       "versions": [
         {
@@ -448,7 +448,7 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/joystick.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Locus/images/route.webp"
       ],
-      "tintColor": "#59C7B8",
+      "tintColor": "#E09050",
       "category": "utilities",
       "versions": [
         {
@@ -538,7 +538,7 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/landscape.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ManicEMU/images/achievements.webp"
       ],
-      "tintColor": "#F02040",
+      "tintColor": "#F0F0A0",
       "category": "games",
       "versions": [
         {
@@ -570,7 +570,7 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/comment.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/settings.webp"
       ],
-      "tintColor": "#4F7BCF",
+      "tintColor": "#E09090",
       "category": "entertainment",
       "versions": [
         {
@@ -632,7 +632,7 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/player.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MeloX/images/lyrics.webp"
       ],
-      "tintColor": "#E01F2D",
+      "tintColor": "#E04030",
       "category": "entertainment",
       "versions": [
         {
@@ -691,7 +691,7 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/adapter.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MiniWatts/images/history.webp"
       ],
-      "tintColor": "#30E0F0",
+      "tintColor": "#80F070",
       "category": "utilities",
       "versions": [
         {
@@ -817,7 +817,7 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/recommend.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilotLite/images/explorer.webp"
       ],
-      "tintColor": "#8050F0",
+      "tintColor": "#8040C0",
       "category": "entertainment",
       "versions": [
         {
@@ -882,18 +882,18 @@
       "category": "social",
       "versions": [
         {
-          "version": "12.46.1",
-          "date": "2026-11-30T17:48:50Z",
-          "localizedDescription": "# Version 7.4.0\r\n\r\n## New Features\r\n- Added option to disable double-tap to like\r\n- Removed the “Calls” button\r\n- Added an option to stop rendering all media (helps with limited data)\r\n- Updated “Block Link Tracking” to skip [t.co](http://t.co/) altogether\r\n- Added options to hide Tweets labeled as AI or Promoted\r\n- Added options to hide the “Videos” and “Articles” tabs in the History section\r\n- Added the option to enable a vertical tab bar for the iPhone\r\n- Enabled the experimental “Undo refresh” option for all users\r\n- Added a vertical tab bar option for iPhone Duo by @SeahDev in https://github.com/NeoFreeBird/app/pull/317\r\n\r\n## Fixes\r\n- Fixed the message bar not showing up on iPad\r\n- Fixed X icons showing up in Twitter-branded apps and Twitter icons disappearing\r\n- Fixed some issues with forced LTR mode\r\n- Updated how blocking the typing indicator works\r\n- Fixed XChat attachments not loading\r\n- Fixed a few stale keys with the web reply option\r\n- Fixed some small bugs in timeline filtering\r\n- Fixed the tweak not bypassing all sensitive media warnings by @lemonteaau in https://github.com/NeoFreeBird/app/pull/246\r\n- Fixed the app hiding the old Twitter logo by @so-5699 in https://github.com/NeoFreeBird/app/pull/286\r\n- Fixed the Dim theme not rendering some elements as white\r\n- Fixed a crash with custom fonts by @so-5699 in https://github.com/NeoFreeBird/app/pull/270\r\n- Fixed longer tweets (only for X Premium users) not being able to be sent\r\n- Fixed the “Live” banner on users still appearing round when the “Square avatars” option was enabled\r\n- Fixed the Glass tab bar shrinking when exiting the app forcefully\r\n- Fixed major network stalls (should speed up the app considerably now) by @SeahDev in https://github.com/NeoFreeBird/app/pull/292\r\n- Fixed the dim theme so that it no longer needs a restart to take effect by @jleroy in https://github.com/NeoFreeBird/app/pull/278\r\n- Fixed the app being extremely slow when run in LiveContainer\r\n- Fixed the web login option not working for users with the new web client and past 12.46\r\n\r\n## Localizations\r\n* Fix and expand Ukrainian settings localisation by @ytrav in https://github.com/NeoFreeBird/app/pull/235\r\n* Update Japanese localization strings by @so-5699 in https://github.com/NeoFreeBird/app/pull/251\r\n* Revise GitHub download warning and add toast notification by @so-5699 in https://github.com/NeoFreeBird/app/pull/260\r\n* Updated localization languages for Simplified Chinese by @shy1248 in https://github.com/NeoFreeBird/app/pull/266\r\n* Update tr Localizable.strings by @HsynKrkmz1991 in https://github.com/NeoFreeBird/app/pull/274\r\n* Update Brazilian Portuguese localization and add Twitter terminology restoration by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/276\r\n* Complete Arabic localization by @ipapplus in https://github.com/NeoFreeBird/app/pull/281\r\n* Update Brazilian Portuguese translation for custom tab bar message by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/291\r\n* Update and complete Simplified Chinese translation by @ismudkipx in https://github.com/NeoFreeBird/app/pull/294\r\n* Update Simplified Chinese translation by @ismudkipx in https://github.com/NeoFreeBird/app/pull/295\r\n* Update Turkish localization strings by @HsynKrkmz1991 in https://github.com/NeoFreeBird/app/pull/296\r\n* Update Brazilian Portuguese localization for new timeline filters and Dim theme by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/297\r\n* Add localization for hiding AI and paid tweets by @so-5699 in https://github.com/NeoFreeBird/app/pull/302\r\n* Add hidden AI and paid tweets to the Simplified Chinese translation by @ismudkipx in https://github.com/NeoFreeBird/app/pull/303\r\n* Update Brazilian Portuguese localization for History tab controls by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/305\r\n* Update Turkish localization strings by @HsynKrkmz1991 in https://github.com/NeoFreeBird/app/pull/306\r\n* Add hidden AI and paid tweets to the Simplified Chinese translation by @ismudkipx in https://github.com/NeoFreeBird/app/pull/309\r\n* Update Japanese localization strings by @so-5699 in https://github.com/NeoFreeBird/app/pull/313\r\n* Arabic Language Update by @ipapplus in https://github.com/NeoFreeBird/app/pull/310\r\n* Update Russian localization for v7 (2026-11-30) by @TimmySly in https://github.com/NeoFreeBird/app/pull/319\r\n* Update Simplified Chinese translation by @ismudkipx in https://github.com/NeoFreeBird/app/pull/320\r\n\r\n## New Contributors\r\n* @ytrav made their first contribution in https://github.com/NeoFreeBird/app/pull/235\r\n* @lemonteaau made their first contribution in https://github.com/NeoFreeBird/app/pull/246\r\n* @SeahDev made their first contribution in https://github.com/NeoFreeBird/app/pull/292\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.3.1...v7.4.0",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
-          "size": 322963218,
+          "version": "12.51",
+          "date": "2026-12-10T04:11:02Z",
+          "localizedDescription": "# Version 6.11.1\r\n\r\n## New Features\r\n- Updated X to 12.51\r\n- Turning on “Hide Blocked Retweets” now hides blocked users in lists\r\n- Adds custom refresh sounds (same restrictions as custom send sounds)\r\n- Enabled the Undo and Redo Refresh buttons\r\n- Enabled the native articles composer  (X is rolling out Articles to non-Premium users, this is out of my control)\r\n- Updated the media downloader to use the refreshed menus\r\n\r\n## Fixes\r\n- Fixed poll bars being missing on the Dim theme\r\n- Fixed the “Lock Twitter” option permanently locking users out of the app\r\n- Fixed the web reply option not working\r\n- Fixed the video timestamp option not working\r\n- Fixed the spaces bar leaving a blank spot when the option to hide it was on\r\n- Fixed sideloading through SideStore/AltStore\r\n- Fixed sensitive profiles and tweets being hidden\r\n- Fixed the default reply sorting always loading replies by relevancy by @asgeirtj in https://github.com/NeoFreeBird/app/pull/356\r\n- Fixed forced LTR breaking Arabic text\r\n- Fixed Liquid Glass breaking some accent colors in versions 12.50+\r\n- Fixed the reply sort order being broken when sorting by most liked\r\n- Fixed the custom tab bar not being locked in correctly\r\n- Fixed Fast Blocking not working\r\n\r\n## Localizations\r\n* QoL and new strings ES Localization update by @polygonMicrosystems in https://github.com/NeoFreeBird/app/pull/326\r\n* Update Brazilian Portuguese localization for vertical tab bar by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/324\r\n* Add vertical tab rail localization strings by @so-5699 in https://github.com/NeoFreeBird/app/pull/329\r\n* zh-Hant to 7.4.0 by @mumuisdog in https://github.com/NeoFreeBird/app/pull/332\r\n* Update Brazilian Portuguese translation for timeline refresh confirmation by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/340\r\n* Add European Portuguese (pt-PT) localization for NeoFreeBird v7 by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/342\r\n* Add confirmation for timeline refresh by @so-5699 in https://github.com/NeoFreeBird/app/pull/344\r\n* Add optional timeline margins for wide phone windows by @nelwang in https://github.com/NeoFreeBird/app/pull/343\r\n* Add new localization strings for Japanese by @so-5699 in https://github.com/NeoFreeBird/app/pull/346\r\n* Update French translations [2026-12-04] by @jleroy in https://github.com/NeoFreeBird/app/pull/348\r\n* Arabic Localization Update by @ipapplus in https://github.com/NeoFreeBird/app/pull/351\r\n* Update Brazilian Portuguese localization for iPhone Duo margins and web login by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/352\r\n* Update European Portuguese localization for iPhone Duo margins and web login by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/353\r\n* L10n/ja 189c9f7 by @so-5699 in https://github.com/NeoFreeBird/app/pull/361\r\n* Updated localization languages for Simplified Chinese by @shy1248 in https://github.com/NeoFreeBird/app/pull/362\r\n* Update Brazilian Portuguese localization for custom refresh sounds by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/364\r\n* Update European Portuguese localization for custom refresh sounds by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/365\r\n\r\n## New Contributors\r\n* @chloebubble made their first contribution in https://github.com/NeoFreeBird/app/pull/333\r\n* @nugraizy made their first contribution in https://github.com/NeoFreeBird/app/pull/345\r\n* @nelwang made their first contribution in https://github.com/NeoFreeBird/app/pull/343\r\n* @asgeirtj made their first contribution in https://github.com/NeoFreeBird/app/pull/356\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v6.11.0...v6.11.1",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-Twitter_6.11.1_12.51.ipa",
+          "size": 295310976,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "12.46.1",
-      "versionDate": "2026-11-30T17:48:50Z",
-      "size": 322963218,
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
+      "version": "12.51",
+      "versionDate": "2026-12-10T04:11:02Z",
+      "size": 295310976,
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-Twitter_6.11.1_12.51.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -992,7 +992,7 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/session.webp"
       ],
-      "tintColor": "#1060F0",
+      "tintColor": "#39464D",
       "category": "utilities",
       "versions": [
         {
@@ -1176,18 +1176,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.3.5",
-          "date": "2026-12-07T15:57:58Z",
-          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- 优化小说翻页稳定性与已译章节缓存，改善特辑正文翻译体验。\n- 修复大图手势关闭、评论区键盘适配、iPad 布局间距与统计页切后台锁定问题。\n- 补全登录、历史、下载与设置页多语言文案，统一液态玻璃外观切换与外链图标。\n- 用户可以选择参与完全匿名地将用户总数+1\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.5/PixAP-iOS.ipa",
-          "size": 14114656,
+          "version": "2.3.6",
+          "date": "2026-12-10T10:54:14Z",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- **图片翻译（实验性）**：配置支持识图的自定义 AI 后，可在大图右上角菜单翻译漫画与图片文字，点击译文可查看原图。\n- **启动页与搜索体验**：「启动时打开」支持直接指定首页或速览的具体分栏（#2）；在搜索页再点底部「搜索」可直接呼出键盘（#4）。\n- **下载进度修复**：修复小说字体与离线翻译语言包一直加载的问题，显示下载进度并支持后台继续下载（#3）。\n- **显示与交互修复**：修复桌面小组件文字颜色异常、作品卡片文字区过宽，以及小说字体选项大小不一和长按菜单动画问题。\n- **更多控制**：新增桌面小组件敏感内容过滤、小说关键词屏蔽与自定义图片缓存上限。\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.6/PixAP-iOS.ipa",
+          "size": 15585762,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.3.5",
-      "versionDate": "2026-12-07T15:57:58Z",
-      "size": 14114656,
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.5/PixAP-iOS.ipa",
+      "version": "2.3.6",
+      "versionDate": "2026-12-10T10:54:14Z",
+      "size": 15585762,
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.3.6/PixAP-iOS.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -1449,7 +1449,7 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/images/daily.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RushHours/images/creator.webp"
       ],
-      "tintColor": "#E5A019",
+      "tintColor": "#F0D010",
       "category": "games",
       "versions": [
         {
@@ -1477,22 +1477,22 @@
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/images/main.webp"
       ],
-      "tintColor": "#C96FAD",
+      "tintColor": "#7080F0",
       "category": "utilities",
       "versions": [
         {
-          "version": "4.3.0",
-          "date": "2026-12-02T03:07:32Z",
-          "localizedDescription": "## What's new in 4.3.0\r\n\r\n### New\r\n\r\n- Added signing presets that save every signing setting, including bundle ID, icon and tweaks\r\n- Added Undo when deleting apps, sources and tweaks\r\n- Added Library sorting by name, date or size\r\n- Added Settings search that finds any option and jumps right to it\r\n- Added retry for failed downloads and a Recent downloads list\r\n- Added certificate expiry reminders\r\n- Added in-app translation for descriptions and release notes in other languages\r\n- Added Re-sign, Install and Get Info when swiping right on a Library app\r\n- Added a Reset button to the Name, Identifier and Version editors\r\n- Added an Add Certificate shortcut when signing without a certificate\r\n- Added a confirmation before deleting a certificate\r\n- Added a Library Identifiers toggle in Signing Options\r\n\r\n### Improvements\r\n\r\n- Improved the Settings layout with clear sections and a new App Updates screen\r\n- Improved translations across alerts, notifications and Live Activities\r\n- Improved accessibility labels for icon buttons\r\n\r\n### Fixes\r\n\r\n- Fixed the library and certificates being wiped when the device is low on storage\r\n- Fixed changing the app icon on iPad\r\n- Fixed reordering or deleting certificates changing which certificate signs\r\n- Fixed unrelated apps showing up in the identifier picker\r\n- Fixed downloads getting stuck when saving the file fails\r\n\r\n\r\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.2.0...v4.3.0\r\n\r\n<sub>Built 2026-12-02 from [`720868e`](https://github.com/faroukbmiled/RyukSign/commit/720868eef407634ac0e101dcdafd53ec1c34c882)</sub>",
-          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
-          "size": 22479916,
+          "version": "4.4.0",
+          "date": "2026-12-10T08:58:18Z",
+          "localizedDescription": "## What's new in 4.4.0\r\n\r\n### New\r\n- Added auto-connect for LocalDevVPN, so idevice installs turn it on and wait for it instead of failing\r\n- Added a custom User-Agent in Settings › Sources, plus per-source overrides, based on the idea from @miuirussia in [#40](https://github.com/faroukbmiled/RyukSign/pull/40)\r\n- Added Merge Entitlements in Signing Options\r\n- Added Notifications settings to pick which toasts show, their style, position and duration, plus a toast History\r\n- Added RyukSign Source to the recommended sources\r\n- Added a split Settings layout on iPad and the unfolded iPhone Duo\r\n- Added Premium RyukSign Sources to Settings with your premium end date and a reminder before it ends\r\n\r\n### Improvements\r\n- Improved signing on wide screens with app details and options side by side\r\n- Improved toasts to follow your accent color and swipe away more smoothly\r\n- Improved Settings by grouping source and app update options in one place\r\n- Improved premium keys: buy, find and manage them on the new RyukSign website\r\n\r\n### Fixes\r\n\r\n- Fixed downloads remembering the wrong source when the same app is in several sources\r\n- Fixed adding a source by URL sometimes not saving\r\n- Fixed item counts reading \"1 items\"\r\n- Fixed the \"Learn more\" link and some settings descriptions getting cut off\r\n\r\n\r\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.3.0...v4.4.0\r\n\r\n<sub>Built 2026-12-10 from [`fcf25e3`](https://github.com/faroukbmiled/RyukSign/commit/fcf25e37b2166bcc5e0d0d64071c9ad83d5c0871)</sub>",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+          "size": 22580668,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "4.3.0",
-      "versionDate": "2026-12-02T03:07:32Z",
-      "size": 22479916,
-      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
+      "version": "4.4.0",
+      "versionDate": "2026-12-10T08:58:18Z",
+      "size": 22580668,
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
       "minOSVersion": "16.0"
     },
     {
