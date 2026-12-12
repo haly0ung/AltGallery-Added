@@ -40,18 +40,18 @@
       "tintColor": "#6B4EFF",
       "versions": [
         {
-          "version": "1.3.4",
-          "date": "2026-11-20T07:44:48Z",
-          "localizedDescription": "## Camlo v1.3.4 (Build 27)\n\n### 彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n- **定位并满足 `WallpaperKit` 原生景深白名单校验**：通过逆向 iOS `WallpaperKit.framework` (`supportsDepthEffect`)，确认系统会在切换真机锁屏前强制检查路径中是否包含 `Clownfish` 标记（`ParameterizedCA` 检查 `wallpaper.ca` 所在 `.wallpaper` 路径；`LayeredAnimation` 检查 `floatingAnimationFileNameKey` 指向的 `Floating.ca` 路径）；若不满足，系统即记录 `Depth not supported, collapsing floating view into foreground view` 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 `09:41`，回到系统真机锁屏却总是时间压人物）。\n- **双引擎与历史壁纸自动原地自愈**：现已全面升级 3D `ParameterizedCA`（`7920.Camlo_Clownfish_3D-...wallpaper`）与滑动变身/实况 `LayeredAnimation`（`7400.Clownfish_WWDC_2022-...wallpaper` / `7400.WWDC_2022_Clownfish_Floating-...ca`）；**已保存在金库或外部导入的旧版 `.tendies` 壁纸**在升级至 `v1.3.4` 后会自动原地自愈迁移，无需重新创作。\n\n### 重塑 3D 陀螺仪 (`ParameterizedCA`) 立体视差与消重影 (#3)\n- **消除主体背后「双重轮廓重影」**：将背景 (`BG`) 与前景抠图 (`FG`) 的静止超采样倍率对齐为严格 `1:1`（`1.065x`），彻底解决旧版 `1.104x` 与 `1.052x` 尺寸不一致导致静止或晃动时人物头部、剑柄外侧露出一圈较大残影的问题。\n- **自动背景遮挡补全 (Occlusion Inpainting)**：在编译 3D 陀螺仪壁纸及金库自愈旧包时，自动对被前景抠图遮住的背景区域执行多尺度金字塔与水平扫线上下文补全，晃动手机错位时背后露出自然衔接的天空/云海/背景纹理，不再出现克隆人影。\n- **增加 `sublayerTransform` 3D 透视与立体倾斜**：收窄合理平移幅度并加入 `transform.rotation.x` / `transform.rotation.y` 空间倾角变换，还原接近原生的立体视差体验。\n- **云端全部 76 套官方 `.tendies` 同步升级**：涵盖「次元 3D」「海岸海报 3D」「iPhone Duo」「馆藏名画」共 76 套官方云端包已全部重新编译并通过 `CAPackage` 与 SHA-256 校验。\n\n---\n\n### Fix On-Device Lock Screen Clock-Depth (#7, #3)\n- **Satisfies `WallpaperKit` `Clownfish` Depth Gate**: Disassembling `WallpaperKit.framework` (`supportsDepthEffect`) confirmed that iOS collapses `FLOATING` behind the system clock (`\"Depth not supported, collapsing floating view into foreground view\"`) unless `\"Clownfish\"` appears in the `ParameterizedCA` bundle path or `LayeredAnimation` `Floating.ca` path. Both Camlo compilers (`7920.Camlo_Clownfish_3D-...wallpaper` & `7400.WWDC_2022_Clownfish_Floating-...ca`), all 76 cloud `.tendies` packs, and automatic in-place Vault/import self-healing now conform cleanly.\n\n### Overhaul 3D Gyroscope (`ParameterizedCA`) Spatial Depth & Ghosting Fix (#3)\n- **Exact 1:1 Rest Registration (`1.065x`)**: Aligns `Camlo_BG_Overscan` and `Camlo_FG_Overscan` scale identically so subjects register pixel-for-pixel at neutral rest.\n- **Exterior-Inward Background Occlusion Inpainting**: Automatically inpaints the occluded region behind `cutout_lock.png` / `cutout_unlock.png` in background JPEGs so tilting reveals continuous background scenery instead of a duplicated ghost silhouette.\n- **True 3D Perspective Tilt**: Adds `sublayerTransform` perspective projection (`m34 = -0.0010`), matched `zPosition=\"0\"` parallax planes, and subtle `transform.rotation.x/y` angular tilt alongside tight balanced translation.\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Camlo/Camlo_v1.3.4_Bilingual.ipa",
-          "size": 9563095,
+          "version": "1.3.5",
+          "date": "2026-12-12T13:40:42Z",
+          "localizedDescription": "## Camlo v1.3.5 (Build 28)\n\n### 修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n- **重构为同包 `Light / Dark` 原生状态树** *(特别感谢 [@skyblue-girl](https://github.com/skyblue-girl) 在 [#10](https://github.com/Kianuni/Camlo/issues/10) 提供的真机对照排查与补丁参考)*：针对 `PosterBoard / CollectionsPoster` 在真机锁屏上不按描述符 `dark` 字段切换独立 `7401` 副包的机制，现将标准动画通道（`LayeredAnimation`）下的日间与夜间图层树合并编译进同一套 `7400` `.ca` 包内，由 `<Stage> Light` / `<Stage> Dark` 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 `CAEmitterLayer` 的粒子 `birthRate` 归零以降低锁屏待机功耗。\n- **明确 3D 陀螺仪（`ParameterizedCA`）与昼夜自动切换的通道边界**：因 `ParameterizedCA` 底层由 `<wallpaperPropertyGroups>`（`v_sleep` / `v_lock` / `v_home`）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 `7401` / `wallpaper_dark.ca` 副包，避免壁纸包体积无谓翻倍。\n- **修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray**：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 `120Hz` 实时预览舞台（同包 `Light / Dark` 状态平滑过渡不重载）与 `X-Ray` 透视面板的状态识别。\n\n---\n\n### Fix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)\n- **Unified In-Bundle `Light / Dark` State Trees** *(Special thanks to [@skyblue-girl](https://github.com/skyblue-girl) in [#10](https://github.com/Kianuni/Camlo/issues/10) for the on-device investigation and reference patch)*: Because `PosterBoard / CollectionsPoster` drives appearance inside a single `.ca` set rather than swapping to a separate `7401` bundle on the Lock Screen, `LayeredAnimation` Day and Night layer trees are now compiled together inside `7400.WWDC_2022_*` using native `<Stage> Light` / `<Stage> Dark` states (automatically zeroing hidden `CAEmitterLayer` `birthRate` to save battery).\n- **Clean Mutual Exclusion with 3D Gyroscope (`ParameterizedCA`)**: Since `ParameterizedCA` `<wallpaperPropertyGroups>` only interpolates `v_sleep` / `v_lock` / `v_home` without an appearance axis, Studio now cleanly toggles between Day/Night (`LayeredAnimation`) and 3D Gyro (`ParameterizedCA`) with inline guidance and drops unused duplicate dark `.ca` bundles.\n- **Studio Swap Fix & 120Hz Stage / X-Ray Upgrade**: Swapping Lock and Unlock media in Slide-to-Morph Studio now swaps paired Night images and Night cutouts in lockstep; `LiveCAPreviewView` animates `Light ↔ Dark` states seamlessly in-memory at 120Hz, and X-Ray reports `Light` / `Dark` state coverage.\n\n---\n\n### Install & Checksum / 下载安装与校验\n- **SideStore / AltStore / Feather Source / 官方软件源**：`https://raw.githubusercontent.com/Kianuni/Camlo/main/apps.json`\n- **IPA Asset / 安装包**：`Camlo_v1.3.5_Bilingual.ipa` (`9,566,762` bytes; preserve `App Group` entitlements when signing for direct on-device apply)\n- **SHA-256**：`69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d`\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Camlo/Camlo_v1.3.5_Bilingual.ipa",
+          "size": 9566762,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.3.4",
-      "versionDate": "2026-11-20T07:44:48Z",
-      "size": 9563095,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Camlo/Camlo_v1.3.4_Bilingual.ipa",
+      "version": "1.3.5",
+      "versionDate": "2026-12-12T13:40:42Z",
+      "size": 9566762,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Camlo/Camlo_v1.3.5_Bilingual.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -144,18 +144,18 @@
       "tintColor": "#D07030",
       "versions": [
         {
-          "version": "1.0.8",
-          "date": "2026-11-28T02:48:12Z",
-          "localizedDescription": "## Erosion-CN v1.0.8 (Build 33)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [@leopoldchou](https://github.com/leopoldchou) 在 [#75](https://github.com/Kianuni/Erosion-CN/issues/75) 提出)*\n   - Split file and folder picking into two dedicated menu entries in `FileBrowserView` with automatic container write-access grants and streaming copies without memory spikes.\n   - Added a collision prompt when destination names already exist: **Keep Both** (auto-numbered renaming with paired SQLite companion sync) or **Replace** (atomic safe swap).\n\n2. **Multi-Select Mode & Batch Action Bar / 多选模式与底部批量操作栏**\n   - Added **Select Items… / 选择文件…** in the top-right action menu with **Select All / Deselect All** controls and a bottom action bar supporting **Batch Share / 批量分享**, **Batch Zip / 批量打包**, and **Batch Delete / 批量删除** (with destructive confirmation and per-item failure reporting).\n\n3. **Destructive Delete Confirmations & Actionable Error Alerts / 删除二次确认弹窗与真实错误提示**\n   - Added red destructive confirmation dialogs showing exact target names/counts before deleting any single file, folder, or multi-selected batch.\n   - Surfaced exact localized failure reasons across Delete, Unzip, Zip, Rename (now pre-filled with the current filename), Duplicate, and New File/Folder/Plist actions.\n\n4. **ZIP Extraction Confirmation & Dual Mode / ZIP 解压缩确认与双模式解压**\n   - Tapping or long-pressing a `.zip` file now asks for confirmation with two choices: **Extract to Current Folder / 解压到当前目录** or **Extract to Subfolder / 解压到同名文件夹** (avoiding name collisions).\n   - Runs off the main thread with a live status indicator, pre-validates path traversal and archive symlink escapes, and displays the exact failure reason in an alert when extraction fails.\n\n5. **File Manager Safety & UX Hardening / 文件管理器底层安全护栏与交互增强**\n   - **Container Root & Protected Path Guard / 容器根目录与高危文件保护**：Blocks deleting, renaming, or overwriting app/system container roots, container metadata plists, factory backup vault files, `.erosion_adlock` sentinels, and `com.apple.MobileGestalt.plist`.\n   - **SQLite Companion Set (`-wal` / `-shm` / `-journal`) Protection / SQLite 伴随文件联动保护**：Uses non-invasive `fcntl(F_GETLK)` and active 10-second WAL write checks to block modifying in-use databases, syncs companions on delete/rename/Keep-Both import, and translates `EAGAIN (35)` / `EBUSY` / `EACCES` / `ENOSPC` into clear bilingual guidance.\n   - **Folder Rename, Empty/No-Results States & Optional Async Folder Sizes / 文件夹重命名、空目录占位与可选文件夹体积**：Added guarded folder rename, `ContentUnavailableView` empty/search states, stable path-based item IDs, and an optional **Show Folder Sizes / 显示文件夹大小** toggle in Browser Settings (asynchronous POSIX sizing integrated with Size sorting).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.8_Bilingual.ipa` (`7,081,576` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6`",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.8_Bilingual.ipa",
-          "size": 7081576,
+          "version": "1.0.9",
+          "date": "2026-12-12T13:21:44Z",
+          "localizedDescription": "## Erosion-CN v1.0.9 (Build 34)\n\n> [!IMPORTANT]\n> **System Compatibility / 系统兼容性提示**  \n> - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`).  \n> - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN.\n\n---\n\n### What's New / 更新内容\n\n1. **Fixed Dialer Keypad Theme in Chinese System Language / 修复中文系统语言下「拨号键盘美化」不生效** *(Thanks to [@netcookies](https://github.com/netcookies) in [#98](https://github.com/Kianuni/Erosion-CN/issues/98))*\n   - Replaced single-token `split(separator: \"-\").first` detection (which skipped `other` and truncated hyphenated tags like `zh-Hans`) with exact `TelephonyUI-10` prefix parsing, writing and resetting across all detected prefixes on disk plus `other` and `en`.\n\n2. **Fixed \"Lift Regional Restrictions\" Toggle Bouncing Back on Pre-Modified Devices / 修复旧工具改机后「解除地区限制」开关卡绿无法关闭** *(Thanks to [@micalchan](https://github.com/micalchan) in [#93](https://github.com/Kianuni/Erosion-CN/issues/93))*\n   - Added live uncached `SysCfg` hardware detection (`RegionalBehaviorChinaBrick`) and dual-SIM board model checks, ensuring turning off the region toggle never writes a polluted `LL` / `LL/A` baseline value back into `CacheExtra`.\n\n3. **Legacy Hardware Guardrail for 80% Charge Limit / 旧机型「启用 80% 充电上限」硬件防呆锁定** *(Thanks to [@paisu](https://github.com/paisu) in [#97](https://github.com/Kianuni/Erosion-CN/issues/97) & [@xiongqi798](https://github.com/xiongqi798) in [#67](https://github.com/Kianuni/Erosion-CN/issues/67))*\n   - Auto-locks `80%` Charge Limit on pre-iPhone-15 PMUs where missing hardware registers cause `Settings → Battery → Battery Health` to spin infinitely (keeps the toggle unlocked if already enabled so users can turn it off in one tap).\n\n4. **Built-In Cainiao Splash Ad Rule, `AppleFlow v1.0.2` Siri AI Domain Sync & Copy Polish / 内置菜鸟开屏缓存规则、分流域名同步与文案精简**\n   - Added `Library/Caches/com.pinterest.PINDiskCache.CNLaunchSplashFileDiskCache` for Cainiao (`com.cainiao.cnwireless`) *(Thanks to [@zoumingjie1703-oss](https://github.com/zoumingjie1703-oss) in [#96](https://github.com/Kianuni/Erosion-CN/issues/96))*.\n   - Synced `DOMAIN,api-siri-prod.apple.com` and `fake-ip-filter` in built-in Surge `.sgmodule` & Stash `.stoverride` exports (`AppleFlow v1.0.2`).\n   - Streamlined verbose in-app alert and info descriptions ([#95](https://github.com/Kianuni/Erosion-CN/issues/95)).\n\n> 📜 Full changelog / 完整更新日志：**[CHANGELOG.md](https://github.com/Kianuni/Erosion-CN/blob/main/CHANGELOG.md)** · User Guide / 使用指南：**[USAGE_GUIDE.md](https://github.com/Kianuni/Erosion-CN/blob/main/USAGE_GUIDE.md)**\n\n---\n\n### Install & Checksum / 下载安装与校验\n\n- **SideStore / AltStore / Feather Official Source / 官方更新源**：`https://raw.githubusercontent.com/Kianuni/Erosion-CN/main/apps.json` *(auto-synced by CI after release / 发版后由 GitHub Actions 自动同步)*\n- **IPA Asset / 安装包文件**：`Erosion_v1.0.9_Bilingual.ipa` (`7,088,180` bytes; preserve `App Group` entitlements when signing)\n- **SHA-256**：`0614285675c195d256c0c9b0a2f6390fb6a4571ceee4d6e2cb8f3afb6848e3fe`",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.9_Bilingual.ipa",
+          "size": 7088180,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.8",
-      "versionDate": "2026-11-28T02:48:12Z",
-      "size": 7081576,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.8_Bilingual.ipa",
+      "version": "1.0.9",
+      "versionDate": "2026-12-12T13:21:44Z",
+      "size": 7088180,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.9_Bilingual.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -269,18 +269,18 @@
       "tintColor": "#FA5371",
       "versions": [
         {
-          "version": "1.0.22-release",
-          "date": "2026-12-11T08:14:49Z",
-          "localizedDescription": "### 更新内容\n\n- **Telegram 三端增强**：新增 `t.me` 应用内深链路由、TDLib / MTProto 大视频直连、内置看图体验，并为桌面端补齐 Telegram 频道入口。\n- **Android TV 端重构与优化**：对齐 PC 端 Obsidian Cinema 风格（悬浮展开导航栏、全宽影院级 Hero、3-Tab 工作台），补齐 TV 端 18+ 成人片源开关，修复边缘挤压/竖排文字/切换闪黑与列表渲染卡顿问题。\n- **视频后台 / 息屏播放（#123）**：iOS 与 Android 片源/播放器设置新增「后台与息屏播放」开关，开启后锁屏或切到后台可继续音频播放，返回前台自动恢复画面。\n- **iOS 听书后台持续播放（#121）**：统一插件听书与 Legado 有声书引擎，关闭全屏听书页后音频在后台继续播放，底部展示全局迷你播放条。\n- **iOS 顶栏/底栏双击回顶（#122）**：在根页面再次点击当前已选中的底部 Tab 时平滑滚动回顶部，不触发刷新、不中断媒体播放。\n- **音乐音量记忆与专辑/歌单搜索（#117）**：修复 Windows/Desktop 音乐音量重启重置为 100% 的问题；Desktop 音乐页新增专辑歌单视图与歌单内搜索，iOS 歌单详情新增歌曲搜索。\n- **Android 导航修复**：修复从「我的」进入「小说」后再点底部「我的」无法返回的问题，并兼容关闭底部「小说」入口时的二级页返回。\n\n---\n- **iOS**：包内版本 1.0.22 build 23（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.22-android（versionCode 122）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：2d87f79239e56b04b74d8292483f187935a72d17\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48737075471",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.22b23-unsigned.ipa",
-          "size": 60982156,
+          "version": "1.0.26-release",
+          "date": "2026-12-12T10:13:48Z",
+          "localizedDescription": "### 更新内容\n\n- **iPhone Duo（折叠屏）与宽屏页面布局修复**：\n  - 修复 `HomeView` 横向分页 `ScrollView` 未裁剪边界导致展开态首页右侧安全区漏出下一页（「频道」页按钮与标签）的问题。\n  - 重新平衡 `ProfileView`（「我的」页）宽屏双列布局，将频道/漫画/音乐/下载/片源/插件与版本信息均分至左列，与右列外观主题、版本列表、备份迁移及维护卡片 1:1 对齐，彻底消除折叠屏及 iPad 左半屏大面积空白。\n\n---\n- **iOS**：包内版本 1.0.26 build 27（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.26-android（versionCode 126）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：7c78027457014e75b784c3d24fef4049a5b08c8f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48957941970",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.26b27-unsigned.ipa",
+          "size": 61537895,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.22-release",
-      "versionDate": "2026-12-11T08:14:49Z",
-      "size": 60982156,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.22b23-unsigned.ipa",
+      "version": "1.0.26-release",
+      "versionDate": "2026-12-12T10:13:48Z",
+      "size": 61537895,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.26b27-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -322,18 +322,18 @@
       "tintColor": "#EC4949",
       "versions": [
         {
-          "version": "0.4.1",
-          "date": "2026-12-11T14:03:53Z",
-          "localizedDescription": "### Added\n\n- **Downloads**: a separate download quality (by default the playback quality), and songs NetEase won't let you download can come from your enabled audio sources, checked before they are kept (#260, #256).\n- **Downloads**: export downloaded songs as “Artist - Title” files — to a folder on macOS, through the share sheet on iOS (#260, #256).\n\n### Fixed\n\n- **Lyrics**: after relaunching, lyrics appear right away instead of after 4–5 seconds (#254).\n- **macOS**: switches in Settings use the app's red instead of the system blue, and the Spatial Audio description uses the full row width (#258, #255).\n- **macOS**: entering or leaving a playlist no longer flickers (#258, #255).\n- **macOS**: card grids no longer break their columns when the sidebar is shown or hidden (#253).\n- **iOS**: the comments page opened from the lyrics is no longer empty, and the Personal FM, artist and podcast play buttons respond again (#258, #257, #259).\n- **iOS**: lyric lines no longer show twice at line changes, and Daily Recs no longer shows its title twice (#258, #254).\n- **iOS**: Import Source in Settings looks like the other rows, and testing a custom source right after importing it no longer reports a failure (#261).\n\n### Improved\n\n- **macOS**: the first opening of Now Playing after launch is smoother, and showing or hiding the sidebar costs less (#252, #253).\n\n---\n\n### 新增\n\n- **下载**：可以单独设置下载音质（默认跟随播放音质）；网易云不让下载的歌会从已启用的音源下载，校验通过后才保存（#260、#256）。\n- **下载**：已下载的歌曲可以导出为「歌手 - 歌名」文件，macOS 存到指定文件夹，iOS 通过分享面板（#260、#256）。\n\n### 修复\n\n- **歌词**：重新打开应用后，歌词会马上显示，不用再等 4–5 秒（#254）。\n- **macOS**：设置里的开关改用应用的红色，不再是系统蓝；「空间音频」说明会占满整行（#258、#255）。\n- **macOS**：进入或返回歌单时不再闪烁（#258、#255）。\n- **macOS**：显示或隐藏侧边栏时，卡片网格不再错位（#253）。\n- **iOS**：从歌词右滑打开的评论页不再是空的，私人漫游、歌手和播客的播放按钮可以正常点了（#258、#257、#259）。\n- **iOS**：换行时歌词不再出现重影，每日推荐的标题不再显示两遍（#258、#254）。\n- **iOS**：设置里的「导入音源」和其他行样式一致，导入后马上点「测试」也不会再报失败（#261）。\n\n### 改进\n\n- **macOS**：启动后第一次打开播放页更流畅，显示或隐藏侧边栏的开销更小（#252、#253）。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Kumone/Kumone-iOS-0.4.1.ipa",
-          "size": 4771288,
+          "version": "0.4.2",
+          "date": "2026-12-12T09:20:32Z",
+          "localizedDescription": "### Fixed\n\n- **AutoMix**: with smart transitions on, back-to-back tracks from the same album played in order hand over gapless instead of being crossfaded, so albums made to flow from one track into the next play as intended (#263).\n\n---\n\n### 修复\n\n- **AutoMix**：开着智能过渡时，同一张专辑里按顺序相邻的两首歌改为无缝衔接，不再交叉淡入，前后连成一体的专辑能按原样听完（#263）。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Kumone/Kumone-iOS-0.4.2.ipa",
+          "size": 4772249,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.4.1",
-      "versionDate": "2026-12-11T14:03:53Z",
-      "size": 4771288,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Kumone/Kumone-iOS-0.4.1.ipa",
+      "version": "0.4.2",
+      "versionDate": "2026-12-12T09:20:32Z",
+      "size": 4772249,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Kumone/Kumone-iOS-0.4.2.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -346,18 +346,18 @@
       "tintColor": "#3F8DF5",
       "versions": [
         {
-          "version": "1.0.73",
-          "date": "2026-12-11T23:51:31Z",
-          "localizedDescription": "### 新功能\n\n- 听视频页重做成音乐播放器的样子：\n  - 封面为主，底色取自封面；宽窗口分两栏。\n  - 一行播放控制：顺序、上一首、播放暂停、下一首、待播；倍速、歌词、AirPlay、定时关闭收在下面一行。\n  - 从视频页、番剧页进入时由播放画面放大过来（iOS 26 及以上的手机宽度）。\n- 竖屏视频左滑进入 UP 主的视频后，会从下方弹出 TA 的投稿列表：\n  - 双列卡片，正在播放的那条有标记，打开时停在它上面。\n  - 点一条直接跳过去播放；之后点顶部「…的更多投稿」可以再打开。\n- 长按倍速时可以下滑锁定倍速（设置 › 播放器 › 播放倍速，默认关闭）：\n  - 长按时底部出现「拖动到此处锁定倍速」，拖进去松手就锁定，不用一直按着。\n  - 点「取消」，或再长按拖进去松手，恢复原倍速；换视频或手动改倍速也会解除。\n  - 竖屏和普通播放器都能用。\n- 换主题有了过渡动画：新主题从点的位置以圆形展开。\n- 主题商店：\n  - 「获取」会显示下载进度，下载完按钮变成「应用」，点了才生效。\n  - 去掉了「只下载，先不使用」。\n- 动态页顶部的投稿、番剧、专栏分类可以隐藏（设置 › 动态设置 › 顶部分类）。\n\n### 改进\n\n- 竖屏视频上下滑动更灵敏：慢一点的竖滑不会再被吞掉。\n- 竖屏点评论，评论区立刻跟着升起，不再顿一下。\n- 主题页和主题商店滚动更流畅；商店卡片直接显示主题的头图。\n- 主题商店在连不上 jsDelivr 主域名的网络下，会换其他节点下载主题包和图片。\n- 空间页等页面右上角的按钮进页面时就在，跟着系统的玻璃过渡出现，不再闪出来。\n- 屏蔽动态关键词、空降助手地址这类文字输入去掉了保存按钮，编辑结束即生效。\n- 空降助手不再内置服务器：公共服务已停止，默认留空，可以填自己的地址。\n\n### 修复\n\n- 竖屏视频评论区：\n  - 从楼中楼手势返回，评论区不再变暗闪一下。\n  - 点发评论按钮，按钮不再消失、键盘收回后又闪出来。\n  - 楼中楼的「按时间 / 按热度」排版对齐了。\n  - 点进空间页和返回时不再闪出错乱的布局。\n  - 去掉了下拉刷新。\n- 用了主题时，底栏图标偶尔先闪一下系统图标再变回主题图标。\n- 竖屏视频偶尔有画面没声音、要划走再回来才有声（#42）：播放器发现这种情况会自己恢复一次。真正的原因还没确认，更新后仍遇到请反馈。\n- 听视频的 0.75× 和 1.25× 之前会被记成 0.8× 和 1.3×。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.73-unsigned.ipa",
-          "size": 38424180,
+          "version": "1.0.74",
+          "date": "2026-12-12T07:43:58Z",
+          "localizedDescription": "### 新功能\n\n- Agent 模式向所有登录账号开放（我的 › Agent 模式）：\n  - 填自己的模型 API Key 使用：DeepSeek、OpenAI、Google Gemini、Anthropic Claude，或自定义的兼容接口。Key 存在本机钥匙串，模型配置和会话按账号分开。\n  - 用一句话让它帮你：搜视频、看视频信息和评论、整理收藏和稍后再看、看消息和动态、调整轻哩的设置，也能打开网页读内容。\n  - 两种模式：「自动模式」下点赞、收藏这类能撤回的操作直接执行，发评论、发动态等会先问你；「YOLO 模式」全部直接执行。\n  - 长任务在底栏上方显示进度；iOS 26 及以上切到后台也会继续，锁屏和灵动岛显示进度，做完发通知。\n  - 回复里的视频、评论链接在轻哩内打开，保留播放进度和评论定位。\n  - 技能与个性化：可以导入技能和角色卡，设置称呼与偏好；内置主题制作技能，能让它帮你做主题，并在本机管理做好的主题。\n- 消息提醒（设置 › 通知 › 消息推送）：\n  - iOS 安排后台刷新时，轻哩直接向 B 站查询未读消息并发出本地通知，不经过轻哩的服务器。\n  - 提醒可能延迟，低电量模式下可能暂停；从后台划掉轻哩后要重新打开才能继续。\n  - 为了锁屏时也能查询，当前账号的 SESSDATA 会单独存一份在本机钥匙串，关闭后删除。\n\n### 改进\n\n- 评论回复详情页（点「共 N 条回复」进入）：\n  - 推入时不再掉帧。\n  - 返回手势跟手：页面和手指对齐，松手按速度滑出或弹回。\n  - 竖屏评论抽屉和 iPad / Duo 的右侧评论栏也一样（右侧栏还没在真机上试过）。\n- 竖屏评论区的「简介 / 评论」切换：下划线跟着手指滑动，过半就切换，不再等页面停稳才动。\n- 竖屏左滑进 UP 主的视频后弹出的投稿列表改成白底，和评论区一致。\n\n### 修复\n\n- 视频页评论区：在回复详情里往上翻、播放器收成「继续播放」后返回，下面的评论不再空出一大片，返回后也停在收起的位置，不会跳回去。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.74-unsigned.ipa",
+          "size": 38807774,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.73",
-      "versionDate": "2026-12-11T23:51:31Z",
-      "size": 38424180,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.73-unsigned.ipa",
+      "version": "1.0.74",
+      "versionDate": "2026-12-12T07:43:58Z",
+      "size": 38807774,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.74-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -469,17 +469,17 @@
       "tintColor": "#1E8FC7",
       "versions": [
         {
-          "version": "0.9.51",
-          "date": "2026-12-10T17:56:22Z",
-          "localizedDescription": "> **Requires:** iOS 26.0 – 26.7.2, or iOS 27.0 up to 27.3 beta 1. **Not supported:** iOS 27.3 beta 2 and later, where Apple patched worse_query. Tested on iOS 27.0.1, 27.2.1, 27.3 beta 1 (confirmed by a user) and 26.7.1; see [Tested devices](https://github.com/kolbicz/WQFiles#tested-devices).\n> **Needs:** a sideloading tool that keeps the App Group entitlement; see [Signing](https://github.com/kolbicz/WQFiles#signing-the-app-group) in the README.\n\n# Worse Query Files 0.9.51\n\nPick the right icon for sideloaded apps, replace files from Wi-Fi Sharing, App Store icons from your language's store, and a round of fixes for SQLite databases, Wi-Fi Sharing and unsaved edits.\n\n## New\n\n- **Choose Icon:** long-press an app in **Apps** → **Choose Icon…**, search the App Store and pick the app whose icon it should show. Made for sideloaded apps re-signed under another bundle ID. **Reset Icon** goes back. Works with **App Store Icons** off too; nothing is sent until you tap **Search**, and then only the search text.\n- **Wi-Fi Sharing: Replace Existing Files.** With **Allow Uploads** on, a second switch lets an upload replace the file with the same name instead of saving it as \"name 2\". The old file is kept in **File Backups**. It's off by default and remembered once you turn it on; it only acts while **Allow Uploads** is on, which still starts off each time. Folders are never replaced. ([#90](https://github.com/kolbicz/WQFiles/issues/90))\n\n## Fixed\n\n- **App Store Icons:** apps sold only in another country's store (for example China-only apps on a US device) kept the placeholder; WQ Files now also asks the store of your device language. A Wi-Fi login page or other bad answer no longer marks apps as \"not in the App Store\" for a week.\n- **SQLite databases:**\n  - Restoring a database with its `-wal` over one with an empty `-wal` left out the changes in the `-wal`.\n  - Moving or renaming a database away from a `-wal` that still holds changes is refused now. Select the database and its `-wal` together to move them.\n  - After an edit or delete in a table with triggers, the list showed old values for other rows.\n- **Unsaved edits and New Design:** switching **New Design** threw away unsaved changes in another tab. It asks first now.\n- **Large text files opened as hex** when the 4 MB preview cut fell inside a character (common in Chinese, Japanese or emoji text).\n- **ZIP extraction** kept no permissions: scripts lost their executable bit and private files became readable to all.\n- **Import** could overwrite a file that changed after you confirmed replacing it.\n- **Hex viewer:** a search started before saving could jump to a match in the old bytes.\n- **Wi-Fi Sharing:** **Stop** now ends downloads already running; a folder ZIP that had to skip unreadable files says so in its name; and what it sends is checked to still be inside the shared folder.\n- **Cache Cleaner** empties only the folder it scanned, never one put in its place since.\n- **Custom inspectors:** a value that throws could crash WQ Files; a name starting with \" .\" installed hidden; names differing only by `/` or `:` replaced each other.\n- **Simplified Chinese:** the messages after an interrupted restore said it had completed; they now say the data was put back.\n\n## Changed\n\n- **Faster and lighter:** the folder count before a delete, the SQLite table list, Wi-Fi uploads, opening files and App Store downloads all use less memory, disk or main-thread time.\n- **App Store Icons** footer in Settings says what goes to Apple and points to **Choose Icon**.\n- **Translations:** new messages in all 44 languages; clearer German wording. The README lists all 44 languages.\n\n## Credit\n\nNew design: GpGp700. Sandbox technique: [worse_query](https://github.com/forcequitOS/worse_query) by Taj C (forcequit). Container enumeration: [KAMUI](https://github.com/murk-sus/kamui-escape) by murk-sus. Resumable scans: hhh2210. Custom inspectors idea: deltaII. Shortcuts read switch: Earth10514TW. Replace Existing Files idea: nftcworks. Translations: Mr3242-Scripter (30 languages), iosrxwy and FrogTool (Simplified Chinese), kinboy56 (Japanese), hfip (Arabic), hooray804 (Korean), Reinascape (Russian), romlayvn-93 (Vietnamese), buraakkcayir (Turkish review). Thanks to the user who reported the missing App Store icons. GPL-3.0-or-later.\n\nSHA-256 of WQFiles.ipa: `59de5f197f64d1722a728ae3a9de118f4d3f5822a3d872f33889e28f5e2b9d59`",
+          "version": "0.9.63",
+          "date": "2026-12-12T20:11:37Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement. On iOS 18 and iOS 27 it needs a FileProvider carrier; iOS 15/16/17 reach the folders without one. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n# Worse Query Files 0.9.63\n\nClearer help when the Siri Shortcuts service behind hotd0g stops working, a selection toolbar that fits in every language, and a long list of fixes from a code review: restores, moves, cache cleaning, the editors and Wi-Fi Sharing.\n\n## New\n\n- **Favorites at the top:** in the new design, the Favorites heading has a menu with **Show at the Top**, which moves Favorites above Containers.\n- **Wi-Fi Sharing lockout:** wrong passwords in a row lock the browser out for longer each time, and each address can hold at most 8 connections.\n\n## Changed\n\n- **hotd0g's \"connection failed\" says what to do:** error 4097 (and the EPERM refusal from iOS 15) mean the Siri Shortcuts service isn't running or is stuck, not that the signature is wrong. The startup check, the container lists, the hotd0g Local Setup timeout and the Log now say to restart the device, or on a jailbroken device to kill `siriactionsd` (for example with CocoaTop), which starts again on the next connection (#94). The old \"refused this app\" note about signatures is gone.\n- **hotd0g fails fast:** when the service is lost mid-listing, the next folders fail at once instead of each waiting out three timeouts. The startup check logs whether the service answers.\n- **Access Route applies at once:** changing it drops the cached grants and listings, so the new route is used without restarting WQ Files.\n- **Selection toolbar with icons:** Move, Rename, Compress and Delete are icons (folder, pencil, zipper, trash can), as in the Files app. With text, long translations such as Spanish pushed Delete off the screen. VoiceOver still reads their names.\n- **Choose Icon doesn't open the keyboard:** the app name is already filled in and **Search the App Store** runs the search; dragging the list closes the keyboard. It used to cover From Photos and From Files with no way to close it.\n- **Update banner names the newest release:** with an update already known, the start screen asks again (at most every five minutes), so it no longer shows the version it found last time.\n- **Credits:** \"Sandbox escapes: worse_query by @forcequitOS and hotd0g by @lost_fnm\", tappable for both.\n- **Import Files:** when a file you import has the name of something in the folder that WQ Files can't read (a folder, or an unreadable file), the dialog offers **Keep Both** instead of overwriting it. Replacing a readable file works as before, and Import as Backup is unchanged.\n- **Unsaved edits:** Home and tapping the current tab again ask about every screen being closed that has changes, not only the top one.\n- **Faster:** after a backup, import or restore, Apps reads the backups again instead of rescanning every container; a folder is sorted once per listing instead of on every search keystroke.\n\n## Fixed\n\n- **\"worse_query only\" worked the wrong way round:** where hotd0g is the only route nothing opened, and where worse_query works it didn't keep hotd0g out.\n- **Restore:** a backup without a checklist no longer empties a part it doesn't hold (Compare likewise). Pull to refresh and Pause Scan wait while a restore, backup, clear or import runs. If a restore fails, the message says the data was put back to its state from before the restore.\n- **Moving a SQLite database:** a multi-select Move could leave the database at the destination without the rows still in its `-wal` file when that name already existed there. Now the files of a database move together or not at all.\n- **Cache cleaning:** the Cache Cleaner leaves out WQ Files' own folder and skips a folder whose identity wasn't recorded instead of emptying it by path; the Shortcuts cleaning actions only empty the folder they checked. Clear Data checks **Allow Deleting** again before each part.\n- **Plist editor:** a binary plist with shared values could expand to gigabytes when opened; values are counted first.\n- **SQLite:** text that isn't valid UTF-8 shows instead of disappearing; a database opened through `/var` can be saved, and a refused save leaves no backup behind.\n- **Syntax highlighting:** files with many blank lines no longer slow it down; long runs can be cancelled and stop after 4 seconds.\n- **Shortcuts:** Restore App Backup refuses a backup taken while the app was writing; List App Backups lists exactly what Restore App Backup accepts.\n- **iOS 15/16:** empty folders and searches show their message again (No Matches for a search), and editors show Home next to their Back button on iOS 15. On iOS 15 the app database was searched again every 32 seconds.\n- **Translations:** app and backup names, and folder and app names, were swapped in several languages; the note after \"Freed …\" sat mid-sentence in eight; the restore question in German, French, Polish and Turkish read as if the backup would be deleted.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
           "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
-          "size": 3678660,
+          "size": 3775340,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.51",
-      "versionDate": "2026-12-10T17:56:22Z",
-      "size": 3678660,
+      "version": "0.9.63",
+      "versionDate": "2026-12-12T20:11:37Z",
+      "size": 3775340,
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
       "minOSVersion": "26.0"
     },
@@ -510,6 +510,72 @@
   ],
   "news": [
     {
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.63 · 12 Dec 2026",
+      "identifier": "WQ Files-release-v0.9.63",
+      "caption": "WQ Files 0.9.63 is available.",
+      "date": "2026-12-12T20:11:37Z",
+      "tintColor": "#1E8FC7",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.63"
+    },
+    {
+      "appID": "com.kianuni.Camlo",
+      "title": "Camlo 1.3.5 · 12 Dec 2026",
+      "identifier": "Camlo-release-v1.3.5",
+      "caption": "Camlo 1.3.5 is available.",
+      "date": "2026-12-12T13:40:42Z",
+      "tintColor": "#6B4EFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Camlo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Kianuni/Camlo/releases/tag/v1.3.5"
+    },
+    {
+      "appID": "com.jbdotparty.Erosion",
+      "title": "Erosion-CN 1.0.9 · 12 Dec 2026",
+      "identifier": "Erosion-CN-release-v1.0.9",
+      "caption": "Erosion-CN 1.0.9 is available.",
+      "date": "2026-12-12T13:21:44Z",
+      "tintColor": "#D07030",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Erosion-CN/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.9"
+    },
+    {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.0.26-release · 12 Dec 2026",
+      "identifier": "i短剧-release-v1.0.26-release",
+      "caption": "i短剧 1.0.26-release is available.",
+      "date": "2026-12-12T10:13:48Z",
+      "tintColor": "#FA5371",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.26-release"
+    },
+    {
+      "appID": "sb.moe.kumone-ios",
+      "title": "Kumone 0.4.2 · 12 Dec 2026",
+      "identifier": "Kumone-release-v0.4.2",
+      "caption": "Kumone 0.4.2 is available.",
+      "date": "2026-12-12T09:20:32Z",
+      "tintColor": "#EC4949",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Kumone/images/news.png",
+      "notify": true,
+      "url": "https://github.com/missuo/kumone/releases/tag/v0.4.2"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "LiLite 1.0.74 · 12 Dec 2026",
+      "identifier": "LiLite-release-v1.0.74",
+      "caption": "LiLite 1.0.74 is available.",
+      "date": "2026-12-12T07:43:58Z",
+      "tintColor": "#3F8DF5",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.74"
+    },
+    {
       "appID": "com.kdt.livecontainer",
       "title": "LiveContainer-Ultimate 3.8.15 · 12 Dec 2026",
       "identifier": "LiveContainer-Ultimate-release-v3.8.15.3-ultimate",
@@ -519,17 +585,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
       "notify": true,
       "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.3-ultimate"
-    },
-    {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.73 · 11 Dec 2026",
-      "identifier": "LiLite-release-v1.0.73",
-      "caption": "LiLite 1.0.73 is available.",
-      "date": "2026-12-11T23:51:31Z",
-      "tintColor": "#3F8DF5",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
-      "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.73"
     },
     {
       "appID": "com.hghubx.app",
@@ -543,17 +598,6 @@
       "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.8.2"
     },
     {
-      "appID": "sb.moe.kumone-ios",
-      "title": "Kumone 0.4.1 · 11 Dec 2026",
-      "identifier": "Kumone-release-v0.4.1",
-      "caption": "Kumone 0.4.1 is available.",
-      "date": "2026-12-11T14:03:53Z",
-      "tintColor": "#EC4949",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Kumone/images/news.png",
-      "notify": true,
-      "url": "https://github.com/missuo/kumone/releases/tag/v0.4.1"
-    },
-    {
       "appID": "com.pxx917144686.App",
       "title": "APP 3.1.3 · 11 Dec 2026",
       "identifier": "APP-release-3.1.3",
@@ -563,17 +607,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
       "notify": true,
       "url": "https://github.com/pxx917144686/APP/releases/tag/3.1.3"
-    },
-    {
-      "appID": "com.local.STV",
-      "title": "i短剧 1.0.22-release · 11 Dec 2026",
-      "identifier": "i短剧-release-v1.0.22-release",
-      "caption": "i短剧 1.0.22-release is available.",
-      "date": "2026-12-11T08:14:49Z",
-      "tintColor": "#FA5371",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
-      "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.22-release"
     },
     {
       "appID": "me.rrmm.douduo",
@@ -596,17 +629,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
       "notify": true,
       "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.3.0"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.51 · 10 Dec 2026",
-      "identifier": "WQ Files-release-v0.9.51",
-      "caption": "WQ Files 0.9.51 is available.",
-      "date": "2026-12-10T17:56:22Z",
-      "tintColor": "#1E8FC7",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.51"
     },
     {
       "appID": "com.ios151.one",
@@ -675,17 +697,6 @@
       "url": "https://github.com/mengangs/RubyReel/releases/tag/v1.3.0"
     },
     {
-      "appID": "com.jbdotparty.Erosion",
-      "title": "Erosion-CN 1.0.8 · 28 Nov 2026",
-      "identifier": "Erosion-CN-release-v1.0.8",
-      "caption": "Erosion-CN 1.0.8 is available.",
-      "date": "2026-11-28T02:48:12Z",
-      "tintColor": "#D07030",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Erosion-CN/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.8"
-    },
-    {
       "appID": "com.gopeed.gopeed",
       "title": "Gopeed 2.0.0 · 25 Nov 2026",
       "identifier": "Gopeed-release-v2.0.0",
@@ -706,17 +717,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Qiongtu/images/news.png",
       "notify": true,
       "url": "https://github.com/iam567/qiongtu/releases/tag/v0.4"
-    },
-    {
-      "appID": "com.kianuni.Camlo",
-      "title": "Camlo 1.3.4 · 20 Nov 2026",
-      "identifier": "Camlo-release-v1.3.4",
-      "caption": "Camlo 1.3.4 is available.",
-      "date": "2026-11-20T07:44:48Z",
-      "tintColor": "#6B4EFF",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Camlo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Kianuni/Camlo/releases/tag/v1.3.4"
     },
     {
       "appID": "com.mengangs.Cloudn",
