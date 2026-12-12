@@ -237,18 +237,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.7.1",
-          "date": "2026-11-29T12:08:42Z",
-          "localizedDescription": "## 更新内容\n\n## 2.7.1 更新\n\n## 新增\n\n- 播放页设置中新增播放器状态信息展示\n- 联网情况下播放下载的视频时也支持自动标记剧集观看状态 #135\n- 页面设置不在提供退回旧布局样式按钮\n- 播放页选择本地视频时只显示支持的视频文件\n\n## 优化\n\n- 全面优化下拉菜单动画效果\n- 优化番剧详情页头部信息布局\n- 调整详情页的吐槽按钮至吐槽列表位置\n- 优化收藏番剧状态的局部刷新范围避免整页刷新\n- 优化播放页推荐卡片内容布局溢出\n- 视频解析失败或播放错误会在播放器内显示，不在使用提示框展示\n- 优化用户收藏页面的整体布局\n- 改进字体库布局内容表现会更明确\n- 改进弹幕设置页面布局，更加清晰的分类效果\n- 改善设置页整体布局样式\n- 改进数据源弹窗的配色对比\n\n## 修复\n\n- 修复弹幕设置弹窗的密集模式按钮点击后ui未更新刷新问题\n- 修复mpv、mdk播放器内核切换数据源时没有立即清理播放画面问题\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
-          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
-          "size": 29762308,
+          "version": "2.8.0",
+          "date": "2026-12-11T15:18:56Z",
+          "localizedDescription": "## 更新内容\n\n# 2.8.0 更新\n\n## 新增\n\n- 新增弹幕人物避让，通过ai识别人物位置实现避让(不支持mdk播放器内核)\n- android需要连续返回两次才会退出应用\n- 番剧详情页标题、简介、详情信息可以选择复制 #140\n\n## 优化\n\n- 重构播放器的实时网速展示通过让dart直接调用原生平台api方式获取数据优化性能\n- 统一应用缓存文件存放位置，更新后自动迁移 #141\n- 移除android设备使用经典导航的背景色\n- 缩小壁纸页面局部刷新范围避免滑动加载更多时返回顶部按钮闪烁\n\n## 修复\n\n- 修复番剧详情页未登录时的收藏按钮样式问题\n- 修复多个页面安全边距问题，避免页面内容被刘海或导航遮挡\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
+          "size": 40010764,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "2.7.1",
-      "versionDate": "2026-11-29T12:08:42Z",
-      "size": 29762308,
-      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
+      "version": "2.8.0",
+      "versionDate": "2026-12-11T15:18:56Z",
+      "size": 40010764,
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -328,18 +328,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.1.2",
-          "date": "2026-12-11T04:35:49Z",
-          "localizedDescription": "```js\r\n\r\n1.整体：改进底层设计，参考TG iOS源代码\r\n\r\n2.下载页：改进UI\r\n\r\n3.签名页：改进UI\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ddadba7f-8ad1-4802-a183-20004ca80ef8\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7d42dd29-9332-44c9-97e8-21deafc59af9\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
-          "size": 68500358,
+          "version": "3.1.3",
+          "date": "2026-12-11T09:14:34Z",
+          "localizedDescription": "```js\r\n\r\n1.改进：UI\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e415ea4b-8f0f-4e02-b4d0-a5fdd1cad5e7\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ab162329-63ff-4de4-8f5e-7ed04118848d\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/596bab32-60b1-467a-9da2-1731bcf00ee9\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23fe980d-bfd0-41fd-85a5-91d85a10e5bb\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
+          "size": 68742842,
           "minOSVersion": "16.4"
         }
       ],
-      "version": "3.1.2",
-      "versionDate": "2026-12-11T04:35:49Z",
-      "size": 68500358,
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.2/APP_3.1.2.ipa",
+      "version": "3.1.3",
+      "versionDate": "2026-12-11T09:14:34Z",
+      "size": 68742842,
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
       "minOSVersion": "16.4"
     },
     {
@@ -751,18 +751,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.1",
-          "date": "2026-12-10T10:05:42Z",
-          "localizedDescription": "## v2.1 更新说明（Build 797）\n\n本版本在 `v2.0.3`（Build `569`）基础上累计推进 85 个提交，带来 **全应用 17 阶段深度性能与功耗优化**、**Apple HIG 全页面视觉与原生液态玻璃精修（Part 1–21）**、**竖屏视频默认 16:9 窗口与评论体验升级**，以及 **iPhone Duo 内外屏状态栏与多形态适配修复**。\n\n---\n\n### 一、全应用性能与功耗深度优化（Phase 1–17）\n\n- **图片加载与内存缓存管线升级**：\n  - 统一内存解码缓存与跨尺寸图片复用、引入并发降采样解码池与 `mmap` 快速磁盘缓存（含 `fileKey` 有界记忆化）、单主机收敛与 `AVIF` 优先回退，实现卡片滑动出图零主线程 `Task` 延迟。\n  - 全链路移除图片 URL、缓存键与 CDN 容灾候选的正则及 `URLComponents` 解析开销，`sourcePixelSizes` 去除 `NSValue` 装箱。\n- **冷启动与网络请求加速**：\n  - Keychain 凭据合并读取、零 `MainActor` 请求快照、内存解码对象缓存与磁盘 SWR、冷启动封面预取及 HTTP/3 预连接。\n  - API 请求拼接、Cookie 提取、PlayURL 过期检测与 WBI 缓存键全面切换零 `URLComponents` 快路径，GET 请求合并键改为流式增量 `SHA-256`，全仓共享 `JSONDecoder` / `JSONEncoder`。\n- **视频起播、弹幕渲染与智能防挡降耗**：\n  - 新增热内存 Range 缓存与跨 CDN HLS 片段复用，零拷贝解析 `SIDX` / `fMP4` / `M3U8` 代理流；字幕查找切换 `O(1)` 游标，隔离播放器与直播间状态广播，显著降低持续播放时的 CPU 占用与发热。\n  - 弹幕智能防挡：SVG 路径升级为流式零分配字节扫描器；移动端位图遮罩（`.mobMaskBitmap`）升级为 8-bit A8 256 项查表解包，**遮罩内存与显存纹理占用直降 4 倍**。\n  - 弹幕 XML 解析升级为流式 UTF-8 字节扫描（异常格式自动回退 Foundation `XMLParser`），本地 SponsorBlock 重构为单遍扫描，直播 WebSocket 升级为零数组拆包与 `Substring` 命令切片。\n- **评论、动态与文本渲染加速**：\n  - 评论 gRPC 解码全面切换零拷贝指针 `BiliProtoReader.withPinnedData`，配合 UIKit 评论表预估行高缓存与预加载大幅提升热门评论区滑动流畅度。\n  - 全应用 167 处 `String.trimmedNil` 切换零 Foundation 桥接快路径；评论时间戳、链接、富文本与 `BiliContentFilter`（商品/抽奖/动态广告过滤）改为零分配 UTF-8 扫描与单遍 64 槽桶查表；`DynamicJSONValue` 改为频率优先预分配解码。\n\n---\n\n### 二、视频详情页、竖屏播放与评论区体验升级\n\n- **新增「竖屏视频默认 16:9 窗口」开关（默认开启）**：\n  - 进入竖屏视频默认停靠顶部 16:9 播放窗口，下拉可平滑放大至完整竖屏画面，上拉最小收缩回顶部 16:9 区域（可在「我的 → 详情与评论」按需关闭）。\n- **评论弹窗与树状回复体验优化**：\n  - 评论弹窗默认启用限高（转为内置默认能力并清理旧配置项）；修复竖屏视频缩至最小画面时评论、分P、播放设置弹窗顶部与视频下缘存在缝隙的问题，并在紧凑 iPhone 上统一单档贴合视频下缘。\n  - 收敛评论回复弹窗头栏控件，支持树状视图点击回复直跳定位；评论总数并入顶部输入胶囊，移除二级评论弹窗冗余底部回复栏。\n  - 修复评论区在激活、回复补拉与快速滚动时偶发的行高裁切与内容错位问题。\n- **视频简介与操作栏精修**：\n  - 移除展开简介区中的 BV 号胶囊、UP 主粉丝数胶囊与底部圆角卡片容器，让简介正文直接自然呈现（「更多 `...`」菜单仍保留「复制 BV 号」功能）。\n  - 液态玻璃操作按钮数量角标置顶显示且未选中图标还原中性配色；默认开启竖屏弹幕显示（`hidesInPortrait` 默认关闭）。\n\n---\n\n### 三、Apple HIG 全页面精修与稳定性修复\n\n- **导航栏、首页与标题排版**：\n  - 首页右上角升级为同心液态玻璃头像与原生 `UIBarButtonItem.badge` 未读红点（点击直达消息中心），统一 44pt 左上标题滚动切换器与 `.automatic` 原生顶部边缘。\n  - 修复首页连续多次下拉刷新时无法拉取新内容的问题。\n  - 将 `StableVideoTitleText` 迁移至 TextKit 1 并结合字节级 CJK 检测，彻底修复中文视频标题提前换行与整词挤出问题；开启视频封面时长显示时隐藏动态视频封面重叠播放图标。\n- **视觉主题与全模块 HIG 一致性**：\n  - 浅色主题采用 WCAG AA 达标的强调色（`#E54B78`），统一明暗模式对比度、浅色弹窗外观同步与全屏看图器安全区避让；系统性打磨搜索、动态、直播、UP 主空间、私信消息、个人片库与设置子页的排版层次、触控热区、无障碍播报与破坏性操作二次确认。\n- **播放器崩溃修复（#76 / #77）**：\n  - 确保全屏舞台挂载始终在同一 `UIWindow` 内完成，避免跨窗口容器迁移触发 `UIViewControllerHierarchyInconsistency` 闪退。\n\n---\n\n### 四、iPhone Duo 内外屏与 iPad 适配完善\n\n- **Duo 外屏默认隐藏状态栏**：修复 iPhone Duo 外屏未默认隐藏顶部时间与信号信息的问题，内屏与外屏浏览页、视频详情页及动态详情页均统一默认隐藏状态栏（普通非 Duo 机型保持显示）。\n- **外屏与横屏分栏细节优化**：统一 Duo 导航栏方向设置并支持隐藏右侧竖栏发弹幕按钮；优化外屏评论区右侧 78pt 避让与仅点赞按钮偏移、外屏设置页居中边距与宽屏评论多图宽度上限；修复退出全屏后外屏播放设置弹窗遮挡视频或控制器异常游离的问题。\n\n---\n\n### 五、产物校验信息\n\n- 对应提交：`110e687c`（`main` 分支）\n- 应用版本：`2.1`（Build `797`）\n- 最低系统要求：`iOS 26.1+`\n- 未签名 IPA：`bili-release-unsigned.ipa`（Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- SHA-256 校验值：\n  ```\n  0975e70e5a57a6d30d0a5896ec4cf99cb02346b0575eebd7fa119dc351f20e18  bili-release-unsigned.ipa\n  ```",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
-          "size": 29586153,
+          "version": "2.1.1",
+          "date": "2026-12-11T18:24:12Z",
+          "localizedDescription": "## v2.1.1 更新说明（Build 823）\n\n本版本在 `v2.1`（Build `797`）基础上累计推进 **25** 个提交，带来 **投屏与画面显示控制**、**视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 边缘效果恢复**、**四套自动深浅/着色应用图标家族与空间优化瘦身**，以及 **「我的 → 关于」Apple Design 图标精修**。\n\n---\n\n### 一、投屏与画面显示控制\n- **全屏沉浸式投屏控制台（AirPlay / DLNA）**：\n  - 全新设计 `overFullScreen` 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n  - 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n- **播放器画面比例、镜像与全屏锁屏**：\n  - 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。\n\n---\n\n### 二、视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 恢复\n- **无缝嵌套滚动接力与 120Hz 零掉帧**：\n  - 重构视频详情页暂停收起态的嵌套滚动接力逻辑，改用纯 UIKit 透明折叠顶栏与弹性吸附（spring snap），消除暂停收起滚动时的帧率抖动。\n- **恢复原生 `.hard` 顶部滚动边缘效果与外观隔离**：\n  - 精确恢复暂停收起态顶部 `topEdgeEffect.style = .hard`，并保持浅/深色外观与系统状态栏文字严格隔离，透明玻璃按钮与标题在明暗模式下均清晰无黑块。\n\n---\n\n### 三、四套自动深浅/着色应用图标家族与空间优化瘦身\n- **四套全自动适配图标家族**：\n  - 完整内置 4 套自动跟随系统浅色、深色与主屏着色（Tinted）模式切换的应用图标：**经典精修（默认）**、**液态播放**、**灵动萌颜** 与 **怀旧原版**，支持自动兼容迁移旧版图标偏好。\n  - 在「我的 → 显示与界面 → 应用图标」提供简洁的四格圆角实时预览选择器（无冗余文字标题，随明暗模式实时切换缩略图，完整保留无障碍标签、选中态语义与 44pt+ 触控热区）。\n- **方案 A 图标瘦身与 `actool --optimization space` 空间优化**：\n  - 对 4 套共 12 张 1024×1024 应用图标 PNG 执行保边去噪与自适应最优调色板量化（保持 sRGB、无 Alpha、平均 PSNR `40.90 dB`、渐变顺滑无色带），并在 Debug/Release 构建中启用 `ASSETCATALOG_COMPILER_OPTIMIZATION = space;`。\n  - `Assets.car` 由 `22.15 MiB` 压至 **`4.10 MiB`**（zip 压缩后 `3.95 MiB`），未签名 Release IPA 整包体积由 `39.75 MiB` 降至 **`21.80 MiB`**（较 `v2.1` 的 `28.21 MiB` 再减 `6.41 MiB`）。\n\n---\n\n### 四、「我的 → 关于」Apple Design 图标精修\n- 抽离并全页统一 `28×28 pt` 连续圆角图标徽章组件（`SettingsRowIconBadge`），使「关于」区域 4 项与上方设置分组标题左缘精确对齐。\n- 按克制语义配色升级 4 项图标：**版本**（`info.circle.fill` · `.secondary`，有更新态保持色彩稳定）、**检查更新**（`arrow.down.circle.fill` · `.blue`）、**启动时自动检查更新**（`arrow.clockwise.circle.fill` · `.indigo`，替换原 `sparkles`）、**项目地址**（`chevron.left.forwardslash.chevron.right` · `.secondary`，消除重复外链箭头，保留单击打开与长按复制反馈）。\n\n---\n\n### 五、产物校验信息\n- **对应提交**：`f9a76e51`（`main` 分支，`v2.1..HEAD` 共 `25` 个提交）\n- **应用版本**：`2.1.1`（Build `823`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（**`21.80 MiB`** / `22,859,361` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.1.1-source.zip`（**`17.67 MiB`** / `18,530,169` bytes；基于标签 `v2.1.1` / `f9a76e51` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n```text\nffcdabf5d3b1b0b319f343ffffb97dc4761e33d617c6059bf49e883f8aed34ec  bili-release-unsigned.ipa\n19d15d5b2e9d7c765f52980883775908a0b8da48365f1d6a523d4661277aca45  cilicili-v2.1.1-source.zip\n```",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
+          "size": 22859361,
           "minOSVersion": "26.1"
         }
       ],
-      "version": "2.1",
-      "versionDate": "2026-12-10T10:05:42Z",
-      "size": 29586153,
-      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1/bili-release-unsigned.ipa",
+      "version": "2.1.1",
+      "versionDate": "2026-12-11T18:24:12Z",
+      "size": 22859361,
+      "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
       "minOSVersion": "26.1"
     },
     {
@@ -811,18 +811,18 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.51.1",
-          "date": "2026-12-09T01:28:30Z",
-          "localizedDescription": "## v1.51.1 更新日志\r\n\r\n比较范围 `v1.51.0 → v1.51.1`\r\n\r\n### 新增\r\n\r\n- 移动端新增震动反馈，覆盖点赞、收藏、关注、投票等互动，以及下拉达到刷新阈值时。可在外观设置中开启「按钮震动反馈」，默认关闭。\r\n\r\n### 修复\r\n\r\n- 修复 Android 从动态详情返回首页时闪白的问题。\r\n- 修复评论菜单的复制行为。选中文字时只复制当前评论的选中内容，未选中时复制整条评论的纯文本并保留换行。",
-          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa",
-          "size": 9374442,
+          "version": "1.51.2",
+          "date": "2026-12-12T03:08:55Z",
+          "localizedDescription": "## v1.51.2\r\n\r\n比较范围：`v1.51.1` → `v1.51.2`\r\n\r\n### 修复\r\n\r\n- 修复移动端长按评论时操作菜单遮挡选中文字的问题。\r\n- 修复个人主页的动态列表混入其他作者帖子的问题。\r\n- 修复返回浏览历史时列表不更新、刚看过的帖子未及时显示的问题。\r\n- 修复个人主页的有效等级被空值覆盖，导致等级徽标消失的问题。\r\n- 恢复用户屏蔽和取消屏蔽功能，屏蔽管理与官方名单同步。",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
+          "size": 9382083,
           "minOSVersion": "14.0"
         }
       ],
-      "version": "1.51.1",
-      "versionDate": "2026-12-09T01:28:30Z",
-      "size": 9374442,
-      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.1/coolapk-v1.51.1-ios-arm64-unsigned.ipa",
+      "version": "1.51.2",
+      "versionDate": "2026-12-12T03:08:55Z",
+      "size": 9382083,
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
       "minOSVersion": "14.0"
     },
     {
@@ -1128,6 +1128,35 @@
       "minOSVersion": "26.0"
     },
     {
+      "name": "EmuPC",
+      "bundleIdentifier": "io.github.emupc.EmuPC",
+      "developerName": "EmuPC",
+      "subtitle": "Play the Windows games you own",
+      "localizedDescription": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse; JIT is required.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
+      ],
+      "tintColor": "#AF52DE",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.9",
+          "date": "2026-12-08T04:19:51Z",
+          "localizedDescription": "## New in 2.0.9\n\n- **Mods:** a new **Mods** tab finds mods for the games in your library on Thunderstore, the Hollow Knight community's mod list and Steam Workshop. **Get** adds a mod and everything it needs, such as BepInEx. Turn mods on and off or remove them, and the game's own files come back. Adult and outdated mods are hidden, and Hollow Knight files are checked against the list's checksums.\n- **Your own mod files:** add a .zip, .7z, .dll or folder to any game (Game details › Mods, or the Mods tab). EmuPC puts it in the right folder and keeps any file it replaces.\n- **Play with friends:** import a profile code from r2modman or the Thunderstore Mod Manager (Export profile as code) to get the same mods, versions and settings as your friend.\n- **With a controller:** Mods is on the Home row, in the Xbox button menu and on each game's page. A gets or turns a mod on/off, X removes it (or pastes a copied friend's code on Get mods), Y changes the sort.\n\nMods are new: if one doesn't load in a game, please open an issue with the game, the mod and the log. Keep mods out of online games with anti-cheat.\n\nInstall it over your current EmuPC to keep your games and settings. AltStore and SideStore users get it from the EmuPC source.\n\nSHA-256: `d714dce1612840754f8cfc60d734a92035639f859edf5f52d71f52a6347e9650`",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
+          "size": 181372560,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "2.0.9",
+      "versionDate": "2026-12-08T04:19:51Z",
+      "size": 181372560,
+      "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.9/EmuPC-2.0.9.ipa",
+      "minOSVersion": "17.0"
+    },
+    {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
@@ -1320,19 +1349,19 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.6.44",
-          "buildVersion": "461",
-          "date": "2026-12-11T05:53:10Z",
-          "localizedDescription": "iGhostVT 1.6.44-461 is a maintenance release that trims internal code and documentation, hardens monotonic timing and replay-bound invariants, and expands automated repository checks; it connects to devices on any 1.6 release.\n\n- Monotonic elapsed-time checks across the daemon, supervisors, and ZMODEM progress throttling now use saturating subtraction instead of wrapping arithmetic, preventing negative-delta underflow.\n- Consolidated duplicated UI, daemon, CLI, and relay code paths while preserving all existing behavior and adding automated invariant and regression checks across builds and tests.\n- Fixed stale relay rate-limit documentation and aligned remote version compatibility wording in the READMEs.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.6.44-461-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.6.44-461.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-461/GhostRemote-1.6.44-461.ipa",
-          "size": 7341174,
+          "version": "1.7.0",
+          "buildVersion": "462",
+          "date": "2026-12-11T09:06:08Z",
+          "localizedDescription": "iGhostVT 1.7.0-462 starts the 1.7 release line with the maintenance work of 1.6.44-461: a slimmer codebase, hardened timing invariants, and more automated checks; it connects to devices on 1.7 releases.\n\n- Monotonic elapsed-time checks across the daemon, supervisors, and ZMODEM progress throttling use saturating subtraction instead of wrapping arithmetic, so a negative delta can no longer underflow.\n- Duplicated UI, daemon, CLI, and relay code paths are consolidated with all existing behavior preserved, and automated invariant and regression checks now run across builds and tests.\n- Devices on different release lines cannot connect to each other, so a device on a 1.6 release cannot connect to one on 1.7. Update the Mac app and the iPhone app together: iGhostVT on your Macs and jailbroken devices, and Ghost Remote on your iPhones and iPads.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.0-462-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.0-462.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
+          "size": 7341183,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.6.44",
-      "versionDate": "2026-12-11T05:53:10Z",
-      "size": 7341174,
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.44-461/GhostRemote-1.6.44-461.ipa",
+      "version": "1.7.0",
+      "versionDate": "2026-12-11T09:06:08Z",
+      "size": 7341183,
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.0-462/GhostRemote-1.7.0-462.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -1440,18 +1469,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.8.0",
-          "date": "2026-12-10T15:26:41Z",
-          "localizedDescription": "# HGhubX v3.8.0\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），全面重构站点验证与 Cookie 管理（就地快捷浮层、软件内嵌式浏览器捕获、统一持久化、Netscape `cookies.txt` 导入与局域网加密同步），新增桌面端竖屏播放高度最大化贴边模式；同时修复 `hls.js` 播放独立音轨 HLS 流无声问题、补齐 `8K` 自适应清晰度识别并隔离不支持历史接口的账号同步失败（Android TV 独立版同步发布 `tv-v3.8.0`）。\n\n## 新增与优化\n1. **全新站点验证与 Cookie 全链路管理（#650）**：\n   - 播放或列表遇到需要 Cookie/人机验证的报错时，错误条高亮「站点验证与 Cookie」主按钮（支持源插件标准信号 `SRC_COOKIE_REQUIRED` / `SRC_SITE_VERIFY` 并兼容旧源 403 与关键词），点开在当前页面就地弹出浮层，完成验证或导入后自动关闭并重试当前播放。\n   - 移除冗余的「打开原站浏览器」，「浏览器登录 / 验证」升级为软件内嵌式隔离弹窗（Windows/macOS 使用主窗内嵌子 WebView，Linux/iOS/Android/HarmonyOS 统一软件卡片风格）；打开后停留至用户主动点「保存 Cookie 并完成」，允许跳转公网 HTTPS 第三方登录/验证页，保存时严格仅提取该源授权域名下的 Cookie。\n   - 后台自动过盾、内置浏览器捕获、手动导入（新增兼容 Netscape `cookies.txt` 格式）与局域网接收的 Cookie 全部统一落盘持久化，同源按域名全量替换；重启、切源与清缓存均保留，切换代理节点仅自动剔除 `cf_clearance`，退出账号仅清当前源会话态。\n   - 新增「站点 Cookie 管理」统一汇总页（位于「视频源管理」顶部与「设置 → 存储」）、源卡片脱敏角标、切源弹窗快捷入口以及按域名展示的脱敏键名视图（绝不回显明文值）。\n   - 支持通过已配对局域网加密通道手动推送单源 Cookie，或在推送视频源时按需勾选「附带站点 Cookie（默认关闭）」，方便电脑/手机向手机或 Android TV 同步站点 Cookie（绝不进入分享链接或后台静默片库同步）。\n2. **桌面端竖屏播放高度最大化贴边模式（#620、#651）**：Windows、macOS 与 Linux 自动识别竖屏视频（`videoHeight > videoWidth`），在播放器控制条与桌面顶栏提供独立「竖屏高度最大化」切换入口与快捷键 `Shift+F`（不劫持原有 `F` 全屏、标题栏最大化及窗口置顶）；进入后高度撑满显示器工作区、宽度按视频比例自动收窄并默认贴右侧停靠（支持拖动与微调并记忆停靠位置，自动收起左侧导航栏与窄窗底部抽屉面板）；刷到横屏视频保持窄窗不跳变，切离播放页或触发全屏/最大化时自动还原原窗口尺寸。\n3. **自适应画质新增 `8K` 档位识别（#648）**：未显式声明 `qualities[]` 的多码率 HLS 主清单现可正确识别 `4320p` / `8K` 变体标签，配合源声明动态画质放开 4K 以上档位展示。\n\n## 修复\n1. **独立音轨 HLS 视频播放无声（#648）**：此前打包将 `hls.js` 别名指向精简版 `hls.light`，裁掉了 `AudioTrackController` / `AudioStreamController`，导致含 `#EXT-X-MEDIA:TYPE=AUDIO` 分离音轨的 HLS 播放完全无声 -> 切换为完整版 `hls.js` 按需懒加载构建，分离音轨流恢复正常出声。\n2. **账号同步遇不支持观看历史接口时中断失败与同源升级残留熔断（#649、#652）**：此前部分支持登录但未实现观看历史写入接口的视频源在播放后因 `accountHistoryRecord` 抛出 `SRC_UNSUPPORTED` 连带熔断整个账号的点赞与收藏同步，且用户原地覆盖升级同 ID 新版源后旧熔断标记不会自动清除 -> 隔离历史读写与整套账号同步的熔断边界，并在同 ID 视频源原地升级版本时自动重置熔断状态、触发补同步与脏历史重传（源验收脚本同步补齐 `manifest.account.features` 与导出方法的 1:1 静态校验）。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的 NSIS 安装包与便携包（`x64`），保留应用内自动更新与本机数据；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3008000`），可从 `v3.7.x`/`v3.6.x` 直接覆盖升级，保留全部本地数据、视频源、站点 Cookie、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.8.0`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos。\n- 感谢功能建议者 `snowhoo`（#620）。\n\n## 验证\n- 主线合入全部 PR（#648、#649、#650、#651、#652）后 CI 全绿：[标准版 CI #48572826148](https://github.com/zxsos/HGhubX/actions/runs/48572826148)、[TV CI #48572826302](https://github.com/zxsos/HGhubX/actions/runs/48572826302)、[Publish i18n Packs #48572826194](https://github.com/zxsos/HGhubX/actions/runs/48572826194)。\n- 发布前本地版本与门禁核验：`node scripts/check-version-sync.mjs --target all`、`node scripts/check-doc-links.mjs`、`node scripts/check-shell-purity.mjs`、`node scripts/check-i18n.mjs`、`node scripts/check-size-budgets.mjs`、`node scripts/check-apple-workflows.mjs` 全部退出 `0`。",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.0/HGhubX_3.8.0_ios.ipa",
-          "size": 7563422,
+          "version": "3.8.2",
+          "date": "2026-12-11T17:11:25Z",
+          "localizedDescription": "# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #48824229958](https://github.com/zxsos/HGhubX/actions/runs/48824229958)与[TV CI #48824230145](https://github.com/zxsos/HGhubX/actions/runs/48824230145)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、i18n、体积预算与 Apple 工作流核验。",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+          "size": 8061957,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.8.0",
-      "versionDate": "2026-12-10T15:26:41Z",
-      "size": 7563422,
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.0/HGhubX_3.8.0_ios.ipa",
+      "version": "3.8.2",
+      "versionDate": "2026-12-11T17:11:25Z",
+      "size": 8061957,
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -1482,36 +1511,6 @@
       "size": 142303569,
       "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
       "minOSVersion": "16.4"
-    },
-    {
-      "name": "iBuilder",
-      "bundleIdentifier": "dev.ibuilder.app",
-      "developerName": "Absenti",
-      "subtitle": "Switch games, built on your iPhone",
-      "localizedDescription": "iBuilder turns a Switch game dump you own into a native iOS build on the iPhone itself: extract, rewrite, translate the shaders, sign and play. Experimental: results differ per game.\n\nNo game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/build.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/images/settings.webp"
-      ],
-      "tintColor": "#EFB15A",
-      "category": "games",
-      "versions": [
-        {
-          "version": "0.2.1",
-          "date": "2026-12-09T18:20:18Z",
-          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!NOTE]\n> **Same engine as 0.2.0** (framework id unchanged): games already built with 0.2.0 **do not need a rebuild**.\n\n**New**\n- **Fast build from solid `.nsz` + update**: merging a solid-compressed `.nsz` base game with its update no longer decompresses the stream again on each backward read. The decoded part is kept in a temporary file (only when there is enough free space). Mortal Kombat 11 + update: `RomFS.img` (27.8 GB) in about 80 s instead of several hours, byte-for-byte identical to the image built from `.nsp`.\n- **« Controls » screen in the game sheet**, applied at the next launch:\n  - controller: Standard, A/B swapped, A/B + X/Y swapped, or button by button;\n  - touch controls: size (small, medium, large) and left stick position (corner, higher, inward).\n\n**Known limits**\n- Swapping A/B on the **touch buttons** is not possible yet: the remap applies to physical controllers.\n- Nothing in this release has been played on an iPhone from this exact build before publishing.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
-          "size": 70949163,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "0.2.1",
-      "versionDate": "2026-12-09T18:20:18Z",
-      "size": 70949163,
-      "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
-      "minOSVersion": "26.0"
     }
   ],
   "news": []
