@@ -356,18 +356,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.1.3",
-          "date": "2026-12-11T09:14:34Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：UI\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e415ea4b-8f0f-4e02-b4d0-a5fdd1cad5e7\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ab162329-63ff-4de4-8f5e-7ed04118848d\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/596bab32-60b1-467a-9da2-1731bcf00ee9\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23fe980d-bfd0-41fd-85a5-91d85a10e5bb\" />",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
-          "size": 68742842,
+          "version": "3.1.4",
+          "date": "2026-12-13T00:17:10Z",
+          "localizedDescription": "# Unlicense 许可证——你用、改、卖，换命名，你开心就好！\r\n\r\n```js\r\n\r\n1.新增：下载页-下载任务-脱壳- iOS26特征包（比如：Google APP）\r\n2.改进：UI背景、渲染、合成，导致的掉帧和卡顿\r\n3.下载：继续完善 多线程 下载\r\n\r\n```\r\n<img width=\"1320\" height=\"717\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a9c35776-3c9e-44ec-969d-914b4983aab8\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/572dbd5e-8aed-48e2-9611-4ddece554556\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ca118e8-3b21-473f-b897-1401b89753ab\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/9c6ffc0b-fb34-45ff-a24a-61c82b8120ad\" />",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
+          "size": 74743214,
           "minOSVersion": "16.4"
         }
       ],
-      "version": "3.1.3",
-      "versionDate": "2026-12-11T09:14:34Z",
-      "size": 68742842,
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.3/APP_3.1.3.ipa",
+      "version": "3.1.4",
+      "versionDate": "2026-12-13T00:17:10Z",
+      "size": 74743214,
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.4/APP_3.1.4.ipa",
       "minOSVersion": "16.4"
     },
     {
@@ -416,18 +416,18 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.6.1-nightly.20261212.1412",
-          "date": "2026-12-12T14:46:24Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- iOS: step the phone rumble envelope from main\n- iOS: uninstall texture packs from the browser\n- iOS: free each texture's paths as soon as it is unpacked\n- iOS: hash a downloaded pack without holding it in memory\n- iOS: give the texture pack page the same footer as the per-game panel\n- iOS: say whether a new texture pack is already on in the running game\n- iOS: sort texture packs once per key and keep the newest marker\n- iOS: keep the texture browser grid on screen after a rotation\n- iOS: translate the texture pack browser\n- iOS: browse texture packs as a cover grid with a page per pack\n- iOS: read the texture catalog's creators and revisions, cache it\n- iOS: VU1 Thread and GS Multi-threading pickers on the new settings pages\n- iOS: translate theme gallery pickers, one name for Hardcore Mode\n- iOS: translate the settings texts the first check missed\n- iOS: info text for left stick horizontal inversion in a game's panel\n- iOS: translate every settings text and test that it stays that way\n- iOS: info texts for Controller, Virtual Pad, Appearance and the rest of Settings\n- iOS: explain every emulation setting behind an info button\n- iOS: a GS Multi-threading change waits for the next boot\n- iOS: add AA1 under Hardware Fixes\n- iOS: MetalFX Quality, with the sharpening right under it\n- GS/Metal: MetalFX quality levels, crop and the right output usage\n- iOS: info buttons in the text colour, empty cheat lists keep old offs\n- iOS: a cheat clears an old per-game off, hidden rows leave the order\n- iOS: common settings first in search, small titles on two pages\n- iOS: translate the new settings texts\n- iOS: one game's panel keeps its joined rows, menu values in text colour\n- iOS: shorter Appearance and small pages, glass or dark rows\n- iOS: start the Settings list at the top of a portrait phone\n- iOS: one game's settings save only what changed, without an on switch\n- iOS: drop the empty room above the Settings, BIOS and Games titles\n- iOS: shorter Virtual Pad, Game Controller and Audio pages\n- iOS: new Settings list with search, shorter pages, presets ask first\n- iOS: shared cards, rows and info text for the settings pages\n- Android: offer a test build the release it leads up to\n- GameDB: Fate/unlimited codes [Best Price] takes the original's EE fix\n- GameDB: Fix many Japanese game titles (from PCSX2)\n- GameDB: Fix a few Japanese game titles (from PCSX2)\n- GameDB: Add and fix many JP game titles (from PCSX2)\n- GameDB: Add missing JP-codes and fix a few game titles (from PCSX2)\n- GameDB: Stuntman and Driv3r run the EE at Exact clamping again\n- Android: USB Devices as a section of Controls; PS2 Mode lists Controls and Patches once\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261210...3587306ea12950b16fc2573be0a1cddb50b0b97f",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261212/ARMSX2-nightly-20261212-3587306ea1-iOS-arm64.ipa",
-          "size": 42357603,
+          "version": "2.6.1-nightly.20261213.0028",
+          "date": "2026-12-13T01:03:20Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Tests: the worker's hold in the WaitForEmpty tests starts after the wait\n- iOS: stop the menu music players instead of pausing them\n- iOS: the live preview return pill sits below the Dynamic Island\n- iOS: one Settings Preset checked at a time, shown in the Settings list\n- iOS: Sorani Kurdish as an app language\n- Android: put scrambled DualSense / DualShock 4 layouts back\n- Placement: judge a plan only with the processors it was made for\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261212...6dda8839a15d9f827809a21382163b9209b35ddb",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
+          "size": 42473967,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.6.1-nightly.20261212.1412",
-      "versionDate": "2026-12-12T14:46:24Z",
-      "size": 42357603,
-      "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261212/ARMSX2-nightly-20261212-3587306ea1-iOS-arm64.ipa",
+      "version": "2.6.1-nightly.20261213.0028",
+      "versionDate": "2026-12-13T01:03:20Z",
+      "size": 42473967,
+      "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -528,8 +528,8 @@
       "name": "BiliFast",
       "bundleIdentifier": "com.kaichuan.bilifast",
       "developerName": "KaiC",
-      "subtitle": "还是熟悉的味道，就是快了亿点点",
-      "localizedDescription": "从零写的第三方 B 站客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
+      "subtitle": "bilibili 第三方客户端，还是熟悉的味道，就是快了亿点点",
+      "localizedDescription": "从零写的 bilibili 第三方客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
       "screenshots": [
         "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliFast/images/home.webp",
@@ -571,18 +571,18 @@
       "versions": [
         {
           "version": "1.3.3",
-          "buildVersion": "0",
-          "date": "2026-12-12T08:35:47Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.3+0 · 合集批量下载与点播恢复 ⛵**\n\n本次汇总自 1.3.2+9 以来的更新。下载时可以跨同一合集选择多个视频和分 P，下载完成后可以按作品浏览。点播新增过期地址刷新，并改善反复卡在缓冲时的换线。\n\n**⬇️ 下载与离线播放**\n\n- **合集批量下载** 在下载弹窗中可一次勾选同一合集的多个投稿，也可以展开多 P 投稿逐项选择。弹窗定位到当前分 P，默认只选中这一 P。其他投稿缺少分 P 信息时，可点「加载分 P」后继续选择。\n- **已完成按作品归组** 下载中心的「已完成」按合集、剧集季和多 P 投稿归组。打开作品即可按原顺序查看已下载的内容，也可以按合集名、投稿标题或分集名搜索。\n- **在线观看入口** 每个已下载版本都可以离线播放，也可以点「在线观看」直接打开对应的在线分 P 或剧集。\n\n**🛠️ 播放与交互修复**\n\n- **点播地址过期恢复** 播放中断时，如果音视频地址即将过期或媒体请求被明确拒绝，会重新获取当前分 P 或剧集的播放地址，尝试从中断处续播，并沿用原有画质、音质和倍速。每次中断最多自动恢复一次，播放稳定推进后，后续独立中断可以再次恢复。\n- **反复缓冲时切换线路** 点播多次卡在缓冲且可播放缓存持续没有增长时，会尝试切换到可用的备用线路。短暂断流仍由播放器自行重试。\n- **滚动弹幕** 修复拖动进度条后滚动弹幕可能在同一行重叠或追尾的问题。\n- **合集长标题** 鼠标悬停在播放页合集列表里被截断的标题上，可查看完整视频标题。\n\n**📖 项目文档**\n\n- **项目首页** 精简功能和下载说明，新增桌面首页、桌面播放和 Android 播放截图。\n\n完整更新范围：[v1.3.2+9 → v1.3.3+0](https://github.com/CKopoer/BiliSail/compare/v1.3.2%2B9...452abefd8239d1de5573339bd7f58e1ea970fae1)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：452abefd8239d1de5573339bd7f58e1ea970fae1\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/48952184055) 中所列的来源构建产物。\n- 仅包含本次选中的平台；包旁附 SHA-256 校验文件。\n- BiliSail-1.3.3+0-release-bundle.zip 汇总本次所选平台的完整产物，包含安装包、构建信息、mux 源码归档、校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage 与 Flatpak。AppImage 基线为 Ubuntu 24.04，Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B0/BiliSail-1.3.3%2B0-ios-arm64-unsigned.ipa",
-          "size": 48794934,
+          "buildVersion": "2",
+          "date": "2026-12-13T03:33:37Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+2 · Android TV 与宽屏导航 ⛵**\r\n\r\n本次汇总自 1.3.3+0 以来的更新，新增 Android TV 界面和遥控操作。宽屏导航合并到一体式顶栏，播放队列支持随机顺序，登录凭据可以自动续期，Linux 新增 DEB 安装包。\r\n\r\n**📺 Android TV**\r\n\r\n- **电视界面与遥控导航** 支持从电视桌面启动，自动识别电视布局，默认横屏。用方向键、确认和返回即可浏览首页、搜索、查看动态和个人空间，也可在「设置 → 外观 → 界面模式」手动切换回标准界面。\r\n- **电视播放与常用操作** 全屏控件适配遥控器，可定位进度、选集、调节弹幕和字幕。下载、离线播放、互动和投屏也增加了遥控操作入口。电视适配已完成部分模拟器与自动化验证，ARM 电视和盒子仍待实机验证。\r\n\r\n**🛠️ 播放与弹幕**\r\n\r\n- **随机播放** 稍后再看、收藏夹、订阅合集和 UP 主投稿的播放列表可在顺序、倒序和随机之间切换。切换时保留当前视频、进度和分 P 顺序，选集、连播与投屏沿用同一队列顺序。\r\n- **片段跳过快捷键** 可按 J 跳过当前命中的片头、片尾或空降助手片段。播放器「信息」页可查看对应的时间范围。\r\n- **起播、切画质与媒体输出** 修复起播等待期间暂停仍可能开始播放、起播前的快进目标被续播位置覆盖等问题。同一分 P 的兼容 SDR 音视频切换画质或音质时可复用播放器。完善 HDR 输出重试、杜比视界回退和 Android 杜比音轨判定，修正 Linux PulseAudio 的 E-AC-3 采样率协商。\r\n- **点播与直播弹幕** 点播弹幕按播放时间分段连续加载，移除每段和待显示队列的固定条数上限，仍限制缓存和绘制资源。编辑直播弹幕时，移除图片表情会同时清除对应的文字标签。\r\n\r\n**💬 浏览与界面**\r\n\r\n- **宽屏一体式顶栏** 桌面和平板侧栏布局整合搜索、返回、页面标题和频道。桌面把导航与窗口标题栏合并，工作区标签靠左排列，播放标题居中，Windows 和 Linux 的窗口按钮贴齐顶边。\r\n- **标签页与返回历史** 单、双标签连续打开媒体时复用播放页，可按访问顺序返回并恢复历史视频的位置和播放状态，历史不再按条数截断。多标签模式可在「设置 → 播放 → 多标签页播放容量」调整播放页上限，默认 16 个，设为 0 即为无限制。\r\n- **图片查看与后台开销** 图片查看器复用已载入的公开原图，并沿翻页方向预载相邻图片。减少动态列表、隐藏页面和章节进度条的重复布局，内存紧张时回收闲置图片与弹幕缓存，减少批量下载的列表刷新和重复写入。\r\n\r\n**👤 账号、私信与收藏**\r\n\r\n- **登录与续期** 各平台统一使用扫码、密码和短信登录，移除官网登录入口，已登录会话仍可继续使用。有有效刷新凭据的 App 会话可自动续期，需要重新认证时会提示。\r\n- **私信与收藏** 有有效 App 会话时，私信列表、正文和发送改用 App 通道；仅有 Web 会话时沿用 Web 通道。减少打开自己创建的收藏夹和读取视频点赞、投币、收藏状态时的重复请求。\r\n\r\n**📦 平台与打包**\r\n\r\n- **Android 分包** 提供 ARM64 和 ARMv7 安装包，手机、平板和电视按 CPU 架构选用同一套安装包。\r\n- **Linux DEB 与校验文件** Linux x64 新增 DEB，与 AppImage、Flatpak 一同提供。独立的 SHA-256 校验文件集中到汇总 ZIP 和 Actions 构建产物，Windows 公钥证书仍随安装包分别提供。\r\n\r\n完整更新范围：[v1.3.3+0 → v1.3.3+2](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B0...960923fa829f5fe80ff82b277d282c70f818d6d8)\r\n\r\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\r\n\r\n**📦 构建与安装说明**\r\n\r\n- 源码提交：960923fa829f5fe80ff82b277d282c70f818d6d8\r\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/49060244706) 中所列的来源构建产物。\r\n- BiliSail-1.3.3+2-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\r\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\r\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\r\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\r\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\r\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.3+2-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\r\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B2/BiliSail-1.3.3%2B2-ios-arm64-unsigned.ipa",
+          "size": 48999189,
           "minOSVersion": "15.0"
         }
       ],
       "version": "1.3.3",
-      "versionDate": "2026-12-12T08:35:47Z",
-      "size": 48794934,
-      "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B0/BiliSail-1.3.3%2B0-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-13T03:33:37Z",
+      "size": 48999189,
+      "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B2/BiliSail-1.3.3%2B2-ios-arm64-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
