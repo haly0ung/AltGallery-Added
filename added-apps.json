@@ -371,16 +371,16 @@
       "versions": [
         {
           "version": "3.8.15",
-          "date": "2026-12-12T01:59:00Z",
-          "localizedDescription": "- StikDebug 改用与 SideStore 一致的导航栏按钮返回 LC。\n- LC、SideStore 和 StikDebug 支持 21 种界面语言，默认跟随系统，可在 LC 设置中手动切换。",
+          "date": "2026-12-13T14:13:26Z",
+          "localizedDescription": "- 内置 **StikDebug 升级至 3.3.0**（剥离 `KeepAliveWidget.appex` 保持零额外 App ID 消耗，新增 `sing-box` Scheme 与 21 种语言 408 条本地化补丁，复用三合一离线 DDI）。\n- **设置页新增「后台保活（防杀后台）」开关**：通过 `.mixWithOthers` 静音音频会话在后台持续保活，不打断其他应用播放，切出 App 或多任务时不易被系统挂起。\n- **LiveContainer、SideStore 与 StikDebug 统一支持 21 种界面语言**，并将 StikDebug 返回键统一为导航栏胶囊按钮。\n- **Ultimate-ThemeMod 模块全面升级至最新优化版**：\n  - 内置 [`LCAnimeTheme v1.4.3`](https://github.com/123huaiyy/LCAnimeTheme/releases/tag/v1.4.3)：接入原版宿主长按能力（`Containers` 容器切换、打开数据文件夹、多任务/运行切换、添加到主屏幕含保存图标与创建应用剪辑、跳转原生应用设置、带钥匙串清理的卸载），同时完整保留美化版全部快捷与自定义功能，并优化空闲巡检功耗。\n  - 内置 [`LCModHub v1.6.3`](https://github.com/123huaiyy/LCModHub/releases/tag/v1.6.3)：消除弹窗关闭轮询与隐藏状态视图树遍历，进一步降低宿主前台功耗。",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-          "size": 81584558,
+          "size": 81946594,
           "minOSVersion": "15.0"
         }
       ],
       "version": "3.8.15",
-      "versionDate": "2026-12-12T01:59:00Z",
-      "size": 81584558,
+      "versionDate": "2026-12-13T14:13:26Z",
+      "size": 81946594,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
       "minOSVersion": "15.0"
     },
@@ -510,6 +510,17 @@
   ],
   "news": [
     {
+      "appID": "com.kdt.livecontainer",
+      "title": "LiveContainer-Ultimate 3.8.15 · 13 Dec 2026",
+      "identifier": "LiveContainer-Ultimate-release-v3.8.15.4-ultimate",
+      "caption": "LiveContainer-Ultimate 3.8.15 is available.",
+      "date": "2026-12-13T14:13:26Z",
+      "tintColor": "#0050FF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
+      "notify": true,
+      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.4-ultimate"
+    },
+    {
       "appID": "com.local.STV",
       "title": "i短剧 1.0.27-release · 13 Dec 2026",
       "identifier": "i短剧-release-v1.0.27-release",
@@ -585,17 +596,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
       "notify": true,
       "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.74"
-    },
-    {
-      "appID": "com.kdt.livecontainer",
-      "title": "LiveContainer-Ultimate 3.8.15 · 12 Dec 2026",
-      "identifier": "LiveContainer-Ultimate-release-v3.8.15.3-ultimate",
-      "caption": "LiveContainer-Ultimate 3.8.15 is available.",
-      "date": "2026-12-12T01:59:00Z",
-      "tintColor": "#0050FF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
-      "notify": true,
-      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.3-ultimate"
     },
     {
       "appID": "com.hghubx.app",
