@@ -212,6 +212,35 @@
       "minOSVersion": "18.4"
     },
     {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端",
+      "localizedDescription": "HentaiPark — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/home_dark.jpg",
+        "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/home_light.jpg",
+        "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/detail.jpg"
+      ],
+      "tintColor": "#C96442",
+      "versions": [
+        {
+          "version": "0.16.0",
+          "date": "2026-12-08T15:43:54Z",
+          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n- iPhone、iPad 与 macOS 提供原生客户端。可使用书库、收藏、阅读、播放与站点插件。\r\n\r\n### 改进\r\n- Android 手机和平板更新为原生界面，继续使用原应用的书库、进度及下载。\r\n- Windows 和 Web 更新书库、下载及备份界面。\r\n\r\n### 修复\r\n- 修复 Android 黑料网文章内的视频起播失败。\r\n- 修复 JMComic 在首页加载时未正确发送线路所需信息的问题。\r\n\r\n### 插件更新\r\n- JMComic 更新到 0.0.14，色文网更新到 0.0.12。\r\n\r\n### 注意事项\r\n- iPhone 和 iPad 的 unsigned IPA 需要侧载签名，覆盖安装时使用与原包一致的 Bundle ID 和签名身份。\r\n- macOS ZIP 是原型体验包，采用临时签名，尚未通过 Apple 公证。\r\n\r\n## English\r\n\r\n### New\r\n- Native clients are available for iPhone, iPad, and macOS, with access to the library, favorites, reading, playback, and site plugins.\r\n\r\n### Improvements\r\n- Android phones and tablets have a native interface that works with the existing library, progress, and downloads.\r\n- Windows and Web have updated library, download, and backup screens.\r\n\r\n### Fixes\r\n- Fixed video startup inside Feedheiliao articles on Android.\r\n- Fixed JMComic home requests missing required information for its API servers.\r\n\r\n### Plugin updates\r\n- Updated JMComic to 0.0.14 and Book18 to 0.0.12.\r\n\r\n### Notes\r\n- The unsigned IPA for iPhone and iPad requires sideload signing. Keep the same bundle ID and signing identity when upgrading an existing installation.\r\n- The macOS ZIP is a preview with ad hoc signing and has not been notarized by Apple.",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
+          "size": 15463896,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.16.0",
+      "versionDate": "2026-12-08T15:43:54Z",
+      "size": 15463896,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
+      "minOSVersion": "15.0"
+    },
+    {
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
@@ -662,6 +691,17 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/INSAV/images/news.png",
       "notify": true,
       "url": "https://github.com/ios151/Insav-releases/releases/tag/v1.3.2-7"
+    },
+    {
+      "appID": "com.hentaipark.hentaiPark",
+      "title": "HentaiPark 0.16.0 · 08 Dec 2026",
+      "identifier": "HentaiPark-release-v0.16.0",
+      "caption": "HentaiPark 0.16.0 is available.",
+      "date": "2026-12-08T15:43:54Z",
+      "tintColor": "#C96442",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
+      "notify": true,
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.16.0"
     },
     {
       "appID": "wow.caicai.coda",
