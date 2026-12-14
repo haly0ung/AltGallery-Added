@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.1.6",
-          "date": "2026-12-14T01:11:36Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.1.6.ipa",
-          "size": 74832004,
+          "version": "3.1.7",
+          "date": "2026-12-14T18:51:24Z",
+          "localizedDescription": "```js\r\n\r\n1.新增：1～2个功能\r\n\r\n```\r\n<img width=\"1320\" height=\"2682\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bb8155ee-7104-42f9-bba5-28772414326d\" />\r\n<img width=\"1320\" height=\"2118\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec1ebe3d-fbec-4c34-905c-6e5ffd8e28c5\" />",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.1.7.ipa",
+          "size": 74997979,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.1.6",
-      "versionDate": "2026-12-14T01:11:36Z",
-      "size": 74832004,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.1.6.ipa",
+      "version": "3.1.7",
+      "versionDate": "2026-12-14T18:51:24Z",
+      "size": 74997979,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.1.7.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -115,18 +115,18 @@
       "tintColor": "#FE2C55",
       "versions": [
         {
-          "version": "2.3.0",
-          "date": "2026-12-10T19:13:36Z",
-          "localizedDescription": "# 抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 [@linmuxuan](https://github.com/linmuxuan) 的提交（[#105](https://github.com/81199000/DouDuo/pull/105)、[#108](https://github.com/81199000/DouDuo/pull/108)），谢谢！\n\n## 画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n## 私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n## 手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n## 播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n## 直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n## 通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n## 其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n## 验证\n作者在 iPhone Duo 上真机验证过：画中画自动连播与跳过直播间、续火花多选（含群聊）、双指手势自定义。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.3.0-unsigned.ipa",
-          "size": 22719774,
+          "version": "3.0.2",
+          "date": "2026-12-14T19:19:16Z",
+          "localizedDescription": "# 抖多 3.0.2 · 灵动岛进度圈\n\n包为**未签名 IPA**，需要自行签名安装。\n\n3.0 以来的全部更新都在下面：先是 3.0.2，再是 3.0.1，最后是 3.0 的完整说明。\n\n## 3.0.2\n- **灵动岛进度圈**：沉浸模式播放时，进度画成一圈彩虹，套在灵动岛外面（Duo 外屏套在前摄外面），配色跟导航胶囊外圈一样。暂停、刷到直播卡、打开别的页面时收起；刘海屏、Duo 展开大屏不画。**设置 → 界面 →「灵动岛进度圈」**可关。\n- **时间 / 电池显示调整**：\n  - 直板机：沉浸模式、概念界面都照常显示。\n  - Duo 外屏：概念界面播放时藏，暂停就回来；消息、我的页面也藏。\n  - Duo 内屏：概念界面照常显示。\n- 私信里点分享来的视频打不开时，会自动换一种方式重取一次；还是不行就提示「视频暂时打不开」，不再没反应。\n\n## 3.0.1\n- **修复：直播间发言后立刻掉登录**（3.0 及之前版本都有）。发言改回由直播网页里的官方输入框提交；双击点赞暂时只显示动画，不再发出。\n- 直播间新增「飘屏弹幕」：右下「…」里打开后，评论像视频弹幕一样从顶部飘过，前面带昵称。\n- 概念界面：博主名上方加了「弹」，点它直接发弹幕。\n- 左上角倍速按钮平时隐藏，长按加速后下滑锁定才出现。\n\n## 3.0 更新内容\n### 新默认（可以自己改回）\n- 界面默认换成新的「概念」模式，黑边默认用封面模糊铺底。\n- 升级上来也会切一次，首页会提示一句；不喜欢可以在 **设置 → 界面** 里换回「默认 / 简洁 / 极简 / 经典」，黑边填充关掉就是纯黑。改过之后不会再被改回来。\n- 「概念」需要 iOS 27.1 及以上，更低的系统保持原来的界面。\n\n### 概念界面\n- 右下角一根导航胶囊（推荐 / 直播 / 信息 / 我的 / 更多），视频进度画在胶囊外圈。\n- 按钮列居中；屏幕矮或横放时图标和间隙自动缩小，不换排版。\n- 横屏看视频时收起导航胶囊（直板手机，以及 Duo 合上用外屏横放），按钮列上下居中，不挡画面。\n- 没铺满的视频（横屏视频等）上下居中，跟右侧按钮列对齐。\n- 右侧按钮列的玻璃胶囊可以在 **设置 → 界面 → 按钮胶囊** 关掉，关掉后只显示图标。\n- 播放时隐藏状态栏；「更多」是就地展开的玻璃面板；点赞、收藏等操作有提示。\n- 「我的」页铺满全屏，切换账号点名字旁边的倒三角。\n\n### 播放\n- 新增倍速按钮：0.75 / 1 / 1.25 / 1.5 / 2 倍循环，只管当前这条，划走恢复。\n- 开着默认静音时，按音量键即解除静音。\n- 黑边填充改成一个开关（封面模糊 / 纯黑），封面提前算好，划到就有；原来逐帧变色的环境光耗电发热，已去掉。\n- 搜索里看过的视频，重开 App 后不会再出现在推荐最前面。\n- 双指滑动时视频不再跟着缩放、拖动；正在看的视频优先下载。\n\n### 转发与私信\n- 分享键直接弹出转发框，好友秒出，最近聊过的排前面，视频卡片直接发给好友。\n- 私信改走原生接口：发送先上屏、后台发出；群聊能打开聊天设置；单聊优先显示好友备注。\n- 陌生人私信：看过返回后未读会清掉，不再计入首页「信息」红点。\n- 「信息」红点计入私信未读，免打扰会话不算。\n\n### 设置\n- 弹幕、双指手势改成折叠展开；双指手势可以选「打开评论」。\n- 搜索历史默认显示 6 条，多了可以展开。\n- 去掉「导出诊断日志」，问题反馈会自动附上日志。\n\n### 修复\n- 进陌生人私信列表闪退。\n- 划走直播松手后还有一会儿声音。\n- 系统通知里有一条格式异常时整页打不开。\n- 清理缓存后连播的新视频起不了播。\n- 续火花被判异常、登录被踢后每次启动还会重发。\n- 评论大图单击画面关不掉。\n- 状态栏被提示窗口顶出灵动岛两侧。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.0.2-unsigned.ipa",
+          "size": 22953125,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.3.0",
-      "versionDate": "2026-12-10T19:13:36Z",
-      "size": 22719774,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-2.3.0-unsigned.ipa",
+      "version": "3.0.2",
+      "versionDate": "2026-12-14T19:19:16Z",
+      "size": 22953125,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.0.2-unsigned.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -226,18 +226,18 @@
       "tintColor": "#C96442",
       "versions": [
         {
-          "version": "0.16.0",
-          "date": "2026-12-08T15:43:54Z",
-          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n- iPhone、iPad 与 macOS 提供原生客户端。可使用书库、收藏、阅读、播放与站点插件。\r\n\r\n### 改进\r\n- Android 手机和平板更新为原生界面，继续使用原应用的书库、进度及下载。\r\n- Windows 和 Web 更新书库、下载及备份界面。\r\n\r\n### 修复\r\n- 修复 Android 黑料网文章内的视频起播失败。\r\n- 修复 JMComic 在首页加载时未正确发送线路所需信息的问题。\r\n\r\n### 插件更新\r\n- JMComic 更新到 0.0.14，色文网更新到 0.0.12。\r\n\r\n### 注意事项\r\n- iPhone 和 iPad 的 unsigned IPA 需要侧载签名，覆盖安装时使用与原包一致的 Bundle ID 和签名身份。\r\n- macOS ZIP 是原型体验包，采用临时签名，尚未通过 Apple 公证。\r\n\r\n## English\r\n\r\n### New\r\n- Native clients are available for iPhone, iPad, and macOS, with access to the library, favorites, reading, playback, and site plugins.\r\n\r\n### Improvements\r\n- Android phones and tablets have a native interface that works with the existing library, progress, and downloads.\r\n- Windows and Web have updated library, download, and backup screens.\r\n\r\n### Fixes\r\n- Fixed video startup inside Feedheiliao articles on Android.\r\n- Fixed JMComic home requests missing required information for its API servers.\r\n\r\n### Plugin updates\r\n- Updated JMComic to 0.0.14 and Book18 to 0.0.12.\r\n\r\n### Notes\r\n- The unsigned IPA for iPhone and iPad requires sideload signing. Keep the same bundle ID and signing identity when upgrading an existing installation.\r\n- The macOS ZIP is a preview with ad hoc signing and has not been notarized by Apple.",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
-          "size": 15463896,
+          "version": "0.17.0",
+          "date": "2026-12-14T12:56:02Z",
+          "localizedDescription": "## 中文\r\n\r\n### 新功能\r\n\r\n- 新增 Linux 桌面预览版，可在 Ubuntu 26.04 x86_64 上安装。\r\n- Android 可直接阅读 EhViewer 等应用的漫画文件夹，自动读取 ComicInfo.xml，原文件保持只读。\r\n- iOS 和 macOS 可浏览 E-Hentai 原站收藏夹，收藏作品时可指定目标夹。\r\n- Android、iOS、macOS 和 Windows 支持检查和更新第三方站点，也可批量启停、分类、排序和卸载站点。\r\n- 新增睡时游戏站，支持搜索、标签筛选和查看资源更新。\r\n\r\n### 改进\r\n\r\n- Android 发现页将搜索和筛选收进工具栏，选中的筛选项会显示勾选标记。\r\n- 直链视频下载遇到短暂断流时会自动重试，服务器支持续传时可从断点继续。\r\n- Web 支持在可信局域网内通过 HTTP 访问，并可通过 Docker Compose 单文件部署。\r\n- 备份可用密码加密，恢复时仍可导入旧版明文备份。\r\n\r\n### 修复\r\n\r\n- 修复 E-Hentai 部分原图无法加载，以及旧备份中部分站点的 Cookie 索引不完整导致恢复失败的问题。\r\n- 修复 Windows 标题栏可拖动区域过小，以及使用 mihomo 默认 IPv6 虚拟地址时站点连接失败的问题。\r\n- 修复 Android 设置带用户名和密码的代理后，原生请求无法通过代理认证的问题。\r\n\r\n### 插件更新\r\n\r\n- PixiBB 0.0.9 更新了分类、翻页和评论读取。\r\n- X 0.0.28 适配新版网页的登录状态检查和时间线读取。\r\n\r\n### 注意事项\r\n\r\n- Web 升级前请停服并备份数据卷、配置和已有密钥。迁移时请同时保留数据卷和密钥卷，回退旧版需恢复升级前的副本。\r\n\r\n## English\r\n\r\n### New\r\n\r\n- The Linux desktop preview is available for Ubuntu 26.04 on x86_64.\r\n- Android can read comic folders from EhViewer and other apps, including ComicInfo.xml metadata, without modifying the original files.\r\n- On iOS and macOS, browse your E-Hentai favorites and choose a folder when saving a work.\r\n- Android, iOS, macOS and Windows can check for third-party site updates and manage multiple sites at once, including enabling, disabling, categorizing, reordering and uninstalling them.\r\n- Shuishi Games now supports search, tag filters and resource updates.\r\n\r\n### Improvements\r\n\r\n- Android moves Discover search and filters into the toolbar and marks selected filters with a checkmark.\r\n- Direct video downloads now retry temporary interruptions and resume where they left off when the server supports it.\r\n- The Web edition supports HTTP on trusted local networks and deployment with a single Docker Compose file.\r\n- You can protect backups with a password and still import older unencrypted backups.\r\n\r\n### Fixes\r\n\r\n- Fixed some full-size E-Hentai images failing to load and incomplete site cookie indexes preventing older backups from being restored.\r\n- Fixed the small draggable area in the Windows title bar and connection failures with the default mihomo IPv6 fake IP range.\r\n- Fixed native requests on Android failing to authenticate with proxies configured with a username and password.\r\n\r\n### Plugin updates\r\n\r\n- PixiBB 0.0.9 updates category browsing, pagination and comment loading.\r\n- X 0.0.28 adapts sign-in checks and timeline loading to the new website.\r\n\r\n### Notes\r\n\r\n- Before upgrading the Web edition, stop the service and back up the data volume, configuration and existing keys. Keep both the data and key volumes when migrating. To roll back, restore the pre-upgrade backup.",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
+          "size": 19292845,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.16.0",
-      "versionDate": "2026-12-08T15:43:54Z",
-      "size": 15463896,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.16.0-89-ios-arm64-unsigned.ipa",
+      "version": "0.17.0",
+      "versionDate": "2026-12-14T12:56:02Z",
+      "size": 19292845,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.0-91-ios-arm64-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -298,18 +298,18 @@
       "tintColor": "#FA5371",
       "versions": [
         {
-          "version": "1.0.29-release",
-          "date": "2026-12-14T04:52:58Z",
-          "localizedDescription": "### 更新内容\n\n- **插件级代理策略声明与国内源直连（三端 + 红果插件 v2.0.22）**：\n  - `idj1` 插件规范新增可选字段 `permissions.proxy`（支持 `\"system\"` 默认跟随系统/手动代理，或 `\"direct\"` 强制直连绕过代理），同时作用于插件脚本 HTTP 请求、封面/图片加载及音视频播放流；单次 `host.http.request({ direct })` 仍可按请求覆盖。\n  - **iOS**：`PluginRuntime`、`PluginMedia`（`idjimg://` 封面/图片）、`LocalHLSProxy`、`EpisodePlaybackLoader` 与内置 `HongguoClient` 全面支持直连 `URLSession`（禁用 HTTP/HTTPS/SOCKS 代理）。\n  - **Android**：`PluginHost`、`PluginImageHttp` 与 `PluginImageFetcher` 支持 `Proxy.NO_PROXY` 直连客户端。\n  - **Desktop**：Rust `plugin_runtime` 与本地 `ProxyServer`（`ProxyTicket.direct`）在开启系统或手动代理时自动通过 `direct_client` 直连封面与播放流。\n  - **红果短剧插件 v2.0.22**：已声明 `permissions.proxy: \"direct\"`，开启系统/手动代理时不再误走代理。\n- **iOS 26 / 27 原生大液态玻璃双轨兼容（iOS）**：\n  - `iOS 26+`（含 iOS 27）首次启动默认启用「液态玻璃」主题，并在手机窄屏模式接入系统原生 `TabView` + `.tabBarMinimizeBehavior(.onScrollDown)` 大液态玻璃底栏，自动获得物理折射滑块与下滑收缩；音乐/听书迷你播放条通过 `.tabViewBottomAccessory` 原生融合到底栏，二级页面自动隐藏底栏。\n  - **iOS 16–25 低版本兼容**：自动保持自定义 `GlassTabBar` 懒加载容器与「曜石手绘」默认主题；切至「液态玻璃」时走升级版 `LiquidGlassFallback`（通透度与顶部镜面高光优化），卡片在液态玻璃模式下切换为平滑细描边。\n\n---\n- **iOS**：包内版本 1.0.29 build 30（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.29-android（versionCode 129）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：3a16a398a1d8d3cd99656bdc7a1cf1144a3c3f37\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49210731695",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.29b30-unsigned.ipa",
-          "size": 61634994,
+          "version": "1.0.32-release",
+          "date": "2026-12-14T18:45:46Z",
+          "localizedDescription": "### 更新内容\n\n- **iOS 16 首页顶栏点击失灵与分页卡顿修复**：\n  - 修复 iOS 16 `TabView(.page)` 切换来源时因缺少 `visited` 记录与重建整树导致的吞点击和反复卸载重绘卡顿问题。\n  - iOS 16 下移除顶栏横向 `ScrollView` 内按钮的 `.contextMenu` 竞争手势与多余隐式动画，恢复轻点秒切。\n- **全 App 顶栏去模糊渐变与平滑滚动收起（iOS）**：\n  - 移除顶栏丑陋的 `.ultraThinMaterial` 模糊渐变雾与 `.scrollEdgeEffectStyle(.soft)` 雾化边缘，改为干净利落的实底 + 0.5pt 细边线；详情页等沉浸式头部保持大封面完整铺满至状态栏。\n  - 为首页、音乐、TVBox、漫画、小说及搜索结果页统一接入跟手平滑收起/展开顶栏（下滑自动收起、上滑/回顶平滑展开，状态栏保持纯底不穿字，零跳帧闪烁）；二级导航页保持干净固定实底。\n  - 移除首页动态源列表右下角常驻悬浮刷新按钮（保留下拉刷新、重复点击 Tab 回顶及下滑后按需出现的返回顶部按钮）。\n- **二级页面进出底部 Tab Bar 瞬时丝滑过渡（iOS）**：\n  - 移除会误改栈顶首页 `hidesBottomBarWhenPushed` 的 `HideBottomBarHelper` 与外层延迟锁，改用 iOS 18/26/27 原生 `UITabBarController.setTabBarHidden(_:animated:)` 统一接管进出动画，并提前 iOS 16–25 自定义底栏的返回回调时机，实现进二级页必隐藏、点返回或右滑松手瞬间滑出。\n- **漫画阅读器操作逻辑全面重构（iOS）**：\n  - 新增插件漫画章节正序自动规范化，彻底修复倒序章节导致「上一话 / 下一话」颠倒的问题。\n  - 新增「自动下一话」开关（默认开启，顶栏一键切换），支持竖屏条漫触底防抖无缝自动切话，以及左右翻页模式首末页点左右 1/3 无缝衔接上一话末页 / 下一话首页。\n  - 新增阅读器内章节目录抽屉（支持正序/倒序与当前话定位）；修复切章不重置缩放、重复跳旧页码、阅读进度越界及切章闪现上一话旧图等问题。\n\n---\n- **iOS**：包内版本 1.0.32 build 33（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.32-android（versionCode 132）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：39c92fd61877ae329db3c741b81982d9c1ddcdbc\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49355682951",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.32b33-unsigned.ipa",
+          "size": 62514322,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.29-release",
-      "versionDate": "2026-12-14T04:52:58Z",
-      "size": 61634994,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.29b30-unsigned.ipa",
+      "version": "1.0.32-release",
+      "versionDate": "2026-12-14T18:45:46Z",
+      "size": 62514322,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/i%E7%9F%AD%E5%89%A7/STV-1.0.32b33-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -375,18 +375,18 @@
       "tintColor": "#3F8DF5",
       "versions": [
         {
-          "version": "1.0.77",
-          "date": "2026-12-14T04:53:17Z",
-          "localizedDescription": "### 新功能\n\n- AI 字幕：\n  - 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n  - 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n  - iOS 26 起用系统的 SpeechTranscriber，第一次识别某种语言时会先下载语音模型；iOS 17/18 用系统的语音识别。\n  - 「转写服务」里可以换成兼容 OpenAI 接口的在线服务，可以直接用 Agent 里配好的 Key。只能试看的充电视频不能生成。\n  - 这部分还没在真机上实测，遇到问题请反馈。\n- 多线程加速（默认关）：在 设置 › 网络连接 › 视频线路 里打开。\n  - 把视频切成小块，从多个节点同时下载，主要是给海外网络用的；线程数可选自动（4–16）、4、8、16。\n  - 直播、离线缓存、投屏和 AirPlay 不走加速，加速出错时自动回到直连。\n  - 海外网络下的实际提速效果还没实测。\n\n### 改进\n\n- 横竖屏切换：\n  - 进全屏不再先停在一张冻住的截图上，转屏前后画面一直在播。\n  - 控件在转屏动画结束时就出来，不再转完愣一下才跳出来。\n  - 退全屏时横屏控件立刻收起，不再跟着画面一起转；转完马上露出小窗，状态栏也随转屏一起回来。\n- 从作品详情、UP 主空间等页面返回视频页或番剧页时接着播，不再黑屏重新加载。\n- 番剧简介页照官方客户端重排：标题、统计行、追番按钮、选集卡片、花絮和相关推荐的尺寸、字号、间距都照官方。\n- 视频页照官方规格：\n  - 相关推荐换成官方卡片。\n  - 分 P 选集条重排。\n  - 「简介 评论」标签和下面的内容对齐。\n- 列表照官方客户端尺寸：稍后再看、历史、收藏、排行、搜索、追番、关注 / 粉丝、消息等页面，封面、字号和边距都按官方规格，每行下面加细线。\n- 信息流、搜索结果、番剧卡、直播卡、动态卡和评论跟随「字号」设置，换字体时也一起变。\n- 投币弹窗照 PiliPlus 重做：\n  - 全屏半透明浮层，左右切换投一枚或两枚。\n  - 点 22 娘或上滑投币。\n- UP 主投稿列表的「定位至上次观看」改成按观看记录找，没在「播放全部」里看过也能用。\n- 主题商店标出「适配 Duo」的主题；在 iPhone Duo 上，首页多一排专区，筛选里也多一个「适配 Duo」。\n- 作品详情和 UP 主资料页滚动更顺。\n- 离线缓存的全屏播放也有转屏键，手机竖过来时点一下就转成竖屏（这部分还没在真机上实测）。\n- 为防止被注入和篡改，App 在被越狱插件注入、在 LiveContainer 这类 App 里托管运行，或代码被改过时，会在启动时直接退出。自己重签安装不受影响。\n\n### 修复\n\n- iOS 27 上点开消息提醒或 Agent 通知时闪退。\n- 充电专属视频（试看）切到听视频时放不出声。\n- iOS 17 悬浮底栏：从竖屏视频返回后多出一条系统底栏。\n- 大力下拉 UP 主空间弹窗时一顿一顿。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.77-unsigned.ipa",
-          "size": 39887499,
+          "version": "1.0.78",
+          "date": "2026-12-14T16:46:20Z",
+          "localizedDescription": "### 新功能\n\n- 补帧（Beta，默认关）：在 设置 › 画面与音轨 › 画质增强 里打开，iOS 26 起才有这个开关。\n  - 24、25、30 帧的视频补到 48–60 帧，App 内核和系统内核都能用。\n  - 直播、HDR、超过 1080P 或 30 帧的视频、倍速、画中画、隔空播放、低电量模式和手机过热时自动不补，原因写在「播放信息」的「补帧」一行。\n  - 更耗电、更容易发热；用 App 内核时，画面和声音会一起晚约 1.5 帧。隔空播放还没实测。\n- 竖屏模式照官方：\n  - 竖着的视频在视频页点全屏，会进入竖屏模式，可以上下滑看更多视频。设置 › 详情与播放控制 › 竖屏模式 里可以关掉「竖屏视频全屏用竖屏模式播放」。\n  - 竖屏模式有自己的「播放方式」，和视频页的「播放顺序」分开。默认自动循环，和官方一样；选「自动连播」时，播完会像上滑一样翻到下一条。\n\n### 改进\n\n- 「播放顺序」默认照官方改成自动连播：合集、分 P 接着播下一个，单个视频播完出结束页（原来默认播完暂停）。自己选过的不受影响。\n- 离线缓存：下载中进度条下面显示下载速度和「已下载 / 总大小」，暂停时也显示已下载多少。\n- 空降助手接上 BilibiliSponsorBlock 的服务器列表，打开就能用（GitHub #50）：\n  - 默认「自动」，官方服务器连不上时依次换镜像。\n  - 设置 › 空降助手 › 服务器 里可以手动选服务器，能看到各台的地区和实测延迟，也可以填自定义地址。\n- AI 字幕：\n  - 生成时显示进度；没生成成功时写明原因。\n  - 充电专属视频也能生成：充过电的识别完整音频，只能试看的识别能试看的那一段。\n  - 这部分还没在真机上实测。\n- 动态卡片：主题带页面壁纸或玻璃卡片时，卡片加左右边距和圆角，露出壁纸；没装这类主题时照官方铺满屏宽。\n- 竖屏视频在视频页播完时，拉高的播放器先收回 16:9，再出结束页；点重播再展开。\n\n### 修复\n\n- 在 LiveContainer 里打开就闪退。现在可以在容器里正常使用，第一次打开时提示运行在容器环境；由于第三方库注入存在未知性，这类安装不会向轻哩上报崩溃。没在容器里时，被注入的 App 仍会在启动时退出。（还没在真的 LiveContainer 里实测，遇到问题请反馈。）\n- 播放数、粉丝数等计数四舍五入到整数：现在照官方显示一位小数，10.7万 不再显示成 11万。\n- 关掉竖屏模式后，竖屏视频全屏播完的结束页按横屏排版，两头出屏，返回、收藏、分享都看不到。\n- 短信登录：填了验证码仍提示「请先获取验证码」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.78-unsigned.ipa",
+          "size": 39962599,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.77",
-      "versionDate": "2026-12-14T04:53:17Z",
-      "size": 39887499,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.77-unsigned.ipa",
+      "version": "1.0.78",
+      "versionDate": "2026-12-14T16:46:20Z",
+      "size": 39962599,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiLite/LiLite-1.0.78-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -400,16 +400,16 @@
       "versions": [
         {
           "version": "3.8.15",
-          "date": "2026-12-13T14:13:26Z",
-          "localizedDescription": "- 内置 **StikDebug 升级至 3.3.0**（剥离 `KeepAliveWidget.appex` 保持零额外 App ID 消耗，新增 `sing-box` Scheme 与 21 种语言 408 条本地化补丁，复用三合一离线 DDI）。\n- **设置页新增「后台保活（防杀后台）」开关**：通过 `.mixWithOthers` 静音音频会话在后台持续保活，不打断其他应用播放，切出 App 或多任务时不易被系统挂起。\n- **LiveContainer、SideStore 与 StikDebug 统一支持 21 种界面语言**，并将 StikDebug 返回键统一为导航栏胶囊按钮。\n- **Ultimate-ThemeMod 模块全面升级至最新优化版**：\n  - 内置 [`LCAnimeTheme v1.4.3`](https://github.com/123huaiyy/LCAnimeTheme/releases/tag/v1.4.3)：接入原版宿主长按能力（`Containers` 容器切换、打开数据文件夹、多任务/运行切换、添加到主屏幕含保存图标与创建应用剪辑、跳转原生应用设置、带钥匙串清理的卸载），同时完整保留美化版全部快捷与自定义功能，并优化空闲巡检功耗。\n  - 内置 [`LCModHub v1.6.3`](https://github.com/123huaiyy/LCModHub/releases/tag/v1.6.3)：消除弹窗关闭轮询与隐藏状态视图树遍历，进一步降低宿主前台功耗。",
+          "date": "2026-12-14T14:20:51Z",
+          "localizedDescription": "- **Ultimate-ThemeMod 新增内置 [`LCQuickSwitcher v1.0.0`](https://github.com/123huaiyy/LCQuickSwitcher/releases/tag/v1.0.0) 应用内悬浮切换器**：\n  - 运行客体应用、内置 SideStore 或 StikDebug 时默认隐藏，双指双击屏幕显示或隐藏悬浮球。\n  - 展开后可切换其他已安装应用、内置 SideStore / StikDebug，或返回 LiveContainer 主界面（兼容单任务与多任务 `LiveProcess` 模式）。\n  - 可在「设置 → 内置主题与 Mod 模块」中控制开关与触发手势。\n- **Ultimate 原版保持不变**：不添加 `LCQuickSwitcher` 模块与相关设置入口。\n- 保留内置 StikDebug 3.3.0、后台保活开关、21 种界面语言与 `LCAnimeTheme v1.4.3` / `LCModHub v1.6.3`。",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-          "size": 81946594,
+          "size": 81980782,
           "minOSVersion": "15.0"
         }
       ],
       "version": "3.8.15",
-      "versionDate": "2026-12-13T14:13:26Z",
-      "size": 81946594,
+      "versionDate": "2026-12-14T14:20:51Z",
+      "size": 81980782,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
       "minOSVersion": "15.0"
     },
@@ -498,17 +498,17 @@
       "tintColor": "#1E8FC7",
       "versions": [
         {
-          "version": "0.9.71",
-          "date": "2026-12-13T16:35:50Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nFixes hotd0g on iOS 15, which 0.9.70 broke.\n\n## Fixed\n\n- **iOS 15:** every folder was refused (\"Other apps' folders\" failed in the startup check), sideloaded and with TrollStore alike. iOS 15 answers hotd0g's requests without two fields that later versions send, and WQ Files discarded the answer when they were missing. Tested on iPadOS 15.8.8, sideloaded and with TrollStore.\n- **Access note:** it no longer says hotd0g reaches Library on iOS 18 and earlier; folders there are refused (#98).\n\nEverything else is as in [0.9.70](https://github.com/kolbicz/WQFiles/releases/tag/v0.9.70): no more worn-out Siri Shortcuts service, a TrollStore build (WQFiles-trollstore.tipa), app names on iOS 16.4 to 18, the Spectrum theme, Favorites and Exclude by long press.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "version": "0.9.72",
+          "date": "2026-12-14T12:59:46Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n\nThe Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths, Exclude takes effect on the first tap, and many dialogs that stayed in English are now translated. New installations start with Flow.\n\n## New\n\n- **Home on every folder:** the house button is on every folder screen and goes to the Home start screen in one tap, also from the Apps, Clean and Backups tabs. On iPhone the tab bar is hidden while browsing, so this is the quick way out. On the Home tab's first folder, where Back led to the start screen too, Home replaces Back; swiping back still works.\n- **Go to Path history:** Go to Path is now a sheet. Under the path field it lists the last 20 paths you opened there, newest first: tap one to open it again; remove one with its ×, a swipe or a long press.\n- **Go to Path locations:** the same sheet lists the roots the sandbox escapes reach, to jump straight there: `/private/var/mobile/Containers`, `Media` and `Library` (Library on iOS 26 and later).\n\n## Changed\n\n- **New installations start with Flow:** the Flow Home layout, Favorites at the top and Reopen Last Folder off. Updates keep the settings you have.\n- **Favorites in Flow:** they are cards that match Flow's Tools buttons, with a star and the folder name. VoiceOver reads their names.\n\n## Fixed\n\n- **iOS 15: Cache Cleaner and other changes failed (#102).** iOS 15 refuses the step-by-step folder walk WQ Files uses to rule out symbolic links, so cleaning, deleting and saving ended in \"Operation not permitted\". WQ Files now opens the folder in one call and checks that its real path is exactly the one requested. Tested on iPadOS 15.8.8: the Cache Cleaner freed 3.98 GB. iPadOS 27.0.1 is unchanged.\n- **Exclude:** excluding an app sometimes seemed to do nothing until you tapped it a second time; Apps and the Cache Cleaner redrew with the old list. Now it takes effect at once.\n- **Cache Cleaner:**\n  - Including an excluded app again no longer re-selects caches you had unchecked by hand, so the next Clean can't delete what you kept.\n  - Long-pressing a row restored from a damaged or older scan could crash the app; that row's menu is now refused, as cleaning already was.\n  - A folder or file you added no longer shows as \"(null)\" when its app can't be identified.\n- **Apps:** a pending **Restore Now** could be skipped when a backup refresh finished after a new scan had started.\n- **Favorites:** a damaged saved favorite could crash the start screen; it's now skipped.\n- **Themes:** exporting a theme with a long name containing emoji could produce a name that can't be saved.\n- **Crash reports:** recording a crash could itself hang the app. The report now takes the registers straight from the crash instead of building a backtrace.\n\n## Translations\n\n- Now translated in every language:\n  - the hotd0g **Access Route** and **Local Setup** dialogs\n  - the Troubleshooting footer in Settings\n  - restore failures\n  - the playback failure reasons under \"Cannot play\"\n  - the \"iOS not supported\" screen\n  - the Home layout names **Flow** and **Minimal**\n  - the new Go to Path **Locations** section\n- File names and paths in dialogs are no longer translated by mistake. For example, a file called \"Data\" showed as \"Dati\" in Italian.\n\n## Docs\n\n- [How to sideload WQ Files](https://github.com/kolbicz/WQFiles/blob/main/docs/sideloading.md) properly.\n\n## Credit\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
-          "size": 3893984,
+          "size": 3983302,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.71",
-      "versionDate": "2026-12-13T16:35:50Z",
-      "size": 3893984,
+      "version": "0.9.72",
+      "versionDate": "2026-12-14T12:59:46Z",
+      "size": 3983302,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
       "minOSVersion": "26.0"
     },
@@ -539,26 +539,81 @@
   ],
   "news": [
     {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.77 · 14 Dec 2026",
-      "identifier": "LiLite-release-v1.0.77",
-      "caption": "LiLite 1.0.77 is available.",
-      "date": "2026-12-14T04:53:17Z",
-      "tintColor": "#3F8DF5",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
+      "appID": "me.rrmm.douduo",
+      "title": "DouDuo 3.0.2 · 14 Dec 2026",
+      "identifier": "DouDuo-release-v3.0.2",
+      "caption": "DouDuo 3.0.2 is available.",
+      "date": "2026-12-14T19:19:16Z",
+      "tintColor": "#FE2C55",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
       "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.77"
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.2"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.1.7 · 14 Dec 2026",
+      "identifier": "APP-release-3.1.7",
+      "caption": "APP 3.1.7 is available.",
+      "date": "2026-12-14T18:51:24Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.1.7"
     },
     {
       "appID": "com.local.STV",
-      "title": "i短剧 1.0.29-release · 14 Dec 2026",
-      "identifier": "i短剧-release-v1.0.29-release",
-      "caption": "i短剧 1.0.29-release is available.",
-      "date": "2026-12-14T04:52:58Z",
+      "title": "i短剧 1.0.32-release · 14 Dec 2026",
+      "identifier": "i短剧-release-v1.0.32-release",
+      "caption": "i短剧 1.0.32-release is available.",
+      "date": "2026-12-14T18:45:46Z",
       "tintColor": "#FA5371",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
       "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.29-release"
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.32-release"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "LiLite 1.0.78 · 14 Dec 2026",
+      "identifier": "LiLite-release-v1.0.78",
+      "caption": "LiLite 1.0.78 is available.",
+      "date": "2026-12-14T16:46:20Z",
+      "tintColor": "#3F8DF5",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.78"
+    },
+    {
+      "appID": "com.kdt.livecontainer",
+      "title": "LiveContainer-Ultimate 3.8.15 · 14 Dec 2026",
+      "identifier": "LiveContainer-Ultimate-release-v3.8.15.5-ultimate",
+      "caption": "LiveContainer-Ultimate 3.8.15 is available.",
+      "date": "2026-12-14T14:20:51Z",
+      "tintColor": "#0050FF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
+      "notify": true,
+      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.5-ultimate"
+    },
+    {
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.72 · 14 Dec 2026",
+      "identifier": "WQ Files-release-v0.9.72",
+      "caption": "WQ Files 0.9.72 is available.",
+      "date": "2026-12-14T12:59:46Z",
+      "tintColor": "#1E8FC7",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.72"
+    },
+    {
+      "appID": "com.hentaipark.hentaiPark",
+      "title": "HentaiPark 0.17.0 · 14 Dec 2026",
+      "identifier": "HentaiPark-release-v0.17.0",
+      "caption": "HentaiPark 0.17.0 is available.",
+      "date": "2026-12-14T12:56:02Z",
+      "tintColor": "#C96442",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
+      "notify": true,
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.0"
     },
     {
       "appID": "com.ios151.one",
@@ -570,39 +625,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/One/images/news.png",
       "notify": true,
       "url": "https://github.com/ios151/One-releases/releases/tag/v2.1.2-29"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.1.6 · 14 Dec 2026",
-      "identifier": "APP-release-3.1.6",
-      "caption": "APP 3.1.6 is available.",
-      "date": "2026-12-14T01:11:36Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.1.6"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.71 · 13 Dec 2026",
-      "identifier": "WQ Files-release-v0.9.71",
-      "caption": "WQ Files 0.9.71 is available.",
-      "date": "2026-12-13T16:35:50Z",
-      "tintColor": "#1E8FC7",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.71"
-    },
-    {
-      "appID": "com.kdt.livecontainer",
-      "title": "LiveContainer-Ultimate 3.8.15 · 13 Dec 2026",
-      "identifier": "LiveContainer-Ultimate-release-v3.8.15.4-ultimate",
-      "caption": "LiveContainer-Ultimate 3.8.15 is available.",
-      "date": "2026-12-13T14:13:26Z",
-      "tintColor": "#0050FF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
-      "notify": true,
-      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.4-ultimate"
     },
     {
       "appID": "com.kianuni.Camlo",
@@ -649,17 +671,6 @@
       "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.8.2"
     },
     {
-      "appID": "me.rrmm.douduo",
-      "title": "DouDuo 2.3.0 · 10 Dec 2026",
-      "identifier": "DouDuo-release-v2.3.0",
-      "caption": "DouDuo 2.3.0 is available.",
-      "date": "2026-12-10T19:13:36Z",
-      "tintColor": "#FE2C55",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.3.0"
-    },
-    {
       "appID": "me.rrmm.hongguo",
       "title": "GuoDuo 1.3.0 · 10 Dec 2026",
       "identifier": "GuoDuo-release-v1.3.0",
@@ -691,17 +702,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/INSAV/images/news.png",
       "notify": true,
       "url": "https://github.com/ios151/Insav-releases/releases/tag/v1.3.2-7"
-    },
-    {
-      "appID": "com.hentaipark.hentaiPark",
-      "title": "HentaiPark 0.16.0 · 08 Dec 2026",
-      "identifier": "HentaiPark-release-v0.16.0",
-      "caption": "HentaiPark 0.16.0 is available.",
-      "date": "2026-12-08T15:43:54Z",
-      "tintColor": "#C96442",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
-      "notify": true,
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.16.0"
     },
     {
       "appID": "wow.caicai.coda",
