@@ -18,8 +18,12 @@ Layout:
 Per app:
   - Take versions[0].downloadURL (upstream) and the asset filename from the
     URL basename. Skip apps without versions or without a downloadURL.
-  - If the mirror file already exists, is non-empty and starts with the zip
-    magic (PK\\x03\\x04), skip the download.
+  - If the mirror file already exists, is non-empty, starts with the zip
+    magic (PK\\x03\\x04) and its size matches the recorded versions[0] size,
+    skip the download. The size check matters for fixed-filename assets
+    (e.g. One-unsigned.ipa) whose name does not change across versions:
+    without it the mirror would serve the first mirrored build forever
+    while the source version keeps updating.
   - Otherwise download from the upstream URL (follows redirects, requires
     HTTP 200), then validate: a legal zip, containing Payload/*.app/Info.plist
     whose CFBundleIdentifier equals the app's bundleIdentifier. On mismatch,
@@ -208,15 +212,28 @@ def main() -> int:
 
         if mirror_path.is_file() and mirror_path.stat().st_size > 0:
             if zip_magic_ok(mirror_path):
-                print(f"[{name}] SKIP: mirror already exists ({filename})")
-                latest["downloadURL"] = target_url
-                skipped.append(name)
-                removed = cleanup_stale(mirror_dir, filename)
-                for old in removed:
-                    print(f"  removed stale mirror: {old}")
-                continue
-            print(f"[{name}] existing mirror failed the zip check, re-downloading")
-            mirror_path.unlink(missing_ok=True)
+                # Fixed-filename assets (e.g. One-unsigned.ipa) keep the same
+                # name across versions, and authors sometimes re-upload a
+                # same-version asset; existence alone does not prove the
+                # mirror is current. Compare against the recorded size.
+                recorded_size = latest.get("size")
+                mirror_size = mirror_path.stat().st_size
+                if recorded_size is None or recorded_size == mirror_size:
+                    print(f"[{name}] SKIP: mirror already exists ({filename})")
+                    latest["downloadURL"] = target_url
+                    skipped.append(name)
+                    removed = cleanup_stale(mirror_dir, filename)
+                    for old in removed:
+                        print(f"  removed stale mirror: {old}")
+                    continue
+                print(
+                    f"[{name}] mirror size {mirror_size} != recorded size "
+                    f"{recorded_size}, re-downloading"
+                )
+                mirror_path.unlink(missing_ok=True)
+            else:
+                print(f"[{name}] existing mirror failed the zip check, re-downloading")
+                mirror_path.unlink(missing_ok=True)
 
         mirror_dir.mkdir(parents=True, exist_ok=True)
         tmp_path = mirror_dir / ("." + filename + ".tmp")
