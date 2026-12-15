@@ -319,20 +319,51 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.30-release",
-          "buildVersion": "31",
-          "date": "2026-12-14T08:49:56Z",
-          "localizedDescription": "### 更新内容\n\n- **iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）**：\n  - 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 `.visible` 并新增 UIKit `HideBottomBarHelper` 同步 `hidesBottomBarWhenPushed`）。\n  - 首页新增 `HomeTabBarScrollBinder`，将当前可见片源页的纵向 `UIScrollView` 绑定为 `contentScrollView(for: .bottom)`，使首页下滑同样触发系统原生 `.tabBarMinimizeBehavior(.onScrollDown)` 自动收起底栏。\n  - 在液态玻璃模式下关闭顶部 `AmbientGlow` 扩散光晕，消除顶部色雾干扰。\n- **三端全套图文 + 内嵌点击播放视频/音频播放器**：\n  - 详情页 `blocks` 自动合并连续同封面多线路视频块（如 HLS / H265 / MP4）为单个带线路切换的 16:9 内嵌播放器，默认展示封面、点击封面后原地起播，支持播放/暂停、进度条拖动、静音、切换线路与一键全屏衔接（iOS 接入 `LocalHLSProxy` 修复 HLS/Referer 播放；Android 使用 Media3 `ExoPlayer`；Desktop 使用 `media_kit` + 本地 `ProxyServer`）。\n  - 三端同步新增 `audio` 音频块原地播放条，多图预览灯箱升级为可左右滑动的图集浏览并展示页码。\n- **预约剧云端书架同步与上线本地提醒（三端 + 红果插件 v2.0.23）**：\n  - 红果插件 `v2.0.23` 透出 `releaseTime`（预计上线时间戳）并为榜单请求新增四节点自动容错轮换。\n  - 三端详情页自动识别未上线预约剧，将主按钮切换为「预约 · 预计 X 月 X 日上线 / 已预约」，点击同步至官方云端书架；iOS 端新增 `UpcomingNotifier` 基于本地日历通知在上线当日自动提醒（无需推送证书，自签版 100% 可用）。\n\n---\n- **iOS**：包内版本 1.0.30 build 31（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.30-android（versionCode 130）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f44a063affe22f7e3414504818e378f9efbf94c6\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49240923629",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
-          "size": 61753884,
+          "version": "1.0.32-release",
+          "buildVersion": "33",
+          "date": "2026-12-14T18:45:46Z",
+          "localizedDescription": "### 更新内容\n\n- **iOS 16 首页顶栏点击失灵与分页卡顿修复**：\n  - 修复 iOS 16 `TabView(.page)` 切换来源时因缺少 `visited` 记录与重建整树导致的吞点击和反复卸载重绘卡顿问题。\n  - iOS 16 下移除顶栏横向 `ScrollView` 内按钮的 `.contextMenu` 竞争手势与多余隐式动画，恢复轻点秒切。\n- **全 App 顶栏去模糊渐变与平滑滚动收起（iOS）**：\n  - 移除顶栏丑陋的 `.ultraThinMaterial` 模糊渐变雾与 `.scrollEdgeEffectStyle(.soft)` 雾化边缘，改为干净利落的实底 + 0.5pt 细边线；详情页等沉浸式头部保持大封面完整铺满至状态栏。\n  - 为首页、音乐、TVBox、漫画、小说及搜索结果页统一接入跟手平滑收起/展开顶栏（下滑自动收起、上滑/回顶平滑展开，状态栏保持纯底不穿字，零跳帧闪烁）；二级导航页保持干净固定实底。\n  - 移除首页动态源列表右下角常驻悬浮刷新按钮（保留下拉刷新、重复点击 Tab 回顶及下滑后按需出现的返回顶部按钮）。\n- **二级页面进出底部 Tab Bar 瞬时丝滑过渡（iOS）**：\n  - 移除会误改栈顶首页 `hidesBottomBarWhenPushed` 的 `HideBottomBarHelper` 与外层延迟锁，改用 iOS 18/26/27 原生 `UITabBarController.setTabBarHidden(_:animated:)` 统一接管进出动画，并提前 iOS 16–25 自定义底栏的返回回调时机，实现进二级页必隐藏、点返回或右滑松手瞬间滑出。\n- **漫画阅读器操作逻辑全面重构（iOS）**：\n  - 新增插件漫画章节正序自动规范化，彻底修复倒序章节导致「上一话 / 下一话」颠倒的问题。\n  - 新增「自动下一话」开关（默认开启，顶栏一键切换），支持竖屏条漫触底防抖无缝自动切话，以及左右翻页模式首末页点左右 1/3 无缝衔接上一话末页 / 下一话首页。\n  - 新增阅读器内章节目录抽屉（支持正序/倒序与当前话定位）；修复切章不重置缩放、重复跳旧页码、阅读进度越界及切章闪现上一话旧图等问题。\n\n---\n- **iOS**：包内版本 1.0.32 build 33（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.32-android（versionCode 132）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：39c92fd61877ae329db3c741b81982d9c1ddcdbc\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49355682951",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+          "size": 62514322,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.30-release",
-      "versionDate": "2026-12-14T08:49:56Z",
-      "size": 61753884,
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
+      "version": "1.0.32-release",
+      "versionDate": "2026-12-14T18:45:46Z",
+      "size": 62514322,
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "Jellume",
+      "bundleIdentifier": "app.altriayu.jellume",
+      "developerName": "Altria",
+      "subtitle": "Jellyfin 和 Emby 媒体库客户端",
+      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
+      ],
+      "tintColor": "#D0E0F0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.19.4",
+          "date": "2026-12-14T16:51:35Z",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.19.4+121-g6479c54d716b",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.19.4%2B121-g6479c54d716b/Jellume-1.19.4-ios-unsigned.ipa",
+          "size": 22231269,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.19.4",
+      "versionDate": "2026-12-14T16:51:35Z",
+      "size": 22231269,
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.19.4%2B121-g6479c54d716b/Jellume-1.19.4-ios-unsigned.ipa",
+      "minOSVersion": "15.0"
     },
     {
       "name": "Kazumi",
@@ -490,8 +521,8 @@
       "name": "LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "developerName": "liuliuya2333",
-      "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端",
-      "localizedDescription": "使用 SwiftUI / UIKit 从头编写的原生第三方哔哩哔哩客户端，支持 mpv / AVPlayer 双内核、弹幕、画中画与离线缓存，适配 iOS 26 Liquid Glass。",
+      "subtitle": "轻盈顺滑的第三方BiliBili客户端",
+      "localizedDescription": "使用 SwiftUI / UIKit 从头编写的原生第三方BiliBili客户端，支持 mpv / AVPlayer 双内核、弹幕、画中画与离线缓存，适配 iOS 26 Liquid Glass。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/home.webp",
@@ -503,18 +534,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.77",
-          "date": "2026-12-14T04:53:17Z",
-          "localizedDescription": "### 新功能\n\n- AI 字幕：\n  - 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n  - 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n  - iOS 26 起用系统的 SpeechTranscriber，第一次识别某种语言时会先下载语音模型；iOS 17/18 用系统的语音识别。\n  - 「转写服务」里可以换成兼容 OpenAI 接口的在线服务，可以直接用 Agent 里配好的 Key。只能试看的充电视频不能生成。\n  - 这部分还没在真机上实测，遇到问题请反馈。\n- 多线程加速（默认关）：在 设置 › 网络连接 › 视频线路 里打开。\n  - 把视频切成小块，从多个节点同时下载，主要是给海外网络用的；线程数可选自动（4–16）、4、8、16。\n  - 直播、离线缓存、投屏和 AirPlay 不走加速，加速出错时自动回到直连。\n  - 海外网络下的实际提速效果还没实测。\n\n### 改进\n\n- 横竖屏切换：\n  - 进全屏不再先停在一张冻住的截图上，转屏前后画面一直在播。\n  - 控件在转屏动画结束时就出来，不再转完愣一下才跳出来。\n  - 退全屏时横屏控件立刻收起，不再跟着画面一起转；转完马上露出小窗，状态栏也随转屏一起回来。\n- 从作品详情、UP 主空间等页面返回视频页或番剧页时接着播，不再黑屏重新加载。\n- 番剧简介页照官方客户端重排：标题、统计行、追番按钮、选集卡片、花絮和相关推荐的尺寸、字号、间距都照官方。\n- 视频页照官方规格：\n  - 相关推荐换成官方卡片。\n  - 分 P 选集条重排。\n  - 「简介 评论」标签和下面的内容对齐。\n- 列表照官方客户端尺寸：稍后再看、历史、收藏、排行、搜索、追番、关注 / 粉丝、消息等页面，封面、字号和边距都按官方规格，每行下面加细线。\n- 信息流、搜索结果、番剧卡、直播卡、动态卡和评论跟随「字号」设置，换字体时也一起变。\n- 投币弹窗照 PiliPlus 重做：\n  - 全屏半透明浮层，左右切换投一枚或两枚。\n  - 点 22 娘或上滑投币。\n- UP 主投稿列表的「定位至上次观看」改成按观看记录找，没在「播放全部」里看过也能用。\n- 主题商店标出「适配 Duo」的主题；在 iPhone Duo 上，首页多一排专区，筛选里也多一个「适配 Duo」。\n- 作品详情和 UP 主资料页滚动更顺。\n- 离线缓存的全屏播放也有转屏键，手机竖过来时点一下就转成竖屏（这部分还没在真机上实测）。\n- 为防止被注入和篡改，App 在被越狱插件注入、在 LiveContainer 这类 App 里托管运行，或代码被改过时，会在启动时直接退出。自己重签安装不受影响。\n\n### 修复\n\n- iOS 27 上点开消息提醒或 Agent 通知时闪退。\n- 充电专属视频（试看）切到听视频时放不出声。\n- iOS 17 悬浮底栏：从竖屏视频返回后多出一条系统底栏。\n- 大力下拉 UP 主空间弹窗时一顿一顿。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
-          "size": 39887499,
+          "version": "1.0.78",
+          "date": "2026-12-14T16:46:20Z",
+          "localizedDescription": "### 新功能\n\n- 补帧（Beta，默认关）：在 设置 › 画面与音轨 › 画质增强 里打开，iOS 26 起才有这个开关。\n  - 24、25、30 帧的视频补到 48–60 帧，App 内核和系统内核都能用。\n  - 直播、HDR、超过 1080P 或 30 帧的视频、倍速、画中画、隔空播放、低电量模式和手机过热时自动不补，原因写在「播放信息」的「补帧」一行。\n  - 更耗电、更容易发热；用 App 内核时，画面和声音会一起晚约 1.5 帧。隔空播放还没实测。\n- 竖屏模式照官方：\n  - 竖着的视频在视频页点全屏，会进入竖屏模式，可以上下滑看更多视频。设置 › 详情与播放控制 › 竖屏模式 里可以关掉「竖屏视频全屏用竖屏模式播放」。\n  - 竖屏模式有自己的「播放方式」，和视频页的「播放顺序」分开。默认自动循环，和官方一样；选「自动连播」时，播完会像上滑一样翻到下一条。\n\n### 改进\n\n- 「播放顺序」默认照官方改成自动连播：合集、分 P 接着播下一个，单个视频播完出结束页（原来默认播完暂停）。自己选过的不受影响。\n- 离线缓存：下载中进度条下面显示下载速度和「已下载 / 总大小」，暂停时也显示已下载多少。\n- 空降助手接上 BilibiliSponsorBlock 的服务器列表，打开就能用（GitHub #50）：\n  - 默认「自动」，官方服务器连不上时依次换镜像。\n  - 设置 › 空降助手 › 服务器 里可以手动选服务器，能看到各台的地区和实测延迟，也可以填自定义地址。\n- AI 字幕：\n  - 生成时显示进度；没生成成功时写明原因。\n  - 充电专属视频也能生成：充过电的识别完整音频，只能试看的识别能试看的那一段。\n  - 这部分还没在真机上实测。\n- 动态卡片：主题带页面壁纸或玻璃卡片时，卡片加左右边距和圆角，露出壁纸；没装这类主题时照官方铺满屏宽。\n- 竖屏视频在视频页播完时，拉高的播放器先收回 16:9，再出结束页；点重播再展开。\n\n### 修复\n\n- 在 LiveContainer 里打开就闪退。现在可以在容器里正常使用，第一次打开时提示运行在容器环境；由于第三方库注入存在未知性，这类安装不会向轻哩上报崩溃。没在容器里时，被注入的 App 仍会在启动时退出。（还没在真的 LiveContainer 里实测，遇到问题请反馈。）\n- 播放数、粉丝数等计数四舍五入到整数：现在照官方显示一位小数，10.7万 不再显示成 11万。\n- 关掉竖屏模式后，竖屏视频全屏播完的结束页按横屏排版，两头出屏，返回、收藏、分享都看不到。\n- 短信登录：填了验证码仍提示「请先获取验证码」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
+          "size": 39962599,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.77",
-      "versionDate": "2026-12-14T04:53:17Z",
-      "size": 39887499,
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
+      "version": "1.0.78",
+      "versionDate": "2026-12-14T16:46:20Z",
+      "size": 39962599,
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -856,7 +887,7 @@
       "bundleIdentifier": "com.mori.downloader",
       "developerName": "coflyn",
       "subtitle": "Client-side media downloader for 16 platforms",
-      "localizedDescription": "Save videos, photos and audio from TikTok, Instagram, YouTube, Twitter/X, Spotify, Apple Music, Pinterest, Facebook, Threads, Bandcamp, Pixiv, Bilibili, Douyin, RedNote, Reddit and TeraBox, with built-in tools for stream sniffing, audio extraction, image conversion and PDF compression. Everything runs on-device — no accounts, ads or tracking.",
+      "localizedDescription": "Save videos, photos and audio from TikTok, Instagram, YouTube, Twitter/X, Spotify, Apple Music, Pinterest, Facebook, Threads, Bandcamp, Pixiv, BiliBili, Douyin, RedNote, Reddit and TeraBox, with built-in tools for stream sniffing, audio extraction, image conversion and PDF compression. Everything runs on-device — no accounts, ads or tracking.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Mori/images/1.webp",
@@ -1427,7 +1458,7 @@
       "bundleIdentifier": "com.mystyle.purelive.liu",
       "developerName": "liuchuancong",
       "subtitle": "基于 Flutter 的开源多平台直播聚合播放器",
-      "localizedDescription": "纯粹直播（Pure Live）是一款基于 Flutter 的开源第三方多平台直播聚合播放器，支持 Bilibili、虎牙、斗鱼、快手、抖音、网易 CC、Twitch 等平台，以及自定义 M3U/M3U8 直播源。",
+      "localizedDescription": "纯粹直播（Pure Live）是一款基于 Flutter 的开源第三方多平台直播聚合播放器，支持 BiliBili、虎牙、斗鱼、快手、抖音、网易 CC、Twitch 等平台，以及自定义 M3U/M3U8 直播源。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
@@ -1483,35 +1514,6 @@
       "size": 13588573,
       "downloadURL": "https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa",
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "RewindBox",
-      "bundleIdentifier": "com.neogamelab.neostation",
-      "developerName": "TarbleFR",
-      "subtitle": "Emulation frontend for iPhone and iPad",
-      "localizedDescription": "An independently maintained iOS/iPadOS fork of NeoStation with a gamepad-friendly, console-style game library and embedded Libretro cores, MeloNX, Dolphin, ARMSX2 and RPCS3 runtimes, JIT workflows and support for user-supplied firmware, keys and BIOS.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RewindBox/images/settings.webp"
-      ],
-      "tintColor": "#50DD8B",
-      "category": "games",
-      "versions": [
-        {
-          "version": "0.0.11",
-          "date": "2026-11-10T19:41:55Z",
-          "localizedDescription": "# RewindBox 0.0.11 — Build 721\r\n\r\nEverything since RewindBox 0.0.10 (Build 559), brought together in one update.\r\n\r\n## 🎮 PlayStation 3 — RPCS3\r\n\r\n- **Assassin’s Creed:** audio mixing corrections prevent audio periods from being discarded during waits.\r\n- Reduced redundant rendering interruptions and repeated graphics work, including changes to **Vulkan/MoltenVK**.\r\n- Improved texture caching to reuse more previously calculated results.\r\n- **Black Ops II:** corrections to SPU synchronization, memory reservations and waits involved in stalls.\r\n- **Black Ops II:** earlier submission of pending occlusion results, with a separate bounded budget, targets waits on the game’s main CPU threads.\r\n- Corrected short active-wait timing on iPhones with a 1 GHz system counter and adjusted the BO2 writer-lock wait path.\r\n- **Assassin’s Creed:** corrected an atomic SPU write that could overwrite a newer main-CPU value during game exit.\r\n- Improved SPU program preparation and cache reuse to reduce recompilation during gameplay.\r\n- **God of War III:** removed the unintended 30 FPS limit and reduced unnecessary texture validation.\r\n- **God of War III v1.00:** the optional MLAA bypass now applies on a fresh boot as well.\r\n- **Assassin’s Creed IV and Dynasty Warriors 6:** corrected game profiles to use the LLVM PPU recompiler.\r\n- Corrected texture coherence, partial graphics commands and CPU/GPU synchronization paths.\r\n- More reliable retention of mounted ISO images.\r\n- Corrected JIT memory reservation when the usual address range is unavailable, including on certain iOS beta versions.\r\n- Repositioned the **Menu** and **Performance** buttons to better respect touch controls and safe areas.\r\n- Expanded per-game settings and diagnostic tools to identify the causes of stalls more precisely.\r\n\r\n## 🎨 Skins and touch controls\r\n\r\n- Added **GameCube Pocket, Wii Pocket and PS2 Pocket** skins.\r\n- Added **Pocket — Original** variants for GameCube, Wii and PS2 while keeping the existing designs.\r\n- Added **Switch Pocket**, available through **Skins in the Switch playlist menu**.\r\n- Portrait and landscape layouts, with orientation locking where supported by the selected skin and engine.\r\n- Corrected offsets between the drawn buttons and their touch areas.\r\n- Corrected **rectangular press highlights**, pressed states and analog-stick geometry.\r\n- GameCube/Wii analog sticks now move as a complete circle, including the C-stick.\r\n- Bundled skin updates now refresh older installed copies while preserving your selections.\r\n- Restored access to **Skins from the PS2 playlist**.\r\n- Corrected the return from the MeloNX in-game menu so skin buttons and sticks regain input immediately.\r\n- Improved game-screen framing inside Pocket skins, including rounded corners.\r\n- Refined pressed-button visuals so controls sink into their housings rather than simply turning gray.\r\n- Dolphin and PS2 floating session buttons no longer cover skin controls when the skin provides its own Menu button.\r\n\r\n## 🏆 RetroAchievements\r\n\r\n- Centralized sign-in and **Hardcore** settings.\r\n- Corrected repeated sign-outs, credential persistence and migration of older accounts.\r\n- Improved session ownership of notifications and progress, including external-display presentation.\r\n- Achievement text follows the app language when the required Apple translation features are available.\r\n- Improved game recognition, including **CHD and CSO**, with consistent identification in the library and during play.\r\n- Clearer messages distinguish an unrecognized game from an unreadable file.\r\n\r\n## 🧩 Cheats & Enhancements\r\n\r\n- A unified **Cheats & Enhancements** page for each game.\r\n- Access to compatible frame-rate, aspect-ratio, graphics and other available game patches.\r\n- Improved activation, deactivation and restoration of original settings.\r\n- **Corrected unintended Switch cheat activation** when the enable list was missing.\r\n- Cheat state remains usable after the app container moves.\r\n- RewindBox-generated cheat files now contain only the selected programs.\r\n\r\n## 📚 Library, artwork and manuals\r\n\r\n- Reworked 3D cases with more faithful proportions, relief, spines and backs.\r\n- Editable back covers and nondestructive image correction.\r\n- Artwork matching using the ROM’s actual game identifier.\r\n- More reliable batch scraping with better preservation of existing media.\r\n- Improved **French cover and manual** lookup with additional sources.\r\n- Improved scan viewing and zoom.\r\n- Lighter Switch discovery avoids reading entire game files on the main thread.\r\n\r\n## ✨ Interface and navigation\r\n\r\n- New **RewindBox Glacier** style with a reversible preset.\r\n- Bundled offline system artwork.\r\n- Corrections to margins, obscured titles, icon sizes and carousels.\r\n- Corrections to system bubbles and the “⋯” menu.\r\n- An **icons-only main navigation bar**, while retaining accessible names for VoiceOver.\r\n\r\n## 🧪 Experimental renderer\r\n\r\n- Added an **optional native Metal 4 renderer for RPCS3**. Vulkan/MoltenVK remains available and the selected renderer is preserved.\r\n\r\n## Testing and known limits\r\n\r\nThe downloaded Build 721 IPA passed the recorded offline package, source/component identity and delivery checks. RPCS3 Core 919. Fresh Flutter, native and delivery-contract checks were executed for this delivery. The downloaded file matches the original private delivery byte for byte.\r\n\r\nAutomated tests and desktop benchmarks do not establish iPhone FPS, audio or gameplay improvements. The complete package has not been gameplay-validated on a physical iPhone. First-use shader compilation and game-specific issues may remain. Cheats and achievement support depend on the game, version and engine.\r\n\r\nLong Hogwarts Legacy pauses and residual BO2 performance problems remain under investigation. This build retains automatic BO2/God of War III comparison windows; their removal belongs to a later build and is not included here.\r\n\r\nSome faithful Pocket layouts have small touch targets or Dynamic Island overlap. Switch Pocket’s HOME and Capture controls are unavailable in this engine; MeloNX does not lock session orientation through the skin. The MeloNX Metal binary-archive prototype, Switch 2 experiment and RPCS3 comparison-only Cores are not included.\r\n\r\n## Download and installation\r\n\r\n**IPA:** [RewindBox-0.0.11.ipa](https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa)\r\n\r\n**SideStore / AltStore Classic source:** [source.json](https://raw.githubusercontent.com/TarbleFR/RewindBox/Claude/source.json)\r\n\r\n- Requires **iOS 18.0 or later**.\r\n- Re-sign with SideStore, AltStore Classic or your usual compatible sideloading tool. This is not a notarized AltStore PAL package or a directly installable Apple distribution build.\r\n- Public release: **0.0.11**. IPA metadata remains **0.0.8, Build 721**; the source preserves those exact values and uses `marketingVersion` to display 0.0.11.\r\n- Size: **267,033,667 bytes**.\r\n- SHA-256: `bc640a83a01de8a623c16fb0b5977edf16ac6010b61c9c2489ae334d3db3c0d7`.\r\n\r\nNo firmware, keys, BIOS or game files are bundled.",
-          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-          "size": 267033667,
-          "minOSVersion": "18.0"
-        }
-      ],
-      "version": "0.0.11",
-      "versionDate": "2026-11-10T19:41:55Z",
-      "size": 267033667,
-      "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-      "minOSVersion": "18.0"
     }
   ],
   "news": []
