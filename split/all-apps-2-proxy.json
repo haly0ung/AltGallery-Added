@@ -111,18 +111,18 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.2.2",
-          "date": "2026-12-12T01:52:41Z",
-          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **New engine and shader chain `1c374d88f11f`** (engine rebased on NX2Apple main): games built with 0.2.1 **must be rebuilt**.\n\n**Engine**\n- Engine patches rebased on NX2Apple main; Rust stage 3 shader chain and SPIRV-Cross ported to it.\n- Mario Kart World: no crash and no 20 s hang on quit.\n- Capture button takes a screenshot; many race and leak fixes (PSO, teardown, pads, LDN, nsz/romfs).\n\n**Games**\n- Naruto Shippuden: Ultimate Ninja Storm 4 EU (`01006CF00CF60000`) profile; the OpenGL library is built at stage 3, so one launch is enough.\n- Each game's OpenGL capture table is now bundled (OpenGL capture was off on iPhone for every game).\n- An empty provisional PSO seed list is replaced by the official one, and the app's own shader packs are no longer mistaken for an exported game on iOS (fewer first-play stutters).\n\n**App**\n- Touch layout editor in Game settings (move and resize each group, per game or for all).\n- Saves: import a JKSV save from the game page, also for a game never launched.\n- \"Send logs\" (was \"Send AIR report\"): the whole scrubbed logs zip is attached.\n- Controls, display, HDR and game language rows shown only for the games that offer them.\n- Errors say why instead of failing silently (NAS, saves, `.p12`, notifications, deletes, sources).\n- NAS redownload for built games whose local file is missing; SFTP / Files folders read two levels deep.\n\n**Fixes** from several bug-hunt passes across pipeline, VFS, shader, SFTP, LAN, OTA, signing, CLI and scripts (see #40).\n\n**Known limits**\n- This IPA was built on the maintainer's Mac (Xcode 27) from `main` and the pinned engine inputs: the GitHub build job does not compile the app with the runner's Xcode 26.6 yet.\n- Nothing in this release has been played on an iPhone from this exact build before publishing.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
-          "size": 82491718,
+          "version": "0.2.3",
+          "date": "2026-12-16T01:49:16Z",
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **New engine and shader chain `802d58183c87`**: games built with 0.2.2 **must be rebuilt** once. Saves are kept.\n\n**Engine**\n- Engine moved to nxnative `c0c465fa` and NX2Apple `main` `65e00769`.\n- OpenGL and Vulkan games keep their compiled pipelines from one launch to the next.\n- Opt-in settings: sharper textures, display filters, frame pacing, MetalFX, GPU memory savers.\n\n**Games**\n- **32-bit games, experimental**: the app now tries them and tells you so. They may not start, or may stop while you play.\n- Built-in Oodle and LZ5 decoders: the shaders of games that use these formats are read without your signing certificate. The game's own decoder stays as a fallback.\n- More shader archive formats and more game profiles (677 bundled).\n- Shader packs over 16 GiB (#36).\n\n**App**\n- **Nine languages**: German, Italian, Japanese, Korean and Brazilian Portuguese join English, French, Spanish and Simplified Chinese.\n- Search in Settings.\n- Interface texts reviewed, and many fixes across the app, the pipeline and the shader tools (see #45).\n\n**Under the hood**\n- Updated libraries, among them the SFTP client used for a NAS (see #45 and #47).\n\n**Known limits**\n- Nothing in this release has been played on an iPhone from this exact build before publishing.\n- The updated SFTP client was checked by its tests, not against a real NAS.\n- This IPA was built on the maintainer's Mac (Xcode 27): the GitHub build job does not compile the app with the runner's Xcode 26.6 yet.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
+          "size": 112720085,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.2.2",
-      "versionDate": "2026-12-12T01:52:41Z",
-      "size": 82491718,
-      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
+      "version": "0.2.3",
+      "versionDate": "2026-12-16T01:49:16Z",
+      "size": 112720085,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -202,18 +202,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.1",
-          "date": "2026-09-18T23:43:28Z",
-          "localizedDescription": "Hey everyone,\r\nSorry for not working on or updating this app in a while, but this release fixes the -80045 sign in issue and other bugs!",
-          "downloadURL": "https://gh-proxy.com/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
-          "size": 4562979,
+          "version": "1.3.2",
+          "date": "2026-12-16T03:06:50Z",
+          "localizedDescription": "- Bug fixes & improvements",
+          "downloadURL": "https://gh-proxy.com/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
+          "size": 4678509,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.3.1",
-      "versionDate": "2026-09-18T23:43:28Z",
-      "size": 4562979,
-      "downloadURL": "https://gh-proxy.com/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
+      "version": "1.3.2",
+      "versionDate": "2026-12-16T03:06:50Z",
+      "size": 4678509,
+      "downloadURL": "https://gh-proxy.com/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -319,19 +319,19 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.32-release",
-          "buildVersion": "33",
-          "date": "2026-12-14T18:45:46Z",
-          "localizedDescription": "### 更新内容\n\n- **iOS 16 首页顶栏点击失灵与分页卡顿修复**：\n  - 修复 iOS 16 `TabView(.page)` 切换来源时因缺少 `visited` 记录与重建整树导致的吞点击和反复卸载重绘卡顿问题。\n  - iOS 16 下移除顶栏横向 `ScrollView` 内按钮的 `.contextMenu` 竞争手势与多余隐式动画，恢复轻点秒切。\n- **全 App 顶栏去模糊渐变与平滑滚动收起（iOS）**：\n  - 移除顶栏丑陋的 `.ultraThinMaterial` 模糊渐变雾与 `.scrollEdgeEffectStyle(.soft)` 雾化边缘，改为干净利落的实底 + 0.5pt 细边线；详情页等沉浸式头部保持大封面完整铺满至状态栏。\n  - 为首页、音乐、TVBox、漫画、小说及搜索结果页统一接入跟手平滑收起/展开顶栏（下滑自动收起、上滑/回顶平滑展开，状态栏保持纯底不穿字，零跳帧闪烁）；二级导航页保持干净固定实底。\n  - 移除首页动态源列表右下角常驻悬浮刷新按钮（保留下拉刷新、重复点击 Tab 回顶及下滑后按需出现的返回顶部按钮）。\n- **二级页面进出底部 Tab Bar 瞬时丝滑过渡（iOS）**：\n  - 移除会误改栈顶首页 `hidesBottomBarWhenPushed` 的 `HideBottomBarHelper` 与外层延迟锁，改用 iOS 18/26/27 原生 `UITabBarController.setTabBarHidden(_:animated:)` 统一接管进出动画，并提前 iOS 16–25 自定义底栏的返回回调时机，实现进二级页必隐藏、点返回或右滑松手瞬间滑出。\n- **漫画阅读器操作逻辑全面重构（iOS）**：\n  - 新增插件漫画章节正序自动规范化，彻底修复倒序章节导致「上一话 / 下一话」颠倒的问题。\n  - 新增「自动下一话」开关（默认开启，顶栏一键切换），支持竖屏条漫触底防抖无缝自动切话，以及左右翻页模式首末页点左右 1/3 无缝衔接上一话末页 / 下一话首页。\n  - 新增阅读器内章节目录抽屉（支持正序/倒序与当前话定位）；修复切章不重置缩放、重复跳旧页码、阅读进度越界及切章闪现上一话旧图等问题。\n\n---\n- **iOS**：包内版本 1.0.32 build 33（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.32-android（versionCode 132）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：39c92fd61877ae329db3c741b81982d9c1ddcdbc\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49355682951",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
-          "size": 62514322,
+          "version": "1.0.34",
+          "buildVersion": "35",
+          "date": "2026-12-15T12:42:01Z",
+          "localizedDescription": "### 更新内容\n\n- **iOS 26/27 顶栏与原生液态玻璃底栏同步修复**：\n  - 修复 `HomeTabBarScrollBinder` / `TopBarScrollCollapseObserver` 重绑滚动视图时状态归零失步导致顶栏偶发卡死隐藏的问题，并将上滑展开阈值对齐原生底栏、增加停滚自动吸附与全链路底栏展开联动（二级页返回、点击收起态 Dock、音乐迷你条展开、回顶等均同步展开顶栏）。\n  - 消除 iOS 26/27 透明安全区占位触发的系统 `UIScrollEdgeEffect` 雾化横带（修复播放音乐时迷你条与底栏之间的发白截断条及顶栏收起后的状态栏模糊重影），并动态提升带音乐/听书迷你条时的底部可滚留白。\n- **插件详情二级列表真分页与上限放开（iOS / Android / Desktop）**：\n  - 将 `detail({ mode: \"list\", items })` 单页条目上限由写死的 `120` 条放宽至 `2000` 条，解决超 120 部作品的合集/标签详情被截断的问题。\n  - 新增真分页支持：请求透传 `page` 与可选游标 `cursor`，返回解析 `hasMore`、`total` / `totalCount`、`nextPage` 与 `nextCursor` / `cursor`，跨页自动去重并内置零新增防死循环保护；旧插件 100% 向后兼容。\n  - 详情页「作品列表」新增触底自动加载更多、加载进度角标（`已加载 M / 共 N 部`）、失败重试与手动「加载更多」交互。\n- **全三端架构瘦身：移除 TVBox 与苹果 CMS / 采集站支持（iOS / Android / Desktop）**：\n  - 完整移除 TVBox（含内置 Python / Spider / Web 嗅探运行时、点播与配置页）及苹果 CMS（MacCMS / 采集站）遗留代码与构建依赖，聚焦原生 `idj1` 插件生态并缩减包体积。\n  - 保留旧版历史记录、收藏及云同步备份的向后解码兼容，确保老用户平滑升级不丢失数据。\n\n---\n- **iOS**：包内版本 1.0.34 build 35（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.34-android（versionCode 134）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：ed0a6bb306088ab73caade76d53acfa3980d131b\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49536473303",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
+          "size": 55438470,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.32-release",
-      "versionDate": "2026-12-14T18:45:46Z",
-      "size": 62514322,
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.32-release/STV-1.0.32b33-unsigned.ipa",
+      "version": "1.0.34",
+      "versionDate": "2026-12-15T12:42:01Z",
+      "size": 55438470,
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -351,18 +351,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.19.4",
-          "date": "2026-12-14T16:51:35Z",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.19.4+121-g6479c54d716b",
-          "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.19.4%2B121-g6479c54d716b/Jellume-1.19.4-ios-unsigned.ipa",
-          "size": 22231269,
+          "version": "1.20.1",
+          "date": "2026-12-15T15:28:25Z",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.20.1+126-g54e958f77290",
+          "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.20.1%2B126-g54e958f77290/Jellume-1.20.1-ios-unsigned.ipa",
+          "size": 22257517,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.19.4",
-      "versionDate": "2026-12-14T16:51:35Z",
-      "size": 22231269,
-      "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.19.4%2B121-g6479c54d716b/Jellume-1.19.4-ios-unsigned.ipa",
+      "version": "1.20.1",
+      "versionDate": "2026-12-15T15:28:25Z",
+      "size": 22257517,
+      "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.20.1%2B126-g54e958f77290/Jellume-1.20.1-ios-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -534,18 +534,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.78",
-          "date": "2026-12-14T16:46:20Z",
-          "localizedDescription": "### 新功能\n\n- 补帧（Beta，默认关）：在 设置 › 画面与音轨 › 画质增强 里打开，iOS 26 起才有这个开关。\n  - 24、25、30 帧的视频补到 48–60 帧，App 内核和系统内核都能用。\n  - 直播、HDR、超过 1080P 或 30 帧的视频、倍速、画中画、隔空播放、低电量模式和手机过热时自动不补，原因写在「播放信息」的「补帧」一行。\n  - 更耗电、更容易发热；用 App 内核时，画面和声音会一起晚约 1.5 帧。隔空播放还没实测。\n- 竖屏模式照官方：\n  - 竖着的视频在视频页点全屏，会进入竖屏模式，可以上下滑看更多视频。设置 › 详情与播放控制 › 竖屏模式 里可以关掉「竖屏视频全屏用竖屏模式播放」。\n  - 竖屏模式有自己的「播放方式」，和视频页的「播放顺序」分开。默认自动循环，和官方一样；选「自动连播」时，播完会像上滑一样翻到下一条。\n\n### 改进\n\n- 「播放顺序」默认照官方改成自动连播：合集、分 P 接着播下一个，单个视频播完出结束页（原来默认播完暂停）。自己选过的不受影响。\n- 离线缓存：下载中进度条下面显示下载速度和「已下载 / 总大小」，暂停时也显示已下载多少。\n- 空降助手接上 BilibiliSponsorBlock 的服务器列表，打开就能用（GitHub #50）：\n  - 默认「自动」，官方服务器连不上时依次换镜像。\n  - 设置 › 空降助手 › 服务器 里可以手动选服务器，能看到各台的地区和实测延迟，也可以填自定义地址。\n- AI 字幕：\n  - 生成时显示进度；没生成成功时写明原因。\n  - 充电专属视频也能生成：充过电的识别完整音频，只能试看的识别能试看的那一段。\n  - 这部分还没在真机上实测。\n- 动态卡片：主题带页面壁纸或玻璃卡片时，卡片加左右边距和圆角，露出壁纸；没装这类主题时照官方铺满屏宽。\n- 竖屏视频在视频页播完时，拉高的播放器先收回 16:9，再出结束页；点重播再展开。\n\n### 修复\n\n- 在 LiveContainer 里打开就闪退。现在可以在容器里正常使用，第一次打开时提示运行在容器环境；由于第三方库注入存在未知性，这类安装不会向轻哩上报崩溃。没在容器里时，被注入的 App 仍会在启动时退出。（还没在真的 LiveContainer 里实测，遇到问题请反馈。）\n- 播放数、粉丝数等计数四舍五入到整数：现在照官方显示一位小数，10.7万 不再显示成 11万。\n- 关掉竖屏模式后，竖屏视频全屏播完的结束页按横屏排版，两头出屏，返回、收藏、分享都看不到。\n- 短信登录：填了验证码仍提示「请先获取验证码」。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
-          "size": 39962599,
+          "version": "1.0.79",
+          "date": "2026-12-15T19:03:14Z",
+          "localizedDescription": "### 新功能\n\n- 直播间弹幕点按照官方重做：\n  - 点弹幕正文，弹出面板：回复弹幕、举报弹幕、复制弹幕。\n  - 点昵称、粉丝牌或主播标签，弹出用户卡：头像、等级、粉丝牌、粉丝和关注数，下面是更多（举报、屏蔽此人的弹幕、复制、查看主页）、私信、@ 和关注；点头像或名字进主页。\n  - 点「回复 @某人」里的名字，打开被回复那个人的卡；点空白处不响应，也不再震动。\n  - iOS 26 起是液态玻璃样式。\n- 画质里加「转 HDR」一档：在 设置 › 画面与音轨 › 画质增强 打开「SDR 转 HDR」后，画质菜单里多一档「1080P60 转 HDR」这样的选项，并把它设为默认画质。播放时换成别的画质会像平常一样记住，之后按那个画质播，开关不会关；再选「转 HDR」又设回默认。只在 App 内核、屏幕支持 HDR 时出现。\n- 听视频页「最近收听」：没在播时列出听过的视频，点一下从上次的位置接着听。每个账号各一份，最多 100 条，可以左滑删除或清空；无痕模式和离线缓存不记。\n- 灵动岛和锁屏播放卡照官方：快进快退改成 15 秒，左边加星标，点一下给当前视频点赞（已经赞过不会取消）。\n\n### 改进\n\n- 视频在前台播放时也登记到控制中心和锁屏，照官方。这可能是杜比全景声的空间音频「固定」切不过去、控制中心只显示「多声道可用」的原因之一（GitHub #55）；还没在 AirPods 上实测，有问题请继续反馈。\n- 系统内核的画中画，回到 App 时自动收起，和 App 内核一样；以前小窗会一直浮在页面上。\n- 分享到微信改成「【标题】链接」，和 QQ 一样；以前只给链接，微信里的卡片没有标题。\n- 本机生成 AI 字幕时，下载音频中途断网会从断点接着下，最多重连 3 次。\n- 「卡片一镜到底」下面加了一句说明。\n\n### 修复\n\n- 竖屏视频在视频页播完、出结束页时卡死，之后被系统关掉（GitHub #54）。\n- 直播间偶尔进去没声音、要退出重进才有。\n- 直播间往上翻弹幕时，新弹幕一多，正在看的弹幕会消失、列表变空白。\n- 几个闪退：\n  - iOS 27 上首页推荐、热门列表偶发的闪退（多在刚打开 App 或从视频页返回后不久）。\n  - 用系统内核播放时偶发的闪退。\n  - App 内核播放时，音频回调偶发的闪退。\n  - 在 Mac 上运行 iPad 版时，打开视频偶发的闪退。\n  - 前两个没能在本机复现，是按崩溃报告做的修复，要看新版本上线后的数据才能确认。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
+          "size": 40071096,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "1.0.78",
-      "versionDate": "2026-12-14T16:46:20Z",
-      "size": 39962599,
-      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.78/LiLite-1.0.78-unsigned.ipa",
+      "version": "1.0.79",
+      "versionDate": "2026-12-15T19:03:14Z",
+      "size": 40071096,
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuliuya2333/LiLite/releases/download/v1.0.79/LiLite-1.0.79-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -715,18 +715,18 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.0.2",
-          "date": "2026-11-02T08:03:58Z",
-          "localizedDescription": "- Improved 3DS performance\r\n- Nimbus in Artic Base now supports the latest Pretendo\r\n- Improved Home Menu performance on the Azahar core\r\n- Fixed Wii pointer behavior for affected users\r\n- Added MeloCafe Link support\r\n- iPad now supports windowed apps\r\n- Redesigned the SNES skin\r\n- Added skin fallback: iPad can use iPhone skins\r\n- Support for iPhone Duo\r\n- Fixed AirPlay not working on iOS 27 or later\r\n- Added BitBop, a new sister app to Manic EMU for retro game music\r\n- Other bug fixes and improvements",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-          "size": 293317769,
+          "version": "2.1.0",
+          "date": "2026-12-16T01:25:41Z",
+          "localizedDescription": "- Added PS2 support\r\n  · RetroAchievements\r\n  · Advanced core settings\r\n  · Online Cheat Codes, resolution, and Save States\r\n- Added PSV support\r\n  · JIT support\r\n  · Advanced core settings\r\n  · Online Cheat Codes, patches, mods, and trophies\r\n- Integrated the PokeDaisy core\r\n  · A creative, powerful core with a built-in game companion\r\n  · GB, GBC, GBA, and NDS\r\n  · Dual-screen skins for GB, GBC, and GBA\r\n  · NDS adds a \"Game Companion\" settings option to switch what's shown on the secondary screen\r\n- Added watchOS support\r\n  · GB, GBA, GBC, NES, FDS, SNES, SG-1000, GG, MS, MD, and NGP/NGPC\r\n  · Game Save sync\r\n  · Screenshots, Fast Forward, Save States, and volume\r\n  · Manage watchOS games anytime from Manic EMU on iOS\r\n- Added tvOS support\r\n  · Nearly the same experience as Manic EMU on iOS\r\n  · Same platforms as iOS, except WebKit cores such as J2ME and Flash\r\n  · Two Library modes\r\n  · Transfer mode uses your iPhone or iPad as external storage: data is read from the device and written back to iOS in real time\r\n  · Local mode stores data on Apple TV\r\n  · Global navigation with Siri Remote and external controllers\r\n  · Top Shelf shortcuts for history and the Library\r\n  · Use the iOS Remote app trackpad as a pointer on 3DS, NDS, Wii, PokeDaisy, DOS, and Symbian\r\n  · Hold Select in a game to enter pointer mode and tap the screen\r\n  · Dual-screen layout like the 3DS/NDS, with an option to add a main/sub-screen layout, allowing flexible configuration of the position and size of the main and sub screens\r\n- Improved navigation with external controllers\r\n- More accurate, faster cover matching\r\n- BlastEm core for MD, 32X, MCD, MS, GG, and SG-1000\r\n- Bismuth core for NES\r\n- RomM supports hosts on Tailscale\r\n- RetroAchievements now includes built-in sounds, and you can upload your own\r\n- Delta duo skin compatible\r\n- Wii adds a simulated shaking feature\r\n- Fix the issue where Azahar save states fail\r\n- Fix crashes in the NGC/Wii JIT environment\r\n- Fix crashes caused by NGC rotation\r\n- Fix screen corruption in NDS (DeSmuME core) at higher resolutions\r\n- Fix input errors when multiple controllers are connected and used for gameplay at the same time\r\n- Fix LAN connection failures\r\n- Fix the issue where Flex skins fail to adjust the screen layout on iPhone Duo",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
+          "size": 326348407,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "2.0.2",
-      "versionDate": "2026-11-02T08:03:58Z",
-      "size": 293317769,
-      "downloadURL": "https://gh-proxy.com/https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
+      "version": "2.1.0",
+      "versionDate": "2026-12-16T01:25:41Z",
+      "size": 326348407,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.0/ManicEMU.v2.1.0.SideloadJIT.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -1484,36 +1484,36 @@
       "minOSVersion": "15.6"
     },
     {
-      "name": "RepoPocket",
-      "bundleIdentifier": "com.wm0104.RepoPocket",
-      "developerName": "wm0104",
-      "subtitle": "在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目",
-      "localizedDescription": "借助 Codex 辅助开发的 iOS 简易 GitHub 工具：浏览仓库与代码、编辑提交、管理发行版与 Actions，并支持本地 Git 操作。",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
+      "name": "Recon Bolt Revived",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "developerName": "TMaume",
+      "subtitle": "Open-source Valorant companion for iOS",
+      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
       "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-home.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-repository.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/app-release-detail.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/git-workspace.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/images/git-staging.webp"
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
       ],
-      "tintColor": "#1080F0",
-      "category": "developer",
+      "tintColor": "#1D8BFF",
+      "category": "utilities",
       "versions": [
         {
-          "version": "1.2.9",
-          "date": "2026-12-01T22:00:32Z",
-          "localizedDescription": "新增相册照片上传\n\n支持仓库上传、本地项目导入和 Issue／PR 评论插图。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa",
-          "size": 13588573,
-          "minOSVersion": "15.0"
+          "version": "2.6",
+          "date": "2026-12-15T00:56:58Z",
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recommended for **Sideloadly** on free Apple IDs or if you want to save App IDs within the 10-App-ID weekly limit.\n\nMajor feature, UI, and performance update introducing the **9-chapter Act Wrapped**, per-map **Heat Maps**, **Interactive Line-Ups Map**, **Landscape Desk Companion**, preloaded **Stats**, and the **Tactical** app icon suite.\n\n### Highlights\n\n* **Act Wrapped Overhaul (9 Chapters):**\n  * Rebuilt **Act Wrapped** into 9 interactive chapters covering Chronotype & stamina curves, gunplay mechanics & Body Map, spatial kill/cemetery heatmaps, economy & clutches, annotated RR timeline, squad & nemesis social stats, Store & Recon Bolt Archive, and interactive quizzes.\n  * Added **Hype / Roast** editorial tone switching, **Multi-Account Merge**, and customizable **9:16 Share Cards** (4 card types, 4 visual themes, and optional username hiding).\n* **Per-Map Heat Maps & Preloaded Stats:**\n  * Added a dedicated **Heat Maps** subview in Stats showing kill hotspots and death cemetery callout zones for every played map (excluding Skirmish).\n  * Added background preloading (`StatisticsPreloadCache`) for instant Stats tab rendering without UI pop-in.\n* **Interactive Line-Ups Map:**\n  * Added zoomable tactical minimaps with dynamic screen-space spot clustering and direct video previews.\n* **Landscape Desk Companion:**\n  * Added 2nd-screen landscape Desk Mode for live matches and Agent Select with team Scout switcher, quick agent lock, and Awake screen lock.\n* **App Icons & Release Cards:**\n  * Added the **Tactical** app icon suite (**Tactical Heatmap** as the new default, **Wrapped Gold**, and **Radar Emerald**), moved **Blueprint Blue** into the Blueprint category, and added the `v2.6` Release Share Card.\n\n### How to Install\n\nDownload one of the `.ipa` files below and sideload it onto your iOS device using:\n\n* Windows / macOS: **AltStore / SideStore** (supports Widgets) or [Sideloadly](https://sideloadly.io/) (use `NoWidgets` on free Apple IDs)\n* Linux: [iloader](https://github.com/nab138/iloader) (supports Widgets) or `xtool install --usb <file>.ipa`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
+          "size": 242034478,
+          "minOSVersion": "16.0"
         }
       ],
-      "version": "1.2.9",
-      "versionDate": "2026-12-01T22:00:32Z",
-      "size": 13588573,
-      "downloadURL": "https://gh-proxy.com/https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa",
-      "minOSVersion": "15.0"
+      "version": "2.6",
+      "versionDate": "2026-12-15T00:56:58Z",
+      "size": 242034478,
+      "downloadURL": "https://gh-proxy.com/https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
+      "minOSVersion": "16.0"
     }
   ],
   "news": []
