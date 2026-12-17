@@ -9,6 +9,98 @@
   "sourceURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-3-proxy.json",
   "apps": [
     {
+      "name": "PSX3IOS",
+      "bundleIdentifier": "com.miguel.psx3ios",
+      "developerName": "xmiguel911x",
+      "subtitle": "PlayStation 3 emulator for iPhone and iPad",
+      "localizedDescription": "A PlayStation 3 emulator for iPhone and iPad, built on RPCS3. Real games boot and play — the whole emulator core is exposed, with community game patches, trophies, play time, save data and 14 languages. Works with or without JIT.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/install.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PSX3IOS/images/settings.webp"
+      ],
+      "tintColor": "#5080D0",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.2.7-beta",
+          "date": "2026-09-02T20:35:54Z",
+          "localizedDescription": "Various improvements added, jit fixed A15 iOS 17.0 TrollStore Go to settings, JIT mode detected, and leave it on automatic, and bugs fixed",
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmiguel911x/PSX3IOS/releases/download/v0.2.7-beta/PSX3IOS-beta.0.2.7-unsigned.ipa",
+          "size": 67644766,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.2.7-beta",
+      "versionDate": "2026-09-02T20:35:54Z",
+      "size": 67644766,
+      "downloadURL": "https://gh-proxy.com/https://github.com/xmiguel911x/PSX3IOS/releases/download/v0.2.7-beta/PSX3IOS-beta.0.2.7-unsigned.ipa",
+      "minOSVersion": "15.0"
+    },
+    {
+      "name": "PureLive",
+      "bundleIdentifier": "com.mystyle.purelive.liu",
+      "developerName": "liuchuancong",
+      "subtitle": "基于 Flutter 的开源多平台直播聚合播放器",
+      "localizedDescription": "纯粹直播（Pure Live）是一款基于 Flutter 的开源第三方多平台直播聚合播放器，支持 BiliBili、虎牙、斗鱼、快手、抖音、网易 CC、Twitch 等平台，以及自定义 M3U/M3U8 直播源。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/list.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/area.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PureLive/images/auth.webp"
+      ],
+      "tintColor": "#50B0F0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.1.19",
+          "date": "2026-10-10T04:32:55Z",
+          "localizedDescription": "# 纯粹直播 v3.1.19\n|版本|下载地址|\n|---|---|\n|TV版|[pure_live_TV](https://github.com/liuchuancong/pure_live_TV/releases/latest)|\n|Windows/macOS/Android/iOS版|[pure_live](https://github.com/liuchuancong/pure_live/releases/latest)|\n### 🖥️ Windows 版\n- **Portable ZIP**：解压即用，无需安装\n- **EXE 安装包**：适合所有用户\n- **MSIX 包**：现代应用格式，支持干净卸载\n- 适配：Windows 10/11 x64\n### 🍎 macOS 版\n- macOS 桌面版\n- Universal：Apple Silicon + Intel\n- ZIP / DMG\n### 📱 Android 版\n- Android 8.0+（API 26，FFmpegKit 录制依赖要求）\n- ARM64-v8a\n- ARMv7\n- x86_64\n- 统一 SHA256 校验文件：[**ANDROID_SHA256SUM.txt**](https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/ANDROID_SHA256SUM.txt)\n### 🐧 Linux 版\n- Linux x64\n- **DEB 安装包**：适合 Debian/Ubuntu 及其衍生发行版\n- **Portable ZIP / tar.gz**：解压即用，无需安装\n### 🍎 iOS 版\n- unsigned iOS device application\n- TrollStore / ad-hoc IPA\n- ARM64\n### 🔧 Build Metadata\n[**BUILD_METADATA.json**](https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/BUILD_METADATA.json)\n### 📝 本次更新\nversion: 3.1.19\n版本更新：\n- 修复部分bug",
+          "downloadURL": "https://gh-proxy.com/https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+          "size": 66858114,
+          "minOSVersion": "15.6"
+        }
+      ],
+      "version": "3.1.19",
+      "versionDate": "2026-10-10T04:32:55Z",
+      "size": 66858114,
+      "downloadURL": "https://gh-proxy.com/https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-ios-arm64-trollstore.ipa",
+      "minOSVersion": "15.6"
+    },
+    {
+      "name": "Recon Bolt Revived",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "developerName": "TMaume",
+      "subtitle": "Open-source Valorant companion for iOS",
+      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
+      ],
+      "tintColor": "#1D8BFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2026-12-15T00:56:58Z",
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recommended for **Sideloadly** on free Apple IDs or if you want to save App IDs within the 10-App-ID weekly limit.\n\nMajor feature, UI, and performance update introducing the **9-chapter Act Wrapped**, per-map **Heat Maps**, **Interactive Line-Ups Map**, **Landscape Desk Companion**, preloaded **Stats**, and the **Tactical** app icon suite.\n\n### Highlights\n\n* **Act Wrapped Overhaul (9 Chapters):**\n  * Rebuilt **Act Wrapped** into 9 interactive chapters covering Chronotype & stamina curves, gunplay mechanics & Body Map, spatial kill/cemetery heatmaps, economy & clutches, annotated RR timeline, squad & nemesis social stats, Store & Recon Bolt Archive, and interactive quizzes.\n  * Added **Hype / Roast** editorial tone switching, **Multi-Account Merge**, and customizable **9:16 Share Cards** (4 card types, 4 visual themes, and optional username hiding).\n* **Per-Map Heat Maps & Preloaded Stats:**\n  * Added a dedicated **Heat Maps** subview in Stats showing kill hotspots and death cemetery callout zones for every played map (excluding Skirmish).\n  * Added background preloading (`StatisticsPreloadCache`) for instant Stats tab rendering without UI pop-in.\n* **Interactive Line-Ups Map:**\n  * Added zoomable tactical minimaps with dynamic screen-space spot clustering and direct video previews.\n* **Landscape Desk Companion:**\n  * Added 2nd-screen landscape Desk Mode for live matches and Agent Select with team Scout switcher, quick agent lock, and Awake screen lock.\n* **App Icons & Release Cards:**\n  * Added the **Tactical** app icon suite (**Tactical Heatmap** as the new default, **Wrapped Gold**, and **Radar Emerald**), moved **Blueprint Blue** into the Blueprint category, and added the `v2.6` Release Share Card.\n\n### How to Install\n\nDownload one of the `.ipa` files below and sideload it onto your iOS device using:\n\n* Windows / macOS: **AltStore / SideStore** (supports Widgets) or [Sideloadly](https://sideloadly.io/) (use `NoWidgets` on free Apple IDs)\n* Linux: [iloader](https://github.com/nab138/iloader) (supports Widgets) or `xtool install --usb <file>.ipa`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
+          "size": 242034478,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.6",
+      "versionDate": "2026-12-15T00:56:58Z",
+      "size": 242034478,
+      "downloadURL": "https://gh-proxy.com/https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
+      "minOSVersion": "16.0"
+    },
+    {
       "name": "RepoPocket",
       "bundleIdentifier": "com.wm0104.RepoPocket",
       "developerName": "wm0104",
@@ -222,6 +314,40 @@
       "size": 30593765,
       "downloadURL": "https://gh-proxy.com/https://github.com/donbytyqi/scenebox/releases/download/v1.0.4/SceneBox-1.0.4.ipa",
       "minOSVersion": "18.0"
+    },
+    {
+      "name": "ServerBox",
+      "bundleIdentifier": "com.lollipopkit.toolbox",
+      "developerName": "lollipopkit",
+      "subtitle": "Monitor and manage Linux, Unix, and Windows servers",
+      "localizedDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent together in one app.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/agent.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/container.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/files.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/remote-desktop.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/terminal.webp"
+      ],
+      "tintColor": "#E06060",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2129",
+          "buildVersion": "2129",
+          "date": "2026-12-16T15:39:08Z",
+          "localizedDescription": "### Added\n\n- **Unified connection routing and visual topology canvas:** manage reusable route nodes and credentials across servers, edit multi-hop and failover paths on a visual canvas in Advanced mode, and receive inline host route hints with opt-in Cloudflare Access probing in Simple mode.\n- **Native Cloudflare Access SSH node:** connect directly to SSH hosts behind Cloudflare Access using browser sign-in or Service Tokens without requiring an external `cloudflared` binary.\n- **Cross-platform userspace Tailscale and Tailcat transport:** built-in userspace Tailscale networking with per-server account selection across mobile and desktop, plus native Tailcat SSH transport.\n- **Native macOS widgets:** added macOS desktop widgets for server status readings and charts.\n- **Monitor tmux control mode, half-close streams and trusted proxies:** added tmux control mode window and pane switching on Monitor terminals, half-close support on Monitor stream relays, and `trusted_proxies` configuration for reverse-proxied Monitor instances.\n- **Unified terminal AppBar, OSC 7501 status and custom local shell:** unified the terminal AppBar with customizable title formats and OSC 7501 status indicators, and added custom local terminal shell selection on desktop.\n- **Unified in-app Linux permission setup:** replaced silent `sudo -n` calls with a unified in-app Linux permission setup flow.\n\n### Changed\n\n- **Encrypted-only backup exports:** backup exports are now always encrypted.\n- **Performance, UI and cryptography updates:** start the Agent runtime lazily on first use; optimized startup, status polling, high-core CPU bars, terminal, remote desktop and file transfers; unified UI controls onto shared `fl_lib` components; updated IronRDP and migrated Rust TLS cryptography from `ring` to `aws-lc-rs`.\n\n### Fixed\n\n- **macOS tray behavior and quit handling:** closing the main window now keeps ServerBox running in the menu bar tray, and tray Quit exits cleanly when started minimized or while the About window is open.\n- **Sudo passwords, OpenSSH `%n` host aliases and NVIDIA 575+ telemetry:** honored saved `sudo` passwords across power, disk health and privileged actions (including key remapping during backup restore), preserved OpenSSH `Host` aliases for `%n` expansion, and added support for NVIDIA 575+ power telemetry XML fields.\n- **Sync, backup restore and route data integrity:** resolved two-device sync ping-pong on disjoint tombstones and tied timestamps, preserved local shared node and credential names during LWW merges, atomically cascaded host key and Monitor device cleanup on deletion, and deferred store invalidation until transaction commit.\n- **Terminal dock, Monitor/Mosh gaps and tmux failover:** anchored the narrow-screen session switcher above virtual keys with inline close, fixed Monitor and Mosh terminal gaps along with tmux reconnect failover, and reported mid-stream tunnel truncation as errors.\n- **Stale status banners and local PTY leaks:** prevented false stale-data banners and \"Just now\" stale labels, and fixed PTY startup and Windows ConPTY handle leaks.\n\n中文更新日志：https://serverbox.lollipopkit.com/docs/zh/changelog/\n\n**Full Changelog**: https://github.com/lollipopkit/ServerBox/compare/v1.0.2072...v1.0.2129",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2129/ServerBox_v1.0.2129_NoSign.ipa",
+          "size": 63395874,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.0.2129",
+      "versionDate": "2026-12-16T15:39:08Z",
+      "size": 63395874,
+      "downloadURL": "https://gh-proxy.com/https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2129/ServerBox_v1.0.2129_NoSign.ipa",
+      "minOSVersion": "15.0"
     },
     {
       "name": "Shirox",
@@ -1007,6 +1133,37 @@
       "size": 15361147,
       "downloadURL": "https://gh-proxy.com/https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
       "minOSVersion": "15.1"
+    },
+    {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "搜书快一点，读书舒服一点",
+      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
+      ],
+      "tintColor": "#315C50",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.25",
+          "buildVersion": "40",
+          "date": "2026-12-15T16:46:16Z",
+          "localizedDescription": "小浣熊阅读 0.1.25（构建 40），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读设置和外观面板在半屏时可直接滚动，改善快速下滑时的回弹和卡顿。修复章节标题上方间距设置不生效的问题。\n- 修复本地 EPUB 点击右边缘时误开菜单的问题。EPUB 阅读现可设置点击区域、翻页动画、外设和音量键翻页。\n- 优化横向滑动和仿真翻页的流畅度，改善高刷新率屏幕上的翻页体验。\n- 修复部分书源登录时提示消息挡住验证码或浏览器弹窗的问题。书源深度测试新增全选、选中失败项和批量删除功能。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。本版尚未在真机上验证安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
+          "size": 32118834,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.1.25",
+      "versionDate": "2026-12-15T16:46:16Z",
+      "size": 32118834,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
+      "minOSVersion": "15.0"
     },
     {
       "name": "红果独立版",
