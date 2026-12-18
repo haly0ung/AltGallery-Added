@@ -54,7 +54,7 @@ jobs:
           # (2026-12-08), so it is excluded from regen; its committed
           # added/Coda/apps.json still merges below and the IPA is mirrored.
           # apps/One is frozen at 2.2.0: upstream moved to yu9191.pages.dev (2026-12-15); see apps/One/apps.json.
-          for dir in apps/Gopeed apps/Cloudn apps/WQFiles apps/INSAV apps/Mori apps/Erosion-CN apps/Camlo apps/APP apps/iDuanJu apps/Qiongtu  added/HGhubX added/LiLite added/RubyReel added/JavDB added/LiveContainer-Ultimate added/GuoDuo added/DouDuo added/Kumone added/HentaiPark added/OneApp; d
+          for dir in apps/Gopeed apps/Cloudn apps/WQFiles apps/INSAV apps/Mori apps/Erosion-CN apps/Camlo apps/APP apps/iDuanJu apps/Qiongtu  added/HGhubX added/LiLite added/RubyReel added/JavDB added/LiveContainer-Ultimate added/GuoDuo added/DouDuo added/Kumone added/HentaiPark added/OneApp; do
             echo "==> Updating $dir"
             (cd "$dir" && uvx altgen -c config.toml)
           done
