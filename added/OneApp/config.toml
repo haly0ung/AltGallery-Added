@@ -1,0 +1,51 @@
+# altgen config for the OneApp AltStore source.
+# Run: uvx altgen -c config.toml
+#
+# NOTE: this app lives in added/ (not apps/) — small-source-only.
+# Only the added-apps workflow regenerates and merges it into added-apps.json.
+# NOTE: the release IPA is SIGNED (embedded.mobileprovision and
+# _CodeSignature present, author certificate) — re-sign with your own
+# certificate before installing.
+# Bundle ID com.oneapp.www, internal version 1.0.0 (build 28) and
+# min iOS 12.4 verified against the v2.6.3.1 IPA
+# (One_v2.6.3.1_release.ipa, 33,973,664 bytes). Display name 一个one.
+
+[github]
+repo = "oneApp2020/OneApp"
+
+[source]
+name = "OneApp"
+subtitle = "OneApp AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for OneApp"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/OneApp/icon.png"
+website = "https://github.com/oneApp2020/OneApp"
+tint_color = "#111111"
+
+[app]
+name = "OneApp"
+bundle_identifier = "com.oneapp.www"
+developer_name = "oneApp2020"
+subtitle = "ONE 一个App · 致敬韩寒 YG.App"
+description = "ONE一个App（一个one）— 致敬韩寒「ONE·一个」/ YG.App 的官方 App：每日图文、阅读与影音内容。安装包带作者签名，需要用自己的证书重签。仅供个人学习交流。"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/OneApp/icon.png"
+tint_color = "#111111"
+min_os_version = "12.4"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# asset_pattern is a regex (not glob): each release ships one iOS IPA
+# (naming varies: One_v2.6.3.1_release.ipa, iOS_OneApp_V2.5.9.2.ipa, ...)
+# alongside an Android APK, so match any .ipa asset.
+asset_pattern = '.*\.ipa$'
+# Tag is v2.6.3.1 but IPA internal version is 1.0.0; installers reject
+# install on version mismatch, so take version from Info.plist.
+version_source = "ipa"
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/OneApp/images/news.png"
+
+[output]
+path = "apps.json"
