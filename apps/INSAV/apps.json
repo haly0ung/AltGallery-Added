@@ -1,0 +1,42 @@
+{
+  "name": "INSAV",
+  "subtitle": "INSAV AltStore source by AltGallery & AltGen",
+  "description": "Auto-updated AltStore source for INSAV",
+  "iconURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/INSAV/icon.png",
+  "website": "https://github.com/ios151/Insav-releases",
+  "tintColor": "#E11D48",
+  "apps": [
+    {
+      "name": "INSAV",
+      "bundleIdentifier": "com.ios151.insav",
+      "developerName": "ios151",
+      "subtitle": "insav 原生 iOS 客户端",
+      "localizedDescription": "insav 原生 iOS 客户端，支持视频浏览、播放、收藏、下载与评论。",
+      "iconURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/INSAV/icon.png",
+      "tintColor": "#E11D48",
+      "versions": [
+        {
+          "version": "1.3.2-7",
+          "date": "2026-12-10T09:36:23Z",
+          "localizedDescription": "INSAV 1.3.2-7 is available.",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/INSAV/Insav-unsigned.ipa",
+          "size": 1641977,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.ios151.insav",
+      "title": "INSAV 1.3.2-7 · 10 Dec 2026",
+      "identifier": "INSAV-release-v1.3.2-7",
+      "caption": "INSAV 1.3.2-7 is available.",
+      "date": "2026-12-10T09:36:23Z",
+      "tintColor": "#E11D48",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/INSAV/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ios151/Insav-releases"
+    }
+  ]
+}
