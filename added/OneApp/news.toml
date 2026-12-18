@@ -1,0 +1,6 @@
+# render_news.py config: python3 tools/render_news.py --out added/OneApp
+# Colors left unset are auto-derived: tint from config.toml, background as
+# a light shade of the icon's dominant color.
+
+name = "OneApp"
+tagline = "ONE 一个App\n每日图文 · 阅读影音"
