@@ -9,6 +9,37 @@
   "sourceURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-2.json",
   "apps": [
     {
+      "name": "GlobalRefresh",
+      "bundleIdentifier": "com.yoroin.globalrefresh",
+      "developerName": "Yoroin",
+      "subtitle": "基于 iOS 画中画的悬浮窗高刷辅助工具",
+      "localizedDescription": "基于 iOS 画中画的悬浮窗工具，可辅助解锁 ProMotion 120Hz 表现，支持自定义悬浮窗大小（可完全隐藏）、后台保活以及多悬浮窗共存。适配 iOS 15–27。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/frame_rate.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/tutorial-step-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GlobalRefresh/images/tutorial-step-2.webp"
+      ],
+      "tintColor": "#177FFD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "date": "2026-11-20T10:21:33Z",
+          "localizedDescription": "# 全局高刷 1.1.2（26.11.20）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号：`2026112101`\n\nIPA 文件：`GlobalRefresh_1.1.2_2026112101_unsigned.ipa`\n\nSHA-256：`776b590301dc70314323d8f5b0d3055d6d04e7b093b184d8c8d05eb363537e74`\n\n## 重新打包说明（26.11.21）\n\n构建号更新为 `2026112101`，恢复 iPhone 和 iPad 的图标文件索引，解决部分签名工具导入 IPA 后不显示应用图标的问题。主包 `Info.plist` 仍为 XML；程序、悬浮窗逻辑及图标资源均未改动。\n\n遇到签名工具内图标空白的用户，请下载新版附件后重新导入。已正常安装使用的用户无需仅为此重新安装。\n\n## 更新内容\n\n- \\* 修复 iOS 16 及以上悬浮窗关闭按钮偶尔重新出现的问题（即屏幕中间的水滴图标）\n- \\* 修复部分 iOS 15 设备无法启动悬浮窗的问题，恢复原生启动流程\n- 优化画中画并存，增加当前会话内的检查和有限补试；系统暂时挂起悬浮窗时，不再误判为关闭\n- 默认 VideoCall 与仅 PiP 保活组合的内容更新由 60fps 调整为 30fps，减少后台刷新开销\n- 优化小屏首页布局，避免启动按钮被底栏遮挡\n- 新增当前 App 的运存和线程数显示\n- 修复线程统计资源未释放、离开帧率演示页后刷新驱动未清理的问题；PlayerLayer 兼容方案改为在后台准备视频素材，避免阻塞界面\n- 支持导出和分享诊断日志；减少日志重复写盘，覆盖更新后保留已有退出记录和系统诊断\n- 优化快捷指令链接识别，保留原有入口；修复切换更新渠道时可能显示旧结果的问题，支持检测同版本的新构建\n\n## 来源与署名\n\n感谢 CaiWanFeng 提供原始 PiP 示例。本项目由 Yoroin 在此基础上继续开发和维护。\n\n原 Demo 项目：[CaiWanFeng/PiP](https://github.com/CaiWanFeng/PiP)\n\n当前项目：[Yoroin/GlobalRefresh-PiP](https://github.com/Yoroin/GlobalRefresh-PiP)\n\n基于本项目继续开发或分发时，请保留原作者、后续维护者及对应项目地址，并注明代码来源。\n\n## 自签说明\n\n此 IPA 不绑定个人证书，主程序和内嵌框架均未签名，也不含 `embedded.mobileprovision` 或 `_CodeSignature`。安装前请使用自己的 Apple ID 或证书签名。",
+          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
+          "size": 7878284,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.1.2",
+      "versionDate": "2026-11-20T10:21:33Z",
+      "size": 7878284,
+      "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
+      "minOSVersion": "15.0"
+    },
+    {
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
@@ -411,18 +442,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.29.0",
-          "date": "2026-12-18T16:55:44Z",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.29.0+151-g214e5e9854d6",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.0%2B151-g214e5e9854d6/Jellume-1.29.0-ios-unsigned.ipa",
-          "size": 23230950,
+          "version": "1.29.3",
+          "date": "2026-12-19T07:37:05Z",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.29.3+154-g0fae4536f1af",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.3%2B154-g0fae4536f1af/Jellume-1.29.3-ios-unsigned.ipa",
+          "size": 23249271,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.29.0",
-      "versionDate": "2026-12-18T16:55:44Z",
-      "size": 23230950,
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.0%2B151-g214e5e9854d6/Jellume-1.29.0-ios-unsigned.ipa",
+      "version": "1.29.3",
+      "versionDate": "2026-12-19T07:37:05Z",
+      "size": 23249271,
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.3%2B154-g0fae4536f1af/Jellume-1.29.3-ios-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -1099,6 +1130,36 @@
       "minOSVersion": "15.0"
     },
     {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "subtitle": "开源原生十合一视频、直播、小说与有声书客户端",
+      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/3.webp"
+      ],
+      "tintColor": "#25F4EE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.5",
+          "date": "2026-12-19T08:40:20Z",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.5-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.5-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 手机防烧屏外观、四象限手势与抖音/红果交互全面升级** 设置新增 **「界面显隐与防烧屏」**（顶部导航栏支持显示 / 仅保留搜索 / 全部隐藏、右侧操作栏与简介均可单独隐藏并支持 10%–100% 透明度调节，含返回键安全兜底）与 **「四象限自定义手势」**（左上/右上/左下/右下 4 象限 × 双击/长按共 8 槽自由绑定点赞、评论、收藏、分享、作者主页、2×倍速、清屏等，#1032）。修复手机刷抖音与红果时右侧操作栏吞掉长按无法 2× 倍速的问题，并为嵌入式推荐/刷剧页补齐「▶▶ 2× 倍速中」浮层（#1070）。手机端 **红果短剧** 切集接入 `ShortSlide` 1:1 跟手整页过渡动画、落定淡入「第 N 集」提示与可关闭的切集触感开关（#1069）；选集面板新增「多选」批量下载（长按直入、全选/反选/区间选、防重复）与离线下载页按剧归组本地连播（#1068）；非低内存手机切后台静音暂停保活 90 秒，回前台秒续播不再黑屏重载（#1067）；恢复红果/抖音横屏全屏左 40% 调亮度、右 40% 调音量滑动手势（#1081）。手机 **抖音** 横屏播放默认隐藏作者与覆盖层（保留左下角「竖屏/锁定横屏」与进度条），单击显隐并显示明显暂停/播放键（#1080）。\n- **Android TV 多账号切换、默认清晰度、老电视/索尼 MTK 专项修复与 iPad 侧边栏** 共享内核补齐 **B 站多账号**（老单账号无缝迁移），**Android TV**「设置 → 平台与账号」正式上线遥控器友好的 **多账号切换面板**（支持抖音 / B 站 / YouTube 一键切换、扫码新增与两步确认防误删，#1074）。Android TV 与手机同步补齐抖音视频（「智能 / 最高画质」）与新增 **抖音直播清晰度**（`douyinLiveQuality`）默认档位设置并跨平台持久化（#835）。针对索尼旧款 MTK 电视 4K 正常、仅 1080P 竖屏分裂问题，精准收窄至 `OMX.MTK.VIDEO.DECODER.AVC` 优先在 1080P 原画质切软件解码器播放、仅软解不可播时再安全降 720P（不误伤 4K HEVC，#1030）。修复 Android 5.1（API 22）海思电视 `release` 默认 500ms 超时卡死下个视频的问题（低版本/低内存全应用放宽至 4s、先摘监听清 Surface 并支持 `ERROR_CODE_TIMEOUT` 自动重建，#1054）。修复 OkHttp 环回默认并发上限 5 被慢封面占满导致「内核桥接状态 / 检查更新」卡死在「检测中…」（API 提至 64、封面独立隔离、健康检查绕过队列，#1062）。修复 Android 10–14 应用内更新在后台被静默吞掉安装确认页与 Android 8 以前漏检全局「未知来源」开关（#1065）。**iOS / iPad** 宽屏左侧边栏新增一键收起与顶栏/左边缘滑动/键盘 `⌘\\` 唤回（记住折叠状态，#1073）。\n- **共享内核全端修复（Android / iOS / Web）** 修复 YouTube 点播 `/player` 风控无 `WebCookies` 时不回退匿名 `/watch` 导致 TV 误报「要求验证当前网络」（#1071）；人人视频不可播画质自动标注 `· 登录 / · VIP` 并拦截提示不再静默降标清（#1089）；红果多季追剧按季独立不再吞季（#1078）；伴侣 JVM 引擎遇到 `DexClassLoader` 带壳 T3 源明确说明原因，并自动回退电视本机 ART 解析或提供错误页一键开启入口（#1058）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+          "size": 19432956,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "0.4.5",
+      "versionDate": "2026-12-19T08:40:20Z",
+      "size": 19432956,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+      "minOSVersion": "17.0"
+    },
+    {
       "name": "NeoFreeBird",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
@@ -1390,6 +1451,40 @@
       "minOSVersion": "13.0"
     },
     {
+      "name": "PiliNara",
+      "bundleIdentifier": "com.example.pilinara",
+      "developerName": "Starfallan",
+      "subtitle": "基于 PiliPlus 的第三方 Fork，加入个人定制改动",
+      "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi_detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/dynamic.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/member.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/search.webp"
+      ],
+      "tintColor": "#50B070",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "6286",
+          "date": "2026-12-09T05:20:14Z",
+          "localizedDescription": "## 2.2.1 -[Tsaritsa] - 2026-12-09\n\n本版新增支持对评论区用户名使用关键词和正则进行屏蔽，方便过滤刷屏与广告账号。其余 fork 重点改动集中在播放与可控性：全屏播放器支持自定义布局编辑，宽屏播放页可以拖调双栏比例；弹幕个人屏蔽新增总开关且改动后即时生效，缓存视频也补上了弹幕密度进度条；推荐流支持设置单次加载上限，并新增 Linux arm64 构建。上游这轮合入了 2.2.1，带来粉丝勋章管理、直播在线心跳和离线视频音量均衡。修的问题里比较要紧的是实时音量增强与音量模式隔离、多账号续播与加载期间手动跳转被覆盖、听视频返回详情页进度不同步，以及桌面端全屏/最大化窗口配置污染与 Linux 状态栏遮挡。\n\n### Added\n\n- **全屏播放器布局编辑**：视频全屏状态下，播放器三点菜单新增「编辑布局」入口，可在预览界面拖拽调整顶部栏、操作栏（点赞/投币/收藏/缓存/分享）、底部控制栏与左右侧栏（锁定/截图，支持左右互换）的控件顺序，或点击切换各控件与时间、电量、观看人数、弹幕数的显隐，并支持恢复默认布局。首次使用自动迁移原有相关开关设置，启用自定义布局后播放设置中的对应条目仅作用于直播及小窗。\n- **播放页双栏比例调节**：平板与桌面端横屏双栏布局下，播放器三点菜单新增「页面比例」入口，可拖拽分隔线调整左右两栏宽度比例并持久化保存，支持恢复默认比例。\n- **弹幕个人屏蔽规则总开关与即时生效**：弹幕设置面板与「屏蔽规则管理」页新增「个人屏蔽规则」总开关，可一键暂停/恢复全部个人屏蔽规则；规则与云屏蔽等级改为显示前过滤，开关、增删规则或调整等级后当前画面已加载弹幕即时隐去或恢复，并在规则同步失败时保护本地规则数据。（#441）\n- **缓存视频弹幕密度进度条**：离线缓存视频播放时支持读取本地缓存弹幕生成高能（弹幕密度）进度条；高能进度条设置同步说明各来源选项在本地视频下的行为（「优先官方 / 弹幕密度」均使用本地缓存弹幕，「仅官方」在本地视频不显示）。（#453）\n- **推荐视频分批展示与单次加载上限**：推荐设置新增「单次加载视频上限」（默认不限制，可选 10/20/30 条或自定义正整数），将单次请求的推荐结果按上限分批展示，下滑到底部或刷新时优先从本地暂存批次取出。\n- **评论用户名称关键词过滤**：评论设置新增「评论用户名称关键词过滤」，按每行一条独立正则（忽略大小写）匹配评论作者的原始昵称（不匹配本地备注），受白名单及已开启的 UP 主相关保留设置豁免。\n- **简介缓存按钮显隐开关**：外观设置新增「显示缓存按钮」开关（默认开启），可控制 UGC 与番剧简介操作栏的缓存按钮显隐；同时移除「首页背景渐变」开关的重启生效提示。\n- **可关闭长按上滑锁定倍速**：倍速设置新增「长按上滑锁定倍速」开关（默认开启），关闭后仍可长按临时倍速播放，上滑不再锁定、松手即恢复原速。（#492）\n- **新增 Linux arm64 构建**：发布产物新增 Linux arm64 架构的 `.deb` 与 `.tar.gz` 安装包。（#499）\n- **（上游改动）粉丝勋章管理与自动佩戴**：个人主页菜单新增「粉丝勋章」入口，支持分页查看全部勋章、佩戴/取消佩戴、显示设置与跳转主播主页；播放设置新增「自动佩戴直播间粉丝牌」开关。\n- **（上游改动）离线缓存补全音量均衡与合集信息更新**：缓存视频时保存音量均衡数据，离线播放可正常应用音量均衡；下载管理页支持单条、分集及合集批量「更新音量均衡」（番剧与空降合并为「更新空降、音量均衡」）及「更新合集信息」。\n- **（上游改动）直播间在线心跳（Live Trace）**：接入直播间 trace 上报与签名机制，并统一直播间登录状态判定。（#2073）\n- **（上游改动）楼中楼评论树切换视图**：生成线程化评论树后可再次点击切换回普通列表；剩余未加载页数较少或已折叠时无需弹窗确认直接加载。（#3563）\n- **（上游改动）专栏文集支持倒序**：专栏文集右上角新增排序菜单，支持正序与倒序查看文章列表。（#3566）\n- **（上游改动）动态折叠全文跳转**：支持新版动态图文（Opus）的折叠跳转链接，点击直接进入专栏详情页查看全文。\n\n### Changed\n\n- **悬浮底栏样式与交互调整**：加宽选中指示器并对齐 Material 3 圆角形状与容器配色，增加底栏左右外边距，改善水波纹层叠顺序与不可点击状态表现，并补充 `tabBar` 语义无障碍支持。\n- **（上游改动）回退桌面端最小窗口尺寸计算改动**：恢复此前窗口尺寸与位置计算逻辑（回退 #3478）。\n- **（上游改动）优化 Linux MPRIS 与全局重建性能**：切换 `audio_service_mpris` 依赖分支以改进系统媒体控制（#3560）；优化各页面 `MediaQuery` 读取方式减少不必要重建，更新回复 gRPC proto（#3535）及 `image_cropper` 等依赖与 Flutter 补丁。\n\n### Fixed\n\n- 修复实时音量增强并恢复音量模式隔离：改用 `af add` / `af-command` 动态调节 `alimiter` 增益并在播放重载时自动恢复（不可用时回退原生音量），同时让视频、直播与听视频页的播放器音量调节统一走限幅增强，并在开启「应用内音量」时屏蔽播放器音量入口。（#440）\n- 修复多账号续播与加载期间手动跳转：改为并行拉取播放地址与账号历史进度并通过起播位置恢复，确认续播前暂停历史上报并保留加载期间最后一次手动跳转，同时区分 SponsorBlock 手动操作与自动跳过，避免覆盖用户进度。\n- 修复从「听视频」页面返回视频详情页后播放进度不同步：在听视频拖动进度或播完时同步回写，返回详情页复用播放器时自动跳转到最新进度。（#497）\n- 修复直播间启用「只听音频」时返回流仍带视频轨未禁用画面轨道的问题，以及从直播间切到点播视频时误继承「只听音频」及自动只听音频状态。（#442）\n- 修复 macOS 鼠标双击播放器切换全屏过早触发的问题：改为等双击确认且指针派发完成后再切全屏，避免原生全屏过渡丢失抬起事件（Windows 与 Linux 行为不变）。（#435）\n- 修复评论分享图片在大字体缩放下封面容器高度固定及日期信息行截断溢出。（#465）\n- 修复视频详情页相关推荐过早进入双栏及窄卡片下三点菜单遮挡标题、播放数与弹幕数信息的问题。\n- 修复离线缓存页（单视频/合集/分集卡片）右上角「更多」菜单位置偏移。（#485）\n- 修复关键词过滤列表为空时首次快捷屏蔽频道或标题失败（返回不可变空列表导致追加异常）。（#443）\n- 修复桌面端全屏或最大化时误覆盖保存的窗口尺寸与位置，以及 Linux（Wayland 等环境）近整屏窗口恢复后遮挡系统状态栏或面板的问题（改为最大化恢复并退出误存全屏态）。（#463）\n- **（上游改动）** 修复启用侧边栏时底部导航栏仍可能被启用显示的问题。（#3632）\n- **（上游改动）** 修复键盘/悬停触发进度条预览缩略图残留或与拖动冲突（#3522）、专栏 Opus 卡片类型为空时的空指针异常、下载分集合集索引错位、画质变更未刷新下载队列、匿名账号清除后获取 buvid3 失败，以及 DASH 视频流为空时的异常崩溃。",
+          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1%2B6286.ipa",
+          "size": 26751816,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.2.1",
+      "versionDate": "2026-12-09T05:20:14Z",
+      "size": 26751816,
+      "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1%2B6286.ipa",
+      "minOSVersion": "15.0"
+    },
+    {
       "name": "PiliPlus",
       "bundleIdentifier": "com.example.piliplus",
       "developerName": "bggRGjQaUbCoE",
@@ -1419,100 +1514,6 @@
       "size": 25053075,
       "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
       "minOSVersion": "14.0"
-    },
-    {
-      "name": "PixAP",
-      "bundleIdentifier": "com.duke486.pixez.ipad",
-      "developerName": "Duke486",
-      "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
-      "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-03-search.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-04-ranking.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-05-profile.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-06-novel-bilingual.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/images/iphone-07-stats.webp"
-      ],
-      "tintColor": "#42A5F5",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.4.1",
-          "date": "2026-12-14T13:43:36Z",
-          "localizedDescription": "## 简体中文\n\n> 如需订阅 SideStore / AltStore 等软件源，可在[项目首页](https://github.com/Duke486/PixAP)一键订阅。\n\n小版本修复与流畅度优化。\n\n- 修复历史记录收藏状态在重启或刷新后可能不同步的问题，并完善多账号切换隔离。\n- 修复从历史记录等入口进入作品详情页时偶尔不在页顶的问题。\n- 优化网络请求、动图播放与图片加载的稳定性及整体流畅度。\n\n### 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。\n\n---\n\n## English\n\n> Want to subscribe via SideStore, AltStore, or other sources? One-click subscribe from the [project homepage](https://github.com/Duke486/PixAP).\n\nSmall bug fixes and smoothness improvements.\n\n- Fixed history bookmark states occasionally going out of sync after restarts or refreshes, with stricter multi-account isolation.\n- Fixed artwork detail pages occasionally not starting at the top when opened from History and other feeds.\n- Improved stability and overall responsiveness across networking, animated artwork playback, and image loading.\n\n### Installation\n\n`PixAP-iOS.ipa` works on iPhone and iPad (requires iOS / iPadOS 26.0+). Sign and sideload with your preferred tool, and verify with `PixAP-iOS.sha256`.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
-          "size": 16942510,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "2.4.1",
-      "versionDate": "2026-12-14T13:43:36Z",
-      "size": 16942510,
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.1/PixAP-iOS.ipa",
-      "minOSVersion": "26.0"
-    },
-    {
-      "name": "Pixiv-SwiftUI",
-      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
-      "developerName": "Eslzzyl",
-      "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端",
-      "localizedDescription": "基于 SwiftUI 开发的 Pixiv 第三方客户端，支持 iOS/iPadOS/macOS。提供插画、漫画与小说的推荐、排行榜、搜索与收藏，内置评论系统、批量下载、数据导入导出、深色模式与主题自定义。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/recommend.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/images/search.webp"
-      ],
-      "tintColor": "#13A1FD",
-      "category": "social",
-      "versions": [
-        {
-          "version": "0.16.3",
-          "date": "2026-10-19T14:07:18Z",
-          "localizedDescription": "pixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.16.2...v0.16.3\r\n\r\n这是一个专为 iPad 优化的版本，iOS 和 macOS 用户可以直接跳过此版本。\r\n\r\n## 问题修复\r\n\r\n- 修复 iPad 竖屏插画详情页宽度未随布局更新的问题。\r\n- 修复 iPad 网格列数设置未生效的问题。\r\n- 优化 iPad 新手引导页面的底部安全区域适配。\r\n- 修复 iPad 新手引导底部背景宽度显示异常的问题。",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
-          "size": 10379203,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "version": "0.16.3",
-      "versionDate": "2026-10-19T14:07:18Z",
-      "size": 10379203,
-      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.16.3/Pixiv-SwiftUI.ipa",
-      "minOSVersion": "17.0"
-    },
-    {
-      "name": "Playport",
-      "bundleIdentifier": "dev.playport.app",
-      "developerName": "playportdev",
-      "subtitle": "PC games on your iPhone. Natively, no streaming.",
-      "localizedDescription": "Playport runs Windows games, 64-bit and 32-bit, on a stock, non-jailbroken iPhone: install a game from your library onto the phone, pick up a controller and press Play. The game runs on the phone's own CPU and GPU — no PC, no cloud, no stream. Requires iOS 26 or later with JIT enabled through LocalDevVPN or StikDebug.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/library.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Playport/images/game-page.webp"
-      ],
-      "tintColor": "#F5B544",
-      "category": "games",
-      "versions": [
-        {
-          "version": "0.5.0",
-          "date": "2026-11-02T10:13:17Z",
-          "localizedDescription": "# Playport 0.5.0: World of Warcraft, Red Dead Redemption 2, The Witcher 3: Wild Hunt – Remastered and touch controls\n<!-- date: 2026-11-02 -->\n\n**This is the big one. World of Warcraft is on your iPhone.** Install it straight from\nBlizzard through Playport's new **Battle.net** store, sign in and step into Azeroth. **Red\nDead Redemption 2** rides out of Arthur's cabin, **The Witcher 3: Wild Hunt – Remastered**\nplays in Kaer Morhen, and **no controller is needed any more**: on-screen touch controls\nwith three layouts, a full layout editor, a touch keyboard, controller mapping and gyro\naim. Add a redesigned Library, a performance overlay and Vulkan for every game.\n\n> **❤️ Playport is free, and it stays free. If it put a PC game in your pocket, please\n> consider [supporting it on Ko-fi](https://ko-fi.com/playportdev).** Getting World of\n> Warcraft, Red Dead Redemption 2 and The Witcher 3 running on a phone took a lot of work,\n> and every donation buys time for the next release: more games and more fixes.\n>\n> [![Support Playport on Ko-fi](https://img.shields.io/badge/Support_Playport-on_Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/playportdev)\n>\n> A donation is a gift: it buys no licence, no extra rights and no different build, and\n> everyone may keep sharing Playport under its licence.\n\n**Updated IPA (2 November 2026).** The 0.5.0 IPA was replaced with a build that adds three\nfixes:\n\n- 32-bit games that unpack their own code at start-up (The Binding of Isaac: Rebirth, The\n  Witcher 2) no longer crash before their first frame.\n- Playport's Steam client now gives a game Steam's ownership ticket, so The Witcher 2's DRM\n  check passes.\n- A tap on a launcher's window goes to what you see under your finger: The Witcher 2\n  launcher's **Launch game** works.\n\nIf you installed 0.5.0 before this, download it again. `SHA256SUMS` lists the new files.\n\n![World of Warcraft in the world with the on-screen Keyboard & mouse controls and the performance overlay](https://playport.dev/screenshots/wow-touch.webp)\n\n## Highlights\n\n### ⚔️ World of Warcraft, from Battle.net\n**Battle.net is now a store in Playport**, next to Steam, GOG and Epic Games, and World of\nWarcraft shows in everyone's Library. No Battle.net app and no sign-in in Playport: pick\nthe game, press Install, and Playport downloads it from Blizzard's own servers.\n\n- **Retail, Classic, Classic Era and Classic Anniversary**, each with a region picker (US,\n  Europe, Korea or Taiwan; your phone's region by default) and a language. Playport checks\n  the free space before it starts and installs through Downloads, with pause, resume and\n  cancel.\n- **Always up to date:** every Play checks for a new build first and updates through\n  Downloads, then plays. *Check for update* sits on the game's page too.\n- **The game signs itself in**, as on a PC. The in-game menu's new **Type text** opens a\n  field over the game for your email, password and authenticator code, with paste and\n  AutoFill.\n- **It plays.** In our testing World of Warcraft reaches its login screen within about\n  45 seconds of Play and runs in the world at **55–60 FPS**.\n- **Your game, untouched:** Playport runs Blizzard's own Windows client through its\n  translator and changes none of the game's files and none of its code in memory. Before\n  the first Play it tells you plainly that Blizzard does not support Playport.\n\n![The Library's Battle.net store with World of Warcraft](https://playport.dev/screenshots/library-battlenet.webp)\n\n### 🤠 Red Dead Redemption 2 rides\nPress Play and Rockstar's own launcher starts, signs in, hands the game its ticket and gets\nout of the way. Social Club runs on Rockstar's own components, so the game stays signed in\nand saves as it should. One press on Story and you are in Arthur's cabin, on the frontier,\non a phone.\n\n![Arthur Morgan in a winter coat on a snowy cabin porch, snow-covered pines beyond](https://playport.dev/screenshots/rdr2.webp)\n\n### 🐺 The Witcher 3: Wild Hunt – Remastered plays\nThe remastered 4.x build of The Witcher 3 used to stop the moment it started: it needs\nAVX instructions the phone could not offer and asks for far more memory space than an\niPhone app gets. Playport now handles both, and Geralt is back in Kaer Morhen, on the\ngame's Direct3D 12 renderer. The classic 1.32 build still plays as before.\n\n![Geralt walking through a hall of Kaer Morhen past a lit fireplace](https://playport.dev/screenshots/witcher3-remastered.webp)\n\n### 🎮 On-screen controls: play with nothing but the phone\nNo controller? Playport draws its **on-screen controls** over the game. Connect a controller\nand they step aside; disconnect it and they come back (*Settings › Controls*: Automatic,\nAlways or Never).\n\n- **Three layouts, plus Off:** **Gamepad** (sticks, d-pad, A/B/X/Y, bumpers, triggers, View\n  and Menu), **Keyboard & mouse** (a W A S D stick, drag anywhere free to look, key caps\n  around your thumb) and **Point & click** (tap to click or use it as a trackpad, with a\n  magnifier for small targets, plus right click, hover, scroll, keys and Esc).\n- **A three-finger tap** anywhere opens Playport's in-game menu, with any layout. The first\n  time the controls appear on their own, a toast says so.\n- **The layout editor:** add, move, resize, duplicate and remove controls on a grid with\n  snapping guides, undo, reset and switch presets, by touch or with a controller, over the\n  paused game or from *Game options › Controls*. Each game keeps its own layout and its own\n  opacity.\n- **A suggested starting layout:** a game that never asks for a controller in its first\n  20 seconds is offered Keyboard & mouse, once.\n- **A touch keyboard** over the game, with F keys, arrows and sticky Shift, Ctrl and Alt,\n  for consoles, names and the keys a layout lacks.\n- **Any controller as a keyboard and mouse:** *Game options › Controls › Controller* maps\n  every button, stick, trigger and gyro to a controller input, a key with modifiers, a\n  mouse button, mouse movement or the wheel, or a Playport action. Pick **As a controller**,\n  **As keyboard & mouse** or **Custom**.\n- **Gyro aim:** aim by moving the phone, or a DualSense, DualShock 4 or Switch Pro\n  controller, as the mouse or the right stick, per game, with sensitivity, smoothing and a\n  test area to try it before you play.\n\n![The layout editor over World of Warcraft, editing the Keyboard & mouse layout](https://playport.dev/screenshots/touch-editor.webp)\n\n![World of Warcraft on a ship's deck with a blue dragon mount, with the on-screen Gamepad layout](https://playport.dev/screenshots/wow-gamepad.webp)\n\n### 📚 A redesigned Library\nThe stores are now **a column of icons down the Library's left**: All, Steam, GOG, Epic\nGames and Battle.net, every one always there (a store you are signed out of is dimmed).\nThe chosen store's name and game count sit above the grid, and **Installed only** narrows\nany of them with one tap. With a controller, press left from the first column to reach the\nstores, or step through them from anywhere with LT and RT.\n\n![The Library with All games and the store column](https://playport.dev/screenshots/library-0.5.webp)\n\n### 📊 A performance overlay\nA small pill at the top of the game shows the **frame rate, the frame time and your phone's\nthermal state**. Turn it on from the in-game menu or *Settings › Graphics*, and it stays on\nfor every game. It replaces Apple's Metal HUD, which cost CPU time on every frame.\n\n## Also new\n- **Vulkan is every game's graphics backend.** Direct3D 9, 10, 11 and 12 now run on Vulkan\n  over Metal by default. DXMT stays one choice away in *Settings › Graphics › Direct3D* or\n  on the game's page.\n- **Quicker launches:** shaders are compiled faster for Metal on iOS 27, and what the\n  graphics backends and the code translator have done is kept on disk, so a second launch\n  skips the first one's work. *Settings › Storage › Shader cache* shows the space and\n  clears it.\n- **OpenGL games run**, through Mesa's Zink on Vulkan, in 64-bit and 32-bit games alike.\n- **More room for big games:** each Play's memory is planned from your phone's memory and\n  the game's needs, freed memory is reused, and *Settings › Graphics › Donor memory*\n  (Auto by default) lets a game use more than the app alone could hold.\n- **Steam for 32-bit games too:** Playport's own Steam client now serves 32-bit games the\n  same sign-in, ownership check and online tickets as 64-bit ones. **Repair** fetches\n  missing Steamworks Shared files.\n- **Games get what they need, from Play:** an *Installing dependencies* step runs a game's\n  own prerequisite installer once, fetches Steam's or GOG's redistributables, and carries\n  Wine Mono for .NET games.\n- **Publisher launchers:** Rockstar's launcher runs for the games that need it, and a\n  game's own launcher and dialog windows show instead of an empty screen.\n- **Type text** in the in-game menu sends typing, paste and AutoFill to the game's focused\n  field, with a password mode.\n- **Graphics choices are cleaner:** *Aspect ratio* and *Resolution* are separate, and a\n  game can carry its own compatibility defaults (Super Meat Boy's 16:9, Assassin's Creed's\n  Keyboard & mouse layout).\n- **Screenshot** works over Vulkan games, and games that change display mode keep showing.\n- **Settings scrolls** on a landscape phone; *Storage* lists Steamworks Shared, the shader\n  cache and the translator's cache with their sizes.\n- **Newer components:** Wine 11.20 with Valve's latest Proton Wine changes, and current\n  FEX (the translator that runs x86 code on the phone), DXMT, DXVK, vkd3d-proton and Mesa.\n\n## Games\nThe [compatibility list](https://playport.dev/compatibility/) carries every game we and\nplayers have tried. Running since 0.4.0:\n\n- **Runs:** Among Us, Assassin's Creed: Director's Cut Edition, BioShock (GOG), Monster\n  Train (GOG), Duck Paradox (GOG), Spelunky (GOG), Tomb Raider: Anniversary (GOG), Super\n  Meat Boy (Epic), Soccer Online: Ball 3D, #DRIVE Rally, Castle Crashers (demo), Cat Mail\n  Co. (demo) and Football Manager 2022's Resource Archiver.\n- **Runs, with issues listed on their pages:** Counter-Strike and Half-Life (OpenGL),\n  Neverwinter Nights: Enhanced Edition (GOG), Tomb Raider (2013), DiRT 3 Complete Edition,\n  House of Golf 2 (Epic), and the three in the highlights: World of Warcraft, Red Dead\n  Redemption 2 and The Witcher 3: Wild Hunt – Remastered.\n\n## Good to know\n- **World of Warcraft needs your Battle.net account** with an active subscription; the\n  game's own login checks it. Blizzard does not support Playport, and an action on your\n  account is possible: Playport asks you to accept that once before the first Play.\n- **World of Warcraft is big:** retail needs about 132 GB of free space, Classic about\n  80 GB and Classic Era about 5 GB. Our testing covered retail. Busy cities and raids may\n  run slower than the open world.\n- **Red Dead Redemption 2 and The Witcher 3: Wild Hunt – Remastered push the phone to its\n  limits.** Both run close to the app's memory limit and need the increased memory limit\n  from your sideloader. Both heat the phone, and their frame rate drops as it warms;\n  expect long loads and hitches. Red Dead Redemption 2 installs about 120 GB, and we test\n  Story mode only, never Red Dead Online. In bright light some highlights look wrong (a\n  white beard brim, a red ear).\n- **Vulkan is the default now.** If a game looks or behaves worse than on 0.4.0, switch it\n  to **DXMT** on its page (*Game options › Graphics › Direct3D*) and tell us which game.\n- **On-screen controls:** without a controller, the three-finger tap is the only way into\n  the in-game menu. In some games' menus a Point & click tap moves the highlight without\n  opening the item (Portal 2's). A game may show controller prompts while the layout is\n  Off. Gyro aim drives the game's own stick or mouse, so a game's own aim settings still\n  apply.\n- **Big games keep needing memory,** and a game that wants more than the phone can hold\n  still ends.\n- **Tested on one phone** (iOS 27.2). If a game misbehaves, *Report a problem* on its page\n  shares one zip with its logs.\n- Your games, saves and logins are untouched by this update; install over 0.4.0.\n\n## Install\n\nDownload `Playport-0.5.0.ipa` and sideload it with your own Apple ID, keeping the\nincreased memory limit and the JIT helper extension. If you have an earlier version,\ninstall over it: your games, saves and logins stay. Bring your own games from Steam, GOG,\nEpic Games or Files, or install World of Warcraft from Battle.net.\n\nThe complete Corresponding Source of this exact build, the notices and the rebuild\ninstructions are attached as `Playport-0.5.0-source.tar`, `NOTICES.tar` and\n`INSTALL-REBUILD.tar`. `SHA256SUMS` covers every file.",
-          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
-          "size": 413322913,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "0.5.0",
-      "versionDate": "2026-11-02T10:13:17Z",
-      "size": 413322913,
-      "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
-      "minOSVersion": "26.0"
     }
   ],
   "news": []
