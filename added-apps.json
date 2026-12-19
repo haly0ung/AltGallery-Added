@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.2.3",
-          "date": "2026-12-18T14:55:37Z",
-          "localizedDescription": "```js\r\n\r\n1.调整：改动几处UI元素的细节\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f7e009df-4677-4798-8328-ef7fbfae2181\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7a55f5ad-b356-4164-8cb2-26be72517fcc\" />",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.3.ipa",
-          "size": 75418082,
+          "version": "3.2.4",
+          "date": "2026-12-19T03:56:37Z",
+          "localizedDescription": "```js\r\n\r\n1.调整：改动几处UI元素的细节\r\n\r\n```\r\n<img width=\"1320\" height=\"2156\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ceaa396f-4161-4d97-b5b1-c121e4098883\" />",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.4.ipa",
+          "size": 70320106,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.2.3",
-      "versionDate": "2026-12-18T14:55:37Z",
-      "size": 75418082,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.3.ipa",
+      "version": "3.2.4",
+      "versionDate": "2026-12-19T03:56:37Z",
+      "size": 70320106,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.4.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -115,18 +115,18 @@
       "tintColor": "#FE2C55",
       "versions": [
         {
-          "version": "3.0.5",
-          "date": "2026-12-18T07:54:37Z",
-          "localizedDescription": "# DouDuo 3.0.5\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 优化\n- 启动：打开 App 拿到第一条能播的视频就开始播，不再等一整批推荐凑齐\n- 转发：刷视频时不再提前加载分享网页，点发送时才加载，更省流量和电量\n\n## 修复\n- 黑边填充：3.0.4 里横屏视频上下变回纯黑，现在恢复成画面模糊填充\n- 网页：切换页面时偶尔把上一页的加载状态当成新页面，导致页面迟迟不显示\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.0.5-unsigned.ipa",
-          "size": 22991448,
+          "version": "3.0.6",
+          "date": "2026-12-19T04:20:14Z",
+          "localizedDescription": "# DouDuo 3.0.6\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 修复\n- 卡死：长时间连续刷视频后越来越卡、最后卡住不动，现在划走的视频会及时释放\n- 卡顿：刷到视频自动出声时偶尔整屏卡住两秒左右\n- 自动续火花：3.0.3 起一直提示「消息发送失败，今日不再尝试」，现在能正常续上\n- 剪贴板：复制了抖音链接回到 App 会直接开播，现在先弹框问要不要播放，同一条只问一次\n- 私信：概念模式下返回键不再挡住右侧状态栏\n\n## 优化\n- 兜底播放器升级到官方 VLCKit 3.7.5\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.0.6-unsigned.ipa",
+          "size": 24494370,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.0.5",
-      "versionDate": "2026-12-18T07:54:37Z",
-      "size": 22991448,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.0.5-unsigned.ipa",
+      "version": "3.0.6",
+      "versionDate": "2026-12-19T04:20:14Z",
+      "size": 24494370,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.0.6-unsigned.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -563,6 +563,28 @@
   ],
   "news": [
     {
+      "appID": "me.rrmm.douduo",
+      "title": "DouDuo 3.0.6 · 19 Dec 2026",
+      "identifier": "DouDuo-release-v3.0.6",
+      "caption": "DouDuo 3.0.6 is available.",
+      "date": "2026-12-19T04:20:14Z",
+      "tintColor": "#FE2C55",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.6"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.2.4 · 19 Dec 2026",
+      "identifier": "APP-release-3.2.4",
+      "caption": "APP 3.2.4 is available.",
+      "date": "2026-12-19T03:56:37Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.2.4"
+    },
+    {
       "appID": "cz.kolbi.wqfiles",
       "title": "WQ Files 0.9.75 · 18 Dec 2026",
       "identifier": "WQ Files-release-v0.9.75",
@@ -574,17 +596,6 @@
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75"
     },
     {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.2.3 · 18 Dec 2026",
-      "identifier": "APP-release-3.2.3",
-      "caption": "APP 3.2.3 is available.",
-      "date": "2026-12-18T14:55:37Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.2.3"
-    },
-    {
       "appID": "com.hentaipark.hentaiPark",
       "title": "HentaiPark 0.17.4 · 18 Dec 2026",
       "identifier": "HentaiPark-release-v0.17.4",
@@ -594,17 +605,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
       "notify": true,
       "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.4"
-    },
-    {
-      "appID": "me.rrmm.douduo",
-      "title": "DouDuo 3.0.5 · 18 Dec 2026",
-      "identifier": "DouDuo-release-v3.0.5",
-      "caption": "DouDuo 3.0.5 is available.",
-      "date": "2026-12-18T07:54:37Z",
-      "tintColor": "#FE2C55",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.5"
     },
     {
       "appID": "me.rrmm.hongguo",
