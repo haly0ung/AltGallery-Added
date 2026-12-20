@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.2.4",
-          "date": "2026-12-19T03:56:37Z",
-          "localizedDescription": "```js\r\n\r\n1.调整：改动几处UI元素的细节\r\n\r\n```\r\n<img width=\"1320\" height=\"2156\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ceaa396f-4161-4d97-b5b1-c121e4098883\" />",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.4.ipa",
-          "size": 70320106,
+          "version": "3.2.5",
+          "date": "2026-12-19T23:44:18Z",
+          "localizedDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n\r\n```",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.5.ipa",
+          "size": 70327636,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.2.4",
-      "versionDate": "2026-12-19T03:56:37Z",
-      "size": 70320106,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.4.ipa",
+      "version": "3.2.5",
+      "versionDate": "2026-12-19T23:44:18Z",
+      "size": 70327636,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.5.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -226,18 +226,18 @@
       "tintColor": "#C96442",
       "versions": [
         {
-          "version": "0.17.4",
-          "date": "2026-12-18T10:06:04Z",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- 反向搜图支持在隔离浏览器中完成上传和验证，并可继续加载更多候选结果。\n- Web、Windows、Linux 和 Apple 客户端完善站点浏览、动态筛选与反向搜图流程。\n\n### 改进\n\n- 支持按应用版本范围安装和运行站点插件，超出范围的插件会暂停运行并保留用户数据。\n- 应用更新检查可查看另一个候选版本，并在正式版低于当前版本时提示版本回退。\n- 改进站点验证、资源访问、翻译响应和 Web 文本处理，减少验证卡住及内容读取失败。\n- 动态筛选支持多选、选项搜索，并保留旧版本保存的筛选值。\n\n### 修复\n\n- 修复反向搜图上传后结果地址校验不严格、重复加载和分页续载异常。\n- 修复 E-Hentai 切换站点设置后列表项目可能打开错误画廊的问题。\n- 修复 PixiBB 标签请求重复和标签较多时加载缓慢的问题。\n- 修复百度验证码结果未被明确提示，以及 Google Lens 结果模式失效的问题。\n\n### 插件更新\n\n- 谷歌智能镜头 0.0.13 修复当前结果页参数。\n- 百度 0.0.9 增加验证码提示。\n- E-Hentai 0.0.26 保留原站画廊地址。\n- PixiBB 0.0.10 改进标签解析和并发加载。\n\n### 注意事项\n\n- 站点验证、反向搜图和部分翻译功能仍取决于第三方站点的可用性。\n- 超出当前应用版本范围的已安装插件会暂停运行，不会删除设置、Cookie 或其他站点数据。\n\n## English\n\n### New\n\n- Reverse image search can complete uploads and verification in an isolated browser, then load more candidates.\n- Web, Windows, Linux and Apple clients improve site browsing, dynamic filters and reverse image search.\n\n### Improvements\n\n- Plugins can declare an application version range. Out-of-range plugins are paused while their user data is kept.\n- App update checks can show an alternate candidate and warn when the stable release would be a downgrade.\n- Site verification, resource loading, translation responses and Web text handling are more reliable.\n- Dynamic filters support multiple selections and option search while preserving values saved by older versions.\n\n### Fixes\n\n- Fixed loose result URL checks, duplicate loads and continuation errors after reverse image uploads.\n- Fixed E-Hentai list items opening the wrong gallery after changing the site setting.\n- Fixed duplicate PixiBB tag requests and slow loading with many tags.\n- Fixed unclear Baidu verification results and Google Lens result mode handling.\n\n### Plugin updates\n\n- Google Lens 0.0.13 fixes current result page parameters.\n- Baidu 0.0.9 adds a verification message.\n- E-Hentai 0.0.26 keeps the gallery origin in list items.\n- PixiBB 0.0.10 improves tag parsing and concurrent loading.\n\n### Notes\n\n- Site verification, reverse image search and some translation features still depend on third-party service availability.\n- Installed plugins outside the current application version range are paused. Their settings, cookies and other site data are kept.",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.4-95-ios-arm64-unsigned.ipa",
-          "size": 19921064,
+          "version": "0.17.5",
+          "date": "2026-12-20T03:45:34Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 可在谷歌翻译和自定义翻译 API 之间切换，并设置接口地址、模型和密钥。\n- Android 详情页可选择自动排列预览图，或固定每行显示 2 至 6 张。\n- Android 点播播放器支持快进或快退 5 秒、还原画面缩放与旋转，以及查看视频编码和缓冲信息。\n\n### 改进\n\n- 添加站点时可查看分类、类型和简介。Android 可在当前页面勾选多个站点，再逐个确认安装。\n- Apple 客户端恢复图文书架和站点网格，聚合搜索优先展示有作品预览的结果。\n- Android 切换剧集时保留播放倍速，播放失败后仍可切换线路。\n- 改进分段视频的播放和离线定位。无法合并为单个视频时，下载会保留可播放的本地清单和分片。\n- 改进部分站点的图片加载，翻译为简体中文时会转换译文中残留的繁体字。\n\n### 修复\n\n- 修复 Android 部分站点登录时验证码无法加载的问题，系统 WebView 不支持站点隔离时会提示更新。\n- 修复空编号规则干扰作品识别的问题，搜索时会按所选站点识别作品编号。\n- 修复使用代理时本地 DNS 结果可能导致连接失败或域名分流规则失效的问题。\n\n## English\n\n### New\n\n- On Android, switch between Google Translate and a custom translation API with your own endpoint, model and API key.\n- Android detail pages can arrange previews automatically or show 2 to 6 images per row.\n- The Android video player now lets you skip 5 seconds in either direction, reset zoom and rotation, and view codec and buffering details.\n\n### Improvements\n\n- Review each site's category, media type and description before adding it. On Android, select multiple sites on the current page and confirm each installation separately.\n- Apple devices regain illustrated bookshelves and site grids. Cross-site search now shows results with previews first.\n- Android keeps your playback speed between episodes and lets you switch streams after a playback error.\n- Segmented videos play and seek more reliably offline. If segments cannot be combined into one video, downloads retain a playable local playlist and its segments.\n- Images load more reliably on some sites. Simplified Chinese translations now convert remaining Traditional Chinese characters.\n\n### Fixes\n\n- Fixed missing login challenges on some Android sites. Android now prompts you to update WebView if it lacks site isolation support.\n- Empty matching rules no longer interfere with work ID recognition. Search uses the rules of the selected sites.\n- Fixed proxy connection failures and domain routing issues caused by local DNS responses.",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
+          "size": 20459956,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.17.4",
-      "versionDate": "2026-12-18T10:06:04Z",
-      "size": 19921064,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.4-95-ios-arm64-unsigned.ipa",
+      "version": "0.17.5",
+      "versionDate": "2026-12-20T03:45:34Z",
+      "size": 20459956,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -563,6 +563,28 @@
   ],
   "news": [
     {
+      "appID": "com.hentaipark.hentaiPark",
+      "title": "HentaiPark 0.17.5 · 20 Dec 2026",
+      "identifier": "HentaiPark-release-v0.17.5",
+      "caption": "HentaiPark 0.17.5 is available.",
+      "date": "2026-12-20T03:45:34Z",
+      "tintColor": "#C96442",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
+      "notify": true,
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.5"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.2.5 · 19 Dec 2026",
+      "identifier": "APP-release-3.2.5",
+      "caption": "APP 3.2.5 is available.",
+      "date": "2026-12-19T23:44:18Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.2.5"
+    },
+    {
       "appID": "me.rrmm.douduo",
       "title": "DouDuo 3.0.6 · 19 Dec 2026",
       "identifier": "DouDuo-release-v3.0.6",
@@ -574,17 +596,6 @@
       "url": "https://github.com/81199000/DouDuo/releases/tag/v3.0.6"
     },
     {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.2.4 · 19 Dec 2026",
-      "identifier": "APP-release-3.2.4",
-      "caption": "APP 3.2.4 is available.",
-      "date": "2026-12-19T03:56:37Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.2.4"
-    },
-    {
       "appID": "cz.kolbi.wqfiles",
       "title": "WQ Files 0.9.75 · 18 Dec 2026",
       "identifier": "WQ Files-release-v0.9.75",
@@ -594,17 +605,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
       "notify": true,
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75"
-    },
-    {
-      "appID": "com.hentaipark.hentaiPark",
-      "title": "HentaiPark 0.17.4 · 18 Dec 2026",
-      "identifier": "HentaiPark-release-v0.17.4",
-      "caption": "HentaiPark 0.17.4 is available.",
-      "date": "2026-12-18T10:06:04Z",
-      "tintColor": "#C96442",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
-      "notify": true,
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.4"
     },
     {
       "appID": "me.rrmm.hongguo",
