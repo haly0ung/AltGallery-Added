@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.2.5",
-          "date": "2026-12-19T23:44:18Z",
-          "localizedDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n\r\n```",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.5.ipa",
-          "size": 70327636,
+          "version": "3.2.6",
+          "date": "2026-12-20T14:50:23Z",
+          "localizedDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n2.新增：TF页-更多“历史版本” 【使用IDA pro 分析了一下 Mac版的TestFlight，找了找需要的东西。初步实现功能，功能还需要完善】\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/efc2dad1-3986-40ce-b1fd-9ab0003da886\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5c67a4a2-b625-4d68-9eb5-cfbb3db4c90e\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/19937666-849c-4aa1-9013-e626bd7941a8\" />",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.6.ipa",
+          "size": 70396121,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.2.5",
-      "versionDate": "2026-12-19T23:44:18Z",
-      "size": 70327636,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.5.ipa",
+      "version": "3.2.6",
+      "versionDate": "2026-12-20T14:50:23Z",
+      "size": 70396121,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.6.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -522,17 +522,17 @@
       "tintColor": "#1E8FC7",
       "versions": [
         {
-          "version": "0.9.75",
-          "date": "2026-12-18T17:00:09Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.75\n\nApp names and icons now work on the iOS 27.3 release. You can choose how far a search goes, including No Limit, and jump from a result to its folder. Deleting works in folders where only Rename did before. TrollStore users can update straight from the update banner.\n\n## New\n\n- **Search Limit (#114):** the search screen's ••• menu offers **1,000** (as before), **10,000**, **100,000** or **No Limit**. Picking a new limit runs the search again. Largest Files still lists the top 100 but looks through more files. When a search stops at the limit, its message points to this menu.\n- **Show in Folder (#114):** long-press a search result, in List or Icons, and choose **Show in Folder**. Its folder opens, scrolled to the item, with the item highlighted. The menu also offers Share and Copy Path.\n- **Update with TrollStore:** if you installed WQFiles-trollstore.tipa with TrollStore, tapping the update banner asks how to get the new version:\n  - **Install with TrollStore** hands the release's .tipa to TrollStore. This needs **URL Scheme** turned on in TrollStore's settings; otherwise iOS opens the Magnifier app.\n  - **Download in Browser** saves the .tipa so you can open it in TrollStore.\n  \n  On TrollStore Lite, the banner downloads the .tipa. Other installs still open the release page; SideStore and AltStore users who added the source get the update there.\n- **Tap a tab again to scroll up:** on a tab's start screen, tapping its tab again scrolls to the top, as in Apple's apps.\n\n## Fixed\n\n- **iOS 27.3 release:** iOS 27.3 (24C69) stores app records in a new layout. Apps showed no names, install state or icons, and folders under Data showed only their UUIDs. WQ Files now reads the new layout.\n- **Delete failed where Rename worked:** on iOS 27, deleting some files, for example under /private/var/mobile/Library, failed with \"Operation not permitted\" even though hotd0g could open the folder. Delete now requests access to the folder and tries again, as Rename and Move already did. This includes files inside a folder that is being deleted.\n- **App icons missing in the app switcher:** after WQ Files went to the background, its preview in the app switcher showed gray tiles, and the icons in Apps took a moment to reappear. Icons now stay loaded until iOS runs low on memory.\n- **Apps menu jumped during a scan (#114):** while Apps measured sizes, an app's menu could jump as rows were re-sorted. It now stays at the row you tapped.\n- **Gap above the Apps list:** on iOS 26 and 27, the line above the list was drawn as a band that covered the device line and left a blank gap, with no app count after a scan. It now sits right below the device line and scrolls with the list, as in the Cache Cleaner.\n- **Quick Check jumped at launch:** during the access check at launch, the Quick Check card briefly took two lines and resized. Its title now stays the same, and the arrow turns while it checks (iOS 18+).\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\njasonhe54 found why Delete failed where Rename worked and sent the fix ([#117](https://github.com/kolbicz/WQFiles/pull/117)). Bionicblood asked for the Search Limit and tested it ([#114](https://github.com/kolbicz/WQFiles/issues/114)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "version": "0.9.80",
+          "date": "2026-12-20T15:32:46Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like Containers and Tools, not orange pills.\n- **SQLite databases and their -wal:** a database's newest rows can still be in its -wal file. These actions now keep them together:\n  - **Copy and Duplicate** copy the rows still in the -wal, or refuse with a reason.\n  - **Delete** puts the database and its -wal, -journal and -shm into Recently Deleted together, and restores them together. If any of them can't be saved there, nothing is deleted.\n  - **Import** won't place a database beside a -wal left from another one. Importing a single file picks a free name instead; other ways of importing refuse with the reason.\n  - **Replace** and **File Backups restore** keep a database and its -wal in one backup, so undoing brings back the rows that were only in the -wal.\n  - **Restore** checks the whole set first and puts everything back if a step fails.\n- **Crash in hotd0g Local Setup (#122):** some signing tools force folder pickers to make a copy. iOS then refused the folder picker and WQ Files crashed. It now explains what to change instead.\n- **Unsaved edits:** these used to throw away unsaved changes. Now they ask first, as Back and Home do:\n  - swiping the Settings sheet down\n  - the full-screen back swipe on iOS 26\n  - switching design\n- **Cache Cleaner:**\n  - A custom folder inside Library/Caches, tmp or another custom folder is refused, with the reason. Overlapping folders added before are counted once.\n  - A removed target is no longer cleaned.\n  - Apps in **Excluded Apps** are skipped by the **Clean All App Caches** shortcut.\n  - Turning **Select Automatically** off also unselects the target, in every Cache Cleaner window.\n- **Backups and restores:**\n  - Saved to disk in a way that survives a sudden restart.\n  - A backup that fails its check no longer marks the app as backed up.\n  - A backup path too long to be opened again is refused.\n  - An empty backup is shown as not valid, with the reason, and doesn't mark the app as backed up.\n  - **Compare** stops right away when you tap Stop, even on large files.\n  - **App restore:** a restore that finished is no longer undone when saving its recovery note to disk could not be confirmed. The data from before stays in Backups until the next launch.\n- **Access Route:** where hotd0g is the only route (iOS 15 to 18, iOS 27.3+, or no App Group), Troubleshooting just says \"hotd0g\" instead of offering a choice that does nothing.\n- **iOS 15 to 17:** Settings and the startup check no longer ask for a hotd0g carrier folder, which those versions don't need.\n- **hotd0g:**\n  - Checks, listings and access requests share one connection attempt instead of each starting their own.\n  - Requests no longer stall behind a slow one.\n  - Settings shows \"Not checked yet\" until the carrier search has run.\n- **Themes:** importing a theme whose name matches another theme's file no longer overwrites it.\n- **File viewer:** text that only looks like a plist stays editable text.\n- **Wi-Fi sharing:** the password lockout counts each address separately.\n- **Shortcuts:**\n  - **Get File** and **List Folder** stay out of WQ Files' own Library.\n  - **Back Up App Data** and **Back Up App Group** also need the Read switch.\n- **SQLite viewer:** leaving the viewer just as a slow query started could crash WQ Files.\n- **Preparing stuck on screen:** opening media from a folder with an active search no longer leaves \"Preparing\" up for good.\n- **Delete during a search:** deleting a folder from search results asks its question instead of doing nothing.\n- **Smaller fixes:** many other small fixes to the file core, ZIP export, the Inspector, the update check, App names and the icon picker.\n\n## Translations\n\n- Everything new is translated in every language.\n- Serbian is in Latin script throughout.\n- Croatian and Serbian list iOS 15 again.\n- German grammar and terms are corrected.\n- Some messages that were still in English are now translated: Restore, Cache Cleaner and file viewer.\n\n## Credit\n\n001-001haha asked to reorder Favorites ([#123](https://github.com/kolbicz/WQFiles/issues/123)). Bionicblood asked for windows ([#121](https://github.com/kolbicz/WQFiles/issues/121)) and reported the thumbnail problems ([#118](https://github.com/kolbicz/WQFiles/issues/118)). godlyshart reported the hotd0g Local Setup crash ([#122](https://github.com/kolbicz/WQFiles/issues/122)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
           "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
-          "size": 4056626,
+          "size": 4250537,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.75",
-      "versionDate": "2026-12-18T17:00:09Z",
-      "size": 4056626,
+      "version": "0.9.80",
+      "versionDate": "2026-12-20T15:32:46Z",
+      "size": 4250537,
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
       "minOSVersion": "26.0"
     },
@@ -546,22 +546,55 @@
       "tintColor": "#FF855A",
       "versions": [
         {
-          "version": "0.4",
-          "date": "2026-11-23T18:36:43Z",
-          "localizedDescription": "穷图 v0.4：iOS、Mac、安卓三个版本一起发。\n\n> ⚠️ **安卓版没有在真机上测过**：只在电脑上的模拟器里跑过，AI 功能也只用模拟服务器试过，可能有问题。\n\n## 新增\n- **Mac 版**（第一次发）：界面按电脑上的修图软件重新排过：\n  - 左边是抽屉式工具栏，中间是画布，右边是属性面板，另有常驻、可折叠的图层和历史记录面板。\n  - 打开文件或把图片拖进窗口就能编辑；RAW 文件自动进 RAW 冲洗；一次拖进多张截图自动拼接。\n  - 切换工具时自动应用当前的修改，点\"取消\"才放弃。\n  - ⌘Z / Ctrl+Z 随时撤销；点历史记录的某一步就回到那一步。\n  - 图层面板可以新建透明图层、改混合模式和不透明度。\n  - 放大镜：单击放大、⌥单击缩小、左右拖动缩放。\n  - 底部状态栏显示 AI 服务商、Key 状态和累计花费。\n- **文字竖排**：在\"排版\"里打开\"竖排\"，字从上往下写，一列写完换到左边一列，标点换成竖排的写法；行距用来调列和列之间的距离。\n- **文字框可以拉边**：横排拖右边改宽窄，竖排拖下边改高矮，字排满了自动换行或换列。\n- **输入文字时回车换行**（竖排就是换列），写完点\"完成\"。\n- **美体\"AI 补背景\"开关**（在背景保护旁边）：打开后让 AI 去掉人、补出后面的背景，人让出来的地方用它填（计一次费）；关掉就用本机的做法。\n- **自动拼图拼完进拼接页**：截图和裁剪位置已经摆好，接缝没对上的地方可以拖把手手动对齐。\n\n## 修复\n- 美体背景保护：背景在人的边缘附近会平滑过渡，不再出现两张图叠在一起的重影和糊成一片的颜色。拉得很厉害时，建议打开 AI 补背景。\n\n## 下载\n- `Qiongtu-v0.4.ipa`：iOS 17+。用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。\n- `Qiongtu-mac-v0.4.zip`：macOS 14+。解压后把\"穷图\"拖进\"应用程序\"。这个版本没有经过苹果公证，第一次打开如果提示无法验证开发者，在\"应用程序\"里右键点它，选\"打开\"。\n- `Qiongtu-android-v0.4.apk`：Android 10+，64 位手机。调试签名的测试版，可以直接覆盖安装之前的 v0.1 / v0.3。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/%E7%A9%B7%E5%9B%BE/Qiongtu-v0.4.ipa",
-          "size": 23151649,
+          "version": "0.5",
+          "date": "2026-12-20T15:12:12Z",
+          "localizedDescription": "穷图 v0.5：iOS 和 Mac 版。这一版没有安卓安装包，安卓最新的安装包还是 v0.4 里的那个，没有 AI Reels。\n\n> ⚠️ **AI Reels 是新做的**，作者自己还在边用边改。最近改的整段配音切句、字幕横排 / 竖排和 SRT 字幕文件，只用模拟接口试过。\n\n## 新增\n- **AI Reels**（iOS、Mac）：用照片或视频做适合发 Instagram 的短视频。视频走 Higgsfield 的接口，要你自己的 Higgsfield Key，可以选不同的视频模型。\n  - **图生视频**：照片转场（首尾帧一镜到底）、运镜混剪、修图前后、参考生成、文字生成。\n  - **视频生视频**：视频翻拍、名师镜头（按 17 位导演 / 摄影师的拍法和 8 种电影机重新导演）、梦幻视频（构图运镜不变，变成新海诚风等动漫感画面）、意境开场（AI 写内心独白和分镜，配音、字幕、黑场淡入淡出）。\n  - **后台生成**：点生成就交给后台，同一种做法可以同时跑好几条；做好或失败发系统通知。断网、退出 App 后回来接着取，已经交给 Higgsfield 的不重复提交、不重复扣费。\n  - **任务和作品**：看进行中的、没做完的和做好的视频，可以播放、保存、导出、删除。\"全部文件\"列出每个任务留下的每个视频（成片、配乐版、配音版、每一段），能看、能存、能放回作品里。\n  - **配音**：OpenAI 24 种按年龄、性格、口音分的音色，或者 HeyGen 声音库（可以选自己克隆的声音）；语速 0.7–1.5 倍；成片出来后还能改声音、语速、字幕再配一次，不重做画面。\n  - **字幕**：横排、竖排或不加；每条另存一份 SRT 字幕文件，可以导出拿去剪辑软件里用。\n  - **配乐**：接 Suno（sunoapi.org）作纯音乐，有独白的地方自动压低，可以关掉。\n  - 分段、清晰度、时长按钮上标着整条大约多少钱（Higgsfield 估价，不收费）；失败的段写清楚是哪一步、为什么、扣没扣钱。\n- **AI 修图加 Higgsfield 服务商**：Grok Image 2.0、Qwen Image 3、Marketing Studio、Ideogram 4.0，和 AI Reels 共用一个 Key。\n- **Mac 版加上封神、摄影棚、漫画人生、满意脸型和草稿恢复。**\n- **换衣服**：51 款、颜色、裙摆、照着图换、补换；**我的衣橱**把衣服存下来换到别的照片，可以批量换。\n- **手动消除**：智能消除、仿制、还原；**AI 修手**，可选女生（自然 / 修长 / 美甲）、男生、小孩的手。\n- **塑形**每一项都加了 AI 版。\n- **智能构图、身体提亮、统一风格批量处理。**\n- **大师**加到 47 位，点一下直接生成。\n- **AI 修图题材优化**：美食、女生、男生、儿童、宠物、风景、城市、建筑、人文扫街、活动、影棚商业共 90 项。\n- 女性发型加到 50 个。\n- 美颜找脸：好几张脸时先框出来让你点，点画面没认出的脸也能加进来。\n- 导出保留原片的拍摄信息（相机、镜头、曝光、拍摄时间），不带位置。\n\n## 修复\n- 步骤多了不卡：每步算完定成一张图再往下算。\n- AI 出错的提示放到面板最上面，不再被挤到看不见。\n- AI 修手和涂抹不留残影，修完的手不再变小。\n- 大师构图：人很小、逆光、背对时不再被当成没人的场景把人去掉。\n- 换衣服：挑款式时不会误涂，别处涂过的不带进来。\n\n## 下载\n- `Qiongtu-v0.5.ipa`：iOS 17+。用作者的个人开发证书签名，只能装在作者登记过的设备上。**作者不提供任何签名服务**，请用你自己的证书重新签名，或者自己从源码编译。\n- `Qiongtu-mac-v0.5.zip`：macOS 14+。解压后把\"穷图\"拖进\"应用程序\"。这个版本没有经过苹果公证，第一次打开如果提示无法验证开发者，在\"应用程序\"里右键点它，选\"打开\"。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/%E7%A9%B7%E5%9B%BE/Qiongtu-v0.5.ipa",
+          "size": 25336258,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.4",
-      "versionDate": "2026-11-23T18:36:43Z",
-      "size": 23151649,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/%E7%A9%B7%E5%9B%BE/Qiongtu-v0.4.ipa",
+      "version": "0.5",
+      "versionDate": "2026-12-20T15:12:12Z",
+      "size": 25336258,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/%E7%A9%B7%E5%9B%BE/Qiongtu-v0.5.ipa",
       "minOSVersion": "17.0"
     }
   ],
   "news": [
+    {
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.80 · 20 Dec 2026",
+      "identifier": "WQ Files-release-v0.9.80",
+      "caption": "WQ Files 0.9.80 is available.",
+      "date": "2026-12-20T15:32:46Z",
+      "tintColor": "#1E8FC7",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.80"
+    },
+    {
+      "appID": "com.taoo.xiutu",
+      "title": "穷图 0.5 · 20 Dec 2026",
+      "identifier": "穷图-release-v0.5",
+      "caption": "穷图 0.5 is available.",
+      "date": "2026-12-20T15:12:12Z",
+      "tintColor": "#FF855A",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Qiongtu/images/news.png",
+      "notify": true,
+      "url": "https://github.com/iam567/qiongtu/releases/tag/v0.5"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.2.6 · 20 Dec 2026",
+      "identifier": "APP-release-3.2.6",
+      "caption": "APP 3.2.6 is available.",
+      "date": "2026-12-20T14:50:23Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.2.6"
+    },
     {
       "appID": "me.rrmm.douduo",
       "title": "DouDuo 3.1.0 · 20 Dec 2026",
@@ -583,28 +616,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
       "notify": true,
       "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.5"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.2.5 · 19 Dec 2026",
-      "identifier": "APP-release-3.2.5",
-      "caption": "APP 3.2.5 is available.",
-      "date": "2026-12-19T23:44:18Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.2.5"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.75 · 18 Dec 2026",
-      "identifier": "WQ Files-release-v0.9.75",
-      "caption": "WQ Files 0.9.75 is available.",
-      "date": "2026-12-18T17:00:09Z",
-      "tintColor": "#1E8FC7",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75"
     },
     {
       "appID": "me.rrmm.hongguo",
@@ -770,17 +781,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Gopeed/images/news.png",
       "notify": true,
       "url": "https://github.com/GopeedLab/gopeed/releases/tag/v2.0.0"
-    },
-    {
-      "appID": "com.taoo.xiutu",
-      "title": "穷图 0.4 · 23 Nov 2026",
-      "identifier": "穷图-release-v0.4",
-      "caption": "穷图 0.4 is available.",
-      "date": "2026-11-23T18:36:43Z",
-      "tintColor": "#FF855A",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Qiongtu/images/news.png",
-      "notify": true,
-      "url": "https://github.com/iam567/qiongtu/releases/tag/v0.4"
     },
     {
       "appID": "com.mengangs.Cloudn",
