@@ -325,18 +325,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "4.4",
-          "date": "2026-12-19T10:54:04Z",
-          "localizedDescription": "Antunes 4.4 主要更新：iOS 新增可全局启用的 Anyu 自建玻璃与磨砂强度调节，搜索栏、长按菜单、弹层和关闭按钮统一玻璃质感；双端横屏播放页焕新为双栏布局，封面边框即可查看并拖动播放进度。iOS 同时支持管理其他已保存账号的歌单、按账号保存搜索历史、关闭系统播放器歌词，自定义音源列表也会在数量较多时折叠收纳。搜索封面匹配、QQ 音乐封面补全、锁屏动态封面准备、竖式底栏识别、触控反馈覆盖、设置记忆与多账号歌单稳定性同步改进。\n\n## 一、新增功能\n\n1. **自建玻璃外观（iOS）**：支持全局启用 Anyu 风格磨砂玻璃并调节磨砂强度；搜索栏、长按操作菜单、弹层和关闭按钮统一适配自建玻璃。\n2. **横屏播放页焕新（iOS / Android）**：采用全新双栏布局，封面边框进度条可直接拖动或点按跳转；支持歌词、评论、待播清单切换、星标收藏及自定义底部按钮，旋转屏幕时保持竖屏面板状态，并支持横屏下滑关闭。\n3. **多账号歌单管理（iOS）**：可直接打开并管理其他已保存账号创建的歌单，支持移除歌单及「我喜欢的音乐」中的歌曲。\n4. **搜索历史（iOS）**：按账号独立保存最近搜索，自动记录并支持单条删除、清空。\n5. **系统播放器歌词开关（iOS）**：可在「设置 → 播放器」关闭锁屏和控制中心歌词，改为显示歌名与歌手。\n6. **自定义音源收纳**：导入 3 个及以上音源时默认折叠，按需展开列表。\n\n## 二、优化与修复\n\n7. **搜索与封面更准确**：优化热搜、歌手、专辑封面的匹配；热搜中的歌手条目改为头像展示且不会误触发播放；QQ 音乐封面缺失时自动补全。\n8. **锁屏动态封面（iOS）**：提前准备 iOS 26 锁屏动态封面预览，减少切歌时封面闪烁。\n9. **竖式底栏（iOS）**：触发按钮显示当前板块图标，支持点按展开、长按切换账号，并修复部分机型横屏误判。\n10. **触控反馈（iOS）**：扩大反馈覆盖范围，横屏控制、歌词点按、封面流、迷你播放条及下载/歌单操作均有触感反馈。\n11. **设置体验（iOS）**：记住设置分组的展开状态与浏览位置。\n12. **多账号歌单稳定性**：修复其他账号歌单缓存、喜欢状态及移除歌曲异常，移除前校验来源与曲目，避免误删或删错。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.4.apk` | 4.4（versionCode 44） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.4.ipa` | 4.4（build 61） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.4` 分支，上一个发布分支是 `4.3`。",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.4/Antunes-4.4.ipa",
-          "size": 12488536,
+          "version": "4.5",
+          "date": "2026-12-20T14:45:52Z",
+          "localizedDescription": "Antunes 4.5 主要更新：新增双播放器底栏，主副播放器各自拥有独立歌单，支持同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换；新增支持原画质导入、静音循环播放和横竖屏分别设置的视频壁纸；Android Auto 车载浏览与播放控制上线，Android 端还新增 Safari 底栏与竖式底栏，五种底栏风格可自由切换；iOS 新增 CarPlay 独立开关，授权版本可开启车载功能。同步优化全局滚动流畅度及设置页、搜索和长歌单的性能，完善横屏播放器的歌词布局、下拉退出与按钮配色，并修复 iOS 自建玻璃与 Android 锁屏播放器的多项问题。\n\n## 一、新增功能\n\n1. **双播放器底栏**：支持独立歌单、同时播放、统一播放与暂停、独立音量调节、音量平衡及主副播放器互换。\n2. **视频壁纸**：支持原画质导入、静音循环播放，横屏与竖屏可分别设置。\n3. **Android Auto**：支持在车载端浏览歌单及播放控制。\n4. **五种底栏风格（Android）**：新增 Safari 底栏与竖式底栏，支持五种底栏风格自由切换。\n5. **本地聚合长按删除**：支持长按删除自建歌单。\n6. **CarPlay 独立开关（iOS）**：新增 CarPlay 独立开关，授权版本可开启车载功能。\n\n## 二、优化与修复\n\n7. **滚动流畅度**：优化全局滚动体验，减少页面切换卡顿、掉帧及动画丢失。\n8. **页面加载与滚动性能**：优化设置页、搜索页及长歌单的加载与滚动性能。\n9. **横屏歌词布局**：横屏播放器歌词固定居左并上下铺满，竖屏歌词设置保持独立、不受影响。\n10. **横屏下拉退出**：恢复横屏播放器顶部下拉退出功能。\n11. **横屏按钮配色**：横屏播放器右上角按钮的选中背景及图标颜色随封面自适应。\n12. **竖式底栏交互**：切换板块后保持展开状态。\n13. **锁屏全屏封面（iOS）**：优化缓存与切歌过渡，减少空白占位。\n14. **锁屏播放器兼容性（Android）**：改善部分设备进度条及播放控制按钮缺失的问题。\n15. **自建玻璃播放器配色（iOS）**：修正播放器底部控件的深浅配色。\n16. **评论区闪烁修复（iOS）**：修复自建玻璃模式下长按评论出现闪烁的问题。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.5.apk` | 4.5（versionCode 45） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.5.ipa` | 4.5（build 62） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.5` 分支，上一个发布分支是 `4.4`。",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.5/Antunes-4.5.ipa",
+          "size": 12599017,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "4.4",
-      "versionDate": "2026-12-19T10:54:04Z",
-      "size": 12488536,
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.4/Antunes-4.4.ipa",
+      "version": "4.5",
+      "versionDate": "2026-12-20T14:45:52Z",
+      "size": 12599017,
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.5/Antunes-4.5.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -388,18 +388,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.2.5",
-          "date": "2026-12-19T23:44:18Z",
-          "localizedDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
-          "size": 70327636,
+          "version": "3.2.6",
+          "date": "2026-12-20T14:50:23Z",
+          "localizedDescription": "```js\r\n\r\n1.解决：解决几处已知问题\r\n2.新增：TF页-更多“历史版本” 【使用IDA pro 分析了一下 Mac版的TestFlight，找了找需要的东西。初步实现功能，功能还需要完善】\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/efc2dad1-3986-40ce-b1fd-9ab0003da886\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5c67a4a2-b625-4d68-9eb5-cfbb3db4c90e\" />\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/19937666-849c-4aa1-9013-e626bd7941a8\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+          "size": 70396121,
           "minOSVersion": "16.4"
         }
       ],
-      "version": "3.2.5",
-      "versionDate": "2026-12-19T23:44:18Z",
-      "size": 70327636,
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.5/APP_3.2.5.ipa",
+      "version": "3.2.6",
+      "versionDate": "2026-12-20T14:50:23Z",
+      "size": 70396121,
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
       "minOSVersion": "16.4"
     },
     {
@@ -755,7 +755,7 @@
         {
           "version": "1.2.0",
           "date": "2026-12-15T07:00:37Z",
-          "localizedDescription": "## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
+          "localizedDescription": "## CarWithin iOS 1.2.0（28）\r\n\r\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\r\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\r\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\r\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\r\n\r\n### 使用提示\r\n\r\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\r\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\r\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\r\n\r\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\r\n\r\n## English\r\n\r\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\r\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\r\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\r\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\r\n\r\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
           "size": 6662811,
           "minOSVersion": "16.0"
@@ -1238,18 +1238,18 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.1.1",
-          "date": "2026-12-19T01:12:46Z",
-          "localizedDescription": "## EmuPC 2.1.1\n\nYour year in play as a story, plus fixes for Vortex, Ubisoft Connect, Unreal Engine games and StikDebug.\n\n### New: Replay\n- **Your year in play.** In December, the top of the Library shows **Replay**: a tap-through story of your year in EmuPC. It covers your hours, your top game and top five, a calendar of the days you played, your play clock and play style, and what EmuPC did under the hood. It ends with a card you can share. Your #1 game stays a secret until you watch it.\n- It uses your real play history, including sessions from before this version, read from the game logs EmuPC keeps.\n- Don't want it? Turn it off in **Settings › Appearance › Replay**, or long-press the banner › **Hide for this year**.\n\n### Game fixes\n- **Vortex and other Electron apps**: a new setting, `env.MADEIRA_V8_WIDE_HIGHEST = 1`, lets Chromium's JavaScript engine (V8) pass its 1 TB sandbox check. Before, it stopped on purpose right after the memory pools (#43).\n- **Rayman Legends and other Ubisoft Connect games**: EmuPC turns on OpenGL through gl4es by itself for any game that starts Ubisoft Connect, and for Ubisoft Connect itself, so its window draws instead of a white box that took the game with it (#36).\n- **Unreal Engine games that reserve 48 GB at startup**: **Large memory reservations** now also covers requests between 32 and 64 GB, which Unreal Engine 5's memory allocator makes. Before, such a game (PUKEY GODDESS SHOT TRICK) waited forever at 0 frames (#48).\n\n### JIT\n- **StikDebug inside LiveContainer**: EmuPC tries both of StikDebug's link types, and when LiveContainer blocks it, it tells you to use LiveContainer's own **Launch with JIT** (#12).\n\nInstall over your current EmuPC; your games and settings stay. Please report what you find on the [Issues page](https://github.com/yabdelsa2862-lab/EmuPC/issues).\n\nSHA-256: `1825823b9c8f07c698e3e6ddd3db04eef9ef9e6b5e29bb3902a4fb61ad51fc3a`",
-          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.1/EmuPC-2.1.1.ipa",
-          "size": 184092606,
+          "version": "2.1.2",
+          "date": "2026-12-20T20:21:27Z",
+          "localizedDescription": "## EmuPC 2.1.2\n\nFixes for A Plague Tale: Innocence and Spider-Man, and a cleaner Replay banner.\n\n### Game fixes\n- **A Plague Tale: Innocence** no longer stops about 35 seconds in. The game changes an encryption key's mode after using it, and Wine kept the old cipher, which crashed on the next decrypt. EmuPC now rebuilds the cipher for the new mode (#53).\n- **Marvel's Spider-Man Remastered, Miles Morales and Spider-Man 2**: clicking both sticks (the suit power) no longer opens EmuPC's controller keyboard. Their recommended settings include the new `env.MADEIRA_PAD_KEYBOARD_CHORD = 0`, and any game can use it. The keyboard is still in the in-game menu (#54).\n\n### Replay\n- The banner's cover mosaic shows only games that have art, with no grey placeholder tiles.\n\nInstall over your current EmuPC; your games and settings stay. Please report what you find on the [Issues page](https://github.com/yabdelsa2862-lab/EmuPC/issues).\n\nSHA-256: `8364120a5907d83ed360f889ae98dc3c4a05f5f03a4370de0c5a4d5eb47d0c7f`",
+          "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.2/EmuPC-2.1.2.ipa",
+          "size": 184094880,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.1.1",
-      "versionDate": "2026-12-19T01:12:46Z",
-      "size": 184092606,
-      "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.1/EmuPC-2.1.1.ipa",
+      "version": "2.1.2",
+      "versionDate": "2026-12-20T20:21:27Z",
+      "size": 184094880,
+      "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.2/EmuPC-2.1.2.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -1322,18 +1322,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.5",
-          "date": "2026-12-16T08:44:08Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "size": 1621341,
+          "version": "0.2.6",
+          "date": "2026-12-20T17:15:54Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/main/CHANGELOG_ZH-CN.md)\n\n### Switch Operation & Verification Guide (PDF)\n\n- **English**: [`Facet_Switches_Verification_Guide_EN.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_EN.pdf)\n- **简体中文**: [`Facet_Switches_Verification_Guide_ZH.pdf`](https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_Switches_Verification_Guide_ZH.pdf)\n\n### Added\n\n- **AirDrop Permanent “Everyone” Mode** (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n- **Apple Watch Cross-Version Pairing** (Tools → Watch Pairing): unlocks `NanoRegistry` compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n- **Liquid Glass Customization** (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n  - **Hide iOS 27 black drop shadows under clear Liquid Glass**: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to **Clear** mode).\n  - **Per-surface rim highlight removal**: strip bright specular borders independently on the Dock, folders, widgets, or across all surfaces while keeping glass refraction.\n  - **Surface & app controls**: revert Dock to classic blur, enable flat Home Screen icons, enable Liquid Glass on older-SDK native UIKit/SwiftUI apps, override developer `Info.plist` Liquid Glass opt-outs, and adjust highlight/border opacity.\n- **CarPlay Wallpaper Replacement** (Tools → CarPlay Wallpaper): preview Dark and Light CarPlay wallpapers, replace single or batch slots at native dimensions with automatic backups and restore; reconnect CarPlay to apply.\n- **New System Tweaks** (apply on Refresh SpringBoard): **numeric Wi-Fi / signal RSSI (`dBm`) in status bar**, **single-tap status bar to open Control Center** (tap left time or right signal/battery area outside the Dynamic Island pill), **suppress “No SIM Card Installed” alerts**, **allow window resizing for all apps**, skip unlock icon fly-in animation, disable App Switcher snapshots, disable wallpaper parallax, allow notification banners during screen sharing, haptic tap on Raise to Wake, and show internal diagnostic widgets.\n- **Lock Screen Passcode Theme** (#23): import `.passthm` or ZIP archives containing `0–9` key artwork, preview all ten keys, apply at native dimensions with verified backups, save themes locally, and restore original artwork.\n- **Wallet Card Face gallery, text overlay, bulk apply & skin packs** (#41): 50+ built-in card designs across 8 categories, custom text overlay in the crop sheet, bulk apply across all Wallet cards, and `.json` skin pack import/export.\n- **Batch PNG icon import, Status Bar SIM badges & presets, Settings transfer & AI Organizer options** (#5, #30, #76, #82): batch-import `bundleID.png` icon folders, customize or hide primary/secondary SIM badge labels (#68), named status bar presets, full settings/presets JSON export & import, advanced AI Home Organizer API parameters, and backup card artwork thumbnails & full-size preview.\n\n### Improved & Fixed\n\n- **System file write safety hardening**: added strict per-key `SystemStatus.framework` subclass validation and live `STStatusBarData` unarchive verification before writing `StatusBarOverrides.archive`, removed premature file truncation, and added byte-for-byte readback verification with automatic rollback.\n- **Refined per-module activation & `cfprefsd` cache synchronization**: flushes `cfprefsd` before and after preference file writes so Refresh SpringBoard immediately loads updated `.GlobalPreferences` / domain keys without reverting them, posts Darwin reload notifications (AirDrop applies immediately, Camera and Safari apply on app relaunch), and shows a floating Apply bar whenever changes are pending.\n- **Fixed iOS 17 / 18 `NSFileProviderErrorDomain -1005` on Library grants** (#66, #69, #81).\n- **Fixed custom icons opening `facet.local` in browsers / in-app browsers** (#64, #70, #78).\n- **Fixed iOS 16 Wallet photo picker crop sheet (#73), AI Home Organizer folder app retention, and Backups tab reload loop (#50, #72)**, and updated compatibility docs to iOS 27.3 (#55, #59).",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.2.5",
-      "versionDate": "2026-12-16T08:44:08Z",
-      "size": 1621341,
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+      "version": "0.2.6",
+      "versionDate": "2026-12-20T17:15:54Z",
+      "size": 2621336,
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -1470,18 +1470,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.5.6",
-          "date": "2026-12-19T16:45:41Z",
-          "localizedDescription": "Getipa v1.5.6 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
-          "size": 3195803,
+          "version": "1.5.7",
+          "date": "2026-12-20T16:22:45Z",
+          "localizedDescription": "Getipa v1.5.7 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
+          "size": 3251108,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.5.6",
-      "versionDate": "2026-12-19T16:45:41Z",
-      "size": 3195803,
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.6/Getipa-unsigned.ipa",
+      "version": "1.5.7",
+      "versionDate": "2026-12-20T16:22:45Z",
+      "size": 3251108,
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.7/Getipa-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
