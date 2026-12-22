@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.2.7",
-          "date": "2026-12-21T03:26:03Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：改动一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/67fc2085-ddc3-4c2c-b2a0-f20bea0d2e6b\" />",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.7.ipa",
-          "size": 70386762,
+          "version": "3.2.8",
+          "date": "2026-12-21T17:31:01Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修复已知问题\r\n1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；\r\n1.2 一个导致崩溃问题的低级错误；\r\n1.3 清理几个“残留无用的语言字符串”；\r\n\r\n```",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_2.3.8.ipa",
+          "size": 70067686,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.2.7",
-      "versionDate": "2026-12-21T03:26:03Z",
-      "size": 70386762,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.2.7.ipa",
+      "version": "3.2.8",
+      "versionDate": "2026-12-21T17:31:01Z",
+      "size": 70067686,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_2.3.8.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -197,18 +197,18 @@
       "tintColor": "#EE3B45",
       "versions": [
         {
-          "version": "1.3.2",
-          "date": "2026-12-18T06:19:07Z",
-          "localizedDescription": "# 果多 1.3.2 · 发现页切换更快 · 锁屏卡片可关\n\n## 发现\n- 切回刚看过的频道或分类，直接显示上次的列表，不再转圈重新加载（下拉可刷新）。\n\n## 播放\n- 设置里新增「锁屏播放卡片」开关：关掉后播放时不再弹出灵动岛和锁屏 / 通知中心的播放卡片。\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.3.2-unsigned.ipa",
-          "size": 11228658,
+          "version": "2.0",
+          "date": "2026-12-21T16:10:10Z",
+          "localizedDescription": "# 果多 2.0 · 专辑架成为首页 · 看到哪接着放\n\n## 首页\n- 首页默认换成「专辑」：一排影碟盒左右翻，停下就在盒面上放片段；底部胶囊切换继续观看 / 我的追剧 / 各榜单。想换回来在「我的 → 设置 → 首页主题」。\n- 盒面放到哪，点进去就从那一集那一秒接着播；退出播放页，盒面从刚才停下的地方接着放，不跳回开头。\n- 在「继续观看」里看完退回来，还停在原来那部，不会跳到别的剧；下次进来再按最近观看重新排。\n\n## 离线\n- 详情页可批量下载（全集 / 没看的 / 自选），封面一起存本机。\n- 「我的」切到离线模式，首页换成离线影片专辑架；新增离线管理页，可一键清理看过的或按剧删除。\n\n## 播放页\n- 菜单改成底部胶囊 + 气泡「更多」面板，点赞 / 评论 / 收藏移到底排；胶囊里点「首页」可直接退出视频。\n- 新增手势说明卡（首次进入弹出，设置里可重看）；双指下滑沉浸、上滑打开更多。\n- 环境光改为封面模糊铺底，更省电。\n\n## 适配\n- Duo 外屏竖屏视频靠左完整显示；直板机支持横屏（左专辑右信息）；半折叠时上专辑下信息。\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-2.0-unsigned.ipa",
+          "size": 15618057,
           "minOSVersion": "18.4"
         }
       ],
-      "version": "1.3.2",
-      "versionDate": "2026-12-18T06:19:07Z",
-      "size": 11228658,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-1.3.2-unsigned.ipa",
+      "version": "2.0",
+      "versionDate": "2026-12-21T16:10:10Z",
+      "size": 15618057,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-2.0-unsigned.ipa",
       "minOSVersion": "18.4"
     },
     {
@@ -226,18 +226,18 @@
       "tintColor": "#C96442",
       "versions": [
         {
-          "version": "0.17.5",
-          "date": "2026-12-20T03:45:34Z",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 可在谷歌翻译和自定义翻译 API 之间切换，并设置接口地址、模型和密钥。\n- Android 详情页可选择自动排列预览图，或固定每行显示 2 至 6 张。\n- Android 点播播放器支持快进或快退 5 秒、还原画面缩放与旋转，以及查看视频编码和缓冲信息。\n\n### 改进\n\n- 添加站点时可查看分类、类型和简介。Android 可在当前页面勾选多个站点，再逐个确认安装。\n- Apple 客户端恢复图文书架和站点网格，聚合搜索优先展示有作品预览的结果。\n- Android 切换剧集时保留播放倍速，播放失败后仍可切换线路。\n- 改进分段视频的播放和离线定位。无法合并为单个视频时，下载会保留可播放的本地清单和分片。\n- 改进部分站点的图片加载，翻译为简体中文时会转换译文中残留的繁体字。\n\n### 修复\n\n- 修复 Android 部分站点登录时验证码无法加载的问题，系统 WebView 不支持站点隔离时会提示更新。\n- 修复空编号规则干扰作品识别的问题，搜索时会按所选站点识别作品编号。\n- 修复使用代理时本地 DNS 结果可能导致连接失败或域名分流规则失效的问题。\n\n## English\n\n### New\n\n- On Android, switch between Google Translate and a custom translation API with your own endpoint, model and API key.\n- Android detail pages can arrange previews automatically or show 2 to 6 images per row.\n- The Android video player now lets you skip 5 seconds in either direction, reset zoom and rotation, and view codec and buffering details.\n\n### Improvements\n\n- Review each site's category, media type and description before adding it. On Android, select multiple sites on the current page and confirm each installation separately.\n- Apple devices regain illustrated bookshelves and site grids. Cross-site search now shows results with previews first.\n- Android keeps your playback speed between episodes and lets you switch streams after a playback error.\n- Segmented videos play and seek more reliably offline. If segments cannot be combined into one video, downloads retain a playable local playlist and its segments.\n- Images load more reliably on some sites. Simplified Chinese translations now convert remaining Traditional Chinese characters.\n\n### Fixes\n\n- Fixed missing login challenges on some Android sites. Android now prompts you to update WebView if it lacks site isolation support.\n- Empty matching rules no longer interfere with work ID recognition. Search uses the rules of the selected sites.\n- Fixed proxy connection failures and domain routing issues caused by local DNS responses.",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
-          "size": 20459956,
+          "version": "0.17.6",
+          "date": "2026-12-21T18:02:18Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Apple、Windows 和 Web 可只读导入漫画父文件夹，每个子文件夹作为一本书，重开时回到上次阅读的图片。\n- Windows、Linux 和 Web 支持按音声类型和语言筛选作品，合并多曲字幕时间轴并跨曲跳转。\n- Windows 支持工作区缩放、离线阅读小说和音声目录下载。Linux 支持直播录制、分卷回看和漫画白边裁剪。\n- Windows 和 Linux 可预览酒馆会话摘要，查看角色卡和世界书的历史文本。\n\n### 改进\n\n- Android、Apple、Windows 和 Linux 现在按目标地址跟随系统代理和绕过规则。Apple 和 Linux 新增备用 DNS 开关。\n- Android 优化首页加载和点播手势，手机 Web 调整发现页、站点主页和作品详情页的布局。\n- Web 回滚插件前显示当前版本和目标版本。确认期间版本发生变化时会停止回滚。\n\n### 修复\n\n- 修复 Android 从作品详情返回时可能打开其他发现页的问题。\n- 修复 Android 批量替换站点时可能误选内置或官方站点的问题。\n\n### 插件更新\n\n- 禁漫天堂 0.0.22、哔咔漫画 0.0.17 支持原站收藏。禁漫天堂优先使用缓存和最近可用线路加载首页。\n- E-Hentai 0.0.27 修正切换站点后的登录、收藏与详情请求。谷歌智能镜头 0.0.14 使用整张图片反搜。\n- Danbooru 0.0.10、Gelbooru 0.0.13、yande.re 0.0.12 改进多词搜索和翻页。\n- 秀人网 0.0.10、123AV 0.0.16 修复榜单翻页和分类列表截断问题。\n- 91视频 0.0.17、KoreanBJ.club 录播 0.0.11 修正搜索结果和翻页判断。\n\n### 注意事项\n\n- 升级后会移除原生客户端内保存的代理地址。原先在应用内填写代理的用户，请先在系统中配置代理。\n\n## English\n\n### New\n\n- Apple, Windows and Web can open a parent folder in read-only mode. Each subfolder becomes a comic, and reopening it resumes at the last image you read.\n- Windows, Linux and Web let you filter audio works by format and language, combine subtitles across tracks and jump between tracks on one timeline.\n- Windows adds workspace zoom, offline novel reading and audio folder downloads. Linux adds live recording, playback of recorded segments and automatic trimming of comic margins.\n- On Windows and Linux, preview Tavern conversation summaries and read older versions of character cards and lorebooks.\n\n### Improvements\n\n- Android, Apple, Windows and Linux now follow system proxy and bypass rules for each destination. Apple and Linux also offer optional fallback DNS.\n- Android improves home screen loading and gestures for on-demand video. Mobile Web updates the layouts for discovery, site home pages and work details.\n- Web shows both versions before a plugin rollback and stops if either version changes while you confirm.\n\n### Fixes\n\n- Fixed Android sometimes returning to the wrong discovery page after viewing a work.\n- Fixed Android bulk site replacement including built-in or official sites by mistake.\n\n### Plugin updates\n\n- JM 0.0.22 and PicACG 0.0.17 support favorites on the original site. JM also prioritizes cached content and the last working route on its home page.\n- E-Hentai 0.0.27 fixes login, favorites and details after switching sites. Google Lens 0.0.14 searches with the full image.\n- Danbooru 0.0.10, Gelbooru 0.0.13 and yande.re 0.0.12 improve multiword searches and pagination.\n- Xiuren 0.0.10 and 123AV 0.0.16 fix ranking pagination and truncated category lists.\n- 91porn 0.0.17 and KoreanBJ.club Recordings 0.0.11 improve search results and page detection.\n\n### Notes\n\n- The upgrade removes proxy addresses stored in native apps. If you previously entered a proxy in the app, configure it in your system settings before upgrading.",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
+          "size": 20532342,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.17.5",
-      "versionDate": "2026-12-20T03:45:34Z",
-      "size": 20459956,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.5-96-ios-arm64-unsigned.ipa",
+      "version": "0.17.6",
+      "versionDate": "2026-12-21T18:02:18Z",
+      "size": 20532342,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -563,6 +563,39 @@
   ],
   "news": [
     {
+      "appID": "com.hentaipark.hentaiPark",
+      "title": "HentaiPark 0.17.6 · 21 Dec 2026",
+      "identifier": "HentaiPark-release-v0.17.6",
+      "caption": "HentaiPark 0.17.6 is available.",
+      "date": "2026-12-21T18:02:18Z",
+      "tintColor": "#C96442",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
+      "notify": true,
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.6"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.2.8 · 21 Dec 2026",
+      "identifier": "APP-release-3.2.8",
+      "caption": "APP 3.2.8 is available.",
+      "date": "2026-12-21T17:31:01Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.2.8"
+    },
+    {
+      "appID": "me.rrmm.hongguo",
+      "title": "GuoDuo 2.0 · 21 Dec 2026",
+      "identifier": "GuoDuo-release-v2.0",
+      "caption": "GuoDuo 2.0 is available.",
+      "date": "2026-12-21T16:10:10Z",
+      "tintColor": "#EE3B45",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/GuoDuo/releases/tag/v2.0"
+    },
+    {
       "appID": "me.rrmm.douduo",
       "title": "DouDuo 3.1.1 · 21 Dec 2026",
       "identifier": "DouDuo-release-v3.1.1",
@@ -583,17 +616,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
       "notify": true,
       "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.9.2"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.2.7 · 21 Dec 2026",
-      "identifier": "APP-release-3.2.7",
-      "caption": "APP 3.2.7 is available.",
-      "date": "2026-12-21T03:26:03Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.2.7"
     },
     {
       "appID": "com.local.STV",
@@ -627,28 +649,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Qiongtu/images/news.png",
       "notify": true,
       "url": "https://github.com/iam567/qiongtu/releases/tag/v0.5"
-    },
-    {
-      "appID": "com.hentaipark.hentaiPark",
-      "title": "HentaiPark 0.17.5 · 20 Dec 2026",
-      "identifier": "HentaiPark-release-v0.17.5",
-      "caption": "HentaiPark 0.17.5 is available.",
-      "date": "2026-12-20T03:45:34Z",
-      "tintColor": "#C96442",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
-      "notify": true,
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.5"
-    },
-    {
-      "appID": "me.rrmm.hongguo",
-      "title": "GuoDuo 1.3.2 · 18 Dec 2026",
-      "identifier": "GuoDuo-release-v1.3.2",
-      "caption": "GuoDuo 1.3.2 is available.",
-      "date": "2026-12-18T06:19:07Z",
-      "tintColor": "#EE3B45",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.3.2"
     },
     {
       "appID": "com.mori.downloader",
