@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.2.8",
-          "date": "2026-12-21T17:31:01Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：修复已知问题\r\n1.1 一个硬编码了“我使用的证书”的group容器ID \"group.b26d9af3ffccda33.1\"的低级错误；\r\n1.2 一个导致崩溃问题的低级错误；\r\n1.3 清理几个“残留无用的语言字符串”；\r\n\r\n```",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_2.3.8.ipa",
-          "size": 70067686,
+          "version": "3.3.0",
+          "date": "2026-12-22T09:21:21Z",
+          "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.3.0.ipa",
+          "size": 70074513,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.2.8",
-      "versionDate": "2026-12-21T17:31:01Z",
-      "size": 70067686,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_2.3.8.ipa",
+      "version": "3.3.0",
+      "versionDate": "2026-12-22T09:21:21Z",
+      "size": 70074513,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.3.0.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -115,18 +115,18 @@
       "tintColor": "#FE2C55",
       "versions": [
         {
-          "version": "3.1.1",
-          "date": "2026-12-21T13:07:22Z",
-          "localizedDescription": "# DouDuo 3.1.1\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 胶囊大小可调：设置 → 胶囊 → 胶囊大小，点进去回到首页，屏幕中间出滑块，拖动时右侧按钮列和导航胶囊实时变大变小；没调过时折叠屏展开会自动放大一些\n- 私信：进聊天马上就能打字，点发送后消息立刻上屏，后台等私信连上再发出，不用再盯着「输入框连接中」干等\n\n## 修复\n- 秒开：打开 App 时偶尔又要转圈加载，现在 Wi-Fi 下会提前留好几条短视频，冷启动直接开播（省流量模式下也保留）\n- 私信：发送一条后键盘不再自动收起，可以连续发\n- 关注：在视频页点关注成功后，头像旁的加号立刻变成对勾\n- 「我的」：从菜单点「我的」不再跳到信息页\n- 转发面板：窄屏上分享按钮不再被截断，放不下时自动缩小\n- 概念模式：从作者主页点开的视频，右侧按钮不再压住时间和电量\n- 评论：在作者主页、搜索等列表里打开的视频，评论里点头像能进作者主页\n- 灵动岛：偶尔出现横跨整屏的空胶囊圈\n\n## 优化\n- 清理了一批用不到的旧代码，安装包更精简\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.1.1-unsigned.ipa",
-          "size": 24542189,
+          "version": "3.1.2",
+          "date": "2026-12-22T10:39:03Z",
+          "localizedDescription": "# DouDuo 3.1.2\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 沉浸模式：从作者主页、搜索、分享点进去的视频也能进沉浸，双指手势同样可用\n- 直板机可以在沉浸播放时隐藏时间和电池，暂停后恢复：设置 → 进度与状态栏 → 沉浸时隐藏时间 / 电池，默认关闭\n\n## 修复\n- 播放：长视频划过去播几秒就卡住、长按两倍速容易卡住\n- 播放：偶尔画面停住只有声音，现在会自动恢复\n- 点赞：在推荐里点的赞，第一次打开「我的」后不再丢失同步\n- 概念模式：从作者主页点开的视频，右侧按钮和首页一样让开时间和电量那一列\n- 胶囊靠左时，分享面板不再超出屏幕\n- 评论：面板底部不再露出后面的视频\n\n## 优化\n- 设置里说明了胶囊大小、颜色和图标选项在哪种界面模式下出现\n- 关于页不再显示抖音号\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.1.2-unsigned.ipa",
+          "size": 24562638,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.1.1",
-      "versionDate": "2026-12-21T13:07:22Z",
-      "size": 24542189,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.1.1-unsigned.ipa",
+      "version": "3.1.2",
+      "versionDate": "2026-12-22T10:39:03Z",
+      "size": 24562638,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/DouDuo/DouDuo-3.1.2-unsigned.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -226,18 +226,18 @@
       "tintColor": "#C96442",
       "versions": [
         {
-          "version": "0.17.6",
-          "date": "2026-12-21T18:02:18Z",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- Apple、Windows 和 Web 可只读导入漫画父文件夹，每个子文件夹作为一本书，重开时回到上次阅读的图片。\n- Windows、Linux 和 Web 支持按音声类型和语言筛选作品，合并多曲字幕时间轴并跨曲跳转。\n- Windows 支持工作区缩放、离线阅读小说和音声目录下载。Linux 支持直播录制、分卷回看和漫画白边裁剪。\n- Windows 和 Linux 可预览酒馆会话摘要，查看角色卡和世界书的历史文本。\n\n### 改进\n\n- Android、Apple、Windows 和 Linux 现在按目标地址跟随系统代理和绕过规则。Apple 和 Linux 新增备用 DNS 开关。\n- Android 优化首页加载和点播手势，手机 Web 调整发现页、站点主页和作品详情页的布局。\n- Web 回滚插件前显示当前版本和目标版本。确认期间版本发生变化时会停止回滚。\n\n### 修复\n\n- 修复 Android 从作品详情返回时可能打开其他发现页的问题。\n- 修复 Android 批量替换站点时可能误选内置或官方站点的问题。\n\n### 插件更新\n\n- 禁漫天堂 0.0.22、哔咔漫画 0.0.17 支持原站收藏。禁漫天堂优先使用缓存和最近可用线路加载首页。\n- E-Hentai 0.0.27 修正切换站点后的登录、收藏与详情请求。谷歌智能镜头 0.0.14 使用整张图片反搜。\n- Danbooru 0.0.10、Gelbooru 0.0.13、yande.re 0.0.12 改进多词搜索和翻页。\n- 秀人网 0.0.10、123AV 0.0.16 修复榜单翻页和分类列表截断问题。\n- 91视频 0.0.17、KoreanBJ.club 录播 0.0.11 修正搜索结果和翻页判断。\n\n### 注意事项\n\n- 升级后会移除原生客户端内保存的代理地址。原先在应用内填写代理的用户，请先在系统中配置代理。\n\n## English\n\n### New\n\n- Apple, Windows and Web can open a parent folder in read-only mode. Each subfolder becomes a comic, and reopening it resumes at the last image you read.\n- Windows, Linux and Web let you filter audio works by format and language, combine subtitles across tracks and jump between tracks on one timeline.\n- Windows adds workspace zoom, offline novel reading and audio folder downloads. Linux adds live recording, playback of recorded segments and automatic trimming of comic margins.\n- On Windows and Linux, preview Tavern conversation summaries and read older versions of character cards and lorebooks.\n\n### Improvements\n\n- Android, Apple, Windows and Linux now follow system proxy and bypass rules for each destination. Apple and Linux also offer optional fallback DNS.\n- Android improves home screen loading and gestures for on-demand video. Mobile Web updates the layouts for discovery, site home pages and work details.\n- Web shows both versions before a plugin rollback and stops if either version changes while you confirm.\n\n### Fixes\n\n- Fixed Android sometimes returning to the wrong discovery page after viewing a work.\n- Fixed Android bulk site replacement including built-in or official sites by mistake.\n\n### Plugin updates\n\n- JM 0.0.22 and PicACG 0.0.17 support favorites on the original site. JM also prioritizes cached content and the last working route on its home page.\n- E-Hentai 0.0.27 fixes login, favorites and details after switching sites. Google Lens 0.0.14 searches with the full image.\n- Danbooru 0.0.10, Gelbooru 0.0.13 and yande.re 0.0.12 improve multiword searches and pagination.\n- Xiuren 0.0.10 and 123AV 0.0.16 fix ranking pagination and truncated category lists.\n- 91porn 0.0.17 and KoreanBJ.club Recordings 0.0.11 improve search results and page detection.\n\n### Notes\n\n- The upgrade removes proxy addresses stored in native apps. If you previously entered a proxy in the app, configure it in your system settings before upgrading.",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
-          "size": 20532342,
+          "version": "0.18.0",
+          "date": "2026-12-22T06:35:38Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- iPhone、iPad 和 macOS 可使用原生客户端浏览站点、管理书库和阅读作品。Linux 桌面预览版提供 Ubuntu 26.04 x86_64 安装包。\n- Android、Apple、Windows 和 Web 可直接阅读本地漫画文件夹，每个子文件夹对应一本书，原文件保持只读。\n- Apple、Windows、Linux 和 Web 的站点列表可跳到指定页。Web 支持批量启停站点、调整顺序和更改发现分组。\n- Windows 和 Linux 的酒馆支持从中间消息创建分支、编辑和回滚。Web 可单独保存并导出一段会话。\n- Linux 漫画阅读器可拆分宽页、调整翻页区域，并设置灰度、反色、暖色和亮度。\n\n### 改进\n\n- 首次打开页面时，加载指示器居中显示在内容区。刷新和翻页时保留已有内容。\n- Android 短视频在拖动时继续播放，松手切换，页面停稳后再更新观看历史。\n- Android 小说可在调整字号和行距时预览排版，漫画阅读器改进了双页显示、缩放和翻页。\n- 作品详情按组展示标签。图片反搜可先裁剪图片，再选择一个或多个服务查找出处。\n- 视频拖动时可预览进度，长按加速后松手恢复原倍速。直播弹幕会避开播放控件。\n- Android 音声可从文件目录选择曲目，按字幕跳转。Web 重新打开音声时会恢复专辑曲目和时间轴。\n- 备份可用密码加密，仍可导入旧版明文备份。Web 支持通过 Docker Hub 或 GHCR 部署稳定版。\n\n### 修复\n\n- 修复 Android 漫画预加载完成后翻页或退出阅读时可能闪退的问题。\n- 修复 Android 音声开始播放后进度可能不更新的问题。\n- 修复 Windows 在收到较早的阅读进度时可能无法继续写入书库的问题，并改进收藏和历史的媒体类型识别。\n- 修复 Windows 切换分区后筛选范围和选中状态不一致的问题。\n- 修复游戏按键在隐藏控制区或窗口失去焦点后可能保持按下的问题。\n\n### 插件更新\n\n- 禁漫天堂 0.0.23 改用原站最新列表，修正后续页面的加载顺序。\n\n## English\n\n### New\n\n- Native apps for iPhone, iPad and macOS let you browse sites, manage your library and read works. The Linux desktop preview is available for Ubuntu 26.04 x86_64.\n- Android, Apple devices, Windows and Web can open local comic folders. Each subfolder appears as a book, and the original files remain read-only.\n- Jump to a specific page in site listings on Apple devices, Windows, Linux and Web. On Web, you can also enable, disable, reorder and regroup multiple sites at once.\n- In Tavern on Windows and Linux, you can branch from an earlier message, edit messages and roll back a conversation. Web can save and export a single conversation.\n- The Linux comic reader can split wide pages, customize tap zones and adjust grayscale, color inversion, warmth and dimming.\n\n### Improvements\n\n- Loading indicators now appear in the center of the content area when a page first opens. Existing content stays visible during refreshes and pagination.\n- On Android, short videos keep playing as you drag. Release to switch videos. Watch history updates once the page settles.\n- Preview font size and line spacing changes in the Android novel reader. The comic reader improves two-page layouts, zooming and page turns.\n- Work details now group related tags. Crop an image before searching for its source with one or more reverse image search services.\n- Preview the playback position while seeking and release a long press to return to the previous speed. Live comments stay clear of playback controls.\n- On Android, pick audio tracks from the file list or jump to a subtitle. Web restores the album track list and timeline when you reopen an audio work.\n- Backups support password encryption and can still import older unencrypted files. You can deploy the stable Web release from Docker Hub or GHCR.\n\n### Fixes\n\n- Fixed a crash on Android when turning pages or leaving the comic reader after pages finished preloading.\n- Fixed an issue on Android where audio progress could stop updating after playback started.\n- Fixed a Windows issue where an older progress update could block subsequent library writes. Favorites and history now identify media types more reliably.\n- Fixed inconsistent filters and selection when switching sections in Windows.\n- Fixed game controls that could remain pressed after hiding the controls or switching away from the window.\n\n### Plugin updates\n\n- JMComic 0.0.23 now uses the site's latest releases list and loads subsequent pages in the correct order.",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
+          "size": 20669375,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.17.6",
-      "versionDate": "2026-12-21T18:02:18Z",
-      "size": 20532342,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.17.6-97-ios-arm64-unsigned.ipa",
+      "version": "0.18.0",
+      "versionDate": "2026-12-22T06:35:38Z",
+      "size": 20669375,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -322,18 +322,18 @@
       "tintColor": "#c026c0",
       "versions": [
         {
-          "version": "1.9.44",
-          "date": "2026-12-10T01:11:41Z",
-          "localizedDescription": "1. 影片分享卡片：影片詳情頁右上選單可生成影片卡片，多款模板可選，一鍵保存到相冊\r\n2. 短評卡片：各短評列表都能把短評生成卡片保存分享\r\n3. 清單詳情頁支援「批量移除」影片\r\n4. 近期瀏覽支援多選移除\r\n5. 磁鏈列表新增排序（日期、文件大小、文件數），會記住上次的選擇\r\n6. 找磁鏈結果選單新增「使用Pikpak打開」\r\n7. 影片標題後的「[翻譯]」回來了，可在「我的」設定裡選擇 Bing、Google 或百度翻譯；長按標題可整段選取\r\n8. 啟動公告可選「30 天內不再提醒」，首頁新增「公告」按鈕，更新提示中也能查看公告取得最新網址\r\n9. 關於頁顯示其他可用網址\r\n10. 看短評分頁內容優化\r\n11. 其他優化和BUG修復\r\n\r\n⚠️ Android 版系統要求： Android 10+\r\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 [sideloadly](https://sideloadly.io/) 和 [altstore](https://altstore.io/)工具的側載安裝。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/JavDB/jdb_official_v1.9.44.21.ipa",
-          "size": 14682731,
+          "version": "1.9.46",
+          "date": "2026-12-22T11:09:02Z",
+          "localizedDescription": "1. 圖片線路切換與加載失敗提示：網絡設置新增「圖片線路」切換選項（支持國際 CDN）\r\n2. 影評分享卡片支持使用原標題\r\n3. 「最近瀏覽」、「想看／看過」、收藏的演員／片商／系列／導演／番號、關注標籤、離線下載全面支持多選與批量刪除\r\n4. 影片详情頁磁力列表新增「全部／磁力／ED2K」類型篩選與排序菜單（記住排序偏好）\r\n5. 其他優化和BUG修復\r\n\r\n⚠️ Android 版系統要求： Android 10+\r\n⚠️ iOS 版系統要求: iOS 15+, 請使用如 [sideloadly](https://sideloadly.io/) 和 [altstore](https://altstore.io/)工具的側載安裝。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/JavDB/jdb_official_v1.9.46.2.ipa",
+          "size": 14724142,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.9.44",
-      "versionDate": "2026-12-10T01:11:41Z",
-      "size": 14682731,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/JavDB/jdb_official_v1.9.44.21.ipa",
+      "version": "1.9.46",
+      "versionDate": "2026-12-22T11:09:02Z",
+      "size": 14724142,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/JavDB/jdb_official_v1.9.46.2.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -522,17 +522,17 @@
       "tintColor": "#1E8FC7",
       "versions": [
         {
-          "version": "0.9.80",
-          "date": "2026-12-20T15:32:46Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like Containers and Tools, not orange pills.\n- **SQLite databases and their -wal:** a database's newest rows can still be in its -wal file. These actions now keep them together:\n  - **Copy and Duplicate** copy the rows still in the -wal, or refuse with a reason.\n  - **Delete** puts the database and its -wal, -journal and -shm into Recently Deleted together, and restores them together. If any of them can't be saved there, nothing is deleted.\n  - **Import** won't place a database beside a -wal left from another one. Importing a single file picks a free name instead; other ways of importing refuse with the reason.\n  - **Replace** and **File Backups restore** keep a database and its -wal in one backup, so undoing brings back the rows that were only in the -wal.\n  - **Restore** checks the whole set first and puts everything back if a step fails.\n- **Crash in hotd0g Local Setup (#122):** some signing tools force folder pickers to make a copy. iOS then refused the folder picker and WQ Files crashed. It now explains what to change instead.\n- **Unsaved edits:** these used to throw away unsaved changes. Now they ask first, as Back and Home do:\n  - swiping the Settings sheet down\n  - the full-screen back swipe on iOS 26\n  - switching design\n- **Cache Cleaner:**\n  - A custom folder inside Library/Caches, tmp or another custom folder is refused, with the reason. Overlapping folders added before are counted once.\n  - A removed target is no longer cleaned.\n  - Apps in **Excluded Apps** are skipped by the **Clean All App Caches** shortcut.\n  - Turning **Select Automatically** off also unselects the target, in every Cache Cleaner window.\n- **Backups and restores:**\n  - Saved to disk in a way that survives a sudden restart.\n  - A backup that fails its check no longer marks the app as backed up.\n  - A backup path too long to be opened again is refused.\n  - An empty backup is shown as not valid, with the reason, and doesn't mark the app as backed up.\n  - **Compare** stops right away when you tap Stop, even on large files.\n  - **App restore:** a restore that finished is no longer undone when saving its recovery note to disk could not be confirmed. The data from before stays in Backups until the next launch.\n- **Access Route:** where hotd0g is the only route (iOS 15 to 18, iOS 27.3+, or no App Group), Troubleshooting just says \"hotd0g\" instead of offering a choice that does nothing.\n- **iOS 15 to 17:** Settings and the startup check no longer ask for a hotd0g carrier folder, which those versions don't need.\n- **hotd0g:**\n  - Checks, listings and access requests share one connection attempt instead of each starting their own.\n  - Requests no longer stall behind a slow one.\n  - Settings shows \"Not checked yet\" until the carrier search has run.\n- **Themes:** importing a theme whose name matches another theme's file no longer overwrites it.\n- **File viewer:** text that only looks like a plist stays editable text.\n- **Wi-Fi sharing:** the password lockout counts each address separately.\n- **Shortcuts:**\n  - **Get File** and **List Folder** stay out of WQ Files' own Library.\n  - **Back Up App Data** and **Back Up App Group** also need the Read switch.\n- **SQLite viewer:** leaving the viewer just as a slow query started could crash WQ Files.\n- **Preparing stuck on screen:** opening media from a folder with an active search no longer leaves \"Preparing\" up for good.\n- **Delete during a search:** deleting a folder from search results asks its question instead of doing nothing.\n- **Smaller fixes:** many other small fixes to the file core, ZIP export, the Inspector, the update check, App names and the icon picker.\n\n## Translations\n\n- Everything new is translated in every language.\n- Serbian is in Latin script throughout.\n- Croatian and Serbian list iOS 15 again.\n- German grammar and terms are corrected.\n- Some messages that were still in English are now translated: Restore, Cache Cleaner and file viewer.\n\n## Credit\n\n001-001haha asked to reorder Favorites ([#123](https://github.com/kolbicz/WQFiles/issues/123)). Bionicblood asked for windows ([#121](https://github.com/kolbicz/WQFiles/issues/121)) and reported the thumbnail problems ([#118](https://github.com/kolbicz/WQFiles/issues/118)). godlyshart reported the hotd0g Local Setup crash ([#122](https://github.com/kolbicz/WQFiles/issues/122)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "version": "0.9.90",
+          "date": "2026-12-22T12:24:13Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of every folder and of lists like App Data.\n  - Tap a slice or a row to go deeper. Small items are grouped as **Other**.\n  - A progress bar shows which folder is being measured. Percentages appear when it's done.\n  - Touch and hold a row and choose **Show in Folder** to delete, move or share the item.\n- **Merge folders on import (#132):** when a folder with the same name is already there, **Import Folder** now asks. Before, it always imported a second folder, like \"Documents 2\".\n  - **Merge and Replace** adds the new files and replaces those with the same name. Files that are only on the device stay.\n  - Replaced files are backed up first, together in one backup.\n  - The import is checked before anything changes. If a file fails later, everything is put back as it was.\n  - A SQLite database is replaced as a whole, so rows from the old one can't end up in the new one.\n  - Close the app that uses the files first.\n- **Search in text files (#126):** tap the magnifying glass in the text viewer. On iOS 16 and later it uses the iOS find bar, with previous and next.\n- **Compact List (#127):** a third folder view in the ••• menu, with one line per item and the size on the right, so about twice as many fit on the screen. Sorted by date, it shows the date instead.\n- **Swipe right to rename (#127)** in folders.\n\n## Improved\n\n- **Pictures (#129):** WebP, TIFF, BMP, ICO and every other picture format iOS can read now open directly as a picture. Many of them opened in the hex viewer before.\n- **Animated pictures (#129):** GIF, WebP and PNG animations play instead of showing only the first frame.\n- **Wi-Fi Sharing uploads:**\n  - The page checks before sending whether the file fits and may be uploaded, so a large upload isn't refused only at the end.\n  - When an upload fails, the page shows the real reason.\n  - If you leave WQ Files during an upload, it gets the extra time iOS allows to finish. For large files, keep WQ Files on screen.\n- **Apps list:** the background shows through the rows, as in folders.\n- **App Store Icons:** the text in Settings explains better why some app icons are missing.\n\n## Fixed\n\n- **iOS 27.2 and later with hotd0g (#101):** folders in /var/mobile/Library that iOS stopped opening on their own, such as Caches and Preferences, open again. A few files there stay read-only, for example com.apple.springboard.plist.\n- **Switching between List and Icons (#128)** no longer leaves both views on top of each other.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\nh6646163 asked for the disk usage chart ([#133](https://github.com/kolbicz/WQFiles/issues/133)). whatthesigmafeinfin asked to replace files on import ([#132](https://github.com/kolbicz/WQFiles/issues/132)). heinekenpsx asked for search in text files ([#126](https://github.com/kolbicz/WQFiles/issues/126)). yakknn asked for a view closer to Filza ([#127](https://github.com/kolbicz/WQFiles/issues/127)). Bionicblood reported the WebP and GIF problems ([#129](https://github.com/kolbicz/WQFiles/issues/129)) and the overlapping views ([#128](https://github.com/kolbicz/WQFiles/issues/128)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
-          "size": 4250537,
+          "size": 4304521,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.80",
-      "versionDate": "2026-12-20T15:32:46Z",
-      "size": 4250537,
+      "version": "0.9.90",
+      "versionDate": "2026-12-22T12:24:13Z",
+      "size": 4304521,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
       "minOSVersion": "26.0"
     },
@@ -563,26 +563,59 @@
   ],
   "news": [
     {
-      "appID": "com.hentaipark.hentaiPark",
-      "title": "HentaiPark 0.17.6 · 21 Dec 2026",
-      "identifier": "HentaiPark-release-v0.17.6",
-      "caption": "HentaiPark 0.17.6 is available.",
-      "date": "2026-12-21T18:02:18Z",
-      "tintColor": "#C96442",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.90 · 22 Dec 2026",
+      "identifier": "WQ Files-release-v0.9.90",
+      "caption": "WQ Files 0.9.90 is available.",
+      "date": "2026-12-22T12:24:13Z",
+      "tintColor": "#1E8FC7",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
       "notify": true,
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.6"
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.90"
+    },
+    {
+      "appID": "com.javdb6.com",
+      "title": "JavDB 1.9.46 · 22 Dec 2026",
+      "identifier": "JavDB-release-v1.9.46",
+      "caption": "JavDB 1.9.46 is available.",
+      "date": "2026-12-22T11:09:02Z",
+      "tintColor": "#c026c0",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/JavDB/images/news.png",
+      "notify": true,
+      "url": "https://github.com/bdvajstudio/javdb/releases/tag/v1.9.46"
+    },
+    {
+      "appID": "me.rrmm.douduo",
+      "title": "DouDuo 3.1.2 · 22 Dec 2026",
+      "identifier": "DouDuo-release-v3.1.2",
+      "caption": "DouDuo 3.1.2 is available.",
+      "date": "2026-12-22T10:39:03Z",
+      "tintColor": "#FE2C55",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.1.2"
     },
     {
       "appID": "com.pxx917144686.App",
-      "title": "APP 3.2.8 · 21 Dec 2026",
-      "identifier": "APP-release-3.2.8",
-      "caption": "APP 3.2.8 is available.",
-      "date": "2026-12-21T17:31:01Z",
+      "title": "APP 3.3.0 · 22 Dec 2026",
+      "identifier": "APP-release-3.3.0",
+      "caption": "APP 3.3.0 is available.",
+      "date": "2026-12-22T09:21:21Z",
       "tintColor": "#52B788",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
       "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.2.8"
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.3.0"
+    },
+    {
+      "appID": "com.hentaipark.hentaiPark",
+      "title": "HentaiPark 0.18.0 · 22 Dec 2026",
+      "identifier": "HentaiPark-release-v0.18.0",
+      "caption": "HentaiPark 0.18.0 is available.",
+      "date": "2026-12-22T06:35:38Z",
+      "tintColor": "#C96442",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
+      "notify": true,
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.0"
     },
     {
       "appID": "me.rrmm.hongguo",
@@ -594,17 +627,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
       "notify": true,
       "url": "https://github.com/81199000/GuoDuo/releases/tag/v2.0"
-    },
-    {
-      "appID": "me.rrmm.douduo",
-      "title": "DouDuo 3.1.1 · 21 Dec 2026",
-      "identifier": "DouDuo-release-v3.1.1",
-      "caption": "DouDuo 3.1.1 is available.",
-      "date": "2026-12-21T13:07:22Z",
-      "tintColor": "#FE2C55",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.1.1"
     },
     {
       "appID": "com.hghubx.app",
@@ -627,17 +649,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
       "notify": true,
       "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.37-release"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.80 · 20 Dec 2026",
-      "identifier": "WQ Files-release-v0.9.80",
-      "caption": "WQ Files 0.9.80 is available.",
-      "date": "2026-12-20T15:32:46Z",
-      "tintColor": "#1E8FC7",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.80"
     },
     {
       "appID": "com.taoo.xiutu",
@@ -737,17 +748,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/INSAV/images/news.png",
       "notify": true,
       "url": "https://github.com/ios151/Insav-releases"
-    },
-    {
-      "appID": "com.javdb6.com",
-      "title": "JavDB 1.9.44 · 10 Dec 2026",
-      "identifier": "JavDB-release-v1.9.44",
-      "caption": "JavDB 1.9.44 is available.",
-      "date": "2026-12-10T01:11:41Z",
-      "tintColor": "#c026c0",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/JavDB/images/news.png",
-      "notify": true,
-      "url": "https://github.com/bdvajstudio/javdb/releases/tag/v1.9.44"
     },
     {
       "appID": "wow.caicai.coda",
