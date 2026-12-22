@@ -325,18 +325,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "4.7",
-          "date": "2026-12-21T20:16:06Z",
-          "localizedDescription": "Antunes 4.7 正式发布。本次更新如下：\n\n## 一、新增与升级\n\n1. **推荐页单曲长按菜单**：支持长按呼出操作菜单。\n2. **本地聚合歌单移除单曲**：支持长按移除单曲并保留本地下载文件。\n3. **歌手与专辑统一入口**：双端两套播放器的歌手与专辑合并为整体点击区，展开分段列表（上方按顺序列出「前往歌手」，下方「专辑」）。\n4. **无损 / Hi-Res 实时音效**：iOS 端 FLAC 现已支持全部音效预设与 10 段自定义均衡器。\n5. **全新设置页**：重构分类层级并优化滚动性能；支持搜索直达定位；将「播放器与歌单风格」移至「底栏与板块」下方；「“我的”页玻璃」更名为「全局玻璃以及壁纸」；完善「板块管理」与「播放与音质」说明。\n\n## 二、优化与修复\n\n6. **双播放器横屏单排**：横屏宽屏下改为单排对称排列（左共同播放、右板块按钮、中间主副均分）并收窄底部避让。\n7. **竖式底栏穿透收起**：展开时移除一次保护，点击或滑动外部直接收起并执行底层操作。\n8. **横屏播放器优化**：右上角选中高亮改为同心圆形；歌词居右时右侧两排胶囊移至右半屏左侧；胶囊新增液态玻璃按压放大；顶部下拉退出热区扩至两栏歌词高度且不遮挡点击。\n9. **自建玻璃统一**：统一单曲菜单、评论区、待播清单及播放器右上角菜单磨砂样式，提升可读性。\n10. **底栏深浅色同步**：原生底栏外观随主题实时同步。\n11. **混音与音效修复**：修复自动混音与音效同开卡死，以及无损歌曲音效页一直显示“正在准备”的问题。\n12. **歌词滚动闪烁修复**：修复 Apple Music 歌词手动浏览时控制栏与遮罩反复闪现。\n13. **低系统显示修复（iOS 26 以下）**：修复退出播放器主页局部黑屏及冷启动左上角展开异常。\n14. **歌词字体修复**：修复重复导入歌词字体可能失败的问题。\n15. **功能精简**：iOS 端下线视频壁纸（图片壁纸与 Android 端保留）；移除日文歌词读音设置项。\n\n## 致歉\n\n抱歉，本次4.7版本因稳定性考量对 4.6 的部分内容做了调整：\n\n1. **iOS 视频壁纸**：转场与切页存在缩放露边及稳定性问题，暂先下线（图片壁纸与 Android 端保留）。\n2. **全屏右滑退出改版**：部分系统存在手势冲突与边缘异常，已回退至更稳妥方案。\n3. **日文歌词读音**：为精简设置项已移除。\n\n待有更稳定方案后会再考虑带回，感谢理解与支持！\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.7.apk` | 4.7（versionCode 47） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.7.ipa` | 4.7（Build 64） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.7` 分支，上一个发布分支是 `4.6`。",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.7/Antunes-4.7.ipa",
-          "size": 12647776,
+          "version": "4.8",
+          "date": "2026-12-22T16:18:33Z",
+          "localizedDescription": "Antunes 4.8 正式发布。本次更新如下：\n\n## 一、新增\n\n1. **分主题、分方向图片壁纸**：支持分别设置竖屏浅色、竖屏深色、横屏浅色、横屏深色壁纸；未设置时自动沿用同方向另一主题或通用壁纸。\n2. **本地壁纸库**：最多可保存 20 张图片，支持缩略图管理、一键应用到指定主题 / 方向壁纸及删除；Android 端支持相册多选导入。\n3. **精选与搜索平台联动**：精选页、搜索平台切换、热门搜索标签及聚合搜索范围，均跟随「推荐页板块」的平台开关与排序。\n4. **酷狗音乐收藏专辑**：支持收藏专辑，并将收藏专辑与歌单正确分离，修复自建与收藏歌单归属错位问题。\n\n## 二、优化与修复\n\n5. **QQ 音乐搜索**：未登录时也可使用公开搜索，并自动补全单曲缺失的时长与专辑信息。\n6. **横屏播放器退出体验**：下拉退出时，顶部平滑呈现与屏幕贴合的圆角过渡。\n7. **iOS 26 主题同步**：优化深浅色主题同步与自建玻璃配色，修复底栏及播放器按钮在深浅色切换下配色不一致的问题。\n8. **设置页修复**：修复 iOS 设置页导航转场闪烁，以及 iOS 16 下自动混音设置页排版异常的问题。\n\n## 下载\n\n| 平台 | 安装包 | 版本 | 要求 |\n| --- | --- | --- | --- |\n| Android | `Antunes-4.8.apk` | 4.8（versionCode 48） | Android 10（API 29）及以上 |\n| iOS | `Antunes-4.8.ipa` | 4.8（Build 65） | iOS 17 及以上，需自签名安装 |\n\n源码与安装包同在 `4.8` 分支，上一个发布分支是 `4.7`。",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.8/Antunes-4.8.ipa",
+          "size": 12722291,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "4.7",
-      "versionDate": "2026-12-21T20:16:06Z",
-      "size": 12647776,
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.7/Antunes-4.7.ipa",
+      "version": "4.8",
+      "versionDate": "2026-12-22T16:18:33Z",
+      "size": 12722291,
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.8/Antunes-4.8.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -571,18 +571,18 @@
       "versions": [
         {
           "version": "1.3.4",
-          "buildVersion": "0",
-          "date": "2026-12-20T03:23:21Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.4+0 · 设置改版、游客推荐与移动端播放 ⛵**\r\n\r\n本次汇总自 1.3.3+9 以来的更新。设置页新增分类目录，首页、热门、精选和直播可独立启用游客推荐。Android 和 iOS 支持通话中手动静音续播，并可选择与其他应用同时播放。\r\n\r\n**⚙️ 设置与宽屏布局**\r\n\r\n- **设置页改版** 设置按「界面与浏览」「视频与直播」「系统与工具」分组。宽屏并排显示目录和详情，窄屏点开分类后可返回目录。画质与声音、播放界面与手势各有独立入口，原有偏好继续生效。\r\n- **宽屏标签对齐** 首页、动态、直播、搜索结果等页面的分类标签默认靠左，可在「设置 → 导航与布局 → 宽屏顶部标签栏布局」切换为「居中」。「我的」页面将历史记录、稍后再看、收藏和下载标签放在个人资料下方，紧接对应内容。\r\n\r\n**🧭 推荐、直播与消息**\r\n\r\n- **游客推荐** 在「设置 → 推荐与过滤 → 使用游客身份获取推荐」中，可分别切换「首页推荐」「综合热门」「精选与上下滑」和「直播推荐」。四项默认关闭，切换后对应列表从首批重新加载。已登录账号仍可正常互动，综合热门的开关只作用于主列表。\r\n- **直播分区** 宽屏展开直播推荐的分区后，可直接从分组列表选择子分区。展开前后，首行标签与右侧按钮保持对齐。\r\n- **消息未读提醒** 切回已打开的消息页时，会同步头像入口查到的新未读角标。私信列表可更新新会话及未读状态，同时保留已加载的会话和草稿，避免重复发送旧聊天的已读回执。\r\n\r\n**🎬 播放与小窗**\r\n\r\n- **通话中继续观看** Android 和 iOS 上，通话暂停视频或直播后，可以在播放器或支持的媒体控件上手动继续。音频仍被占用时，可静音观看，通话结束后在播放器里点「恢复声音」。直播若暂停较久或已经断流，会先确认房间仍在播，再按原画质和线路偏好重连。[反馈 #250](https://github.com/CKopoer/BiliSail/issues/250)\r\n- **与其他应用同时播放** Android 和 iOS 可在「设置 → 播放与进度」开启「允许与其他应用同时播放」，默认关闭。能否同时出声取决于系统和其他应用，来电时仍会暂停。\r\n- **桌面迷你窗** 沿用普通播放器的「点击」或「动态」控件交互设置，进入和还原迷你窗时保留控件的显示状态。鼠标悬停在控件上时，控件保持可见。\r\n- **iOS 全屏状态栏** 修复进入全屏、旋转或回到前台时，系统时间、电量和信号可能盖住播放器顶部控件的问题。\r\n\r\n完整更新范围：[v1.3.3+9 → v1.3.4+0](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B9...03442fa662f846993c4dfa1b5a350dc88ea411e5)\r\n\r\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\r\n\r\n**📦 构建与安装说明**\r\n\r\n- 源码提交：03442fa662f846993c4dfa1b5a350dc88ea411e5\r\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/50574040328) 中所列的来源构建产物。\r\n- BiliSail-1.3.4+0-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\r\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\r\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\r\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\r\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\r\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+0-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\r\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B0/BiliSail-1.3.4%2B0-ios-arm64-unsigned.ipa",
-          "size": 49005560,
+          "buildVersion": "1",
+          "date": "2026-12-22T14:19:33Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.4+1 · 一键三连、推荐反馈与播放手势 ⛵**\n\n本次汇总自 1.3.4+0 以来的更新。普通视频和精选新增一键三连与「不感兴趣」，播放器支持自定义双击动作。精选预加载、桌面标签切换和消息未读提醒也有改进。\n\n**✨ 视频互动与推荐**\n\n- **一键三连** 在普通视频和精选中，长按点赞按钮或点赞快捷键（默认 `Q`），等进度环走完即可提交点赞、投币和收藏。提前松开可以取消，也可在「更多 → 一键三连」中确认操作。若只完成其中几项，会提示尚未完成的项目。\n- **不感兴趣** 在普通视频、精选和上下滑播放中，可从「更多 → 不感兴趣」选择反馈原因。精选和上下滑会在反馈成功后移除当前视频，优先播放下一条。普通视频详情会继续播放，可在同一菜单中撤销本次反馈。\n- **楼中楼排序** 从评论区打开回复详情时默认按「最热」显示，可在详情内切换到「最新」。主评论区保留自己的排序。\n\n**🎬 播放与手势**\n\n- **双击画面可自定义** 在「设置 → 播放界面与手势 → 画面控件」或「播放器设置 → 播放」中，可选择「播放／暂停」或「切换全屏」。Windows、macOS 和 Linux 默认切换全屏，Android 和 iOS 默认播放／暂停。鼠标、触屏和触控笔共用该设置。双击设为播放／暂停时，单击画面负责显示或隐藏控件。\n- **精选预加载换线** 相邻视频因网络错误打不开首选线路时，有可用备线便尝试一次。备线预加载成功且播放设置仍匹配时，滑到该视频可直接接续已经准备好的画面。\n- **精选菜单与移动端全屏** 打开精选互动栏的「更多」菜单时，已显示的播放控件会保持可见。移动端全屏倍速提示会避开刘海和系统状态栏，显示控件时排在顶部控件下方。\n\n**💬 消息与桌面标签**\n\n- **助手会话与未读提醒** 私信列表现在显示创作助手、社区中心等助手会话，并支持查看消息。仅使用 Web 登录凭据时，私信列表和助手菜单也会按消息类型显示未读红点或数字。\n- **桌面标签切换** 开启鼠标双击关闭标签后，第一次点击就能切到该页，双击仍可关闭标签。\n\n完整更新范围：[v1.3.4+0 → v1.3.4+1](https://github.com/CKopoer/BiliSail/compare/v1.3.4%2B0...623a830c6431ffec4f0975f117ee402a044cc69a)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：623a830c6431ffec4f0975f117ee402a044cc69a\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/51073535488) 中所列的来源构建产物。\n- BiliSail-1.3.4+1-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+1-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B1/BiliSail-1.3.4%2B1-ios-arm64-unsigned.ipa",
+          "size": 49021933,
           "minOSVersion": "15.0"
         }
       ],
       "version": "1.3.4",
-      "versionDate": "2026-12-20T03:23:21Z",
-      "size": 49005560,
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B0/BiliSail-1.3.4%2B0-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-22T14:19:33Z",
+      "size": 49021933,
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B1/BiliSail-1.3.4%2B1-ios-arm64-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -1439,18 +1439,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2.0",
-          "date": "2026-12-22T13:32:33Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.0/CHANGELOG_ZH-CN.md)\n\nBuild `12222100`.\n\n### Added\n\n- Device support extended to iOS 26.0 – 27.4 beta.\n- Sandbox Token (blobswap) support: import external tokens, or use the activation helper to grant and copy transferable tokens for other Bundle IDs.\n\n### Changed\n\n- MobileGestalt token route rebuilt on top of splork (a fork of hotd0g),\n  using an ordinary signed App Group — no private entitlements required.",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-          "size": 7135513,
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.2.0",
-      "versionDate": "2026-12-22T13:32:33Z",
-      "size": 7135513,
-      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
+      "version": "1.2.4",
+      "versionDate": "2026-12-22T17:32:00Z",
+      "size": 7142403,
+      "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
       "minOSVersion": "26.0"
     },
     {
