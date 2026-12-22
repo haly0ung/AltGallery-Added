@@ -9,40 +9,6 @@
   "sourceURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-3.json",
   "apps": [
     {
-      "name": "PiliNara",
-      "bundleIdentifier": "com.example.pilinara",
-      "developerName": "Starfallan",
-      "subtitle": "基于 PiliPlus 的第三方 Fork，加入个人定制改动",
-      "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi_detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/dynamic.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/member.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/search.webp"
-      ],
-      "tintColor": "#50B070",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "2.2.1",
-          "buildVersion": "6286",
-          "date": "2026-12-09T05:20:14Z",
-          "localizedDescription": "## 2.2.1 -[Tsaritsa] - 2026-12-09\n\n本版新增支持对评论区用户名使用关键词和正则进行屏蔽，方便过滤刷屏与广告账号。其余 fork 重点改动集中在播放与可控性：全屏播放器支持自定义布局编辑，宽屏播放页可以拖调双栏比例；弹幕个人屏蔽新增总开关且改动后即时生效，缓存视频也补上了弹幕密度进度条；推荐流支持设置单次加载上限，并新增 Linux arm64 构建。上游这轮合入了 2.2.1，带来粉丝勋章管理、直播在线心跳和离线视频音量均衡。修的问题里比较要紧的是实时音量增强与音量模式隔离、多账号续播与加载期间手动跳转被覆盖、听视频返回详情页进度不同步，以及桌面端全屏/最大化窗口配置污染与 Linux 状态栏遮挡。\n\n### Added\n\n- **全屏播放器布局编辑**：视频全屏状态下，播放器三点菜单新增「编辑布局」入口，可在预览界面拖拽调整顶部栏、操作栏（点赞/投币/收藏/缓存/分享）、底部控制栏与左右侧栏（锁定/截图，支持左右互换）的控件顺序，或点击切换各控件与时间、电量、观看人数、弹幕数的显隐，并支持恢复默认布局。首次使用自动迁移原有相关开关设置，启用自定义布局后播放设置中的对应条目仅作用于直播及小窗。\n- **播放页双栏比例调节**：平板与桌面端横屏双栏布局下，播放器三点菜单新增「页面比例」入口，可拖拽分隔线调整左右两栏宽度比例并持久化保存，支持恢复默认比例。\n- **弹幕个人屏蔽规则总开关与即时生效**：弹幕设置面板与「屏蔽规则管理」页新增「个人屏蔽规则」总开关，可一键暂停/恢复全部个人屏蔽规则；规则与云屏蔽等级改为显示前过滤，开关、增删规则或调整等级后当前画面已加载弹幕即时隐去或恢复，并在规则同步失败时保护本地规则数据。（#441）\n- **缓存视频弹幕密度进度条**：离线缓存视频播放时支持读取本地缓存弹幕生成高能（弹幕密度）进度条；高能进度条设置同步说明各来源选项在本地视频下的行为（「优先官方 / 弹幕密度」均使用本地缓存弹幕，「仅官方」在本地视频不显示）。（#453）\n- **推荐视频分批展示与单次加载上限**：推荐设置新增「单次加载视频上限」（默认不限制，可选 10/20/30 条或自定义正整数），将单次请求的推荐结果按上限分批展示，下滑到底部或刷新时优先从本地暂存批次取出。\n- **评论用户名称关键词过滤**：评论设置新增「评论用户名称关键词过滤」，按每行一条独立正则（忽略大小写）匹配评论作者的原始昵称（不匹配本地备注），受白名单及已开启的 UP 主相关保留设置豁免。\n- **简介缓存按钮显隐开关**：外观设置新增「显示缓存按钮」开关（默认开启），可控制 UGC 与番剧简介操作栏的缓存按钮显隐；同时移除「首页背景渐变」开关的重启生效提示。\n- **可关闭长按上滑锁定倍速**：倍速设置新增「长按上滑锁定倍速」开关（默认开启），关闭后仍可长按临时倍速播放，上滑不再锁定、松手即恢复原速。（#492）\n- **新增 Linux arm64 构建**：发布产物新增 Linux arm64 架构的 `.deb` 与 `.tar.gz` 安装包。（#499）\n- **（上游改动）粉丝勋章管理与自动佩戴**：个人主页菜单新增「粉丝勋章」入口，支持分页查看全部勋章、佩戴/取消佩戴、显示设置与跳转主播主页；播放设置新增「自动佩戴直播间粉丝牌」开关。\n- **（上游改动）离线缓存补全音量均衡与合集信息更新**：缓存视频时保存音量均衡数据，离线播放可正常应用音量均衡；下载管理页支持单条、分集及合集批量「更新音量均衡」（番剧与空降合并为「更新空降、音量均衡」）及「更新合集信息」。\n- **（上游改动）直播间在线心跳（Live Trace）**：接入直播间 trace 上报与签名机制，并统一直播间登录状态判定。（#2073）\n- **（上游改动）楼中楼评论树切换视图**：生成线程化评论树后可再次点击切换回普通列表；剩余未加载页数较少或已折叠时无需弹窗确认直接加载。（#3563）\n- **（上游改动）专栏文集支持倒序**：专栏文集右上角新增排序菜单，支持正序与倒序查看文章列表。（#3566）\n- **（上游改动）动态折叠全文跳转**：支持新版动态图文（Opus）的折叠跳转链接，点击直接进入专栏详情页查看全文。\n\n### Changed\n\n- **悬浮底栏样式与交互调整**：加宽选中指示器并对齐 Material 3 圆角形状与容器配色，增加底栏左右外边距，改善水波纹层叠顺序与不可点击状态表现，并补充 `tabBar` 语义无障碍支持。\n- **（上游改动）回退桌面端最小窗口尺寸计算改动**：恢复此前窗口尺寸与位置计算逻辑（回退 #3478）。\n- **（上游改动）优化 Linux MPRIS 与全局重建性能**：切换 `audio_service_mpris` 依赖分支以改进系统媒体控制（#3560）；优化各页面 `MediaQuery` 读取方式减少不必要重建，更新回复 gRPC proto（#3535）及 `image_cropper` 等依赖与 Flutter 补丁。\n\n### Fixed\n\n- 修复实时音量增强并恢复音量模式隔离：改用 `af add` / `af-command` 动态调节 `alimiter` 增益并在播放重载时自动恢复（不可用时回退原生音量），同时让视频、直播与听视频页的播放器音量调节统一走限幅增强，并在开启「应用内音量」时屏蔽播放器音量入口。（#440）\n- 修复多账号续播与加载期间手动跳转：改为并行拉取播放地址与账号历史进度并通过起播位置恢复，确认续播前暂停历史上报并保留加载期间最后一次手动跳转，同时区分 SponsorBlock 手动操作与自动跳过，避免覆盖用户进度。\n- 修复从「听视频」页面返回视频详情页后播放进度不同步：在听视频拖动进度或播完时同步回写，返回详情页复用播放器时自动跳转到最新进度。（#497）\n- 修复直播间启用「只听音频」时返回流仍带视频轨未禁用画面轨道的问题，以及从直播间切到点播视频时误继承「只听音频」及自动只听音频状态。（#442）\n- 修复 macOS 鼠标双击播放器切换全屏过早触发的问题：改为等双击确认且指针派发完成后再切全屏，避免原生全屏过渡丢失抬起事件（Windows 与 Linux 行为不变）。（#435）\n- 修复评论分享图片在大字体缩放下封面容器高度固定及日期信息行截断溢出。（#465）\n- 修复视频详情页相关推荐过早进入双栏及窄卡片下三点菜单遮挡标题、播放数与弹幕数信息的问题。\n- 修复离线缓存页（单视频/合集/分集卡片）右上角「更多」菜单位置偏移。（#485）\n- 修复关键词过滤列表为空时首次快捷屏蔽频道或标题失败（返回不可变空列表导致追加异常）。（#443）\n- 修复桌面端全屏或最大化时误覆盖保存的窗口尺寸与位置，以及 Linux（Wayland 等环境）近整屏窗口恢复后遮挡系统状态栏或面板的问题（改为最大化恢复并退出误存全屏态）。（#463）\n- **（上游改动）** 修复启用侧边栏时底部导航栏仍可能被启用显示的问题。（#3632）\n- **（上游改动）** 修复键盘/悬停触发进度条预览缩略图残留或与拖动冲突（#3522）、专栏 Opus 卡片类型为空时的空指针异常、下载分集合集索引错位、画质变更未刷新下载队列、匿名账号清除后获取 buvid3 失败，以及 DASH 视频流为空时的异常崩溃。",
-          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1%2B6286.ipa",
-          "size": 26751816,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "2.2.1",
-      "versionDate": "2026-12-09T05:20:14Z",
-      "size": 26751816,
-      "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1%2B6286.ipa",
-      "minOSVersion": "15.0"
-    },
-    {
       "name": "PiliPlus",
       "bundleIdentifier": "com.example.piliplus",
       "developerName": "bggRGjQaUbCoE",
@@ -123,18 +89,18 @@
       "category": "social",
       "versions": [
         {
-          "version": "0.17.1",
-          "date": "2026-12-21T02:55:32Z",
-          "localizedDescription": "## 新功能\r\n\r\n- 更新弹窗支持渲染 Markdown 格式的更新日志，并可复制当前设备对应的安装包链接\r\n\r\n## 优化\r\n\r\n- 用原生库替代了手写的直连实现，HTTP/3 直连模式更稳定，性能更好。包体积有小幅增加。\r\n- 重构了 App 中以图片瀑布流为主的内容流组件，修正了多处遗留问题\r\n\r\n## 问题修复\r\n\r\n- 修复切换账号后，推荐画师和推荐标签停留在加载状态的问题。(@ZimingADR)\r\n- 修复多账号切换条目部分区域无法点击及缺少按下反馈的问题。(@ZimingADR)\r\n- 修复手动检查更新时弹窗样式不一致的问题。\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.0...v0.17.1",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
-          "size": 13400842,
+          "version": "0.17.2",
+          "date": "2026-12-22T03:33:47Z",
+          "localizedDescription": "此版本仅涉及 macOS 的两个问题修正，iOS 用户可以跳过。\r\n\r\n修复：\r\n- 插画详情页和预览窗口画质不一致时的崩溃\r\n- 预览窗口加载进度圆环和图片信息重叠的问题\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.1...v0.17.2",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+          "size": 13402745,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.17.1",
-      "versionDate": "2026-12-21T02:55:32Z",
-      "size": 13400842,
-      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
+      "version": "0.17.2",
+      "versionDate": "2026-12-22T03:33:47Z",
+      "size": 13402745,
+      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -277,18 +243,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.6",
-          "date": "2026-12-15T00:56:58Z",
-          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recommended for **Sideloadly** on free Apple IDs or if you want to save App IDs within the 10-App-ID weekly limit.\n\nMajor feature, UI, and performance update introducing the **9-chapter Act Wrapped**, per-map **Heat Maps**, **Interactive Line-Ups Map**, **Landscape Desk Companion**, preloaded **Stats**, and the **Tactical** app icon suite.\n\n### Highlights\n\n* **Act Wrapped Overhaul (9 Chapters):**\n  * Rebuilt **Act Wrapped** into 9 interactive chapters covering Chronotype & stamina curves, gunplay mechanics & Body Map, spatial kill/cemetery heatmaps, economy & clutches, annotated RR timeline, squad & nemesis social stats, Store & Recon Bolt Archive, and interactive quizzes.\n  * Added **Hype / Roast** editorial tone switching, **Multi-Account Merge**, and customizable **9:16 Share Cards** (4 card types, 4 visual themes, and optional username hiding).\n* **Per-Map Heat Maps & Preloaded Stats:**\n  * Added a dedicated **Heat Maps** subview in Stats showing kill hotspots and death cemetery callout zones for every played map (excluding Skirmish).\n  * Added background preloading (`StatisticsPreloadCache`) for instant Stats tab rendering without UI pop-in.\n* **Interactive Line-Ups Map:**\n  * Added zoomable tactical minimaps with dynamic screen-space spot clustering and direct video previews.\n* **Landscape Desk Companion:**\n  * Added 2nd-screen landscape Desk Mode for live matches and Agent Select with team Scout switcher, quick agent lock, and Awake screen lock.\n* **App Icons & Release Cards:**\n  * Added the **Tactical** app icon suite (**Tactical Heatmap** as the new default, **Wrapped Gold**, and **Radar Emerald**), moved **Blueprint Blue** into the Blueprint category, and added the `v2.6` Release Share Card.\n\n### How to Install\n\nDownload one of the `.ipa` files below and sideload it onto your iOS device using:\n\n* Windows / macOS: **AltStore / SideStore** (supports Widgets) or [Sideloadly](https://sideloadly.io/) (use `NoWidgets` on free Apple IDs)\n* Linux: [iloader](https://github.com/nab138/iloader) (supports Widgets) or `xtool install --usb <file>.ipa`",
-          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
-          "size": 242034478,
+          "version": "2.6.1",
+          "date": "2026-12-21T18:52:53Z",
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.6.1-Widgets.ipa`** *(uses 2 App IDs)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.6.1-NoWidgets.ipa`** *(uses 1 App ID)* — Main app only without the Widgets extension. Recommended for **Sideloadly** on free Apple IDs or if you want to save App IDs within the 10-App-ID weekly limit.\n\nMajor polish, stability, and performance update introducing **pregame enemy loadouts**, **Night Market** in Multi-Account Store Radar, a **redesigned Hub**, smooth **OKLCH agent gradients**, loading skeletons, and full **FR/EN translation parity**.\n\n### Highlights\n\n* **Pregame Enemies & Incognito Badges:**\n  * Live Agent Select now displays enemy team loadouts directly during pregame.\n  * Added **Incognito** badges for players using hidden names.\n* **Hub Overhaul & OKLCH Agent Gradients:**\n  * Reorganized the **Hub** into clearer sections (Encyclopedia, Stats & Career, Store & Collection, Tools, and Archives) with sharper semantic contrast and clip-free gradients.\n  * Added perceptually smooth **OKLCH** gradient interpolation for agent backgrounds and cards.\n  * Moved the **Act Wrapped** tile to the end of Career and cleaned up the tile badge.\n* **Performance, Skeletons & Account Switching:**\n  * Added redacted **skeleton loading placeholders** across Live Match, Line-Ups, Crosshairs, Leaderboard, and Multi-Account Store Radar.\n  * Added search **debouncing** across heavy searchable lists and weapon skin search.\n  * Parallelized missing match detail fetches for widgets and isolated tab state to prevent stale reloads when switching accounts.\n* **Store, Widgets & Stability Fixes:**\n  * Included **Night Market** offers inside **Multi-Account Store Radar**.\n  * Fixed duplicate Kingdom Credits display in the accessory store footer.\n  * Fixed teammate name resolution in the **Squad Synergy** widget.\n  * Eliminated production crash paths and hardened concurrency and error handling across the app.\n  * Achieved full **512 / 512 FR & EN** localization parity.\n* **Website & Settings:**\n  * Launched the new GitHub Pages landing page and expanded install guides (`iloader`, SideStore, LiveContainer, TrollStore, and Sideloadly+Widgets workflow).\n  * Added direct **Website** and **Star on GitHub** links inside Settings.\n\n### How to Install\n\nDownload one of the `.ipa` files below and sideload it onto your iOS device using:\n\n* Windows / macOS: **AltStore / SideStore** (supports Widgets) or [Sideloadly](https://sideloadly.io/) (use `NoWidgets` on free Apple IDs)\n* Linux: [iloader](https://github.com/nab138/iloader) (supports Widgets) or `xtool install --usb <file>.ipa`",
+          "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6.1/Recon_Bolt-v2.6.1-Widgets.ipa",
+          "size": 245448702,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.6",
-      "versionDate": "2026-12-15T00:56:58Z",
-      "size": 242034478,
-      "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6/Recon_Bolt-v2.6-Widgets.ipa",
+      "version": "2.6.1",
+      "versionDate": "2026-12-21T18:52:53Z",
+      "size": 245448702,
+      "downloadURL": "https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.6.1/Recon_Bolt-v2.6.1-Widgets.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -769,18 +735,18 @@
       "category": "social",
       "versions": [
         {
-          "version": "2.5.2",
-          "date": "2026-12-12T09:51:33Z",
-          "localizedDescription": "## Swift C001APK（S001）v2.5.2\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.5.2`\n- **Commit**：`2b3dc9a` — 问题修复/UI调整 - 顶栏横向滚动列表加入长按展开菜单 - 个人主页/话题/数码设备等详情页顶栏下方的分类栏改为竖向滚轮样式，并放入右下角，可左滑/右滑/长按/上下滑动（收起后的提示条也有相同的手势） - 用户空间长按签名可拷贝内容 - 可删除自己发布的评论/动态（长按/右上角菜单中） - 评论区/楼中楼的可跳转内容现在也可使用长按菜单，可双击复制文本 - 修复：拥有HDR的Live图，保存后丢失HDR - 修复：Live图播放的时候缩放异常 - 修复：全屏查看Gif无法单击隐藏菜单 - 修复：被删除/不存在的帖子跳转/链接复制异常 - 修复：动态详情页的堆叠图片被意外展开 - 修复：数码设备详情页切换分类后退出再进入无限加载 - 修复：部分元素间距过大 - 修复：发图片/表情异常、表情显示异常、表情分类错误，删除多余已失效表情 - 修复：评论置顶/删除评论/删除动态等功能 - 修复：评论置顶/取消置顶反复重排序/状态更新不及时 - 其他bug修复 - 更多无缝动画\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.5.2-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-v2.5.2-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.3.1...v2.5.2",
-          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-v2.5.2-unsigned.ipa",
-          "size": 10450528,
+          "version": "3.0.0",
+          "date": "2026-12-22T02:08:57Z",
+          "localizedDescription": "## Swift C001APK（S001）v3.0.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v3.0.0`\n- **Commit**：`821b06f` — v3.0.0 - 现已可发布几乎所有类型的动态 - 话题/数码设备/应用/看看号等详情页可直接发布动态 - 调整分类滚轮/提示线的触控范围，增加分类滚轮/提示线默认收起不自动展开的选项，可调节提示线上下高度 - 优化发布动态按钮，新增收起/展开键盘按钮 - 优化动态中可跳转内容触发范围 - 修复应用详情页评论不加载的问题 - 优化发动态/评论/转发等弹窗中按钮的强调色\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v3.0.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.5.2...v3.0.0",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa",
+          "size": 11329022,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "2.5.2",
-      "versionDate": "2026-12-12T09:51:33Z",
-      "size": 10450528,
-      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.5.2/Swift-C001APK-v2.5.2-unsigned.ipa",
+      "version": "3.0.0",
+      "versionDate": "2026-12-22T02:08:57Z",
+      "size": 11329022,
+      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -1011,19 +977,19 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.20.2",
-          "buildVersion": "259",
-          "date": "2026-12-18T04:50:27Z",
-          "localizedDescription": "### WebDAV 升级提醒\n\n- 旧版仍可能上传过期数据。请先分别备份本机和云端数据，**所有参与同步的设备都升级后再恢复同步**。\n- 升级后，请在首页确认一次同步方向。若某台设备的数据最全，先在该设备「上传」，成功后再用其他设备「下载」。若云端数据最全，各设备直接「下载」即可。下载会替换本机数据，不会自动合并。\n\n### 修复\n\n- 修复 WebDAV 自动同步可能用本机旧数据覆盖云端新备份的问题。两端都改过时会暂停同步，上传失败也会保留原备份。仅修改同步模式或间隔不再触发首次上传。\n- 修复新版本弹窗展开「更新内容」后，右侧滚动条遮住行末文字的问题。",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2%2B259.ipa",
-          "size": 22168163,
+          "version": "1.21.0",
+          "buildVersion": "260",
+          "date": "2026-12-22T12:14:47Z",
+          "localizedDescription": "## v1.21.0\n\n### 修复\n\n- 阅读时网络短暂中断，停在原页也能自动重试加载图片（#301）。\n- 浏览大型本地收藏夹时，后台更新封面不再让列表突然跳回顶部（#296）。\n- 修复切换封面或离开页面后，缩略图加载失败仍可能被误报为应用异常的问题。\n\n### 新增\n\n- 图片加载失败时，可点击单张图片重试，也可用阅读器顶栏的刷新按钮批量重试（#301）。\n- 漫画详情页新增「跨源搜索」，可以用书名在其他漫画源查找作品，也能修改关键词后再搜（#295）。\n- 单源搜索支持跨页多选，可把多页选中的漫画一起加入本地收藏夹。搜索结果和本地收藏都支持区间选择（#163、#283）。\n- WebDAV 漫画归档支持按文件名搜索和拖动滚动条快速定位，切换筛选时保留已勾选的文件（#279、#280）。\n- 漫画源可在自己的设置里提供工具页，展示账号、签到日历或线路测速结果（#222）。\n- 支持漫画源在评论中只遮住剧透文字。点击可逐处揭开，复制时未揭开的内容仍会被遮住（#300）。\n- 应用新增韩语，可跟随系统或在「设置 → 应用 → 语言」切换。官网和 README 也提供韩文版。\n\n### 改进\n\n- 优先加载正在阅读的图片，复用同一站点的连接，减少重复连接的等待。预加载默认 4 张、最多 20 张，可按漫画源或单本漫画调整（#301、#309）。\n- 「漫画源」页可直接管理排序，搜索首页、结果页和聚合搜索都沿用所选顺序（#297）。\n- 「上次阅读」按所在分组显示进度，不再把连载和单行本的章数加在一起（#285）。\n- 网络收藏可点击整行添加或移除漫画（#281）。\n- 从应用打开官网鸣谢名单时，页面跟随应用语言。官网可查看隐私政策和 Windows 代码签名政策。\n- Windows 安装程序和主程序显示一致的完整版本号。\n\n### Windows 安装提示\n\n本版 Windows 安装程序和主程序仍未签名。请从项目官网或 GitHub Releases 下载。\n\n## Windows\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+          "size": 22276471,
           "minOSVersion": "14.0"
         }
       ],
-      "version": "1.20.2",
-      "versionDate": "2026-12-18T04:50:27Z",
-      "size": 22168163,
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.2/VeneraNext-ios-1.20.2%2B259.ipa",
+      "version": "1.21.0",
+      "versionDate": "2026-12-22T12:14:47Z",
+      "size": 22276471,
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
       "minOSVersion": "14.0"
     },
     {
@@ -1099,18 +1065,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.9.80",
-          "date": "2026-12-20T15:32:46Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like Containers and Tools, not orange pills.\n- **SQLite databases and their -wal:** a database's newest rows can still be in its -wal file. These actions now keep them together:\n  - **Copy and Duplicate** copy the rows still in the -wal, or refuse with a reason.\n  - **Delete** puts the database and its -wal, -journal and -shm into Recently Deleted together, and restores them together. If any of them can't be saved there, nothing is deleted.\n  - **Import** won't place a database beside a -wal left from another one. Importing a single file picks a free name instead; other ways of importing refuse with the reason.\n  - **Replace** and **File Backups restore** keep a database and its -wal in one backup, so undoing brings back the rows that were only in the -wal.\n  - **Restore** checks the whole set first and puts everything back if a step fails.\n- **Crash in hotd0g Local Setup (#122):** some signing tools force folder pickers to make a copy. iOS then refused the folder picker and WQ Files crashed. It now explains what to change instead.\n- **Unsaved edits:** these used to throw away unsaved changes. Now they ask first, as Back and Home do:\n  - swiping the Settings sheet down\n  - the full-screen back swipe on iOS 26\n  - switching design\n- **Cache Cleaner:**\n  - A custom folder inside Library/Caches, tmp or another custom folder is refused, with the reason. Overlapping folders added before are counted once.\n  - A removed target is no longer cleaned.\n  - Apps in **Excluded Apps** are skipped by the **Clean All App Caches** shortcut.\n  - Turning **Select Automatically** off also unselects the target, in every Cache Cleaner window.\n- **Backups and restores:**\n  - Saved to disk in a way that survives a sudden restart.\n  - A backup that fails its check no longer marks the app as backed up.\n  - A backup path too long to be opened again is refused.\n  - An empty backup is shown as not valid, with the reason, and doesn't mark the app as backed up.\n  - **Compare** stops right away when you tap Stop, even on large files.\n  - **App restore:** a restore that finished is no longer undone when saving its recovery note to disk could not be confirmed. The data from before stays in Backups until the next launch.\n- **Access Route:** where hotd0g is the only route (iOS 15 to 18, iOS 27.3+, or no App Group), Troubleshooting just says \"hotd0g\" instead of offering a choice that does nothing.\n- **iOS 15 to 17:** Settings and the startup check no longer ask for a hotd0g carrier folder, which those versions don't need.\n- **hotd0g:**\n  - Checks, listings and access requests share one connection attempt instead of each starting their own.\n  - Requests no longer stall behind a slow one.\n  - Settings shows \"Not checked yet\" until the carrier search has run.\n- **Themes:** importing a theme whose name matches another theme's file no longer overwrites it.\n- **File viewer:** text that only looks like a plist stays editable text.\n- **Wi-Fi sharing:** the password lockout counts each address separately.\n- **Shortcuts:**\n  - **Get File** and **List Folder** stay out of WQ Files' own Library.\n  - **Back Up App Data** and **Back Up App Group** also need the Read switch.\n- **SQLite viewer:** leaving the viewer just as a slow query started could crash WQ Files.\n- **Preparing stuck on screen:** opening media from a folder with an active search no longer leaves \"Preparing\" up for good.\n- **Delete during a search:** deleting a folder from search results asks its question instead of doing nothing.\n- **Smaller fixes:** many other small fixes to the file core, ZIP export, the Inspector, the update check, App names and the icon picker.\n\n## Translations\n\n- Everything new is translated in every language.\n- Serbian is in Latin script throughout.\n- Croatian and Serbian list iOS 15 again.\n- German grammar and terms are corrected.\n- Some messages that were still in English are now translated: Restore, Cache Cleaner and file viewer.\n\n## Credit\n\n001-001haha asked to reorder Favorites ([#123](https://github.com/kolbicz/WQFiles/issues/123)). Bionicblood asked for windows ([#121](https://github.com/kolbicz/WQFiles/issues/121)) and reported the thumbnail problems ([#118](https://github.com/kolbicz/WQFiles/issues/118)). godlyshart reported the hotd0g Local Setup crash ([#122](https://github.com/kolbicz/WQFiles/issues/122)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
-          "size": 4250537,
+          "version": "0.9.90",
+          "date": "2026-12-22T12:24:13Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of every folder and of lists like App Data.\n  - Tap a slice or a row to go deeper. Small items are grouped as **Other**.\n  - A progress bar shows which folder is being measured. Percentages appear when it's done.\n  - Touch and hold a row and choose **Show in Folder** to delete, move or share the item.\n- **Merge folders on import (#132):** when a folder with the same name is already there, **Import Folder** now asks. Before, it always imported a second folder, like \"Documents 2\".\n  - **Merge and Replace** adds the new files and replaces those with the same name. Files that are only on the device stay.\n  - Replaced files are backed up first, together in one backup.\n  - The import is checked before anything changes. If a file fails later, everything is put back as it was.\n  - A SQLite database is replaced as a whole, so rows from the old one can't end up in the new one.\n  - Close the app that uses the files first.\n- **Search in text files (#126):** tap the magnifying glass in the text viewer. On iOS 16 and later it uses the iOS find bar, with previous and next.\n- **Compact List (#127):** a third folder view in the ••• menu, with one line per item and the size on the right, so about twice as many fit on the screen. Sorted by date, it shows the date instead.\n- **Swipe right to rename (#127)** in folders.\n\n## Improved\n\n- **Pictures (#129):** WebP, TIFF, BMP, ICO and every other picture format iOS can read now open directly as a picture. Many of them opened in the hex viewer before.\n- **Animated pictures (#129):** GIF, WebP and PNG animations play instead of showing only the first frame.\n- **Wi-Fi Sharing uploads:**\n  - The page checks before sending whether the file fits and may be uploaded, so a large upload isn't refused only at the end.\n  - When an upload fails, the page shows the real reason.\n  - If you leave WQ Files during an upload, it gets the extra time iOS allows to finish. For large files, keep WQ Files on screen.\n- **Apps list:** the background shows through the rows, as in folders.\n- **App Store Icons:** the text in Settings explains better why some app icons are missing.\n\n## Fixed\n\n- **iOS 27.2 and later with hotd0g (#101):** folders in /var/mobile/Library that iOS stopped opening on their own, such as Caches and Preferences, open again. A few files there stay read-only, for example com.apple.springboard.plist.\n- **Switching between List and Icons (#128)** no longer leaves both views on top of each other.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\nh6646163 asked for the disk usage chart ([#133](https://github.com/kolbicz/WQFiles/issues/133)). whatthesigmafeinfin asked to replace files on import ([#132](https://github.com/kolbicz/WQFiles/issues/132)). heinekenpsx asked for search in text files ([#126](https://github.com/kolbicz/WQFiles/issues/126)). yakknn asked for a view closer to Filza ([#127](https://github.com/kolbicz/WQFiles/issues/127)). Bionicblood reported the WebP and GIF problems ([#129](https://github.com/kolbicz/WQFiles/issues/129)) and the overlapping views ([#128](https://github.com/kolbicz/WQFiles/issues/128)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.80",
-      "versionDate": "2026-12-20T15:32:46Z",
-      "size": 4250537,
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+      "version": "0.9.90",
+      "versionDate": "2026-12-22T12:24:13Z",
+      "size": 4304521,
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -1160,18 +1126,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.7.1",
-          "date": "2026-12-10T10:02:06Z",
-          "localizedDescription": "**备份加密，扫描提速，界面体验升级**\n\n- 备份默认加密，支持恢复密码、带密码导出和加密 Wi-Fi 迁移。\n- 优化应用扫描、大文件浏览与文件搜索速度。\n- 设置页重新分组，更新备份时间线、详情页及备份恢复进度界面，修复多处问题。\n\n感谢伙伴 @JoiHouse（钟意小屋）对本次功能开发、界面优化与问题修复的贡献！\n\n**升级提示**\n\n升级后请勿降回 0.7.0；Wi-Fi 迁移需要两台设备均为 0.7.1 或更高版本。请妥善保存恢复密码和导出密码，删除 App 会同时删除本机备份。\n\n**安装**\n\n0.7.1（构建 10），ldid 签名。重签安装时，请为主 App 和分享扩展保留 App Group `group.mumu.wqmanager`。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.1.ipa` | 0.7.1 (build 10)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.7.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.7.1-dSYM.zip` | 调试符号 |\n\n```\n30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63  WQManager-0.7.1.ipa\n```",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
-          "size": 1725248,
+          "version": "0.7.2",
+          "date": "2026-12-22T04:30:47Z",
+          "localizedDescription": "**空间透镜移动与复制、崩溃记录、备份变化提示，HDManager 支持 LiveContainer 访客环境，并修复 iOS 27.3.1 名称解析**\n\n- WQManager 与 HDManager 同步升级到 0.7.2：新增「移动到…」「复制到…」、意外退出后的崩溃报告、备份期间文件持续变化提示。\n- 修复扫描失败、项目受限和保留旧索引时的原因说明；开启「减弱动态效果」时进度提示不再被灵动岛遮挡。\n- HDManager 修复 LiveContainer 访客环境下的访问与 App 枚举：hotd0g 连接失败时在未修补系统上回落到 worse_query，解析真实 App Group 目录；直接列 App 容器失败后继续标准枚举，并在扫描诊断中记录失败原因。\n- iOS 27.3.1 上按最新 LaunchServices 名称库布局读取 App 名称，直接列 App 容器时同样生效；扫描诊断新增名称库信息，工具菜单可复制诊断。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.2.ipa` | WQManager 0.7.2（构建 12），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.2.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.2-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.2.ipa` | HDManager 0.7.2（构建 14），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.2.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.2-dSYM.zip` | HDManager 调试符号 |\n\n```\nf4c16c60ef6d396490592632603fa78d377f1b661e6f5f3ac313f627c0ada6af  WQManager-0.7.2.ipa\n48fbf1ef3426a0114d0883d4b492c12cf6441d27c0545258b13ea112b9fae6fb  HDmanager-0.7.2.ipa\n```\n\n**升级提示**\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。HDManager 与 WQManager 共享备份格式，但保留各自的存储与发布记录。",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
+          "size": 1878423,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.7.1",
-      "versionDate": "2026-12-10T10:02:06Z",
-      "size": 1725248,
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+      "version": "0.7.2",
+      "versionDate": "2026-12-22T04:30:47Z",
+      "size": 1878423,
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -1250,19 +1216,19 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "21.50.4",
-          "buildVersion": "21.50.4",
-          "date": "2026-12-13T21:42:38Z",
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🫧 Liquid Glass and iPhone Duo support.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.\r\n> - Live videos do not work.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.50.4_1.3.4.ipa",
-          "size": 138099901,
+          "version": "21.51.1",
+          "buildVersion": "21.51.1",
+          "date": "2026-12-21T19:25:11Z",
+          "localizedDescription": "### Latest Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🫧 Liquid Glass and iPhone Duo support.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTUHD` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.\r\n> - Live videos do not work.",
+          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.51.1_1.3.4.ipa",
+          "size": 139324719,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "21.50.4",
-      "versionDate": "2026-12-13T21:42:38Z",
-      "size": 138099901,
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.50.4_1.3.4.ipa",
+      "version": "21.51.1",
+      "versionDate": "2026-12-21T19:25:11Z",
+      "size": 139324719,
+      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.51.1_1.3.4.ipa",
       "minOSVersion": "16.0"
     },
     {
