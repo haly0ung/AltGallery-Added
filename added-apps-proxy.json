@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.3.0",
-          "date": "2026-12-22T09:21:21Z",
-          "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.3.0.ipa",
-          "size": 70074513,
+          "version": "3.3.1",
+          "date": "2026-12-24T08:52:22Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.3.1.ipa",
+          "size": 70117452,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.3.0",
-      "versionDate": "2026-12-22T09:21:21Z",
-      "size": 70074513,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.3.0.ipa",
+      "version": "3.3.1",
+      "versionDate": "2026-12-24T08:52:22Z",
+      "size": 70117452,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.3.1.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -144,18 +144,18 @@
       "tintColor": "#D07030",
       "versions": [
         {
-          "version": "1.0.17",
-          "date": "2026-12-24T04:32:20Z",
-          "localizedDescription": "## Erosion-CN v1.0.17 (Build 42)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `Hotd0gShim` 内层路径白名单仅放行 `Media` 与 `Containers`，导致普通自签环境下 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）报 `path must be under /private/var/mobile/Media or /private/var/mobile/Containers` 无法写入的问题（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)，感谢 [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) 补充运行日志截图）。\n- 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（[#127](https://github.com/Kianuni/Erosion-CN/issues/127)，感谢 [@iippwo](https://github.com/iippwo) 反馈）。\n\n#### English\n- Fixed an inner path whitelist in `Hotd0gShim` that only allowed `Media` and `Containers`, resolving the `path must be under /private/var/mobile/Media or /private/var/mobile/Containers` write failure in *Glass & Metal HUD* (`/var/mobile/Library/Preferences`) and *Home-Screen Icon Layout Snapshots* (`/var/mobile/Library/SpringBoard`) under standard sideload signatures ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), thanks to [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) for the log screenshots).\n- Fixed unnecessary full-device container rescans when removing or adding custom splash-ad paths in *Splash Ad Blocker*, replacing them with in-memory removal and single-path incremental updates ([#127](https://github.com/Kianuni/Erosion-CN/issues/127), thanks to [@iippwo](https://github.com/iippwo)).\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.17_Bilingual.ipa`\n- **Version**: `1.0.17` (`Build 42`)\n- **Size**: `7485332 bytes`\n- **SHA-256**: `4b5063fdab747a86911c9d936fb785b93568ef25e3459b1af9ebd7b8295a3d6b`",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.17_Bilingual.ipa",
-          "size": 7485332,
+          "version": "1.0.19",
+          "date": "2026-12-24T08:36:10Z",
+          "localizedDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Updated `/var/mobile/Library` fallback handling to skip redundant 10-second full-disk scans on failure.\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.19_Bilingual.ipa`\n- **Version**: `1.0.19` (`Build 44`)\n- **Size**: `7494917 bytes`\n- **SHA-256**: `15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1`",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.17",
-      "versionDate": "2026-12-24T04:32:20Z",
-      "size": 7485332,
-      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.17_Bilingual.ipa",
+      "version": "1.0.19",
+      "versionDate": "2026-12-24T08:36:10Z",
+      "size": 7494917,
+      "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.19_Bilingual.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -522,17 +522,17 @@
       "tintColor": "#1E8FC7",
       "versions": [
         {
-          "version": "0.9.91",
-          "date": "2026-12-23T14:59:39Z",
-          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.91\n\nZIPs and shared backups can be larger than 4 GB. Moving a folder can merge it into one with the same name. You can lock a file so nothing changes it, delete files without keeping a copy, search in plist files, and give backups and Favorites your own names.\n\n## New\n\n- **Merge folders when moving (#134):** when a folder with the same name is already there, **Move Here** now asks. Before, it refused the move.\n  - **Merge and Replace** works as in Import Folder: new files are added, files with the same name are replaced, and everything else stays.\n  - Replaced files are backed up first, together in one backup.\n  - The move is checked before anything changes. If it fails later, everything is put back as it was.\n  - The files of a SQLite database move together. A database that's in use isn't moved.\n  - Close the app that uses the files first.\n- **Lock a file (#101):** touch and hold a file, choose **Get Info** and tap **Locked**. Until you unlock it, the file can't be changed, replaced, renamed or deleted, not even by iOS unless it removes the lock.\n  - A tester's locked file in Library/Caches kept its changes after a restart on iOS 27.3.1.\n  - It works for files, not folders. iOS may refuse to lock some files.\n  - The app or iOS service that uses the file may stop working correctly.\n  - Copies and backups of a locked file aren't locked. Cache Cleaner still removes locked files.\n- **Delete Permanently (#135):** next to **Delete**. It keeps no copy in Backups, so it asks a second time. Backups made earlier stay.\n- **Search in plist files (#126):** the search field in the plist editor finds keys and values at every level below the one you're in, up to 500 matches. Tap a match to go to it.\n- **Names for backups (#139):** tap an app in Apps and choose **Rename Backup…**, or touch and hold a backup in App Backups and choose **Rename**. The name is shown with the date, so backups of several accounts are easy to tell apart.\n  - The name stays with the backup when you share it and import it on another device with this version.\n  - Backups from old versions without a backup manifest can't be named.\n- **Names for Favorites (#136):** touch and hold a Favorite and choose **Rename**. The folder itself isn't renamed. Leave the name empty to show the original one again.\n- **Load Apps Automatically (#138):** turn it off in Settings and Apps and App Data no longer read every app when you open them. They show the last list, or stay empty, until you pull down. It's on by default.\n\n## Improved\n\n- **ZIPs over 4 GB (#137):** Compress and sharing a backup or folder no longer stop at 4 GB, and single files can be larger too. A ZIP can hold up to 100,000 items instead of 65,535. The ZIP needs enough free space on the device.\n- **Show in Folder (#135):** an arrow at the top right opens the folder above. Back still leads to the results.\n- **Move and Copy (#135):** the note on how to continue appears only the first time.\n- **Rename (#138)** is first in the touch and hold menu.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\nTEKHD asked for ZIPs over 4 GB ([#137](https://github.com/kolbicz/WQFiles/issues/137)). whatthesigmafeinfin asked to merge folders when moving, and tested it ([#134](https://github.com/kolbicz/WQFiles/issues/134)). jhzhang09 asked for locking files, and tested it ([#101](https://github.com/kolbicz/WQFiles/issues/101)). Bionicblood asked for permanent delete, the button to the folder above and fewer notes ([#135](https://github.com/kolbicz/WQFiles/issues/135)). heinekenpsx asked for search in plist files ([#126](https://github.com/kolbicz/WQFiles/issues/126)). wcn666 asked for names for backups ([#139](https://github.com/kolbicz/WQFiles/issues/139)). 001-001haha asked for names for Favorites ([#136](https://github.com/kolbicz/WQFiles/issues/136)). yakknn asked for Rename at the top and for optional app loading ([#138](https://github.com/kolbicz/WQFiles/issues/138)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
+          "version": "0.9.92",
+          "date": "2026-12-24T13:22:11Z",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\n\n## New\n\n- **Zoom for pictures (#140):** pinch or double-tap to zoom in, and drag to move around.\n- **Save to Files… (#143):** hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n  - It's in the touch and hold menu, also in search results. To save several items at once, tap **Select** and then the Share button.\n  - The originals stay where they are, and files keep their date.\n  - Items that can't be read and links are left out. WQ Files tells you how many before you choose the folder.\n  - The items are copied into WQ Files first, so a large folder needs that much free space for a while.\n\n## Improved\n\n- **Pictures in full screen (#140):** pictures open without bars. Tap once to show the filename, Share and Open As, and tap again to hide them. Close with ✕, by pulling the picture down or by swiping from the left edge.\n- **Videos in full screen (#140):** videos open directly in full screen, and ✕ or a swipe down leads straight back to the folder. Pinching switches between fitting and filling the screen; the iOS video player can't zoom further. Audio files open as before.\n- **WQ Files in the Files app (#143):** it always appears there under On My iPhone. Before, it was missing until the first backup, because the Files app hides apps with an empty folder.\n- **Share Names and Share Paths** in a selection are now in the menu of the Share button, next to Save to Files….\n\n## Fixed\n\n- **Flickering Apps list:** the rows stay still while a scan runs, and only the progress line changes. Before, the text could get lighter and darker each time new icons arrived, mostly with **App Store Icons** on. Icons in the Cache Cleaner and in folders now appear without the flicker too.\n- **Cancel when moving (#141):** a very long filename no longer pushes Cancel and Move Here off the screen.\n- **Missing bottom bar (#128):** if the bar disappears on a start screen, it should come back after about a second. The cause isn't known yet. If you see it happen, please send the Log; the line starts with `bottom bar:`.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\nBionicblood asked for picture zoom and full screen ([#140](https://github.com/kolbicz/WQFiles/issues/140)), and reported the covered Cancel button ([#141](https://github.com/kolbicz/WQFiles/issues/141)) and the missing bottom bar ([#128](https://github.com/kolbicz/WQFiles/issues/128)). i0ntempest asked for better integration with the Files app ([#143](https://github.com/kolbicz/WQFiles/issues/143)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.",
           "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
-          "size": 4370774,
+          "size": 4390961,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.9.91",
-      "versionDate": "2026-12-23T14:59:39Z",
-      "size": 4370774,
+      "version": "0.9.92",
+      "versionDate": "2026-12-24T13:22:11Z",
+      "size": 4390961,
       "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/WQ%20Files/WQFiles.ipa",
       "minOSVersion": "26.0"
     },
@@ -563,15 +563,37 @@
   ],
   "news": [
     {
+      "appID": "cz.kolbi.wqfiles",
+      "title": "WQ Files 0.9.92 · 24 Dec 2026",
+      "identifier": "WQ Files-release-v0.9.92",
+      "caption": "WQ Files 0.9.92 is available.",
+      "date": "2026-12-24T13:22:11Z",
+      "tintColor": "#1E8FC7",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.92"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.3.1 · 24 Dec 2026",
+      "identifier": "APP-release-3.3.1",
+      "caption": "APP 3.3.1 is available.",
+      "date": "2026-12-24T08:52:22Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.3.1"
+    },
+    {
       "appID": "com.jbdotparty.Erosion",
-      "title": "Erosion-CN 1.0.17 · 24 Dec 2026",
-      "identifier": "Erosion-CN-release-v1.0.17",
-      "caption": "Erosion-CN 1.0.17 is available.",
-      "date": "2026-12-24T04:32:20Z",
+      "title": "Erosion-CN 1.0.19 · 24 Dec 2026",
+      "identifier": "Erosion-CN-release-v1.0.19",
+      "caption": "Erosion-CN 1.0.19 is available.",
+      "date": "2026-12-24T08:36:10Z",
       "tintColor": "#D07030",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Erosion-CN/images/news.png",
       "notify": true,
-      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.17"
+      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.19"
     },
     {
       "appID": "com.mori.downloader",
@@ -583,17 +605,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Mori/images/news.png",
       "notify": true,
       "url": "https://github.com/coflyn/Mori/releases/tag/v4.10.0"
-    },
-    {
-      "appID": "cz.kolbi.wqfiles",
-      "title": "WQ Files 0.9.91 · 23 Dec 2026",
-      "identifier": "WQ Files-release-v0.9.91",
-      "caption": "WQ Files 0.9.91 is available.",
-      "date": "2026-12-23T14:59:39Z",
-      "tintColor": "#1E8FC7",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91"
     },
     {
       "appID": "com.local.STV",
@@ -649,17 +660,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
       "notify": true,
       "url": "https://github.com/81199000/DouDuo/releases/tag/v3.1.2"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.3.0 · 22 Dec 2026",
-      "identifier": "APP-release-3.3.0",
-      "caption": "APP 3.3.0 is available.",
-      "date": "2026-12-22T09:21:21Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.3.0"
     },
     {
       "appID": "me.rrmm.hongguo",
