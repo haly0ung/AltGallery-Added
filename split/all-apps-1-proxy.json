@@ -388,18 +388,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.3.0",
-          "date": "2026-12-22T09:21:21Z",
-          "localizedDescription": "```js\r\n\r\n1.修复：修复已知问题\r\n\r\n```",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
-          "size": 70074513,
+          "version": "3.3.1",
+          "date": "2026-12-24T08:52:22Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+          "size": 70117452,
           "minOSVersion": "16.4"
         }
       ],
-      "version": "3.3.0",
-      "versionDate": "2026-12-22T09:21:21Z",
-      "size": 70074513,
-      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+      "version": "3.3.1",
+      "versionDate": "2026-12-24T08:52:22Z",
+      "size": 70117452,
+      "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
       "minOSVersion": "16.4"
     },
     {
@@ -868,18 +868,18 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.51.2",
-          "date": "2026-12-12T03:08:55Z",
-          "localizedDescription": "## v1.51.2\r\n\r\n比较范围：`v1.51.1` → `v1.51.2`\r\n\r\n### 修复\r\n\r\n- 修复移动端长按评论时操作菜单遮挡选中文字的问题。\r\n- 修复个人主页的动态列表混入其他作者帖子的问题。\r\n- 修复返回浏览历史时列表不更新、刚看过的帖子未及时显示的问题。\r\n- 修复个人主页的有效等级被空值覆盖，导致等级徽标消失的问题。\r\n- 恢复用户屏蔽和取消屏蔽功能，屏蔽管理与官方名单同步。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
-          "size": 9382083,
+          "version": "1.51.3",
+          "date": "2026-12-24T06:16:57Z",
+          "localizedDescription": "## v1.51.3\r\n\r\n比较范围：`v1.51.2 → v1.51.3`\r\n\r\n### 优化\r\n- **独立 Web 来源拦截提示**：拦截非 HTTPS 或非本机地址（`localhost` / `127.0.0.1`）来源的请求时返回更明确的错误提示，并对拦截告警日志增加脱敏与限频处理。\r\n\r\n### 修复\r\n- **图文动态与回答的分享链接卡片**：修复图文动态和问答回答中分享链接卡片不显示的问题，支持按原文顺序渲染内嵌图片与分享链接卡片，在详情页及展开全文后均可完整展示多条分享链接。\r\n- **收藏夹搜索结果误跳问题页**：修复普通动态因残留 `fid` 或 `0` 等占位 ID 被误判为提问、导致点击后误跳转到不存在的问题页的问题，并避免带包名的动态被误归类为应用。\r\n- **通知摘要污染浏览历史**：修复通知页自动加载动态摘要时触发历史记录写入，导致未打开的旧帖重新进入浏览历史的问题。\r\n- **macOS 通知弹框**：预先绑定应用 Bundle ID，消除 macOS 首次发送系统通知时弹出 “Where is use_default?” 应用选择框的问题（#97）。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
+          "size": 9390782,
           "minOSVersion": "14.0"
         }
       ],
-      "version": "1.51.2",
-      "versionDate": "2026-12-12T03:08:55Z",
-      "size": 9382083,
-      "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.2/coolapk-v1.51.2-ios-arm64-unsigned.ipa",
+      "version": "1.51.3",
+      "versionDate": "2026-12-24T06:16:57Z",
+      "size": 9390782,
+      "downloadURL": "https://gh-proxy.com/https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.3/coolapk-v1.51.3-ios-arm64-unsigned.ipa",
       "minOSVersion": "14.0"
     },
     {
@@ -1080,18 +1080,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.8.7",
-          "date": "2026-12-22T08:06:43Z",
-          "localizedDescription": "### 客户端全屏文本编辑器与 AI 精准局部编辑能力\n- **File Station 全屏文本编辑器（支持最高 2 MB UTF-8 文本文件）**：\n  - 替换原弹窗预览为全屏文本编辑器，内置 1:1 对齐行号栏（支持大字体自适应与关闭/开启自动换行切换）、YAML / JSON / INI & `.env` / Shell / 代码 / Markdown & XML 轻量语法高亮、折叠式查找与局部替换栏（支持大小写切换 `Aa`、匹配高亮与上/下一个自动滚动定位、`Enter / Shift+Enter` 快捷跳转、单处替换推进与全部替换）；\n  - 全链路无损保存：下载与写回均严格保留原文件 `LF / CRLF` 换行符与 `UTF-8 BOM`，并在打开前自动拦截超过 2 MB、二进制（含 NUL 字节）及非 UTF-8 文件防止写坏原文件；\n  - 交互与快捷键完善：支持未保存修改 `*` 脏标记、退出二次确认弹窗（保存并退出 / 放弃更改）、`Cmd/Ctrl + S` 保存 / `Cmd/Ctrl + F` 查找 / `Esc` 关闭、移动端返回键拦截保护，以及扩展常见配置文件（`Dockerfile`、`Makefile`、`.env*`、`.gitignore`、`toml`、`sql` 等）单击直达编辑，同时对图片与文本文件区分「预览」与「编辑文本」菜单项。\n- **AI 运维助手升级 `read_text_file` 并新增 `edit_text_file`（内置 54 项工具）**：\n  - `read_text_file` 升级支持 2 MB 完整读取与可选 1-based `start_line` / `end_line` 按行切片、行号前缀及编码/换行符元信息，防越界与防超长单行死循环，超过 2 MB 的纯文本自动回退头段预览（二进制文件直接拦截防乱码）；\n  - 新增 `edit_text_file`（`MUTATION` 风险确认），支持批量 `edits: [{old_text, new_text, replace_all?}]` 与单处快捷参数 `old_text` / `new_text`，严格唯一匹配校验（非唯一需提供上下文或显式 `replace_all=true`），保留原文件换行符与 BOM 写回并返回精简 Unified Diff（防大行距 32 位整数溢出）；\n  - 补齐 5 种语言编辑器与工具本地化文案、系统提示词以及 `FileStationApiTest` / `TextFileEditEngineTest` / `DsmNewToolsTest` 全量回归单元测试。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.7/DSMgr-1.8.7.ipa",
-          "size": 16605854,
+          "version": "1.8.8",
+          "date": "2026-12-24T11:21:11Z",
+          "localizedDescription": "### 修复 Docker 镜像一键更新与 Compose 项目报错 2104\n- **根治 `SYNO.Docker.Project` 数字开头 UUID 报 `code 2104` 错误**：\n  - 修复 `ContainerManagerApi` 中 `SYNO.Docker.Project` 所有带 `id` 参数的请求（`get`、`update` 及 `start/stop/restart/build/clean/delete` 全部流式与非流式变体），统一按 DSM Web UI 规范做 JSON 字符串引号编码（`\"<uuid>\"`）并在请求与响应解析处一致处理首尾空白与空 ID 校验，解决存在数字开头 UUID（如 `17ec52bc-...`）的 Compose 项目时点击镜像「一键更新」报错 `加载容器失败：服务端返回错误（code 2104）` 的问题；\n  - 加固 `listProjects()` 解析逻辑，兼容嵌套 `projects` 对象映射并自动过滤非项目元数据节点。\n- **镜像更新计划拉取限流与安全护栏对齐**：\n  - 为 `DockerScreen` 与 AI 工具 `update_docker_image` 批量拉取 Compose YAML 增加并发上限（`Semaphore(6)`）与 fail-fast 及时取消，失败提示清晰展示具体项目名并同步清理旧状态 Banner；\n  - 将客户端 `buildUpdatePlan()` 的托管 `dsmgr-host-shell` Compose 项目保护与 AI 侧对齐（排除托管项目并在共用镜像时禁用 DSM 原生 `upgrade_start` 防误重建）；\n  - 补齐数字开头 UUID、首尾空白、非 stream 回退路径及 `listProjects` 元数据过滤等回归单元测试。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.8/DSMgr-1.8.8.ipa",
+          "size": 16610864,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.8.7",
-      "versionDate": "2026-12-22T08:06:43Z",
-      "size": 16605854,
-      "downloadURL": "https://gh-proxy.com/https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.7/DSMgr-1.8.7.ipa",
+      "version": "1.8.8",
+      "versionDate": "2026-12-24T11:21:11Z",
+      "size": 16610864,
+      "downloadURL": "https://gh-proxy.com/https://github.com/kuroyukihime0/DSMgr/releases/download/v1.8.8/DSMgr-1.8.8.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -1266,18 +1266,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.17",
-          "date": "2026-12-24T04:32:20Z",
-          "localizedDescription": "## Erosion-CN v1.0.17 (Build 42)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `Hotd0gShim` 内层路径白名单仅放行 `Media` 与 `Containers`，导致普通自签环境下 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）报 `path must be under /private/var/mobile/Media or /private/var/mobile/Containers` 无法写入的问题（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)，感谢 [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) 补充运行日志截图）。\n- 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（[#127](https://github.com/Kianuni/Erosion-CN/issues/127)，感谢 [@iippwo](https://github.com/iippwo) 反馈）。\n\n#### English\n- Fixed an inner path whitelist in `Hotd0gShim` that only allowed `Media` and `Containers`, resolving the `path must be under /private/var/mobile/Media or /private/var/mobile/Containers` write failure in *Glass & Metal HUD* (`/var/mobile/Library/Preferences`) and *Home-Screen Icon Layout Snapshots* (`/var/mobile/Library/SpringBoard`) under standard sideload signatures ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), thanks to [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) for the log screenshots).\n- Fixed unnecessary full-device container rescans when removing or adding custom splash-ad paths in *Splash Ad Blocker*, replacing them with in-memory removal and single-path incremental updates ([#127](https://github.com/Kianuni/Erosion-CN/issues/127), thanks to [@iippwo](https://github.com/iippwo)).\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.17_Bilingual.ipa`\n- **Version**: `1.0.17` (`Build 42`)\n- **Size**: `7485332 bytes`\n- **SHA-256**: `4b5063fdab747a86911c9d936fb785b93568ef25e3459b1af9ebd7b8295a3d6b`",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
-          "size": 7485332,
+          "version": "1.0.19",
+          "date": "2026-12-24T08:36:10Z",
+          "localizedDescription": "## Erosion-CN v1.0.19 (Build 44)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `/var/mobile/Library` 本地载体授权的参数格式与快速目录定位，真机实测已打通 `iOS / iPadOS 26.0 - 27.4 beta` 的「液态玻璃与帧率浮窗」及「桌面布局快照」原位读写（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)、[#130](https://github.com/Kianuni/Erosion-CN/issues/130)）。\n- 调整 `/var/mobile/Library` 授权失败路径，跳过无效的 10 秒全盘扫描回退。\n\n#### English\n- Fixed local carrier authorization format and fast directory lookup for `/var/mobile/Library`, enabling in-place read/write in *Glass & Metal HUD* and *Home-Screen Icon Layout Snapshots* across `iOS / iPadOS 26.0 - 27.4 beta` ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), [#130](https://github.com/Kianuni/Erosion-CN/issues/130)).\n- Updated `/var/mobile/Library` fallback handling to skip redundant 10-second full-disk scans on failure.\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.19_Bilingual.ipa`\n- **Version**: `1.0.19` (`Build 44`)\n- **Size**: `7494917 bytes`\n- **SHA-256**: `15ba3749a3cc099bffc78de8c0e224f8e963a15f904987f29e4e0d35578e89d1`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
+          "size": 7494917,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.17",
-      "versionDate": "2026-12-24T04:32:20Z",
-      "size": 7485332,
-      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.17/Erosion_v1.0.17_Bilingual.ipa",
+      "version": "1.0.19",
+      "versionDate": "2026-12-24T08:36:10Z",
+      "size": 7494917,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.19/Erosion_v1.0.19_Bilingual.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -1498,18 +1498,18 @@
       "versions": [
         {
           "version": "1.7.4",
-          "buildVersion": "466",
-          "date": "2026-12-24T04:15:41Z",
-          "localizedDescription": "iGhostVT 1.7.4-466 brings remote tabs back when the app reopens, moves them between windows, and repairs switching between a Mac's windows, dropping files, and the sidebar on a phone; it connects to devices on any 1.7 release.\n\n- On Mac, coming back to a window takes its front tab's session back from the phone that had it, and only that tab's; a window behind no longer takes the keyboard.\n- An app update no longer hands a phone's sessions to the Mac: they wait for the phone to reconnect. This holds from the next update on, as the version being replaced does the handing over.\n- A remote tab keeps its session when its connection moves or drops at a bad moment, takes a session over even if the first attempt is interrupted, and ends the shell of a tab closed over a slow connection.\n- Remote tabs could be missing after the app was quit or force-quit, or on the Mac after its last window was closed. They now come back in one window, in the same order. One in use on another device stays there unless it was the tab in front.\n- After a restart, the app could say no device was paired until it was reopened. Paired devices now stay listed, and Settings shows whether each one is connecting or cannot be reached.\n- Move to New Window, and dragging a tab to the edge of the screen, did nothing for a remote tab. Both now work, and a tab dropped on another window moves there, into the place it is dropped; on iPad and iPhone Duo it can also be carried over from the top bar.\n- Text dragged from a web page or a note is pasted as text, and a link as its address, instead of the path of a `.webarchive`, `.rtfd` or text file. GIF and WebP images keep their format.\n- A folder dropped on a remote tab is uploaded as a zip archive; it used to be left out.\n- On iPhone, a sidebar row has no close button: swipe left to close the tab, or right to lock it against input and unlock it again. The list also scrolls clear of the keyboard.\n- The ⋯ menu no longer offers New Tab where a + is already on screen, and the tab menu keeps one order: the terminal's contents, the tab, then Close Tab. Clear Screen is now in it too.\n- Find… and a file from Dropped Files, chosen on a card in the tab overview, opened or pasted behind it. The overview now closes first, and the keyboard comes back after Find if it was up before.\n- Finding the selected text leaves out the spaces around it, so an indented line also finds the same text elsewhere.\n- Locking a tab that is not in front no longer brings up the keyboard.\n- The key bar no longer covers the last rows and the prompt of a new window on iPad, or the find bar on iPhone after a tap on the terminal.\n- With the keyboard hidden again, the bottom bar on iPhone and in a narrow iPad window returns to its place instead of staying too high.\n- The sidebar keeps showing a tab's directory while its connection is down, and a title's `✳` is drawn as text rather than as an emoji.\n- Canceling a ZMODEM download no longer fills the terminal with the rest of the file, and the prompt after a transfer is no longer lost.\n- Rotating the device or resizing a window no longer risks a crash or a freeze when the terminal is full of links or of combined characters, such as some emoji. A full-screen program no longer opens on the background color of the one before it, and a triple-click with a pointer selects the whole line, indent included. These come with `libghostty-spm` `2.2.2026122401` (Ghostty `5123a918`).\n- The MCP server reports the output and exit code of a command that exits its shell, updating one Mac across a release line is no longer reported as failed, and the relay keeps its connections when it runs out of file descriptors.\n- In right-to-left languages, the sidebar's resize handle and swipes in the tab bars follow the finger.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.4-466-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.4-466.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-466/GhostRemote-1.7.4-466.ipa",
-          "size": 7550068,
+          "buildVersion": "467",
+          "date": "2026-12-24T10:43:09Z",
+          "localizedDescription": "iGhostVT 1.7.4-467 keeps the bottom bar in reach on an iPhone with a hardware keyboard, and repairs the lock beside a tab's title and the way Find opens; it connects to devices on any 1.7 release.\n\n- With a hardware keyboard on an iPhone running iOS 27, the key bar covered the bottom bar, with the title, the ⋯ menu and the tab overview button behind it. The bottom bar now stands above the key bar.\n- Lock Tab in the ⋯ menu could lock the tab without showing the lock beside its title. The lock now appears at once.\n- With a hardware keyboard on an iPhone, opening Find pushed the terminal up slightly before it settled lower. It now goes straight to its place.\n- On iPad, a keyboard dismissed while it was still coming up was treated as if it were still on screen, and the terminal kept the wrong height. It now gets its height back.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.4-467-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.4-467.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-467/GhostRemote-1.7.4-467.ipa",
+          "size": 7554963,
           "minOSVersion": "15.0"
         }
       ],
       "version": "1.7.4",
-      "versionDate": "2026-12-24T04:15:41Z",
-      "size": 7550068,
-      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-466/GhostRemote-1.7.4-466.ipa",
+      "versionDate": "2026-12-24T10:43:09Z",
+      "size": 7554963,
+      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-467/GhostRemote-1.7.4-467.ipa",
       "minOSVersion": "15.0"
     }
   ],
