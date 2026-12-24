@@ -144,18 +144,18 @@
       "tintColor": "#D07030",
       "versions": [
         {
-          "version": "1.0.13",
-          "date": "2026-12-23T14:54:03Z",
-          "localizedDescription": "> [!IMPORTANT]\n> **签名与兼容性提示 / Signing & Compatibility Notes**\n> - 支持系统范围：`iOS / iPadOS 26.0 - 27.4 beta`（含 `27.3 / 27.3.1`）。\n> - 使用全能签、轻松签等付费证书工具在 `iOS 27.3+` 重签时，请勾选 **「使用证书 Bundle ID」**（确保 Bundle ID 与证书描述文件内的 `App Group` 匹配），安装后卸载旧图标；免费个人自签请使用 `SideStore` / `AltStore` / `Feather`。\n> - Certificate signers on `iOS 27.3+` (such as ESign / GBox / 全能签) must enable **Use Certificate Bundle ID** so the Bundle ID matches the certificate profile's `App Group`.\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了在 `iOS 27.3 / 27.3.1 / 27.4 beta` 下未勾选「使用证书 Bundle ID」（缺少可用 `App Group` 容器）时点击 `MobileGestalt` 触发 `-[__NSArray0 addObject:]` 导致的闪退，改为前置拦截并弹出重签指引。\n- 调整 `MobileGestalt` 页面首次沙盒授权为后台异步执行并显示加载进度提示，避免阻塞主线程界面（#121）；顶部「原厂安全备份」栏新增显示已备份的系统构建号（如 `24C101`）。\n- 新增菜鸟（`com.cainiao.cnwireless`）视频开屏广告缓存目录锁死规则（#120）。\n- 同步内置 `AppleFlow v1.0.5` 分流规则，兼容 `< 27.3` 与 `27.3+`。\n\n#### English\n- Fixed a `-[__NSArray0 addObject:]` crash when opening `MobileGestalt` on `iOS 27.3 / 27.3.1 / 27.4 beta` without a usable `App Group` container, replacing the crash with a pre-flight check and clear resigning instructions.\n- Moved initial `MobileGestalt` sandbox authorization off the main thread with an inline progress indicator (#121), and displayed the backed-up OS build number (e.g. `24C101`) in the Factory Backup row.\n- Added Cainiao (`com.cainiao.cnwireless`) video splash-ad cache blocking rule (#120).\n- Synced built-in `AppleFlow v1.0.5` routing rules across `< 27.3` and `27.3+`.\n\n### 构建校验 / Checksum\n- File: `Erosion_v1.0.13_Bilingual.ipa` (`7195573` bytes)\n- SHA-256: `015f6af2783d0b82c895d01058bff4332be1438d890722b4dce3f3871cf3d477`",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.13_Bilingual.ipa",
-          "size": 7195573,
+          "version": "1.0.17",
+          "date": "2026-12-24T04:32:20Z",
+          "localizedDescription": "## Erosion-CN v1.0.17 (Build 42)\n\n### 更新内容 / What's New\n\n#### 简体中文\n- 修了 `Hotd0gShim` 内层路径白名单仅放行 `Media` 与 `Containers`，导致普通自签环境下 `/var/mobile/Library/Preferences`（液态玻璃与帧率浮窗）及 `/var/mobile/Library/SpringBoard`（桌面布局快照）报 `path must be under /private/var/mobile/Media or /private/var/mobile/Containers` 无法写入的问题（[#124](https://github.com/Kianuni/Erosion-CN/issues/124)、[#128](https://github.com/Kianuni/Erosion-CN/issues/128)，感谢 [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) 补充运行日志截图）。\n- 修了在「开屏广告缓存精准锁死」中删除或从嗅探器添加自定义广告路径时触发全机应用容器重复扫描与发热的问题，改为内存就地移除与单路径增量刷新（[#127](https://github.com/Kianuni/Erosion-CN/issues/127)，感谢 [@iippwo](https://github.com/iippwo) 反馈）。\n\n#### English\n- Fixed an inner path whitelist in `Hotd0gShim` that only allowed `Media` and `Containers`, resolving the `path must be under /private/var/mobile/Media or /private/var/mobile/Containers` write failure in *Glass & Metal HUD* (`/var/mobile/Library/Preferences`) and *Home-Screen Icon Layout Snapshots* (`/var/mobile/Library/SpringBoard`) under standard sideload signatures ([#124](https://github.com/Kianuni/Erosion-CN/issues/124), [#128](https://github.com/Kianuni/Erosion-CN/issues/128), thanks to [@ljlljl0822-netizen](https://github.com/ljlljl0822-netizen) for the log screenshots).\n- Fixed unnecessary full-device container rescans when removing or adding custom splash-ad paths in *Splash Ad Blocker*, replacing them with in-memory removal and single-path incremental updates ([#127](https://github.com/Kianuni/Erosion-CN/issues/127), thanks to [@iippwo](https://github.com/iippwo)).\n\n---\n\n### 构建校验 / Build Verification\n- **IPA**: `Erosion_v1.0.17_Bilingual.ipa`\n- **Version**: `1.0.17` (`Build 42`)\n- **Size**: `7485332 bytes`\n- **SHA-256**: `4b5063fdab747a86911c9d936fb785b93568ef25e3459b1af9ebd7b8295a3d6b`",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.17_Bilingual.ipa",
+          "size": 7485332,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.13",
-      "versionDate": "2026-12-23T14:54:03Z",
-      "size": 7195573,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.13_Bilingual.ipa",
+      "version": "1.0.17",
+      "versionDate": "2026-12-24T04:32:20Z",
+      "size": 7485332,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Erosion-CN/Erosion_v1.0.17_Bilingual.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -423,18 +423,18 @@
       "tintColor": "#27282A",
       "versions": [
         {
-          "version": "4.9.0",
-          "date": "2026-12-16T23:25:27Z",
-          "localizedDescription": "# What's New in Mori 4.9.0\n\n### New Features & Enhancements\n\n* **File Sizes Before Download (#52)**: Quality buttons in the app and Quick Save show the file size when the server reports it.\n* **Facebook 1080p (#52)**: Available when the post offers it. SnapSave renders the file first, so it takes a little longer than 720p.\n* **TikTok Live Photos**: Photo posts save live photos as MP4, still slides as photos, and the sound as MP3.\n* **Reddit Galleries**: Photo galleries now download at original size.\n* **Private DNS Shortcut**: Settings → Network opens Android's network settings, where you can set Private DNS for the whole phone.\n* **Privacy Page**: [PRIVACY.md](https://github.com/coflyn/Mori/blob/main/PRIVACY.md) lists the third-party services Mori contacts.\n\n### UI & Design\n\n* **Classic Navigation Bar**: Brings back the bottom navbar and the 4.7.0 Home controls, with Paste inside the input and a full-width Analyze button. Turn it on in Settings → Look & feel.\n* **Liquid (Beta)**: A new glass style in Settings → Look & feel → Glassmorphism. With the Classic Navigation Bar on, hold the navbar to lift a water drop that follows your finger. On Android the glass edges bend what is behind them; iOS uses a plain blur.\n* **Translations**: Corrected typos, made Indonesian terms consistent, and added missing messages.\n\n### Bug Fixes & Scraper Repairs\n\n* **Reddit (#49)**: Posts are read from Reddit's own embed page, with every available resolution up to 1080p. RapidSave is now only a fallback.\n* **YouTube Server 2**: Working again after failing on every download.\n* **Compress PDF**: Shrinks only the images inside the file, so text stays selectable and links keep working. If the result would not be smaller, Mori tells you and saves nothing.\n* **Filenames**: Non-Latin and accented titles are kept, and parallel downloads with the same title no longer overwrite each other.\n* **History**: Auto-clear no longer deletes favorites. When storage is full, old download links are dropped before whole entries.\n* **Quick Save**: Uses the same folders as the app, accepts links followed by Chinese text, and respects Incognito Mode.\n* **Cancel**: Cancelling a batch or playlist no longer stops other downloads.\n* **Tools**: Compressed video and FPS results are kept when you switch to another app.\n* **Gallery**: No longer reports a file as deleted when it was not.\n\n### Performance & Reliability\n\n* **Long Downloads**: No longer stop after an hour with the screen off, and no longer crash at Android 15's background time limit.\n* **Parallel Downloads**: A finished Quick Save download no longer stops the notification of the others.\n* **Gallery**: Keeps more thumbnails between launches and scrolls without re-sorting the whole list.\n* **Request Timeout**: The setting now works on Android.\n\n### Security\n\n* Closed a share path that let another app run JavaScript inside Mori, and script injection through History thumbnails and Quick Save labels.\n* **Privacy Lock**: Fixed a bypass that let someone set a new PIN without knowing the old one. Five wrong PINs now start a timeout that doubles with each further mistake. The phone's PIN or pattern works as a fallback for fingerprint.\n\n### Removed\n\n* **Link Resolver**: It depended on third-party bypass services that kept breaking. Tools now has 11 items.\n* **DNS over HTTPS**: The setting never changed which DNS server requests used, and it sent the hostnames you opened to Google or Cloudflare. Use Private DNS instead.\n\n**Full Changelog**: https://github.com/coflyn/Mori/compare/v4.8.0...v4.9.0",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.9.0-iOS-Unsigned.ipa",
-          "size": 2293453,
+          "version": "4.10.0",
+          "date": "2026-12-24T01:37:13Z",
+          "localizedDescription": "# What's New in Mori 4.10.0\n\n### New Features & Enhancements\n\n* **Faster Large Downloads**: Files over 10 MB download over 3 connections at once on Android and iOS. After a dropped connection, only the missing bytes are requested again.\n* **Pause and Resume**: Pause a download, close the app, and continue later with one tap. The rest of a batch or playlist is kept too. The pause button appears when the server supports it.\n* **Quick Save**: The share overlay shows the title and thumbnail, lets you rename the file, and shows the progress of each download.\n* **History Cleanup**: \"Remove entries without files\" in edit mode clears entries that failed or whose files are gone. Favorites are kept.\n* **Proxy Links**: fxtwitter, vxtwitter, fixupx, fixvx, kkinstagram, uuinstagram and eeinstagram links open the media directly, with no server to choose.\n\n### UI & Design\n\n* **New Gallery**: The All tab shows photos and videos in two columns at their own proportions. The other tabs are lists with name, date and size. Files from History show up too, including older ones, so Android may ask for media access.\n* **New Download List**: Each row fills as the file downloads. Failed downloads stay until you close them.\n* **Page Swipes**: Swiping left or right changes pages only with the Classic Navigation Bar.\n* **Accessibility**: Controls work with a keyboard and screen readers, main buttons are larger, and you can pinch to zoom.\n\n### Bug Fixes & Scraper Repairs\n\n* **RedNote**: Share links work again.\n* **YouTube Server 2**: Working again through ytmp3.click. Formats are listed right away, and only the one you pick is converted.\n* **TikTok, Spotify, Douyin**: Fixed TikTok Server 1, Spotify Server 1, and Douyin video links.\n* **Skip Duplicate URL**: No longer skips the other tracks of a playlist, album or carousel.\n* **Cancel**: Stops a download at once.\n* **Quick Save**: Follows the app's theme, and opening the app no longer breaks a download that is still running.\n* **Save Folders**: On Android, custom folders always end up under `Download/Mori` when All Files access is off.\n\n### Performance & Reliability\n\n* **Gallery**: No longer redraws every card while you scroll.\n* **Crash Recovery**: Mori reloads its page when Android stops the WebView, where the whole app used to close.\n* **Force IPv4**: The setting now works on Android.\n\n### Privacy\n\n* Fonts ship with the app, so opening Mori no longer contacts Google Fonts.\n\n### Removed\n\n* **Bypass SSL**: The setting never had any effect, and a working version would have let others on the network read your downloads.\n\n### Known Issues\n\n* **TeraBox**: Downloads can fail because the service Mori uses now asks for a CAPTCHA.\n\n**CLI**: Mori CLI 1.5.0 is on npm. See the [CLI changelog](https://github.com/coflyn/Mori/blob/main/cli/CHANGELOG.md).\n\n**Full Changelog**: https://github.com/coflyn/Mori/compare/v4.9.0...v4.10.0",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.10.0-iOS-Unsigned.ipa",
+          "size": 2337623,
           "minOSVersion": "14.0"
         }
       ],
-      "version": "4.9.0",
-      "versionDate": "2026-12-16T23:25:27Z",
-      "size": 2293453,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.9.0-iOS-Unsigned.ipa",
+      "version": "4.10.0",
+      "versionDate": "2026-12-24T01:37:13Z",
+      "size": 2337623,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/Mori/Mori-v4.10.0-iOS-Unsigned.ipa",
       "minOSVersion": "14.0"
     },
     {
@@ -563,6 +563,28 @@
   ],
   "news": [
     {
+      "appID": "com.jbdotparty.Erosion",
+      "title": "Erosion-CN 1.0.17 · 24 Dec 2026",
+      "identifier": "Erosion-CN-release-v1.0.17",
+      "caption": "Erosion-CN 1.0.17 is available.",
+      "date": "2026-12-24T04:32:20Z",
+      "tintColor": "#D07030",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Erosion-CN/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.17"
+    },
+    {
+      "appID": "com.mori.downloader",
+      "title": "Mori 4.10.0 · 24 Dec 2026",
+      "identifier": "Mori-release-v4.10.0",
+      "caption": "Mori 4.10.0 is available.",
+      "date": "2026-12-24T01:37:13Z",
+      "tintColor": "#27282A",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Mori/images/news.png",
+      "notify": true,
+      "url": "https://github.com/coflyn/Mori/releases/tag/v4.10.0"
+    },
+    {
       "appID": "cz.kolbi.wqfiles",
       "title": "WQ Files 0.9.91 · 23 Dec 2026",
       "identifier": "WQ Files-release-v0.9.91",
@@ -572,17 +594,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/WQFiles/images/news.png",
       "notify": true,
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.91"
-    },
-    {
-      "appID": "com.jbdotparty.Erosion",
-      "title": "Erosion-CN 1.0.13 · 23 Dec 2026",
-      "identifier": "Erosion-CN-release-v1.0.13",
-      "caption": "Erosion-CN 1.0.13 is available.",
-      "date": "2026-12-23T14:54:03Z",
-      "tintColor": "#D07030",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Erosion-CN/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.13"
     },
     {
       "appID": "com.local.STV",
@@ -671,17 +682,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Qiongtu/images/news.png",
       "notify": true,
       "url": "https://github.com/iam567/qiongtu/releases/tag/v0.5"
-    },
-    {
-      "appID": "com.mori.downloader",
-      "title": "Mori 4.9.0 · 16 Dec 2026",
-      "identifier": "Mori-release-v4.9.0",
-      "caption": "Mori 4.9.0 is available.",
-      "date": "2026-12-16T23:25:27Z",
-      "tintColor": "#27282A",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/Mori/images/news.png",
-      "notify": true,
-      "url": "https://github.com/coflyn/Mori/releases/tag/v4.9.0"
     },
     {
       "appID": "com.liuliuya.PiliNative",
