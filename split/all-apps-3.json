@@ -9,6 +9,37 @@
   "sourceURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-3.json",
   "apps": [
     {
+      "name": "Pikapika",
+      "bundleIdentifier": "opensource.pikapika",
+      "developerName": "ComicSparks",
+      "subtitle": "Ad-free Bika manga client for iOS and other platforms",
+      "localizedDescription": "An easy-to-use, ad-free client for browsing Bika (哔咔) comics on Windows, macOS, Linux, Android, and iOS. It supports downloads, offline reading, and transferring downloads between devices.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/categories_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
+      ],
+      "tintColor": "#F080A0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.32",
+          "date": "2026-12-19T12:08:32Z",
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 图片超分, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコンの一番下にある入口をご確認ください。問題があれば、早めに Issue を作成してください。 / (최대 1시간 정도 지연될 수 있습니다. 발전한 적이 없다고 표시되면 잠시 후 새로고침해 보세요. 이후에는 자동 갱신됩니다.) 앱이 자동으로 열리지 않으면, 앱 내 번개 아이콘 섹션의 맨 아래에서 입구를 찾아주세요. 문제가 있으면 즉시 이슈를 등록해 주세요. / (Puede haber un retraso de hasta 1 hora. Si aparece que no has contribuido, actualiza después de un rato. Después, se renovará automáticamente.) Si la app no se abre automáticamente, busca la entrada al final de la sección del icono de rayo dentro de la app. Si tienes algún problema, abre un issue a tiempo. / (Il peut y avoir jusqu’à 1 heure de délai. Si l’application indique que vous n’avez pas contribué, actualisez après un moment. Ensuite, le renouvellement sera automatique.) Si l’application ne peut pas s’ouvrir automatiquement, veuillez chercher l’entrée tout en bas de la section de l’icône éclair dans l’application. En cas de problème, veuillez ouvrir une issue rapidement.\r\n- METHOD 3：[Play chat games / 通过聊天游戏 / チャットゲームで遊ぶ / 채팅 게임으로 즐기기 / Jugar a juegos de chat / Jouer à des jeux de chat](https://t.me/+7EyAiARvtENkMTU1)",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+          "size": 22241531,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "version": "1.8.32",
+      "versionDate": "2026-12-19T12:08:32Z",
+      "size": 22241531,
+      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+      "minOSVersion": "13.0"
+    },
+    {
       "name": "PiliNara",
       "bundleIdentifier": "com.example.pilinara",
       "developerName": "Starfallan",
@@ -93,18 +124,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.0.0",
-          "date": "2026-12-22T17:13:12Z",
-          "localizedDescription": "## 简体中文\n\n### 浏览体验的下一步\n\n- 全新导航结构，将插画、漫画、小说与画师整合至首页、榜单、动态、我的与搜索\n- 全站接入一镜到底缩放转场，支持左右边缘滑动与触顶下拉返回\n- 首页新增画师推荐，漫画与小说顶部新增「继续阅读」\n- 榜单支持按类型自定义显示项并拖拽排序\n- 动态整合关注新作与追更，顶部画师头像支持快速筛选\n- 收藏分为插画·漫画、小说与追更，支持本地标签筛选与排除，并可独立导入导出\n- 搜索页可直接切换作品类型，新增热搜标签与悬浮历史联想\n- 重整 AI 翻译设置，内置 20 个常见服务商，支持单独配置特定内容翻译\n- 统计页新增外置「显示特定内容」开关；原屏蔽评论功能暂时下线，后续重制回归\n\n### macOS 原生桌面端\n- 专为 macOS 26 原生重写，正式结束测试阶段\n- 支持瀑布流浏览、鼠标拖拽横滑、漫画气泡翻译与全屏看图\n- 新增桌面端小说阅读器，支持单栏、双栏、双语对照与自动翻译\n- 支持新窗口看图，两次点击侧边栏可回到对应首页\n\n## English\n\n### The Next Step in Browsing\n\n- Redesigned navigation uniting Illustrations, Manga, Novels, and Artists across Home, Rankings, Feed, Me, and Search\n- Added smooth zoom transitions across the app with edge-swipe and pull-down dismissal\n- Added Recommended Artists in Home and Continue Reading shelves for Manga and Novels\n- Added per-category Ranking customization with drag-to-reorder\n- Unified Feed across followed works and Watchlist with quick filtering via the top artist bar\n- Reorganized Bookmarks into Illustrations·Manga, Novels, and Watchlist with local tag filtering, exclusion, and standalone import/export\n- Added inline media-type switching, trending tags, and floating history/suggestions in Search\n- Streamlined AI translation settings with 20 built-in providers and optional separate routing for restricted content\n- Added a direct \"Show Restricted Content\" switch in Stats; legacy comment blocking is temporarily retired for a future redesign\n\n### macOS Native Desktop App\n- Rebuilt natively for macOS 26 as a full desktop release\n- Supports waterfall browsing, mouse drag-scrolling, comic bubble translation, and fullscreen viewing\n- Added a desktop novel reader with single-column, two-column, bilingual, and auto-translation modes\n- Supports opening artworks in new windows and double-clicking sidebar tabs to return home",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.0/PixAP-iOS.ipa",
-          "size": 18336024,
+          "version": "3.0.1",
+          "date": "2026-12-24T15:45:38Z",
+          "localizedDescription": "## 简体中文\n\n- 节日氛围：新增有趣的节日装饰，您可在节庆时打开。\n- 小说翻译：升级批量段落翻译，新增双语长段自动切分选项。\n- 评论屏蔽：支持按发言者和关键词屏蔽评论。\n- macOS：重构三模式小说阅读器，新增无边全屏看图。\n- 修复多处页面转场、榜单排序与界面细节问题。\n\n## English\n\n- Holiday Atmosphere: Added fun seasonal decorations you can enable during holidays.\n- Novel Translation: Upgraded batch paragraph translation with an auto-split option for long bilingual paragraphs.\n- Comment Blocking: Added blocking by author and keyword.\n- macOS: Rebuilt the three-mode novel reader and added borderless fullscreen viewing.\n- Fixed navigation transitions, ranking reorder, and UI issues.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
+          "size": 29896885,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.0.0",
-      "versionDate": "2026-12-22T17:13:12Z",
-      "size": 18336024,
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.0/PixAP-iOS.ipa",
+      "version": "3.0.1",
+      "versionDate": "2026-12-24T15:45:38Z",
+      "size": 29896885,
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -462,18 +493,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "4.5.0",
-          "date": "2026-12-15T21:48:57Z",
-          "localizedDescription": "## What's new in 4.5.0\n\n### New\n\n- Added Escape Scan to check apps and tweaks for sandbox escape code, manually or before signing\n- Added review for flagged apps in batches and auto sign, without stopping the queue\n- Added an Escape Scan allow list that matches files by contents, so same-named fakes are still caught\n- Added protection against the hotd0g sandbox escape\n- Added Replace Existing Tweaks to swap tweaks from an earlier sign\n- Added Keep Recent Downloads\n- Added Menu Items to hide optional long-press actions\n- Added install history with redownload, share and certificate details\n- Added Updates First sorting to the Library\n- Added search to Activity Logs\n\n### Improvements\n\n- Improved Block Sandbox Escape against stolen tokens, hard links, clones and inode lookups\n- Improved in-app notifications with a cleaner look and a countdown ring\n\n### Fixes\n\n- Fixed re-signing adding a second copy of the sandbox escape guard and file picker fix\n- Fixed the download overlay title wrapping onto two lines\n- Fixed Activity Logs closing right after opening\n- Fixed LocalDevVPN auto-connect on newer versions\n- Fixed LocalDevVPN opening Feather instead of RyukSign\n- Fixed a freeze when deleting other versions after a batch install\n- Fixed a double spinner when signing and Show Logs not opening\n\n\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.4.0...v4.5.0\n\n<sub>Built 2026-12-15 from [`f6f94b5`](https://github.com/faroukbmiled/RyukSign/commit/f6f94b5b80af0bb6c1d8effcd0144235e2185296)</sub>",
-          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
-          "size": 22798634,
+          "version": "4.8.0",
+          "date": "2026-12-24T22:45:37Z",
+          "localizedDescription": "## What's new in 4.8.0\n\n### New\n\n- Added a Files tab to browse, edit, zip and extract, with a hex editor, based on work by @shajon-dev in [#45](https://github.com/faroukbmiled/RyukSign/pull/45) (enable in Settings › Tab Bar)\n- Added a Downloads tab with live progress, search and history (enable in Settings › Tab Bar)\n- Added a built-in VPN for IDevice installs, for certificates with VPN support\n- Added IDevice installs without a VPN over Wi-Fi or Personal Hotspot (iOS 17.4 and later)\n- Added Use Server on Mobile Data, so IDevice installs work away from Wi-Fi\n- Added widgets for your certificate, updates, downloads and VPN, plus Home Screen shortcuts and a Control Center switch (iOS 18 and later)\n- Added signing and installing progress to the Live Activity and Dynamic Island\n- Added Offload to free an app's space and keep it in your Library\n- Added favorite apps, hidden apps, source groups and a grid layout to Sources\n- Added room for six tabs, a Floating Tab, and options to hide tab names or shrink the bar while scrolling\n- Added Remove Extensions to sign without widgets, share sheets, notifications or Watch apps\n- Added Make a Separate Copy to install an app next to the original\n- Added using icons from other apps in your Library while signing\n- Added importing apps packed in a zip, and zstd compressed .deb tweaks\n- Added the full app menu to Updates, and choosing a source from the app page\n- Added a Confirmations page to choose what asks first\n- Added switches for background notifications, and NEW tags on new settings\n- Added a new app icon with more versions, and a teal theme color\n\n### Improvements\n\n- Redesigned Web Manager for phones and computers, with signing, installing, files and repositories\n- Redesigned the download button, Live Activity and Dynamic Island, with size and Off options\n- Redesigned Tweaks with folder tiles and clear injection status\n- Redesigned RyukSign updates with step by step progress and Cancel\n- Redesigned in-app notifications with color, shape, size and icon options\n- Improved Update All and auto sign to install in the background, and ask again if you missed the install prompt\n- Improved auto sign to keep apps flagged by Escape Scan for review instead of failing them\n- Improved Escape Scan to flag far fewer normal apps and catch more hidden tricks, including blobswap\n- Improved Block Sandbox Escape against blobswap, hotd0g and worse_query\n- Improved IDevice installs with smoother progress and less memory use, without freezing on large apps\n- Improved Web Manager security, and it now pauses when unused\n- Improved Sources with a slimmer header, an option to keep Updates on top, and tapping the tab to scroll up\n- Improved speed with large sources, large Storage folders and while downloads run\n- Improved Installation settings to only show what your setup needs\n- Improved replaced app icons on newer iPhones and iPad Pro\n- Improved failed downloads to show what the server answered\n\n### Fixes\n\n- Fixed crashes when turning a tab back on, after signing or importing, and during long downloads\n- Fixed apps signed with Block Sandbox Escape crashing at launch on older iOS versions\n- Fixed Fully Local installs failing on some iOS 16 devices, and Semi Local dropping plus signs from app names\n- Fixed very large apps failing to import after 5 minutes\n- Fixed paused downloads resuming on their own, and Import from URL keeping the last address\n- Fixed Merge Entitlements giving extensions the main app's identifier\n- Fixed Escape Scan flagging stock apps that mention the container manager, thanks to @gavinnolan in [#47](https://github.com/faroukbmiled/RyukSign/pull/47)\n- Fixed archives being able to write outside their folder\n- Fixed Web Manager showing the wrong address on some networks and on Personal Hotspot\n- Fixed Settings closing when a tab is turned on or off\n- Fixed the search bar jumping in Sources, and Library search showing the import screen when nothing matches\n\n\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.5.0...v4.8.0\n\n<sub>Built 2026-12-24 from [`f81c5e1`](https://github.com/faroukbmiled/RyukSign/commit/f81c5e16f7ec25295fa486f74ceb58804fe3793d)</sub>",
+          "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
+          "size": 55602180,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "4.5.0",
-      "versionDate": "2026-12-15T21:48:57Z",
-      "size": 22798634,
-      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.5.0/RyukSign.ipa",
+      "version": "4.8.0",
+      "versionDate": "2026-12-24T22:45:37Z",
+      "size": 55602180,
+      "downloadURL": "https://github.com/faroukbmiled/RyukSign/releases/download/v4.8.0/RyukSign.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -1341,19 +1372,19 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.1.27",
-          "buildVersion": "42",
-          "date": "2026-12-24T04:54:57Z",
-          "localizedDescription": "小浣熊阅读 0.1.27（构建 42），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复「文件」中部分 `.legadobackup` 备份变灰无法选择的问题。选错文件时提示重新选择，合并前仍需校验和预览。\n- 自动备份可选 WebDAV 或 iCloud Drive 文件夹。支持在备份和恢复时分别选择是否带上阅读排版、页眉页脚、配色和自定义背景；修复 iCloud 未下载占位文件被遗漏或覆盖单本进度、自动文件夹无法更换，以及日间外观恢复到夜间设备残留夜间状态的问题。\n- 修复回翻跨章时闪出章首、快速连续跨章翻页偶发错位及预览正文重新断行的问题。连续翻页最高加速到两倍，停顿或换方向后恢复常速。\n- 书架「更多」新增「显示未读章节数」，适用于宫格、列表和紧凑列表，并修复部分书籍章节数未回填及跨源同名书加入无提示的问题。\n- 修复听书暂停后切换段落导致休眠定时冻结、插图小说误判漫画模式、目录变更后划线丢失、有声书未跳过独立字幕章节，以及书源 Cookie 持久化、规则回退与模板解析、本地书容器路径恢复、RSS / TXT 目录规则、深链导入和 iOS 15 输入框/菜单兼容等问题。\n\n换机时可在备份和恢复页面分别勾选阅读外观。含外观的备份需要使用 0.1.27 或更高版本恢复。要通过 iCloud Drive 同步，请在各设备选择同一个 iCloud Drive 私人文件夹。选择「我的 iPhone」或「我的 iPad」只会保存在本机。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成核心与模拟器回归，尚未验证真机安装和 iCloud 多设备同步。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
-          "size": 32342148,
+          "version": "0.1.28",
+          "buildVersion": "43",
+          "date": "2026-12-25T06:28:01Z",
+          "localizedDescription": "小浣熊阅读 0.1.28（构建 43），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 新增 AI 一键净化与正文改写：在「我的 → 其他设置 → AI 助手设置」可配置 OpenAI、DeepSeek、SiliconFlow、OpenRouter、Ollama 或自定义兼容接口（API Key 存于系统钥匙串）。阅读页支持对当前章或选段自动生成替换正则（经本地实时试跑与高删减比例校验后再保存），以及按段流式润色、纠错或去乱码改写；改写结果支持逐段勾选应用并保留原文备份，随时可一键恢复原文。\n- 新增本地 CBZ / ZIP 漫画包导入：基于按需流式读取压缩包内图片，无需整包解压，自动过滤系统隐藏文件并按自然序整理多级子目录章节，支持解析 `ComicInfo.xml` 元数据、自动提取封面缩略图、离线 LRU 缓存与本机书库备份。批量选择多个漫画包时支持逐本导入或合并为单本多卷漫画，同时支持从其他应用分享导入。\n- 新增内置 MCP 服务与扩展局域网 Web API：在「我的 → 其他设置 → MCP 与局域网服务」一键启动本地 HTTP 服务，提供标准 MCP Streamable HTTP 端点（`POST /mcp`，开放书架、目录、正文、笔记、统计、全文搜索、书源管理与调试等工具和资源）、Legado 兼容 Web API 与扩展 REST API，以及零外部依赖的浏览器端传书/调试工作台。默认仅开启只读权限，写操作需显式授权并受 Bearer Token 保护，内置实时审计日志。\n\n使用 AI 净化与改写需自行配置接口与密钥，相关正文片段仅在主动触发时发送至所配置的接口。开启局域网 MCP 与 Web 服务时系统会请求本地网络权限，仅在局域网内按需启用；如需允许写操作请在设置页手动授权并妥善保管访问令牌。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 906 项核心与模型测试及 iOS 15 模拟器构建回归，尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.28/legado-ios-v0.1.28-build43-unsigned.ipa",
+          "size": 33189162,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.1.27",
-      "versionDate": "2026-12-24T04:54:57Z",
-      "size": 32342148,
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.27/legado-ios-v0.1.27-build42-unsigned.ipa",
+      "version": "0.1.28",
+      "versionDate": "2026-12-25T06:28:01Z",
+      "size": 33189162,
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.28/legado-ios-v0.1.28-build43-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
