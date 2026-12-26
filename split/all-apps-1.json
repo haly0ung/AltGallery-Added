@@ -173,19 +173,19 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3",
-          "buildVersion": "20",
-          "date": "2026-12-15T00:13:32Z",
-          "localizedDescription": "### What's new\r\n- **Profiles**: keep several Androids on one device, each with its own apps, accounts, files and snapshots. Home's Snapshots row is now Profiles. A choice applies at the next start, so Andarium asks to be closed and reopened. Home Screen icons, Shortcuts and Search open apps only in the profile they belong to.\r\n- **Display**: Resolution, Screen area and 120 Hz now sit together under Display on Home (120 Hz moves out of Performance and shows on a ProMotion iPhone or iPad only for resolutions that support it).\r\n- **Performance**: apps open up to 20% faster than in 1.2. With JIT, apps open up to 51% faster than in 1.2, and 32-bit apps run up to 91% faster.\r\n- **Security patch**: Android's security patch level is now November 1, 2026 (1.2: October 1, 2026).\r\n- **Clipboard**: send text you copy on this device to Android's clipboard with one tap.\r\n- **Port forwarding**: reach a server running in Android from this device, or from other devices if you allow it, under Settings > Developer > Port forwarding. Up to 16 TCP or UDP forwards per profile; no Local Network permission is needed.\r\n- **Text to speech**: Android can now speak with this device's voices. Choose \"iOS voices\" in Android's text-to-speech settings (it is not chosen automatically); languages this device has no voice for fall back to Android's built-in engine (eSpeak NG).\r\n- **Apple Pencil**: on iPad, Apple Pencil works in Android as a stylus, with touch, hover, pressure, tilt, squeeze as the barrel button and double tap as the eraser.\r\n- **Spanish (Spain)**: Andarium is now also in Spanish.\r\n- **Screen readers**: Andarium follows the screen reader Android used last, not only TalkBack, and Settings switches it on and off.\r\n- **Text messages**: \"Send text message…\" accepts sender names that use the GSM 7-bit alphabet, up to 11 characters (some symbols, such as €, count as two).\r\n- **JIT** (builds with JIT only): Stats shows whether Android runs on JIT. If you turned JIT on and it is not ready, Andarium asks before it starts without JIT.\r\n- Fixes and improvements:\r\n  - Fixed apps and files added just before iOS closed Andarium sometimes being lost; Android now saves changes within about two seconds, and installs and imports wait for the save to finish\r\n  - Sound no longer restarts after a short stall\r\n  - With JIT: if StikDebug disconnects while JIT is being prepared, Andarium no longer gets stuck, and you can turn JIT on again from Home without relaunching\r\n  - A start that fails for lack of the Increased Memory Limit capability now says so, and \"How to fix\" is its main button\r\n  - Setting up a virtual machine no longer overwrites a folder that already holds virtual machine data; Andarium offers Repair or Erase Virtual Machine instead\r\n\r\nThanks to @jodansi90 for the Spanish translation and to @sahib453 for the first work on switching between Android profiles.\r\n\r\n### Sideloading\r\nSee [Andarium's official site](https://kernarium.com/andarium/#install) for the AltStore or SideStore source, install steps and requirements. If you install by hand, the IPA is attached below.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-arm64-4k-20261213-k61867r2-android-arm64.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-mainline6.18-4k-20261214-los24-r39.tar.gz**: the accepted Android system release.\r\n- **lineage24-mainline6.18-4k-20261214-los24-r39-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261214-los24-r39 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261214-los24-r39-aot`.",
-          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
-          "size": 1274099672,
+          "version": "1.4",
+          "buildVersion": "27",
+          "date": "2026-12-25T17:17:42Z",
+          "localizedDescription": "### What's new\r\n- **Face ID and Touch ID**: unlock Android and sign in to apps. Turn it on under Security on Home. After the next start, set a PIN and add a fingerprint in Android's settings.\r\n- **Clipboard**: Android and this device can share copied text in both directions. Turn it on under Capabilities on Home, where you can also see how to allow pasting without iOS asking each time.\r\n- **Device discovery**: Android apps can find printers, speakers and other devices on your local network. Turn it on under Capabilities on Home.\r\n- **Performance**: apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\r\n- **Screen readers**: with VoiceOver on, the side keys move to the bottom of the screen (except on a folding iPhone), and you can turn on Android's screen reader from VoiceOver's Actions.\r\n- **New languages**: Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese.\r\n- Fixes and improvements:\r\n  - Android's security patch level is now December 1, 2026\r\n  - New Android profiles use this device's language and text-to-speech voices by default\r\n  - On iPhone, notices, Stats and the icons on the side keys rotate with Android\r\n  - Settings is available from the side keys in Recovery\r\n  - ADB over network can start with Android\r\n  - Fixed crashes in some 32-bit apps that show web pages\r\n  - Fixed Android sometimes having no sound\r\n  - Fewer freezes while another app prepares its graphics\r\n\r\nThanks to @H644b for the first work on the Recovery controls, to @johanntan for the first work on reaching the side keys with VoiceOver, to @reece4277 for making ADB over network start with Android and for fixing a freeze with StikDebug, and to @Tux1996 for work on Android's network.\r\n\r\n### Sideloading\r\nSee [Andarium's official site](https://kernarium.com/andarium/#install) for the AltStore or SideStore source, install steps and requirements. If you install by hand, the IPA is attached below.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-arm64-4k-20261223-kcrc3-android-arm64.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-mainline6.18-4k-20261224-los24-r44.tar.gz**: the accepted Android system release.\r\n- **lineage24-mainline6.18-4k-20261224-los24-r44-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261224-los24-r44 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261224-los24-r44-aot`.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+          "size": 1288224509,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "1.3",
-      "versionDate": "2026-12-15T00:13:32Z",
-      "size": 1274099672,
-      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
+      "version": "1.4",
+      "versionDate": "2026-12-25T17:17:42Z",
+      "size": 1288224509,
+      "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -325,18 +325,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "5.0",
-          "date": "2026-12-24T19:08:28Z",
-          "localizedDescription": "Antunes 5.0 正式发布。本次更新围绕「更好逛的歌手页、更顺手的播放器、更省心的离线体验」展开：歌手页支持透明艺术字标题与完整作品浏览，底部常用功能新增液态按钮与播放器快捷切换；网易云、QQ 音乐自建歌单排序支持云端同步，Android 离线歌曲迁移至公共 `Music/Antunes/` 目录。同时带来动态封面默认启用、悬浮搜索、下载回退与缓存清理、防重复跳转及 iOS 播放页布局等多项体验优化。\n\n## 新增功能\n\n### 双端\n\n1. **歌手页艺术字标题**：歌手详情页自动加载并长期缓存透明艺术字 Logo，无图时自动回落为文字标题。\n2. **歌手页分栏与更多歌曲**：新增「热门歌曲 / 专辑」分段切换，支持「查看全部 / 加载更多」加载完整的热门歌曲与专辑列表。\n3. **底部「液态按钮」开关**：在「设置 → 底部常用功能管理」顶部新增「液态按钮」（默认开启），关闭后切回同尺寸的扁平化圆形背景。\n4. **播放页快捷入口**：播放页「更多」菜单新增「底部常用功能」与「Apple Music 播放器」快捷切换。\n5. **歌单排序云端同步**：网易云音乐、QQ 音乐自建歌单调整歌曲顺序后，自动同步至官方服务器。\n6. **搜索自动弹出键盘开关**：通用设置新增「点击搜索自动弹出键盘」（默认关闭）。\n\n### Android\n\n7. **下载文件存入系统音乐目录**：离线下载歌曲保存至系统公共目录 `Music/Antunes/`，可在文件管理器中直接查看；旧版本已下载歌曲自动迁移。\n\n## 优化与修复\n\n### 双端\n\n1. **默认开启「动态封面」**：新安装与升级用户默认启用动态封面，仍可在设置中随时关闭。\n2. **详情页悬浮搜索优化**：歌单、歌手、专辑页右上角搜索条改为悬浮于列表上层，弹出过渡更顺滑，不再推动或滚动歌单。\n3. **下载与存储优化**：下载失败时自动回退至自定义音源；转存离线下载成功后自动清理对应在线缓存，避免占用双倍存储空间。\n4. **防重复跳转**：优化歌单、专辑、歌手页点击逻辑，防止连点时重复进入同一页面。\n5. **多平台歌手内容补全**：提升 QQ 音乐、波点、酷狗、汽水等平台歌手页的热门歌曲与专辑加载完整度。\n\n### iOS\n\n1. **默认播放页布局优化**：封面尺寸对齐 Apple Music 播放器比例，等距排布封面、三行歌词与进度条；暂停缩放封面时歌词保持静止；优化动态封面下载进度条显示位置。\n2. **默认开启「系统播放器歌词」**：默认在锁屏与控制中心同步显示歌词。\n3. **修复歌单页顶部闪烁**：修复开启歌单内搜索时，顶部「搜索歌单内歌曲」与歌单名重叠闪烁的问题。\n4. **修复自定义音源下载异常**：解决部分自定义音源歌曲无法正常下载的问题。\n\n### Android\n\n1. **优化离线音频格式识别**：完善 FLAC 等无损音质文件的格式校验与显示。\n2. **优化渐变歌单页底部留白**：播放曲目时自动增加底部留白，避免末尾歌曲被播放栏遮挡。\n\n## 安装包\n\n- **Android**：`Antunes-5.0.apk`（Android 10 及以上，versionCode 50）\n- **iOS**：`Antunes-5.0.ipa`（iOS 16 及以上，build 67，ad-hoc 侧载签名，按需重新签名）\n\nSHA-256 校验值：\n\n```text\ndd503dc4ca88ed43b6ad2ea9a4d6e296485991c69a2d74a65166df9a8d31c13b  Antunes-5.0.apk\n6841da7255c70282a6552f6425f3cf23348d8712aba4186d8c2aa47f97db92dd  Antunes-5.0.ipa\n```",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.0/Antunes-5.0.ipa",
-          "size": 12961940,
+          "version": "5.2",
+          "date": "2026-12-25T15:50:19Z",
+          "localizedDescription": "# Antunes 5.2\n\nAntunes 5.2 是一次面向双端听感、续航与稳定性的累计升级。本版带来全新的副歌定位，补齐 1–10 首提前预加载、仅 Wi‑Fi 与 iOS 强制 120Hz，同时把多歌手跳转、电台收藏、锁屏续播、歌词来源隔离、Apple Music 风格细节和 Android 9 兼容打磨到位。\n\n以下更新内容按相对 5.0 的累计升级整理。\n\n## 新增功能\n\n### 双端（iOS & Android）\n\n1. **提前预加载与「仅 Wi‑Fi」**：「设置 → 通用」新增提前预加载（1–10 首，默认 1 首），2–10 首时自动缓存后续曲目并在 24 小时未播后清理；新增「仅 Wi‑Fi」（默认开启，移动流量下回落为 1 首）。\n2. **进度条副歌定位**：「设置 → 播放器与歌单风格」新增副歌定位（关 / 定位点 / 区域，默认定位点），全平台自动匹配，覆盖条形与环形进度条；点击吸附并震动反馈，拖动精确定位。\n\n### iOS 端\n\n1. **强制 120Hz**：「设置 → 通用」新增开关（默认关闭），前台锁定高刷新率，退后台与锁屏时自动暂停。\n\n## 优化与修复\n\n### 双端（iOS & Android）\n\n1. 长按「查看歌手」支持区分多歌手，与播放器内保持一致，可拆分并跳转到对应歌手。\n2. 电台左键改为「收藏」，替换原删除键，支持多账号收藏列表。\n3. 修复关闭「平台主题色」后的控件对比度问题：解决深色模式开关融底及按钮白底白字。\n4. 修复「点击搜索自动弹出键盘」的误触发：仅在主动搜索或切换至搜索页时弹出。\n5. 修复锁屏长时在线播放无法切歌：强化网络保活、断链重试与播放状态恢复。\n6. 修复单曲歌词来源隔离：默认保持自动，单曲切换按「平台 + 曲目」独立生效。\n7. 优化网易云手机验证码登录：改用加密通道，补全版本参数与回退机制。\n8. 优化 Apple Music 风格视觉与歌词按钮：更新双气泡翻译与三线正弦波音质图标；两套播放器的翻译 / 注音按钮移至进度条上方，随歌词对齐对称排布，操控栏收缩与横屏时自动隐藏。\n9. 优化开关翻译 / 注音时的歌词锚定：保持当前播放句位置不动，上下歌词自然让位。\n\n### iOS 端\n\n1. 优化 iOS 16.x 系统上的自建玻璃圆角：账号卡片、「我的音乐」与歌单整合为统一的 24pt 连续大圆角。\n2. 修复「播放来源」设置行异常换行：改用原生单行布局，避免空间充足时折行。\n\n### Android 端\n\n1. 适配 Android 9（含车机）安装与下载：最低支持降至 API 28，并启用 v1+v2 双签名，补充离线下载兼容方案。\n2. 修复 Android 9 启动白屏：替换高版本原生接口，补齐旧版 WebView 模块头与 JS 兼容垫片。\n3. 修复自建玻璃底栏切页闪烁：改用真实 DOM 退场动画替代 View Transition，消除切页模糊闪烁。\n\n## 安装包\n\n- **Android**：`Antunes-5.2.apk`，versionCode 52，支持 Android 9 及以上。\n- **iOS**：`Antunes-5.2.ipa`，版本 5.2（69），支持 iOS 16 及以上，arm64，ad-hoc 侧载签名。\n\n```text\nAntunes-5.2.apk\nSHA-256: e2faa3d14bf93c3cb3612d970dfbc2d8128e2e928d117a9dbf8f1e3bd81ad804\n\nAntunes-5.2.ipa\nSHA-256: 25b2bdbb25ca571cb7616d7d593987247d76d21b0b0bfee620ce04e78cce9c02\n```",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.2/Antunes-5.2.ipa",
+          "size": 13104387,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "5.0",
-      "versionDate": "2026-12-24T19:08:28Z",
-      "size": 12961940,
-      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.0/Antunes-5.0.ipa",
+      "version": "5.2",
+      "versionDate": "2026-12-25T15:50:19Z",
+      "size": 13104387,
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.2/Antunes-5.2.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -388,18 +388,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "3.3.1",
-          "date": "2026-12-24T08:52:22Z",
-          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e70bd4df-6535-41e5-96d2-13f3b6cef110\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/972dcc4f-c51b-49ba-a971-be2110e05f2e\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-          "size": 70117452,
+          "version": "3.3.2",
+          "date": "2026-12-25T17:39:02Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：修改一些内容\r\n\r\n```\r\n<img width=\"382\" height=\"728\" alt=\"image\" src=\"https://github.com/user-attachments/assets/eaf27ff3-bed3-4ba6-a253-744bfa00250c\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+          "size": 70257601,
           "minOSVersion": "16.4"
         }
       ],
-      "version": "3.3.1",
-      "versionDate": "2026-12-24T08:52:22Z",
-      "size": 70117452,
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
+      "version": "3.3.2",
+      "versionDate": "2026-12-25T17:39:02Z",
+      "size": 70257601,
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
       "minOSVersion": "16.4"
     },
     {
@@ -571,18 +571,18 @@
       "versions": [
         {
           "version": "1.3.4",
-          "buildVersion": "1",
-          "date": "2026-12-22T14:19:33Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.4+1 · 一键三连、推荐反馈与播放手势 ⛵**\n\n本次汇总自 1.3.4+0 以来的更新。普通视频和精选新增一键三连与「不感兴趣」，播放器支持自定义双击动作。精选预加载、桌面标签切换和消息未读提醒也有改进。\n\n**✨ 视频互动与推荐**\n\n- **一键三连** 在普通视频和精选中，长按点赞按钮或点赞快捷键（默认 `Q`），等进度环走完即可提交点赞、投币和收藏。提前松开可以取消，也可在「更多 → 一键三连」中确认操作。若只完成其中几项，会提示尚未完成的项目。\n- **不感兴趣** 在普通视频、精选和上下滑播放中，可从「更多 → 不感兴趣」选择反馈原因。精选和上下滑会在反馈成功后移除当前视频，优先播放下一条。普通视频详情会继续播放，可在同一菜单中撤销本次反馈。\n- **楼中楼排序** 从评论区打开回复详情时默认按「最热」显示，可在详情内切换到「最新」。主评论区保留自己的排序。\n\n**🎬 播放与手势**\n\n- **双击画面可自定义** 在「设置 → 播放界面与手势 → 画面控件」或「播放器设置 → 播放」中，可选择「播放／暂停」或「切换全屏」。Windows、macOS 和 Linux 默认切换全屏，Android 和 iOS 默认播放／暂停。鼠标、触屏和触控笔共用该设置。双击设为播放／暂停时，单击画面负责显示或隐藏控件。\n- **精选预加载换线** 相邻视频因网络错误打不开首选线路时，有可用备线便尝试一次。备线预加载成功且播放设置仍匹配时，滑到该视频可直接接续已经准备好的画面。\n- **精选菜单与移动端全屏** 打开精选互动栏的「更多」菜单时，已显示的播放控件会保持可见。移动端全屏倍速提示会避开刘海和系统状态栏，显示控件时排在顶部控件下方。\n\n**💬 消息与桌面标签**\n\n- **助手会话与未读提醒** 私信列表现在显示创作助手、社区中心等助手会话，并支持查看消息。仅使用 Web 登录凭据时，私信列表和助手菜单也会按消息类型显示未读红点或数字。\n- **桌面标签切换** 开启鼠标双击关闭标签后，第一次点击就能切到该页，双击仍可关闭标签。\n\n完整更新范围：[v1.3.4+0 → v1.3.4+1](https://github.com/CKopoer/BiliSail/compare/v1.3.4%2B0...623a830c6431ffec4f0975f117ee402a044cc69a)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：623a830c6431ffec4f0975f117ee402a044cc69a\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/51073535488) 中所列的来源构建产物。\n- BiliSail-1.3.4+1-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+1-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B1/BiliSail-1.3.4%2B1-ios-arm64-unsigned.ipa",
-          "size": 49021933,
+          "buildVersion": "2",
+          "date": "2026-12-25T13:40:45Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.4+2 · 移动端小窗、快速收藏与动态抽奖 ⛵**\n\n本次汇总自 1.3.4+1 以来的更新。Android 和 iOS 支持在哔帆内边看边逛，可在应用内小窗与系统画中画之间选择。视频收藏、播放器截图、动态抽奖和图片浏览也有改进。\n\n**🎬 播放、小窗与截图**\n\n- **应用内小窗** 点播放器的小窗按钮可返回浏览页继续播放。小窗支持拖动吸边、双指缩放、播放／暂停和点播进度调整，点还原可回到原播放页，点关闭会暂停当前内容。\n- **小窗方式可选** 在「设置 → 播放与进度 → 小窗播放方式」中选择「应用内小窗」或「应用外小窗」。Android 默认使用系统画中画，iOS 默认使用应用内小窗。应用内模式可开启「返回时自动小窗」，在播放中返回浏览页时自动收起，默认关闭。\n- **iOS 系统画中画** 兼容设备和片源可用系统画中画跨应用观看。当前片源无法使用系统画中画时（例如独立 HDR／杜比视界输出），可选择本次改用应用内小窗，跨应用显示及系统控件仍待真机验证。\n- **播放器截图** 新增 Android 解码直出和 Media3 SDR 截图，Android 14 及以上的 Media3 还支持明确标记为 PQ 或 HLG 的视频。支持的 media_kit HDR／杜比视界画面也可截图，保存为 SDR JPEG。\n\n**✨ 视频互动与动态**\n\n- **快速收藏** 普通视频和精选可点按「收藏」直接加入默认收藏夹，成功后可点提示中的「修改」调整所属收藏夹。长按「收藏」或点按「已收藏」可直接打开选择框。可在「设置 → 播放界面与手势 → 快速收藏」切换，Android 手机、平板和 iOS 默认开启。[反馈 #265](https://github.com/CKopoer/BiliSail/issues/265)\n- **点赞、投币与一键三连** 更新互动请求的登录授权选择。有当前账号的有效 App 授权时优先使用 App 通道，仅有 Web 凭据时继续使用 Web。收藏也使用同样的选择规则，部分操作被拒绝时会显示对应的错误提示和业务码。\n- **动态抽奖** 点击动态正文的抽奖链接或预约、充电卡片中的奖品，可在应用内查看哔哩哔哩官方页面上的参与条件、奖品及开奖结果。原动态允许转发时，可从普通抽奖窗口打开「转发原动态」编辑框。\n\n**🖼️ 图片与列表布局**\n\n- **双击缩放图片** 在图片查看器双击可围绕点击位置放大，再双击可平滑恢复适应窗口的比例。触屏和鼠标均支持。\n- **窄屏视频双列** 修正首页、搜索等页面的列数计算。在实际宽度能容纳两张卡片时保留双列，改善窄屏或调大标题字号后过早变成单列的问题。\n\n**🛠️ 构建**\n\n- **Windows 打包** 同步 MSYS2 与下载封装组件的构建工具链。\n\n完整更新范围：[v1.3.4+1 → v1.3.4+2](https://github.com/CKopoer/BiliSail/compare/v1.3.4%2B1...17dbd266a4afe558c0435932dd063a0c249dd883)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：17dbd266a4afe558c0435932dd063a0c249dd883\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/51793307208) 中所列的来源构建产物。\n- BiliSail-1.3.4+2-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+2-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B2/BiliSail-1.3.4%2B2-ios-arm64-unsigned.ipa",
+          "size": 49083695,
           "minOSVersion": "15.0"
         }
       ],
       "version": "1.3.4",
-      "versionDate": "2026-12-22T14:19:33Z",
-      "size": 49021933,
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B1/BiliSail-1.3.4%2B1-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-25T13:40:45Z",
+      "size": 49083695,
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B2/BiliSail-1.3.4%2B2-ios-arm64-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -1498,18 +1498,18 @@
       "versions": [
         {
           "version": "1.7.5",
-          "buildVersion": "474",
-          "date": "2026-12-25T11:50:52Z",
-          "localizedDescription": "iGhostVT 1.7.5-474 keeps a key you meant for something else from answering a question on the Mac, and carries out ⌘W and the other shortcuts every time on an iPad with a keyboard; it connects to devices on any 1.7 release.\n\n- When a program in one terminal window asked for the clipboard while you typed in another, its window came to the front and took the keyboard, and the Return you were typing pressed Allow. The question now waits until its window is in front, and no key answers it in its first half second.\n- With a question open, ⌘Q did nothing in 1.7.5-470. It quits the app again, and also while a list of devices or the MCP server's page is open in Settings.\n- A program that had asked to read the clipboard waited for good when the app quit or its window closed. It is told no now.\n- On a Mac, Escape closes the tab overview.\n- In Settings on a Mac, Return did nothing when you were asked whether to forget a device. It forgets the device now.\n- What you typed right after answering a question was lost. It now reaches the terminal.\n- The first letters typed after switching to a tab that was still connecting, as just after the app opens, were lost. They are sent once it is connected.\n- On an iPad with a hardware keyboard, ⌘W and other shortcuts sometimes did nothing once the key bar had been put away. They work every time now.\n- On an iPad with a hardware keyboard, what you typed while Settings or a question was open, or just coming up, could go to the terminal behind it, and Return ran it. It stays out of the terminal now.\n- ⌘W closed the whole window while Settings or the tab overview was open on an iPad. It closes only the page on top now.\n- With more tabs than fit, the sidebar opened at the top of the list. It opens at the current tab now.\n- After Open All, some previews in the tab overview were blank. Each shows what is in its terminal now.\n- On an iPad, the buttons at the left of the top bar could sit a few points further in or out from one launch to the next. They stay in one place now.\n- On an iPhone or iPad whose login shell is a plain `sh`, the prompt read `\\h:\\w \\u$`. Automatic now starts zsh there, or bash without it. To keep `sh`, choose it in Settings ▸ Advanced, or pass `--shell /bin/sh` to `ighostvt-cli new`.\n- The first launch on an iPhone or iPad opens with a short welcome, where iGhostVT also lets you choose the shell. After updating you see it once, and your tabs are below it.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.5-474-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.5-474.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-474/GhostRemote-1.7.5-474.ipa",
-          "size": 7137097,
+          "buildVersion": "475",
+          "date": "2026-12-25T19:43:02Z",
+          "localizedDescription": "iGhostVT 1.7.5-475 loads its background service in the way iOS 27.3 asks for, keeps the tab overview readable with any theme, and can duplicate a tab; it connects to devices on any 1.7 release.\n\n- From iOS 27.3, launchd refuses to load a background service for a program without a new entitlement, and the `launchctl` of today's bootstraps does not have it. The iPhone and iPad packages now load `ighostvtd` through icli 1.2.0, which does. Irisin and other package managers install it along with iGhostVT; if you install the `.deb` by hand, install `com.icli.icli` 1.2.0 or later first.\n- After an update typed into iGhostVT's own terminal on an iPhone or iPad, the terminal could stay unavailable when the update had to replace the background service. The new service is loaded now. The update still loses its terminal at that point, so run `sudo dpkg --configure -a` in a new tab to finish it.\n- The tab overview and the sidebar can be read with a dark theme in light mode, and with a light theme in dark mode.\n- A tab restored but not opened since the launch looked empty in the tab overview. Its last screen can be seen now.\n- A tab's menu has Duplicate Tab: a new tab beside it, in the same directory.\n- On an unfolded iPhone Duo, the last row on the first page of the welcome was cut off. All four rows fit now.\n- Ghost Remote's Settings no longer list the privacy policy. The last page of its welcome still links to it.\n\nThe package scripts were run on virtual iPhones: RootHide on iOS 26.4, 27.0.1 and 27.3, and rootless on iOS 26.4 and 27.3.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.5-475-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.5-475.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
+          "size": 7140067,
           "minOSVersion": "15.0"
         }
       ],
       "version": "1.7.5",
-      "versionDate": "2026-12-25T11:50:52Z",
-      "size": 7137097,
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-474/GhostRemote-1.7.5-474.ipa",
+      "versionDate": "2026-12-25T19:43:02Z",
+      "size": 7140067,
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
       "minOSVersion": "15.0"
     }
   ],

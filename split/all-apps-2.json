@@ -1142,15 +1142,15 @@
         {
           "version": "2.1.6",
           "date": "2026-12-25T09:51:54Z",
-          "localizedDescription": "MoviePilot **2.1.6** 同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 三端客户端。\n\n### 本版本核心亮点\n\n- **修复 STRM 蓝光原盘播放问题**，解决部分影片只播放片头、时长异常或无法拖动的问题。三端会按正片播放列表读取章节和跨片段进度。远程蓝光 ISO 需支持分段读取且未加密，Android 需使用 arm64 设备。\n- **简化播放设置**，Android 统一使用 MPV，鸿蒙统一使用 IJK。播放视频、音乐和语音时无需选择内核，视频仍可调整软硬解码、画质、音轨和字幕。\n- **新增媒体收藏**，可以在详情页收藏影片，回到发现页从「我的收藏」继续浏览。发现页优先展示已绑定媒体服务器的内容。\n- **优化浏览体验**，三端底部导航栏随页面滚动收起和恢复。iOS 补齐最新入库列表的未看标记，鸿蒙改进了媒体库统计和音乐播放入口。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.1.6` | `MoviePilot-2.1.6-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.1.6` | `MoviePilot-2.1.6-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Android（推荐）** | `2.1.6` | `MoviePilot-2.1.6-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.6` | `MoviePilot-2.1.6-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.6` | `MoviePilot-2.1.6-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `52`（Android 版本代码 `2010652`，HarmonyOS 版本代码 `2010652`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[2bb8aaed7cc36b8d3a50e256a36216eaab1529e8](https://github.com/jxxghp/MoviePilot-App/commit/2bb8aaed7cc36b8d3a50e256a36216eaab1529e8)。",
+          "localizedDescription": "MoviePilot **2.1.6** 同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 三端客户端。\n\n### 本版本核心亮点\n\n- **修复 STRM 蓝光原盘播放问题**，解决部分影片只播放片头、时长异常或无法拖动的问题。三端会按正片播放列表读取章节和跨片段进度。远程蓝光 ISO 需支持分段读取且未加密，Android 需使用 arm64 设备。\n- **简化播放设置**，Android 统一使用 MPV，鸿蒙统一使用 IJK。播放视频、音乐和语音时无需选择内核，视频仍可调整软硬解码、画质、音轨和字幕。\n- **新增媒体收藏**，在详情页收藏影片后，可从发现页「我的收藏」查看全部并翻页。修复了多台媒体服务器条目混淆、取消收藏后条目重新出现和 iOS 列表漏页的问题。\n- **优化发现页和底部导航**，优先展示已绑定媒体服务器的内容。修正 iOS 继续观看进度和底栏手动展开后的收起行为，改进鸿蒙的媒体库统计、音乐播放入口和观看标记刷新。\n- **改善连续播放**，修复 Android 和鸿蒙长时间播放 HLS 视频可能中断的问题，鸿蒙自动切换线路后会继续匹配弹幕。\n- **修复站点编辑和助手会话问题**，三端可以编辑部分选项留空的站点。Android 和鸿蒙查看只读助手会话时会提示新建对话。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.1.6` | `MoviePilot-2.1.6-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.1.6` | `MoviePilot-2.1.6-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Android（推荐）** | `2.1.6` | `MoviePilot-2.1.6-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.1.6` | `MoviePilot-2.1.6-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.1.6` | `MoviePilot-2.1.6-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `52`（Android 版本代码 `2010652`，HarmonyOS 版本代码 `2010652`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[9ab991c2c651bd78088f13e944737212068b2d6a](https://github.com/jxxghp/MoviePilot-App/commit/9ab991c2c651bd78088f13e944737212068b2d6a)。",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
-          "size": 31145590,
+          "size": 31195254,
           "minOSVersion": "17.0"
         }
       ],
       "version": "2.1.6",
       "versionDate": "2026-12-25T09:51:54Z",
-      "size": 31145590,
+      "size": 31195254,
       "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.1.6/MoviePilot-2.1.6-ios-legacy-unsigned.ipa",
       "minOSVersion": "17.0"
     },
@@ -1230,18 +1230,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.4.17",
-          "date": "2026-12-25T09:44:09Z",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.17-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.17-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 独立本机解析真实 T3 JAR 全面修复与离线观影升级** 大幅改进「本机 T3 DEX 引擎」：改为插件自带库子优先加载、内置 `Gson` 并在正式包保留 `catvod`/`okhttp3`/`okio`/`gson`/`zxing` 符号，支持图片/文本伪装头剥离、宽松 `;md5;` 解析、`okhttp/3.15` UA、MyTV 代理与后台续载，新增仅回环 `/proxy` 服务支持 `proxy://` 与 `proxyLocal`，伴侣断开 5 秒内自动切本机并展示真实失败原因（实测肥猫、PG 等非加壳主流源可独立跑通播放链路，#1542）。同步补齐手机端影视跳过片头片尾、离线剧集续播/看完标记/剧名补齐，以及横屏切集保持横屏（#1542）。\n- **MP2 电视直播软解、红果离线弹幕与抖音/YouTube/插件市场修复** 新增纯 Kotlin MPEG Layer II（`mp2`）音频软解器，修复缺少系统 MP2 解码器的设备直播无声（#1535）。红果短剧离线下载同步保存弹幕，本地播放照常显示（#1536）。修复 Android 手机断开客厅伴侣后抖音评论回复验证窗显示已登录却不自动关闭的问题，支持附带同步签名头并提供「本机重新登录」自动重载（#1520）。修复 TV 端单视频解码降画质泄漏到后续视频（#1546）与 YouTube 评论总数带单位解析偏小的问题（#758）。Android / iOS 同步支持桌面端配置的自定义插件市场源（`pluginMarketURLs`，#1552）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.17-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
-          "size": 18383348,
+          "version": "0.4.18",
+          "date": "2026-12-25T16:29:46Z",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.18-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.18-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 与电视播放修复** 修复旧版 WebView 的电视刷抖音约一分钟后闪退（#1565），以及 MStar 老电视（Android 6 及更早）播放各类视频都像幻灯片的问题（#1559）。4K 卡顿时先降到 2K，不再直接掉到 1080P，也不再因为偶尔一次解码出错就放弃 1080P（#1546）。修复部分设备自动播放下一条时停住不动的问题（#1558）。\n- **知乎与 YouTube** 手机上看知乎回答，可以左右滑动切换到同一问题的其他回答（#1571）；知乎新增「主页」，可查看自己的赞同、收藏和回答（#1569）。修复带 5.1 声道的 YouTube 视频无法播放。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.18-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.18/mydouyin-ios-0.4.18-unsigned.ipa",
+          "size": 18365630,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.4.17",
-      "versionDate": "2026-12-25T09:44:09Z",
-      "size": 18383348,
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
+      "version": "0.4.18",
+      "versionDate": "2026-12-25T16:29:46Z",
+      "size": 18365630,
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.18/mydouyin-ios-0.4.18-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -1375,18 +1375,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.1.0",
-          "date": "2026-12-13T16:22:29Z",
-          "localizedDescription": "* Introducing Open Screen Sharing for Windows\n* Improve iPhone Duo support\n* Add an on-screen trackpad in portrait mode on iPhone and iPad\n* Allow customizing shortcut and modifier key mappings between Mac and PC\n* Redesign the full-screen toolbar on macOS\n* Add an option to follow device orientation on Android phones\n* Fixes and improvements",
-          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
-          "size": 12223656,
+          "version": "1.1.1",
+          "date": "2026-12-26T03:46:00Z",
+          "localizedDescription": "* Make laptop mode optional\n* Fixes and improvements",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+          "size": 12191235,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.1.0",
-      "versionDate": "2026-12-13T16:22:29Z",
-      "size": 12223656,
-      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.0/OpenScreenSharing.ipa",
+      "version": "1.1.1",
+      "versionDate": "2026-12-26T03:46:00Z",
+      "size": 12191235,
+      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
       "minOSVersion": "15.0"
     },
     {
