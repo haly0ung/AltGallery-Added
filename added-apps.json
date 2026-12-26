@@ -226,18 +226,18 @@
       "tintColor": "#C96442",
       "versions": [
         {
-          "version": "0.18.2",
-          "date": "2026-12-24T18:46:48Z",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- 五端统一新版排行榜，支持区分市场与站点榜单、按作品、女优、分类或卖家类型浏览，支持行内筛选项、显隐已屏蔽内容及按分区配置详情和搜索站点。\n- Windows 新增音声后台播放迷你控制栏和收藏更新列表，可在书库查看新章节并直接打开或加入下载队列；Android、Apple、Windows、Linux 和 Web 进一步统一站内与聚合搜索联想，尊重无痕模式与排除站点设置。\n- Linux 新增离线安装内置标签词包、列表与网格目录切换，以及指定章节和读到此处标记已读的入口。\n\n### 改进\n\n- 优化长章节下载、封面缓存、标签词包查找、屏蔽规则匹配和流式备份的速度与内存占用，减少后台备份与高频刷新的卡顿。\n- 改善多端大字号、窄屏与主题对比度体验：Android 统一阅读器纸张与状态栏明暗对比并完整显示长标题和酒馆多会话信息；Windows 优化短窗与窄窗书架、下载行和操作栏布局；Linux 改善深浅主题对比度与全屏自动隐藏控制栏；Web 优化漫画翻页条、酒馆短屏布局、选文浮栏和字幕时间轴可读性。\n- Web 漫画导出改为逐页流式生成，导出前可预览页数与体积上限并支持调整每卷页数，超限时可直接重选分卷重试。\n- Apple 优化多窗口书库刷新、同站下载额度复用、省流模式封面缓存与音声目录字幕索引。\n\n### 修复\n\n- 修复 Android 漫画末页返回详情时阅读位置回退、进度保存失败无提示、移出最近任务后失败下载持续占用唤醒锁，以及音声暂停后仍轮询的问题。\n- 修复 Windows 历史记录打开本地漫画和酒馆会话失败、切换标签时后台播放自动切集抢占当前页面、文章内视频无法播放或续播、酒馆离页丢草稿，以及窗口关闭准备失败导致标签页空白的问题。\n- 修复 Linux 从首页进入详情缺失章节与下载入口、反复进出长会话导致内存持续增长、横封导致宽屏书架退化为单列、撤销操作误报成功，以及网页视频线路无法打开和快照绕过屏蔽规则的问题。\n- 修复 Web 竖屏虚拟手柄遮挡游戏画面与离屏仍持续刷新、日漫模式页码反排、工具栏收起后压住下一章按钮、播放进度触发整库重复拉取，以及直播录制清单体积膨胀与无详情短视频无法播放的问题。\n- 修复删除下载任务最后一个未完成章节后状态仍停留在失败或暂停，以及按章删除后已下载体积累计不准确的问题。\n\n## English\n\n### New\n\n- Unified rankings across all five platforms with separate market and site boards, work, actress, genre and seller views, inline filter options, a toggle for blocked items, and per-category detail and search site preferences.\n- Windows adds a background audio mini player bar and a favorites updates view to open or queue newly discovered chapters. Search suggestions across Android, Apple, Windows, Linux and Web now cover both site and aggregate search while respecting incognito mode and excluded sites.\n- Linux adds offline installation for bundled tag packs, list and grid directory switching, and actions to mark specific chapters or chapters up to the current position as read.\n\n### Improvements\n\n- Improved performance and memory usage for long-chapter downloads, cover caching, tag dictionary lookups, block rule matching and streaming backups, reducing stalls during background backups and frequent refreshes.\n- Improved large-font, narrow-screen and theme contrast across platforms: Android aligns paper and status bar contrast while preserving long titles and session details; Windows refines compact shelf, download row and toolbar layouts; Linux improves theme contrast and auto-hiding fullscreen controls; Web improves comic pager layout, compact chat screens, text selection bars and subtitle timelines.\n- Web comic PDF export now streams pages incrementally, previews page counts and volume limits before exporting, and lets you adjust pages per volume and retry directly when a volume limit is exceeded.\n- Apple improves multi-window library updates, per-site download slot reuse, data-saving cover caching and voice directory subtitle indexing.\n\n### Fixes\n\n- Fixed Android issues where returning from the last comic page reverted reading progress, failed progress saves showed no prompt, failed downloads kept holding a wake lock after swiping the app away, and paused audio kept polling.\n- Fixed Windows issues with opening local comics and tavern sessions from history, background playback auto-advancing into another tab, article videos failing to play or resume, lost tavern drafts on exit, and blank tabs when shutdown preparation failed.\n- Fixed Linux issues where opening details from home cards hid chapters and downloads, reopening long tavern sessions leaked memory, landscape covers collapsed wide shelves to one column, failed undo actions still reported success, web video streams failed to open, and cached snapshots bypassed block rules.\n- Fixed Web issues where portrait virtual controls covered the game screen and kept refreshing offscreen, manga page numbers reversed order, hidden toolbars blocked the next-chapter button, playback progress triggered full library reloads, live recording manifests grew excessively, and short videos without a detail method failed to play.\n- Fixed download tasks staying stuck in a failed or paused state after removing the last incomplete chapter, and inaccurate downloaded size totals after deleting individual chapters.",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
-          "size": 21253773,
+          "version": "0.18.4",
+          "date": "2026-12-26T21:14:34Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 站点列表和搜索结果会显示当前页码。点按页码即可跳到指定页，加载下一页时仍能看到正在浏览的页码。\n- 站点自动验证时会显示当前步骤，方便区分人机验证、站点确认和重新加载。\n\n### 改进\n\n- 从作品列表打开详情或返回列表时，已加载的封面可以直接复用。清理缓存空间时会优先保留近期看过的封面。\n- 向后跳页时可从已加载的位置继续，减少重复等待。Android 和 Web 还可以直接定位到已加载的页面。\n\n### 修复\n\n- 修复 Android 站点列表、书库和历史记录有时无法完全回到顶部的问题。\n\n### 插件更新\n\n- PixiBB 0.0.12 加快了推荐列表的首次加载和翻页速度。\n\n## English\n\n### New\n\n- Android now shows the current page in site listings and search results. Tap the page number to jump to another page. The number stays visible while the next page loads.\n- Automatic site verification now shows which step is in progress, including human verification, site confirmation and reloading content.\n\n### Improvements\n\n- Lists and detail pages reuse loaded covers when you open a work or return to the list. Recently viewed covers get priority when the cache fills up.\n- Forward jumps can resume from the last loaded page. Android and Web can also jump directly to pages already on screen or in the loaded list.\n\n### Fixes\n\n- Fixed an issue on Android where scrolling back to the top could stop short in site listings, the library and history.\n\n### Plugin updates\n\n- PixiBB 0.0.12 speeds up the first page of recommendations and subsequent pages.",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
+          "size": 21482863,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.18.2",
-      "versionDate": "2026-12-24T18:46:48Z",
-      "size": 21253773,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
+      "version": "0.18.4",
+      "versionDate": "2026-12-26T21:14:34Z",
+      "size": 21482863,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -250,18 +250,18 @@
       "tintColor": "#60CDFF",
       "versions": [
         {
-          "version": "3.9.3",
-          "date": "2026-12-23T01:06:10Z",
-          "localizedDescription": "# HGhubX v3.9.3\n\n标准版可以在「选集」里直接换季，切集时也能看到当前分集的标题。\n\n## 新增与优化\n1. **在选集面板换季（#730）**：打开「选集」，横向滑动季列表即可切换。各季分别记录观看进度。末集播完后，如果能确定紧接着的下一季，会出现「播放下一季」按钮，由你决定是否继续。\n2. **手动关联续作（#730）**：优先按视频源提供的系列编号识别。同名剧或没有明确季号的作品，可点选集面板的链条图标，在「管理关联」里搜索同一来源的作品，确认或解除关联。关联只保存在本机。\n3. **分集标题（#728）**：切集时，播放页和系统媒体控件跟随当前分集更新标题。视频源没有提供有效集名时保留作品名。\n4. **专题筛选与作者排序（#725、#726）**：专题详情可按连载、完结筛选；视频源提供排序选项时，在列表上方切换。作者主页不再同时显示两套排序菜单。\n\n## 修复\n1. **iOS 深色模式（#729）**：修复切换视频源时当前源名称与选中背景混在一起，以及深色背景上状态栏时间和图标看不清的问题。\n\n## 安装与兼容提示\n- Windows 可选安装包或便携包，Linux 可选 deb 或 rpm，macOS 请按 Apple 芯片或 Intel 芯片选择 dmg。\n- Android 请按设备架构选择签名 APK（`versionCode=3009003`），同签名覆盖升级可保留本机数据。iOS 的 IPA、HarmonyOS 的 HAP 需自行签名安装。\n- Android TV 请使用独立的 `tv-v3.9.3` 安装包。选季范围取决于当前视频源提供的系列信息及搜索结果。\n\n## 致谢\n- 感谢 @makisekurisu-jp 改进作者主页排序和专题详情筛选。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.9.3_ios.ipa",
-          "size": 8208212,
+          "version": "3.10.0",
+          "date": "2026-12-26T16:25:26Z",
+          "localizedDescription": "# HGhubX v3.10.0\n\n本版围绕视觉重塑、播放体验升级与流畅度优化全面更新：带来全新影院曜石配色与晶透液态玻璃界面、分类页跨频道焦点轮播、播放定时关闭、最高 5× 倍速记忆、直播 HTTP-FLV 支持以及多项启动与滑动性能优化；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 `tv-v3.10.0`）。\n\n## 新增与优化\n1. **全新影院曜石视觉与液态玻璃界面（#739、#740、#741、#743、#746）**：重塑经典风格配色、海报卡片比例、详情背景与自适应选集；Android 默认采用经典视觉，移动端底栏支持晶透液态玻璃质感与向下滚动自动折叠收纳，桌面端同步优化侧栏与播放控件层次。\n2. **分类页跨频道焦点轮播与去重整理（#743、#757）**：分类页顶部新增立体卡片轮播，按多频道轮询混排焦点推荐；自动去除快捷入口与频道列表中的重复分类项。\n3. **「我的」页继续观看横栏与设置聚类重组（#741、#745）**：在「我的」页新增横向滑动「继续观看」卡片栏；将「设置」页入口移入个人页并按功能分组展示，常见操作一步直达。\n4. **视频源站点图标缓存与快切默认分组（#747、#749）**：自动缓存并展示视频源站点图标，辨识更直观；打开「切换视频源」时默认定位到当前使用源所在分组并自动居中，无需每次从「全部」重新翻找。\n5. **跨平台定时关闭（#744）**：在「设置 → 播放」与播放页「更多」菜单新增定时关闭，支持「播完当前集」、15～90 分钟预设、1～480 分钟自定义与运行中延长 15 分钟，到点自动暂停播放。\n6. **最高 5× 倍速与固定倍速记忆（#737）**：倍速上限扩展至 5×，支持跨集、跨片记住固定播放倍速。\n7. **直播 HTTP-FLV 流式播放支持（#758）**：支持声明直播 FLV 能力的视频源直接流式播放，覆盖常见视频与音频编码，无整包缓冲超时问题。\n8. **跟随系统粗体文字（#738）**：支持在界面中响应系统粗体文字偏好。\n9. **启动、切页与后台缓存性能优化（#751、#753、#754、#755）**：精简启动阶段重复读写并提前预加载核心状态，合并底栏滚动折叠与分类书架重绘，限制非活跃视频源包内存占用并并行读取站点图标。\n\n## 修复\n1. **移动端横向滑动与底栏边界手势（#748、#752、#756）**：修复「继续观看」横栏与多源聚合搜索结果横滑时误触切换标签页或底层列表的问题；修复移动端底栏左右拖出屏幕边界的问题，恢复设置页玻璃质感与页面切换动效。\n2. **不支持 HEVC 设备的播放选流回退（#750）**：选择高画质流前先探测当前设备解码能力，避免不支持 HEVC 的设备直接选入黑屏流。\n3. **播放 Cookie 作用域隔离（#742）**：将视频源返回的媒体 Cookie 严格限定在对应媒体会话内，避免跨会话串用。\n4. **纯文本分集标题与图文详情调用（#734、#736）**：兼容非纯数字的分集标题展示并更新对应标签文案；修复部分图文源打开详情时未调用图文接口的问题。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包（支持覆盖升级保留数据）与便携包 `HGhubX_3.10.0_x64_portable.zip`；Linux 按发行版选择 `HGhubX_3.10.0_amd64.deb` 或 `HGhubX_3.10.0_x86_64.rpm`。\n- macOS 按芯片架构选择 `HGhubX_3.10.0_arm64.dmg`（Apple 芯片）或 `HGhubX_3.10.0_x86_64.dmg`（Intel 芯片）。\n- Android 按处理器架构选择签名 APK（`versionCode=3010000`），同签名覆盖安装可保留本机视频源、收藏与观看记录；iOS 的 IPA 与 HarmonyOS 的 HAP 需自行签名安装。\n- Android TV 请使用独立的 `tv-v3.10.0` 安装包，不与标准版混装。\n\n## 致谢\n- 感谢代码贡献者 @makisekurisu-jp 贡献纯文本分集标题兼容与图文详情接口修复（#734、#736）。\n\n## 验证\n- 主干代码已通过 [CI #51966197061](https://github.com/zxsos/HGhubX/actions/runs/51966197061)、[TV CI #51966197052](https://github.com/zxsos/HGhubX/actions/runs/51966197052) 与 [Publish i18n Packs #51966197042](https://github.com/zxsos/HGhubX/actions/runs/51966197042)。\n- 发布前已完成本地版本字段同步、i18n 词典、文档链接、壳净度、体积预算与 Apple 工作流核验；各平台正式安装包体积控制与签名构建由 `v3.10.0` Release workflow 执行。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.10.0_ios.ipa",
+          "size": 8290643,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.9.3",
-      "versionDate": "2026-12-23T01:06:10Z",
-      "size": 8208212,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.9.3_ios.ipa",
+      "version": "3.10.0",
+      "versionDate": "2026-12-26T16:25:26Z",
+      "size": 8290643,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HGhubX/HGhubX_3.10.0_ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -563,6 +563,28 @@
   ],
   "news": [
     {
+      "appID": "com.hentaipark.hentaiPark",
+      "title": "HentaiPark 0.18.4 · 26 Dec 2026",
+      "identifier": "HentaiPark-release-v0.18.4",
+      "caption": "HentaiPark 0.18.4 is available.",
+      "date": "2026-12-26T21:14:34Z",
+      "tintColor": "#C96442",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
+      "notify": true,
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.4"
+    },
+    {
+      "appID": "com.hghubx.app",
+      "title": "HGhubX 3.10.0 · 26 Dec 2026",
+      "identifier": "HGhubX-release-v3.10.0",
+      "caption": "HGhubX 3.10.0 is available.",
+      "date": "2026-12-26T16:25:26Z",
+      "tintColor": "#60CDFF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.10.0"
+    },
+    {
       "appID": "com.pxx917144686.App",
       "title": "APP 3.3.4 · 26 Dec 2026",
       "identifier": "APP-release-3.3.4",
@@ -607,17 +629,6 @@
       "url": "https://github.com/81199000/GuoDuo/releases/tag/v2.2"
     },
     {
-      "appID": "com.hentaipark.hentaiPark",
-      "title": "HentaiPark 0.18.2 · 24 Dec 2026",
-      "identifier": "HentaiPark-release-v0.18.2",
-      "caption": "HentaiPark 0.18.2 is available.",
-      "date": "2026-12-24T18:46:48Z",
-      "tintColor": "#C96442",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
-      "notify": true,
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.2"
-    },
-    {
       "appID": "com.jbdotparty.Erosion",
       "title": "Erosion-CN 1.0.19 · 24 Dec 2026",
       "identifier": "Erosion-CN-release-v1.0.19",
@@ -649,17 +660,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/iDuanJu/images/news.png",
       "notify": true,
       "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.38-release"
-    },
-    {
-      "appID": "com.hghubx.app",
-      "title": "HGhubX 3.9.3 · 23 Dec 2026",
-      "identifier": "HGhubX-release-v3.9.3",
-      "caption": "HGhubX 3.9.3 is available.",
-      "date": "2026-12-23T01:06:10Z",
-      "tintColor": "#60CDFF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.9.3"
     },
     {
       "appID": "com.javdb6.com",
