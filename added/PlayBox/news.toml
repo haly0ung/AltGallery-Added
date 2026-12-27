@@ -1,0 +1,6 @@
+# render_news.py config: python3 tools/render_news.py --out added/PlayBox
+# Colors left unset are auto-derived: tint from config.toml, background as
+# a light shade of the icon's dominant color.
+
+name = "PlayBox"
+tagline = "多源浏览\n与视频播放"
