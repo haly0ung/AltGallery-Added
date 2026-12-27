@@ -9,6 +9,35 @@
   "sourceURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-3.json",
   "apps": [
     {
+      "name": "Photos Backup",
+      "bundleIdentifier": "com.g8row.photosbackup",
+      "developerName": "g8row",
+      "subtitle": "On-device Google Photos backup",
+      "localizedDescription": "An experimental, fully on-device iPhone app for backing up selected photos, videos, and albums to Google Photos.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PhotosBackup/images/activity.webp"
+      ],
+      "tintColor": "#2080F0",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-11-27T13:11:42Z",
+          "localizedDescription": "### What's new\n\n- **Backup filters & limits (#14, #23, #32):**\n  - **Media Types** (`Settings → Backup`): choose **Photos & Videos**, **Photos Only**, or **Videos Only** across selected albums and picked folders.\n  - **Only Back Up After Date** (`Settings → Backup`): back up only items created on or after a chosen date/time, with a quick **Set to Now** button.\n  - **Only While Charging**, **Minimum Battery**, and **Daily Upload Limit** (500 MB–10 GB/day, counting only bytes actually uploaded — duplicates already in Google Photos don't count — and resuming automatically the next day).\n- **Edited photo originals (#33):** Opt-in **Back Up Edited Photo Originals** toggle under `Settings → Backup` to upload the unedited original alongside the edited version (and backfill originals for edited photos already backed up).\n- **Export / Import Backup History (#34):** Save or restore a privacy-safe JSON archive of backed-up item records and Google album links under `Settings → Support → Storage` (no credentials or media), so reinstalling or switching signing certificates doesn't require re-checking your whole library.\n- **Background backup improvements (#47):**\n  - Added `BGAppRefreshTask` scheduling alongside `BGProcessingTask` for more frequent background discovery.\n  - Decoupled background `URLSession` transfer handoff (up to 8 concurrent transfers with a 512 MB staging budget while keeping local export/hashing at 2).\n  - Moved PhotoKit library change scans off the main thread so background expiry and UI turns stay responsive.\n  - Opt-in **Wake on Location Change** (`Settings → Background`, requires Always location permission) to wake and discover new photos when travelling or arriving home; coordinates are ignored.\n\n### Install\n- SideStore / AltStore / Feather source: `https://g8row.github.io/PhotosBackup/apps.json`\n- Or download `PhotosBackup.ipa` (built by GitHub Actions from this tag, verified by `PhotosBackup.ipa.sha256`) once the release workflow finishes attaching it.",
+          "downloadURL": "https://github.com/g8row/PhotosBackup/releases/download/0.4.1/PhotosBackup.ipa",
+          "size": 2973509,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "0.4.1",
+      "versionDate": "2026-11-27T13:11:42Z",
+      "size": 2973509,
+      "downloadURL": "https://github.com/g8row/PhotosBackup/releases/download/0.4.1/PhotosBackup.ipa",
+      "minOSVersion": "15.0"
+    },
+    {
       "name": "Pikapika",
       "bundleIdentifier": "opensource.pikapika",
       "developerName": "ComicSparks",
@@ -90,18 +119,18 @@
       "versions": [
         {
           "version": "2.2.2",
-          "buildVersion": "5717",
-          "date": "2026-12-26T10:43:06Z",
-          "localizedDescription": "支持离线听音频\r\n支持只缓存视频音频\r\n支持自动刷新账号 Token\r\n合集列表支持缓存所有分 P\r\n媒体通知添加切换上/下一个按钮\r\n支持极验v4登录验证 #3766 by @a2722 \r\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\r\n其他\r\n\r\n修复 bug\r\n修复 #3611 #3675\r\n修复视频 CDN 链接\r\n修复 #3608 by @milk2715093695\r\n修复 HTTP/2 #3712 by @wulian-blink\r\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\r\n修复 macOS 窗口问题 #3672 by @milk2715093695",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-          "size": 25152372,
+          "buildVersion": "5726",
+          "date": "2026-12-27T13:25:45Z",
+          "localizedDescription": "修复 #3796 #3824\r\n修复 #3801 by @prolet1966\r\n修复 #3792 by @ShionjiArt\r\n修复 #3773 by @xiaquwan1001\r\n\r\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "size": 25155285,
           "minOSVersion": "14.0"
         }
       ],
       "version": "2.2.2",
-      "versionDate": "2026-12-26T10:43:06Z",
-      "size": 25152372,
-      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+      "versionDate": "2026-12-27T13:25:45Z",
+      "size": 25155285,
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
       "minOSVersion": "14.0"
     },
     {
@@ -124,18 +153,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.0.2",
-          "date": "2026-12-25T17:39:00Z",
-          "localizedDescription": "## 简体中文\n\n- 订阅清单：支持自由组合标签与作者创建订阅清单，在动态页随时切换；支持多条件筛选、屏蔽词与预览，macOS 支持固定到侧边栏（#12）。\n- 智能过滤：屏蔽设置新增垃圾内容与攻击性评论过滤，并可选配 AI 过滤引擎；支持查看最近 100 条过滤记录与一键清空。\n- 历史与备份：完整备份新增订阅清单，支持插画与小说浏览历史合并导入导出。\n- 问题修复：修复部分 Pixivision 文章图片无法加载，优化 macOS 订阅列表流畅度与封面比例，精简冗余设置项。\n\n## English\n\n- Subscription Lists: Combine favorite tags and creators into custom lists accessible right in the Feed tab, with filters, blocked keywords, preview, and macOS sidebar pinning (#12).\n- Smart Filtering: Added spam work/comment filtering and offensive comment filtering in Shield Settings, with an optional AI filter engine, a recent-100 filtered log, and one-tap clear.\n- Backup & History: Included Subscription Lists in full backups and unified illustration/novel browsing history import & export.\n- Fixes & Polish: Fixed Pixivision article images failing to load on seasonal-effect pages, improved macOS feed smoothness and cover aspect ratios, and cleaned up outdated settings.",
-          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.2/PixAP-iOS.ipa",
-          "size": 31478586,
+          "version": "3.0.3",
+          "date": "2026-12-27T13:09:17Z",
+          "localizedDescription": "## 简体中文\n\n- 移动端：大图「分享」改回单点直达，评论区可点头像进画师主页，订阅清单支持拖拽排序，清空历史增加确认。\n- 原生 macOS：新增快捷键导航、卡片右键菜单与 `⌘+点击` 新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。\n- 修复与优化：修复双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。\n\n## English\n\n- iOS & iPadOS: Single-tap Share in the image viewer, tap comment avatars to open creator profiles, drag-to-reorder Subscription Lists, and history clear confirmation.\n- Native macOS: Added keyboard shortcuts, `⌘+Click` new windows & context menus, full-window/sleep App Lock, and one-click offline translation download.\n- Fixes & Polish: Improved multi-provider AI translation isolation, novel reader progress & ruby text rendering, widget mute sync, and overall stability.",
+          "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
+          "size": 31751580,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.0.2",
-      "versionDate": "2026-12-25T17:39:00Z",
-      "size": 31478586,
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.2/PixAP-iOS.ipa",
+      "version": "3.0.3",
+      "versionDate": "2026-12-27T13:09:17Z",
+      "size": 31751580,
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
       "minOSVersion": "26.0"
     },
     {
