@@ -1,0 +1,50 @@
+# altgen config for the FilzaJailed27 AltStore source.
+# Run: uvx altgen -c config.toml
+#
+# NOTE: this app lives in added/ (not apps/) — small-source-only.
+# Only the added-apps workflow regenerates and merges it into added-apps.json.
+# NOTE: the release IPA is SIGNED (embedded.mobileprovision and
+# _CodeSignature present, author certificate) — re-sign with your own
+# certificate before installing.
+# Bundle ID com.34306.filza5, internal version 5.0.1 (build 8) and
+# min iOS 15.0 verified against the 3.4 IPA (2026-12-27)
+# (FilzaJailed27.ipa, 21,282,612 bytes). Display name Filza.
+
+[github]
+repo = "34306/FilzaJailed27"
+
+[source]
+name = "FilzaJailed27"
+subtitle = "FilzaJailed27 AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for FilzaJailed27"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/FilzaJailed27/icon.png"
+website = "https://github.com/34306/FilzaJailed27"
+tint_color = "#1B6AC9"
+
+[app]
+name = "FilzaJailed27"
+bundle_identifier = "com.34306.filza5"
+developer_name = "34306"
+subtitle = "Filza 文件管理器（免越狱注入版）"
+description = "FilzaJailed27 — 注入 tweak 的 Filza 5.0.1 免越狱版文件管理器，支持 iOS 17.0-26.0.1 与 27.0-27.2.1。安装包带作者签名，需要用自己的证书重签。仅供个人学习交流。"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/FilzaJailed27/icon.png"
+tint_color = "#1B6AC9"
+min_os_version = "15.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# asset_pattern is a regex (not glob): each release ships one IPA
+# named FilzaJailed27.ipa.
+asset_pattern = 'FilzaJailed27\.ipa$'
+# Tag is 3.4 but IPA internal version is 5.0.1; installers reject
+# install on version mismatch, so take version from Info.plist.
+version_source = "ipa"
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by tools/render_news.py
+image_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/FilzaJailed27/images/news.png"
+
+[output]
+path = "apps.json"
