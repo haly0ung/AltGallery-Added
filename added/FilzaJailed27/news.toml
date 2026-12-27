@@ -1,0 +1,6 @@
+# render_news.py config: python3 tools/render_news.py --out added/FilzaJailed27
+# Colors left unset are auto-derived: tint from config.toml, background as
+# a light shade of the icon's dominant color.
+
+name = "FilzaJailed27"
+tagline = "Filza 文件管理器\n免越狱注入版"
