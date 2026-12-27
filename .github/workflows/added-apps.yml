@@ -30,6 +30,8 @@ on:
       - 'added/Kumone/**'
       - 'added/HentaiPark/**'
       - 'added/OneApp/**'
+      - 'added/PlayBox/**'
+      - 'added/FilzaJailed27/**'
       - 'assets/added-merge.toml'
       - 'tools/**'
       - '.github/workflows/added-apps.yml'
@@ -54,7 +56,7 @@ jobs:
           # (2026-12-08), so it is excluded from regen; its committed
           # added/Coda/apps.json still merges below and the IPA is mirrored.
           # apps/One is frozen at 2.2.0: upstream moved to yu9191.pages.dev (2026-12-15); see apps/One/apps.json. apps/INSAV is frozen at 1.3.2-7 (upstream deleted); see apps/INSAV/apps.json.
-          for dir in apps/Gopeed apps/Cloudn apps/WQFiles apps/Mori apps/Erosion-CN apps/Camlo apps/APP apps/iDuanJu apps/Qiongtu  added/HGhubX added/LiLite added/RubyReel added/JavDB added/LiveContainer-Ultimate added/GuoDuo added/DouDuo added/Kumone added/HentaiPark added/OneApp; do
+          for dir in apps/Gopeed apps/Cloudn apps/WQFiles apps/Mori apps/Erosion-CN apps/Camlo apps/APP apps/iDuanJu apps/Qiongtu  added/HGhubX added/LiLite added/RubyReel added/JavDB added/LiveContainer-Ultimate added/GuoDuo added/DouDuo added/Kumone added/HentaiPark added/OneApp added/PlayBox added/FilzaJailed27; do
             echo "==> Updating $dir"
             (cd "$dir" && uvx altgen -c config.toml)
           done
@@ -62,7 +64,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Merge into added-apps.json
-        run: uvx altgen merge -c assets/added-merge.toml apps/Gopeed/apps.json apps/Cloudn/apps.json apps/WQFiles/apps.json apps/One/apps.json apps/INSAV/apps.json apps/Mori/apps.json apps/Erosion-CN/apps.json apps/Camlo/apps.json apps/APP/apps.json apps/iDuanJu/apps.json apps/Qiongtu/apps.json added/HGhubX/apps.json added/Coda/apps.json added/LiLite/apps.json added/RubyReel/apps.json added/JavDB/apps.json added/LiveContainer-Ultimate/apps.json added/GuoDuo/apps.json added/DouDuo/apps.json added/Kumone/apps.json added/HentaiPark/apps.json added/OneApp/apps.json
+        run: uvx altgen merge -c assets/added-merge.toml apps/Gopeed/apps.json apps/Cloudn/apps.json apps/WQFiles/apps.json apps/One/apps.json apps/INSAV/apps.json apps/Mori/apps.json apps/Erosion-CN/apps.json apps/Camlo/apps.json apps/APP/apps.json apps/iDuanJu/apps.json apps/Qiongtu/apps.json added/HGhubX/apps.json added/Coda/apps.json added/LiLite/apps.json added/RubyReel/apps.json added/JavDB/apps.json added/LiveContainer-Ultimate/apps.json added/GuoDuo/apps.json added/DouDuo/apps.json added/Kumone/apps.json added/HentaiPark/apps.json added/OneApp/apps.json added/PlayBox/apps.json added/FilzaJailed27/apps.json
       # Mirror the release IPAs into this repo so download links no longer
       # depend on upstream: if an author deletes their release assets (as
       # Reloc did in 2026-11, discontinuing the project), the source keeps
