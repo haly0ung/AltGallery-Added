@@ -169,16 +169,16 @@
       "versions": [
         {
           "version": "5.0.1",
-          "date": "2026-12-26T23:03:26Z",
-          "localizedDescription": "hopefully fixed:\r\n- permission on file\r\n- stuff for stable\r\n- (i dont have se on 27.0.1 so idk why did it not work)",
+          "date": "2026-12-27T10:24:13Z",
+          "localizedDescription": "fix:\n- file permissions: paste / replace / delete / rename / create in folders owned by root or _installd (app bundles, /var/preferences, ...). When an operation is denied, the item in the way is handed to mobile and the operation is repeated. Anything on the system volume (/sbin, /System, ...) stays read-only.\n- folders only root can open (mode 700, e.g. /var/root) can be listed\n- the Copy button of an error alert now includes the start of the log too\n\nnot fixed yet: iPhone 11 / 11 Pro / SE 2 on 27.0 and 27.0.1 (27.2.1 works). If you have one, please send the text of the Copy button from this version.",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/FilzaJailed27/FilzaJailed27.ipa",
-          "size": 21282612,
+          "size": 21303642,
           "minOSVersion": "15.0"
         }
       ],
       "version": "5.0.1",
-      "versionDate": "2026-12-26T23:03:26Z",
-      "size": 21282612,
+      "versionDate": "2026-12-27T10:24:13Z",
+      "size": 21303642,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/FilzaJailed27/FilzaJailed27.ipa",
       "minOSVersion": "15.0"
     },
@@ -221,18 +221,18 @@
       "tintColor": "#EE3B45",
       "versions": [
         {
-          "version": "2.2",
-          "date": "2026-12-25T12:05:24Z",
-          "localizedDescription": "# 果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n## 壁纸广场\n- 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n- 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 播放和设置\n- 设置里新增默认清晰度、默认倍速、铺满全屏\n- 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n## 修复\n- 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n- 删掉的观看记录不再回来\n- 片源放不出来时自动换一路重试\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-2.2-unsigned.ipa",
-          "size": 16519079,
+          "version": "2.3",
+          "date": "2026-12-27T08:36:23Z",
+          "localizedDescription": "# 果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n## 详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n## 弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n## 修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-2.3-unsigned.ipa",
+          "size": 16661124,
           "minOSVersion": "18.4"
         }
       ],
-      "version": "2.2",
-      "versionDate": "2026-12-25T12:05:24Z",
-      "size": 16519079,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-2.2-unsigned.ipa",
+      "version": "2.3",
+      "versionDate": "2026-12-27T08:36:23Z",
+      "size": 16661124,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/GuoDuo/GuoDuo-2.3-unsigned.ipa",
       "minOSVersion": "18.4"
     },
     {
@@ -250,18 +250,18 @@
       "tintColor": "#C96442",
       "versions": [
         {
-          "version": "0.18.4",
-          "date": "2026-12-26T21:14:34Z",
-          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 站点列表和搜索结果会显示当前页码。点按页码即可跳到指定页，加载下一页时仍能看到正在浏览的页码。\n- 站点自动验证时会显示当前步骤，方便区分人机验证、站点确认和重新加载。\n\n### 改进\n\n- 从作品列表打开详情或返回列表时，已加载的封面可以直接复用。清理缓存空间时会优先保留近期看过的封面。\n- 向后跳页时可从已加载的位置继续，减少重复等待。Android 和 Web 还可以直接定位到已加载的页面。\n\n### 修复\n\n- 修复 Android 站点列表、书库和历史记录有时无法完全回到顶部的问题。\n\n### 插件更新\n\n- PixiBB 0.0.12 加快了推荐列表的首次加载和翻页速度。\n\n## English\n\n### New\n\n- Android now shows the current page in site listings and search results. Tap the page number to jump to another page. The number stays visible while the next page loads.\n- Automatic site verification now shows which step is in progress, including human verification, site confirmation and reloading content.\n\n### Improvements\n\n- Lists and detail pages reuse loaded covers when you open a work or return to the list. Recently viewed covers get priority when the cache fills up.\n- Forward jumps can resume from the last loaded page. Android and Web can also jump directly to pages already on screen or in the loaded list.\n\n### Fixes\n\n- Fixed an issue on Android where scrolling back to the top could stop short in site listings, the library and history.\n\n### Plugin updates\n\n- PixiBB 0.0.12 speeds up the first page of recommendations and subsequent pages.",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
-          "size": 21482863,
+          "version": "0.18.5",
+          "date": "2026-12-27T10:14:04Z",
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Windows 小说阅读器新增双栏分页，左右两页连续排版，调整窗口大小后会重新分页并保留阅读位置。\n- Android 12 及以上版本可在外观设置中选择跟随系统强调色。Android 11 及以上版本可用生物识别或设备凭据解锁应用。\n- Web 端可按 Ctrl+K、⌘K 或斜杠键聚焦搜索框。\n- Android、Apple、Windows 和 Linux 可在网络设置中手动填写 HTTP 代理，留空则跟随系统。Windows 和 Linux 需要重启应用才能生效。\n\n### 改进\n\n- Android 应用内更新支持断点续传，网络中断后会自动重试。下载失败时会提示检查网络、存储空间或安装包。\n- 再次打开书库或发现页时，已缓存的封面更容易复用。浏览发现页时，后续内容会接着已加载的位置显示。\n- iPhone 各标签页分别保留导航路径，iPad 和 macOS 宽屏支持分栏设置。macOS 新增独立设置窗口和搜索、刷新快捷键。\n- Windows 可用标签页切换工作区。Linux 改进了侧栏导航、主题跟随和下载列表。手机和桌面 Web 现在共用一套主题配色。\n- Android 手机上多选收藏或下载后，批量操作会显示在屏幕底部。\n\n### 修复\n\n- 修复了 Web 与原生端互相恢复备份时，音视频播放进度和小说阅读位置可能出错的问题。已导入的错误进度不会自动更正。\n- 迁移收藏时会区分卷号和小数章节号，找不到唯一匹配的章节时保留原收藏。\n- 修复了 Windows 小说双栏自动翻页速度不准确、提前标记已读的问题。\n- Web 酒馆重新生成回答时，连接中断会保留原回答和已收到的片段。保存失败后可以重试。\n- 修复了 Android 平板切换设置时可能丢失草稿、Apple 端历史记录删除确认范围不准确的问题。\n- 删除下载时如果应用意外退出，下次启动会继续处理未完成的删除任务。Windows 和 Linux 可单独重试失败的任务。\n\n### 插件更新\n\n- 绅士漫画 0.0.11 修复了部分漫画只能阅读前三页的问题。\n\n- 红迪 0.0.18 支持粘贴 /r/社区名/ 订阅社区，与完整链接共用同一条订阅。\n- SpankBang 0.0.17 和 Hentai ASMR 0.0.7 默认展示热门内容。FC2 0.0.15 移除了原站已取消的类型筛选。\n- Gamcore 0.0.4 和每日大赛 0.0.17 改进了站内搜索。RisuRealm 0.0.8 能识别没有匹配结果的搜索页。谷歌智能镜头 0.0.15 会跳过已失效的出处链接。\n- PixiBB 0.0.13 在个别作品加载失败时仍可显示同页其他作品。PornPics 0.0.14 和 Lush Stories 0.0.11 改进了页面加载。\n- 91视频 0.0.19 改进了评论读取和登录提示。Pornhub 0.0.18 修复了无评论时的报错。xHamster 0.0.5 支持更多视频的直接播放。\n\n## English\n\n### New\n\n- The Windows novel reader can now show two consecutive pages side by side. Resizing the window repaginates the text and keeps your place.\n- Android 12 and later can use the system accent color. On Android 11 and later, you can unlock the app with biometrics or your device credentials.\n- On the web, press Ctrl+K, ⌘K or the slash key to focus the search field.\n- Android, Apple, Windows and Linux now let you set an HTTP proxy in network settings. Leave it blank to use the system proxy. Restart the app on Windows and Linux to apply changes.\n\n### Improvements\n\n- Android can resume interrupted app updates and retries network failures automatically. Error messages now distinguish connection, storage and package issues.\n- The library and Discover reuse cached covers more often when you return. Discover continues loading from where the previous results ended.\n- Each iPhone tab keeps its own navigation history. Settings use a split view on larger iPad and Mac screens. macOS also adds a separate Settings window and shortcuts for search and refresh.\n- Windows now uses tabs to switch workspaces. Linux improves sidebar navigation, system theme support and the downloads list. Mobile and desktop web browsers now share the same color palette.\n- On Android phones, batch actions appear at the bottom of the screen when you select favorites or downloads.\n\n### Fixes\n\n- Fixed playback and novel reading positions when restoring backups between web and native apps. Previously imported positions are not corrected automatically.\n- Moving favorites now accounts for volume numbers and decimal chapter numbers. The original favorite is kept when there is no unique chapter match.\n- Fixed automatic page turn speed and premature read marks in the Windows two-column novel reader.\n- When regenerating a Tavern reply on the web, a dropped connection now preserves the original reply and any new text received. You can retry a failed save.\n- Fixed lost settings drafts on Android tablets and incorrect deletion confirmation scopes in Apple history.\n- If the app closes unexpectedly while deleting downloads, it resumes the unfinished work at startup. Windows and Linux also let you retry individual failed deletions.\n\n### Plugin updates\n\n- WNACG 0.0.11 fixes an issue where only the first three pages of some comics were available.\n\n- Reddit 0.0.18 accepts /r/community/ paths for subscriptions and treats them as the same community as the full URL.\n- SpankBang 0.0.17 and Hentai ASMR 0.0.7 now open on popular content. FC2 0.0.15 removes a type filter that the site no longer offers.\n- Gamcore 0.0.4 and Meiri Dasai 0.0.17 improve site search. RisuRealm 0.0.8 recognizes empty search results. Google Lens 0.0.15 skips expired source links.\n- PixiBB 0.0.13 keeps other works on the page visible when individual entries fail to load. PornPics 0.0.14 and Lush Stories 0.0.11 improve page loading.\n- 91Video 0.0.19 improves comment loading and sign-in prompts. Pornhub 0.0.18 fixes an error on videos with no comments. xHamster 0.0.5 supports direct playback for more videos.",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
+          "size": 21642850,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "0.18.4",
-      "versionDate": "2026-12-26T21:14:34Z",
-      "size": 21482863,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
+      "version": "0.18.5",
+      "versionDate": "2026-12-27T10:14:04Z",
+      "size": 21642850,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/HentaiPark/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -612,25 +612,36 @@
   "news": [
     {
       "appID": "com.34306.filza5",
-      "title": "FilzaJailed27 5.0.1 · 26 Dec 2026",
-      "identifier": "FilzaJailed27-release-3.4",
+      "title": "FilzaJailed27 5.0.1 · 27 Dec 2026",
+      "identifier": "FilzaJailed27-release-3.5",
       "caption": "FilzaJailed27 5.0.1 is available.",
-      "date": "2026-12-26T23:03:26Z",
+      "date": "2026-12-27T10:24:13Z",
       "tintColor": "#1B6AC9",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/FilzaJailed27/images/news.png",
       "notify": true,
-      "url": "https://github.com/34306/FilzaJailed27/releases/tag/3.4"
+      "url": "https://github.com/34306/FilzaJailed27/releases/tag/3.5"
     },
     {
       "appID": "com.hentaipark.hentaiPark",
-      "title": "HentaiPark 0.18.4 · 26 Dec 2026",
-      "identifier": "HentaiPark-release-v0.18.4",
-      "caption": "HentaiPark 0.18.4 is available.",
-      "date": "2026-12-26T21:14:34Z",
+      "title": "HentaiPark 0.18.5 · 27 Dec 2026",
+      "identifier": "HentaiPark-release-v0.18.5",
+      "caption": "HentaiPark 0.18.5 is available.",
+      "date": "2026-12-27T10:14:04Z",
       "tintColor": "#C96442",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HentaiPark/images/news.png",
       "notify": true,
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.4"
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.18.5"
+    },
+    {
+      "appID": "me.rrmm.hongguo",
+      "title": "GuoDuo 2.3 · 27 Dec 2026",
+      "identifier": "GuoDuo-release-v2.3",
+      "caption": "GuoDuo 2.3 is available.",
+      "date": "2026-12-27T08:36:23Z",
+      "tintColor": "#EE3B45",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/GuoDuo/releases/tag/v2.3"
     },
     {
       "appID": "com.hghubx.app",
@@ -675,17 +686,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/DouDuo/images/news.png",
       "notify": true,
       "url": "https://github.com/81199000/DouDuo/releases/tag/v3.3.0"
-    },
-    {
-      "appID": "me.rrmm.hongguo",
-      "title": "GuoDuo 2.2 · 25 Dec 2026",
-      "identifier": "GuoDuo-release-v2.2",
-      "caption": "GuoDuo 2.2 is available.",
-      "date": "2026-12-25T12:05:24Z",
-      "tintColor": "#EE3B45",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/GuoDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/GuoDuo/releases/tag/v2.2"
     },
     {
       "appID": "com.blmay.playbox",
