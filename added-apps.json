@@ -16,18 +16,18 @@
       "tintColor": "#52B788",
       "versions": [
         {
-          "version": "3.3.4",
-          "date": "2026-12-26T09:57:05Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：TF页的ipa下载器，从 Swift 改成 Rust\r\n\r\n```",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.3.4.ipa",
-          "size": 70370411,
+          "version": "3.3.5",
+          "date": "2026-12-28T04:15:36Z",
+          "localizedDescription": "```js\r\n\r\n1.搜索页：下架记录-返回错误（没有清空 legacyResults下架应用结果）\r\n2.TF页：下载ipa，提升加载速度\r\n\r\n```\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/e6137cde-3e3f-4ce3-93cf-f24d150593c8\" />",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.4.5.ipa",
+          "size": 69128217,
           "minOSVersion": "17.4"
         }
       ],
-      "version": "3.3.4",
-      "versionDate": "2026-12-26T09:57:05Z",
-      "size": 70370411,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.3.4.ipa",
+      "version": "3.3.5",
+      "versionDate": "2026-12-28T04:15:36Z",
+      "size": 69128217,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/APP/APP_3.4.5.ipa",
       "minOSVersion": "17.4"
     },
     {
@@ -169,16 +169,16 @@
       "versions": [
         {
           "version": "5.0.1",
-          "date": "2026-12-27T14:01:13Z",
-          "localizedDescription": "**Fixed**\n- iPhone 11 / 11 Pro / SE 2 on 27.2 – 27.2.1: changing a file's owner failed with `pid N is not on allproc` (#114). On these phones a kernel read takes about two seconds, so the process list could change while it was being walked. The walk now recovers from that (564b4ab).\n\n**Notes**\n- This fix was checked on an iPad M5 only; I have no A13 device. On A13 the first permission change after opening the app can still take a few minutes, and the app does not respond during that time. Please wait for it.\n- Not fixed yet: iPhone 11 / 11 Pro / SE 2 on 27.0 and 27.0.1 (#110).",
+          "date": "2026-12-28T03:53:50Z",
+          "localizedDescription": "**Safety fix**\n- The restart in #124 is understood: on some devices the kernel write used for app bundles passes through a garbage intermediate value, and the kernel read it. Writing into app bundles (`/var/containers/Bundle/Application/...`) is now only enabled where the write is known to be safe (6e57586):\n  - **Enabled:** A15 and newer on iOS 27.0 – 27.0.x.\n  - **Off for now:** every device on iOS 27.2 – 27.2.1, and all A13/A14 devices. Filza shows a message instead of trying.\n- Nothing else changes: other folders, ownership changes and the sandbox escape work as in 3.7.2.\n\nIf you are on 27.2.x and used 3.7 / 3.7.1 to write into an app bundle, update to this version.",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/FilzaJailed27/FilzaJailed27.ipa",
-          "size": 21304979,
+          "size": 21333602,
           "minOSVersion": "15.0"
         }
       ],
       "version": "5.0.1",
-      "versionDate": "2026-12-27T14:01:13Z",
-      "size": 21304979,
+      "versionDate": "2026-12-28T03:53:50Z",
+      "size": 21333602,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/FilzaJailed27/FilzaJailed27.ipa",
       "minOSVersion": "15.0"
     },
@@ -423,18 +423,18 @@
       "tintColor": "#0050FF",
       "versions": [
         {
-          "version": "3.8.15",
-          "date": "2026-12-16T04:47:17Z",
-          "localizedDescription": "- **更新内置 [`LCAnimeTheme v1.4.4`](https://github.com/123huaiyy/LCAnimeTheme/releases/tag/v1.4.4)**（`Ultimate-ThemeMod`）：\n  - 修复横屏下布局切换被覆盖的问题，支持横屏布局策略选择；新增横幅磁贴、聚合文件夹、精选混合桌面共 9 种布局，支持背景图裁剪与图标圆角规范化。\n  - 同步 iOS 26 底部/顶部液态玻璃明暗及主题色调、修复设置开关色彩、搜索框文字截断与聚合文件夹点击问题；ThemeMod 下隐藏原版重复「App」大标题与搜索框。\n- **更新内置 [`LCQuickSwitcher v1.1.0`](https://github.com/123huaiyy/LCQuickSwitcher/releases/tag/v1.1.0)**（`Ultimate-ThemeMod`）：\n  - 新增双指长按（0.35s）与三指轻点手势，支持悬浮球面板内直接切换触发方式、大小与默认显隐，修复旧版呼出卡顿并移除 `makeKeyAndVisible` 抢焦点。\n- **内置 StikDebug 3.3.0 返回键修复**（双版本均包含）：\n  - 恢复像 SideStore 一致的左上角导航栏 `escape` 返回按钮，避开与 StikDebug 原有左上角按钮重叠导致的同触闪退。",
-          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
-          "size": 81999475,
+          "version": "3.8.18",
+          "date": "2026-12-28T03:40:13Z",
+          "localizedDescription": "- 新增应用网格、拖动排序、插件管理和可自定义的底栏、启动页。主题版适配新版应用设置和快捷切换。\n- 新增 SideStore 一键应用登录配置、自动选服和故障切换，加入针对 -20970 的登录补丁。\n- 新增分版更新源和 iRAM+ 内存权限申请。iOS 26.4 及以上可在直连可用时免回环续签，仍需有效配对文件。\n- 修复部分应用签名异常、内置 SideStore 切到后台时可能卡住的问题。",
+          "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+          "size": 87008275,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.8.15",
-      "versionDate": "2026-12-16T04:47:17Z",
-      "size": 81999475,
-      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.15-Ultimate.ipa",
+      "version": "3.8.18",
+      "versionDate": "2026-12-28T03:40:13Z",
+      "size": 87008275,
+      "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.18-Ultimate.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -611,6 +611,39 @@
   ],
   "news": [
     {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.3.5 · 28 Dec 2026",
+      "identifier": "APP-release-3.3.5",
+      "caption": "APP 3.3.5 is available.",
+      "date": "2026-12-28T04:15:36Z",
+      "tintColor": "#52B788",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.3.5"
+    },
+    {
+      "appID": "com.34306.filza5",
+      "title": "FilzaJailed27 5.0.1 · 28 Dec 2026",
+      "identifier": "FilzaJailed27-release-3.7.3",
+      "caption": "FilzaJailed27 5.0.1 is available.",
+      "date": "2026-12-28T03:53:50Z",
+      "tintColor": "#1B6AC9",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/FilzaJailed27/images/news.png",
+      "notify": true,
+      "url": "https://github.com/34306/FilzaJailed27/releases/tag/3.7.3"
+    },
+    {
+      "appID": "com.kdt.livecontainer",
+      "title": "LiveContainer-Ultimate 3.8.18 · 28 Dec 2026",
+      "identifier": "LiveContainer-Ultimate-release-v3.8.18.1-ultimate",
+      "caption": "LiveContainer-Ultimate 3.8.18 is available.",
+      "date": "2026-12-28T03:40:13Z",
+      "tintColor": "#0050FF",
+      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
+      "notify": true,
+      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.18.1-ultimate"
+    },
+    {
       "appID": "com.hentaipark.hentaiPark",
       "title": "HentaiPark 0.18.6 · 27 Dec 2026",
       "identifier": "HentaiPark-release-v0.18.6",
@@ -633,17 +666,6 @@
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.94"
     },
     {
-      "appID": "com.34306.filza5",
-      "title": "FilzaJailed27 5.0.1 · 27 Dec 2026",
-      "identifier": "FilzaJailed27-release-3.6",
-      "caption": "FilzaJailed27 5.0.1 is available.",
-      "date": "2026-12-27T14:01:13Z",
-      "tintColor": "#1B6AC9",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/FilzaJailed27/images/news.png",
-      "notify": true,
-      "url": "https://github.com/34306/FilzaJailed27/releases/tag/3.6"
-    },
-    {
       "appID": "me.rrmm.hongguo",
       "title": "GuoDuo 2.3 · 27 Dec 2026",
       "identifier": "GuoDuo-release-v2.3",
@@ -664,17 +686,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/HGhubX/images/news.png",
       "notify": true,
       "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.10.0"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.3.4 · 26 Dec 2026",
-      "identifier": "APP-release-3.3.4",
-      "caption": "APP 3.3.4 is available.",
-      "date": "2026-12-26T09:57:05Z",
-      "tintColor": "#52B788",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.3.4"
     },
     {
       "appID": "me.rrmm.douduo",
@@ -763,17 +774,6 @@
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiLite/images/news.png",
       "notify": true,
       "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.80"
-    },
-    {
-      "appID": "com.kdt.livecontainer",
-      "title": "LiveContainer-Ultimate 3.8.15 · 16 Dec 2026",
-      "identifier": "LiveContainer-Ultimate-release-v3.8.15.6-ultimate",
-      "caption": "LiveContainer-Ultimate 3.8.15 is available.",
-      "date": "2026-12-16T04:47:17Z",
-      "tintColor": "#0050FF",
-      "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
-      "notify": true,
-      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.15.6-ultimate"
     },
     {
       "appID": "com.ios151.one",
