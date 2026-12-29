@@ -24,18 +24,18 @@
       "versions": [
         {
           "version": "1.7.7",
-          "buildVersion": "479",
-          "date": "2026-12-28T16:31:25Z",
-          "localizedDescription": "iGhostVT 1.7.7-479 lets you change the terminal's font on iPhone and iPad, and lets an AI app you allowed use every terminal; it connects to devices on any 1.7 release. It takes the place of 1.7.5-477 and 478, which were never published.\n\n- The terminal had one font. Install a font package, and Font appears in Settings under Display; tabs that are already open change with it. The first package is Maple Mono CN, with Chinese characters exactly two columns wide and its own bold and italic. It is `wiki.qaq.igvt-font-maple-mono-cn` in the OwnGoal source.\n- A font can also be installed without a package manager: open a `.igvtfont` file in Files. A font installed this way is removed by swiping it left on the Font page.\n- Programs such as fastfetch could not tell which font the terminal uses. iGhostVT now writes its configuration to `/var/mobile/Library/Application Support/iGhostVT/config.ghostty`, in Ghostty's format, for them to read.\n- An AI app connected through MCP Server said there were no sessions while you had tabs open: it saw only the sessions it had opened itself, on this device alone. It now sees every session here and on each paired device, under the title its tab shows, and can read, type into and close them. A paired device that cannot be reached is listed with the reason.\n- An AI app can also run a command or open a session on a paired device.\n- **Apps you allowed before this release get this access too, without asking again.** To take it back, choose Forget All under MCP Server in Settings ▸ Advanced. The note there, and the alert that asks you to allow an app, now say what the access covers.\n- On iPhone and iPad, `ighostvt-cli` typed in a shell did not find your paired devices or your relay. `hosts`, `pair`, `--host` and `drop` work there now.\n\nOn an iPad, opening a `.igvtfont` file in Files opens another window; your tabs are still in the first one. Fonts were tried on virtual iPhones on iOS 26.4 and 27.3, rootless and roothide, and on a virtual iPad on iPadOS 27.0.1, roothide; not on an iPad with a rootless bootstrap. When the font in use is replaced by a newer version, tabs already open keep the old one until they are opened again. MCP Server on a Mac was not run with this change.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.7-479-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.7-479.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-479/GhostRemote-1.7.7-479.ipa",
-          "size": 7144413,
+          "buildVersion": "480",
+          "date": "2026-12-29T07:20:09Z",
+          "localizedDescription": "iGhostVT 1.7.7-480 lets you change the terminal's font on a Mac and in Ghost Remote, as 1.7.7-479 did on iPhone and iPad; it connects to devices on any 1.7 release.\n\n- The terminal on a Mac had one font. Open a `.igvtfont` file and iGhostVT asks to install it; Font is then in Settings under Appearance, and tabs that are already open change with it. The button beside it removes the font. Maple Mono CN, with Chinese characters exactly two columns wide and its own bold and italic, is the `maple-mono-cn.igvtfont.zip` of [igvt-font-maple-mono-cn](https://github.com/owngoal-dev/igvt-font-maple-mono-cn/releases); unzip it first.\n- Ghost Remote can use the same files. Open one in Files and choose it in Settings under Display. A font is removed by swiping it left on the Font page.\n- On a Mac, a relay configuration opened from a folder named `Inbox` in Documents was deleted once it was read. It stays where it is now.\n\nOn iPhone and iPad with custom firmware, fonts work as they did in 1.7.7-479.\n\nFonts were tried on a Mac in development builds that show a fixed text, not in the published app; on virtual iPhones on iOS 26.4, rootless, and iOS 27.3, roothide; and in Ghost Remote on a simulated iPhone and iPad on iOS 27.3. They were not tried on a real iPhone or iPad. When the font in use is replaced by a newer version, tabs already open keep the old one until they are opened again.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.7-480-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.7-480.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-480/GhostRemote-1.7.7-480.ipa",
+          "size": 7195059,
           "minOSVersion": "15.0"
         }
       ],
       "version": "1.7.7",
-      "versionDate": "2026-12-28T16:31:25Z",
-      "size": 7144413,
-      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-479/GhostRemote-1.7.7-479.ipa",
+      "versionDate": "2026-12-29T07:20:09Z",
+      "size": 7195059,
+      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-480/GhostRemote-1.7.7-480.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -465,19 +465,19 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.38",
-          "buildVersion": "39",
-          "date": "2026-12-23T06:35:37Z",
-          "localizedDescription": "### 更新内容\n\n- **iOS 播放与弹幕稳定性修复**：\n  - 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n  - 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 `didBecomeActive` 非后台早退与 400ms 过早清理 `restoringPiP`，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n- **Android 播放预缓冲稳定性修复**：\n  - 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n  - 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 `stop()` 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n- **桌面端验证与体验优化**：\n  - 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n---\n- **iOS**：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.38-android（versionCode 138）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：769037e411f09bbd00229f9a297fd39a60b58408\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/51259456862",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
-          "size": 55813536,
+          "version": "1.0.39",
+          "buildVersion": "40",
+          "date": "2026-12-29T06:40:08Z",
+          "localizedDescription": "### 桌面端\n\n- 观看历史超过 12 条时，可点击「展开全部」滚动查看所有记录，也可以收起。封面随滚动加载，长集名不再挤出卡片。\n- 文件选择、拖放和粘贴均可导入插件订阅。使用本地 JSON 或 TXT 时，完整链接可一次性导入。需要解析相对路径或自动刷新时，请使用在线订阅地址。导入结果会分别提示失败、跳过和已停止支持的 CMS 条目（#158）。\n\n### iOS 与桌面端同步\n\n- iOS 新增「我的 → 数据备份与迁移 → WebDAV 多端同步 → 本机未安装的插件」，可按来源查看并清理收藏和观看历史。记录默认保留。**确认清理并双向同步后，其他设备上的对应记录也会删除**，仍在使用该来源时请保留（#158）。\n- 修复桌面端重启后，旧备份可能让已清理的插件记录重新出现的问题。后续重新收藏或观看的记录仍会保留。\n\n### Android\n\n- 修复本地 HLS 播放列表和预取缓存复用过期地址的问题，改进广告过滤、弹幕显示和插件异常响应处理（#166）。\n- 支持插件返回外挂字幕和可选字幕页，保留 HLS 多轨字幕。跨集播放优先匹配所选语言和简繁偏好，旋转屏幕后重新调整字幕位置（#167）。\n\n感谢 @xinghe-814 提供 Android 播放与字幕改进。\n\n### iOS\n\n- 修复部分 AVC、HEVC 视频误选播放器的问题，以及横屏选集时集号被截断、分组切换后未居中的问题（#168、#165）。\n- 改进自动画中画衔接、音乐起播与换源速度，优化小说搜索和章末预加载，修复从书架继续播放听书及视频时的跳转（#163、#162、#159）。\n\n---\n- **iOS**：包内版本 1.0.39 build 40（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.39-android（versionCode 139）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：cb0aac818b923a68aaa95d6eb518ac7d0837fc36\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/52460457640",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.39-release/STV-1.0.39b40-unsigned.ipa",
+          "size": 55899346,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "1.0.38",
-      "versionDate": "2026-12-23T06:35:37Z",
-      "size": 55813536,
-      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
+      "version": "1.0.39",
+      "versionDate": "2026-12-29T06:40:08Z",
+      "size": 55899346,
+      "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.39-release/STV-1.0.39b40-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -497,18 +497,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.30.4",
-          "date": "2026-12-24T03:58:59Z",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.30.4+160-g63705b967398",
-          "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.4%2B160-g63705b967398/Jellume-1.30.4-ios-unsigned.ipa",
-          "size": 21917311,
+          "version": "1.32.1",
+          "date": "2026-12-29T11:27:16Z",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n* 保持 HTTPS 默认限制，允许逐个确认和撤销媒体服务器的 HTTP 授权 by @eater-altria in https://github.com/eater-altria/Jellume/pull/13\n* 合并播放、浏览和备份维护分支，完善 HTTP 授权恢复与电视焦点 by @eater-altria in https://github.com/eater-altria/Jellume/pull/14\n* 修复播放失败和卡顿漏报，区分断流、缓冲与解码回退 by @eater-altria in https://github.com/eater-altria/Jellume/pull/15\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.32.1+164-g3ec50532bb6b",
+          "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.32.1%2B164-g3ec50532bb6b/Jellume-1.32.1-ios-unsigned.ipa",
+          "size": 22068798,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.30.4",
-      "versionDate": "2026-12-24T03:58:59Z",
-      "size": 21917311,
-      "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.4%2B160-g63705b967398/Jellume-1.30.4-ios-unsigned.ipa",
+      "version": "1.32.1",
+      "versionDate": "2026-12-29T11:27:16Z",
+      "size": 22068798,
+      "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.32.1%2B164-g3ec50532bb6b/Jellume-1.32.1-ios-unsigned.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -560,18 +560,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.2.2",
-          "date": "2026-12-26T10:47:22Z",
-          "localizedDescription": "### 新增\n\n- 硬件解码选「非直通」时，播放页顶栏新增手动画中画按钮（快进按钮右侧），点一下就能进入小窗；「直通」模式下暂不支持\n- 全屏播放顶部状态栏：左侧显示时间、中间显示单集标题、右侧显示电池电量（支持充电、低电量与省电模式颜色）；开启定时关闭后，倒计时显示在定时关闭按钮正上方\n\n### 优化\n\n- 定时关闭现在在退出播放页后继续保持，直到计时结束或退出应用\n- 全屏播放页两侧按钮与进度条对齐更整齐\n- Bangumi 同步更稳定，网络不好时刚改的收藏状态不会再自动改回去\n- 播放稳定性优化\n- 应用内日志记录更清晰，排查问题更方便\n\n### 修复\n\n- 修复部分页面在切换动画还没结束时，侧滑返回没有反应的问题\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
-          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
-          "size": 21073700,
+          "version": "3.2.3",
+          "date": "2026-12-29T05:49:02Z",
+          "localizedDescription": "### 新增\n\n- 支持下载音视频分离、分片和多初始化段的 fMP4 在线视频（HLS）\n- 自定义规则仓库支持多个同时启用；规则条目更新日期右侧会显示来源仓库名，默认自动按 GitHub 用户名/仓库名或编号命名，也支持自定义名称\n- 规则管理页可更新的规则新增独立的「更新」按钮\n\n### 优化\n\n- 规则管理及相关子页面适配纯黑背景（OLED 模式）\n- 自定义仓库改为左滑菜单（支持删除、重命名、复制），删除按钮为红色并优化确认弹窗位置与圆角显示；调整标题与状态标签排版，避免相互挤压\n- 规则测试页精简视觉样式，三条测试结果各自支持一键复制，移除右上角清空按钮\n- 统一各页面收藏状态提示的材质与位置（追番页移至顶部，播放页保留玻璃提示），导入页清空按钮与添加仓库按钮配色更清晰\n- 多处弹窗与二级页面顶栏补齐柔和滚动边缘过渡\n\n### 修复\n\n- 修复播放页切换收藏状态时同时弹出两条提示的问题\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
+          "size": 21143556,
           "minOSVersion": "26.0"
         }
       ],
-      "version": "3.2.2",
-      "versionDate": "2026-12-26T10:47:22Z",
-      "size": 21073700,
-      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.2/Kazumi_ios_v3.2.2_no_sign.ipa",
+      "version": "3.2.3",
+      "versionDate": "2026-12-29T05:49:02Z",
+      "size": 21143556,
+      "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.3/Kazumi_ios_v3.2.3_no_sign.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -770,16 +770,16 @@
       "versions": [
         {
           "version": "3.8.18",
-          "date": "2026-12-27T13:27:15Z",
-          "localizedDescription": "**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\n**Message:** allow add-on to set badge for a tab\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
+          "date": "2026-12-29T07:55:44Z",
+          "localizedDescription": "> [!NOTE]\r\n> LiveContainer+SideStore ipa has been updated to fix the signing in issue\r\n> The fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\r\n\r\n**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\r\n**Message:** allow add-on to set badge for a tab\r\n\r\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
           "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22045396,
+          "size": 22123736,
           "minOSVersion": "15.0"
         }
       ],
       "version": "3.8.18",
-      "versionDate": "2026-12-27T13:27:15Z",
-      "size": 22045396,
+      "versionDate": "2026-12-29T07:55:44Z",
+      "size": 22123736,
       "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
       "minOSVersion": "15.0"
     },
@@ -891,18 +891,18 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.3.30",
-          "date": "2026-12-28T04:27:03Z",
-          "localizedDescription": "<!-- news: Madeira 0.3.30 is out, with a new Report button, rumble on the iPhone, an up-to-date JIT helper and fixes for many games. -->\n## What's new\n- **Report button:** Get Help is now Report. Say what happened in a sentence or two and send it with your log. If a setting is known to help, one tap adds it and Madeira tries it on your next start.\n- **Rumble:** when your controller can't rumble, the iPhone does it. The first time a controller connects, Madeira gives one short buzz and asks if you felt it. You'll find it under Settings > Pointer and touch.\n- **Settings that worked:** auto run again uses settings that worked for other players on the same game and phone, and keeps that list up to date.\n- **Store covers:** Battle.net and the other stores' apps get a cover instead of a black card, and the Stores list shows the real logos, including Amazon Games.\n- **Mods page:** the install sheet stays open, so one pick is enough.\n- **Credits:** the support link now goes to Ko-fi.\n- **Lords of the Fallen:** Game details > Steam has a new choice, \"Play offline without Easy Anti-Cheat\". It starts the game itself, offline only, and stays off unless you turn it on.\n\n## Fixes\n- Built-in JIT: the JIT helper inside Madeira was an old copy since 0.3.0. This build carries the one built from the current code, which also finds the right port when the usual one doesn't answer.\n- Controllers on iPad: lists show one selection again, so pressing A opens only the item you picked. The highlight and button hints no longer get cut off or cover a game above the keyboard.\n- \"Steam Can't Be Reached\" no longer shows up after you come back to Madeira: Madeira asks Steam once more first.\n- Games behind Paradox's launcher, such as Prison Architect, Hearts of Iron IV, Stellaris and Cities: Skylines, start the game itself.\n- Unity games that closed at the start on iPhones with less address room should start.\n- Fallout 76 from the Xbox app gets the memory room it needs, and gets past its first C++ error.\n- Minecraft Dungeons II: the Steam copy's in-game browser stops dying at every start, and the Xbox copy should get past errors 0060 and 0063.\n- Diablo II: Resurrected can make its Direct3D 12 device. A later stop while it loads is still open.\n- Rocket League on devices with less than 10 GB of memory can move smaller blocks out of memory.\n- New or updated settings for Yakuza: Like a Dragon, Yakuza Kiwami, Enshrouded and SpaceEngine. Lines that an older list wrote wrong are put right in your config.\n- Adding a drive works on copies signed without a profile.\n- Hogwarts Legacy from Epic: its window gets the right size.\n- Programs that need a DLL Madeira kept hidden, such as newer Qt programs, can start.\n- Direct3D 10 and 11: a pass that draws into several slices of one 3D texture is no longer dropped.\n- Madeira's own VPN tries a failed first start once more, and Settings > JIT > Test shows the result with its time.\n- A 64-bit program's registry tool reads the 64-bit registry.\n\n## Still open\n- Overwatch 2 still closes after about 30 seconds. This build adds more logging to find which check stops it.\n\n## Before you install\n- This build replaces Madeira 0.3.23. Newer builds between 0.3.24 and 0.3.29 were internal only, so everything above is new to you. If something breaks, send a report with the Report button.\n- Madeira's own VPN for JIT needs a paid certificate and a signer that allows it. If it stays off, LocalDevVPN works as before.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.30-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nIf Madeira got your game running, a coffee helps keep the fixes coming. It pays for the Get Help server and Claude. https://ko-fi.com/camhoc",
-          "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
-          "size": 447767867,
+          "version": "0.3.31",
+          "date": "2026-12-29T06:30:48Z",
+          "localizedDescription": "<!-- news: Madeira 0.3.31 is out, with fixes for sound crashes in Resident Evil 4 (2005) and Saints Row 2, LEGO City Undercover's start, and more. -->\n## Fixes\n- **Resident Evil 4 (2005) and Saints Row 2:** the crash after a few minutes, when the game asked about a sound that had already ended, should be gone.\n- **LEGO City Undercover:** the start crash should be gone. The repair added earlier never got to run; now it does.\n- **Forza Horizon 4 from Steam:** it gets the Windows file it stopped without at the start.\n- **Wizard101 and Half-Life 2: Update:** a 32-bit program with an old built-in browser should no longer close when that browser uses its own memory.\n- **Sabbat of the Witch:** skipping a movie should no longer freeze the game. This helps any game that plays WMV or WMA movies the same way.\n- **Buckshot Roulette, Melvor Idle 2 and other Godot 4 games:** Madeira now also recognizes them when they sit one folder down or are in a signed program, and starts them with OpenGL when Vulkan is off.\n- **Spelunky:** with \"d3d9 = native\" set, the \"Error getting monitor info\" box should be gone.\n- The \"Does it run?\" ratings include players' runs up to December 28.\n\n## Better logs\n- When a game's DLL refuses to start, the log now names it and says how it refused.\n- Peeping Dorm Manager: the log shows which taps and clicks reach the game, to find out why its menu ignores them.\n\n## Still open\n- Overwatch 2 closing after about 30 seconds is not fixed in this build.\n\n## Before you install\n- This build replaces Madeira 0.3.30. If one of these games still stops, send a report with the Report button, so we can see why.\n- Madeira's own VPN for JIT needs a paid certificate and a signer that allows it. If it stays off, LocalDevVPN works as before.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.31-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nIf Madeira got your game running, a coffee helps keep the fixes coming. It pays for the Get Help server and Claude. https://ko-fi.com/camhoc",
+          "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "size": 447796869,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.3.30",
-      "versionDate": "2026-12-28T04:27:03Z",
-      "size": 447767867,
-      "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
+      "version": "0.3.31",
+      "versionDate": "2026-12-29T06:30:48Z",
+      "size": 447796869,
+      "downloadURL": "https://gh-proxy.com/https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
       "minOSVersion": "17.0"
     },
     {
