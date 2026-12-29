@@ -23,19 +23,19 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.7.5",
-          "buildVersion": "476",
-          "date": "2026-12-28T03:16:47Z",
-          "localizedDescription": "iGhostVT 1.7.5-476 fixes bar buttons that appeared small and tucked into the top-left corner before iOS 26 until tapped; it connects to devices on any 1.7 release.\n\n- On iPhone and iPad below iOS 26, the bottom bar's `⋯` and tab overview buttons — and other glass bar buttons placed during an animation — could draw their blur circle and symbol small in the top-left corner of their frame until tapped. They now start at their final size and settle cleanly outside the animation block.\n\nVerified for no regression on RootHide virtual iPhone (iOS 27.3) and iPad (iOS 27.0.1); the pre-iOS 26 layout path is based on the iOS 16.5 report and verification in #146.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.5-476-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.5-476.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-476/GhostRemote-1.7.5-476.ipa",
-          "size": 7140320,
+          "version": "1.7.7",
+          "buildVersion": "479",
+          "date": "2026-12-28T16:31:25Z",
+          "localizedDescription": "iGhostVT 1.7.7-479 lets you change the terminal's font on iPhone and iPad, and lets an AI app you allowed use every terminal; it connects to devices on any 1.7 release. It takes the place of 1.7.5-477 and 478, which were never published.\n\n- The terminal had one font. Install a font package, and Font appears in Settings under Display; tabs that are already open change with it. The first package is Maple Mono CN, with Chinese characters exactly two columns wide and its own bold and italic. It is `wiki.qaq.igvt-font-maple-mono-cn` in the OwnGoal source.\n- A font can also be installed without a package manager: open a `.igvtfont` file in Files. A font installed this way is removed by swiping it left on the Font page.\n- Programs such as fastfetch could not tell which font the terminal uses. iGhostVT now writes its configuration to `/var/mobile/Library/Application Support/iGhostVT/config.ghostty`, in Ghostty's format, for them to read.\n- An AI app connected through MCP Server said there were no sessions while you had tabs open: it saw only the sessions it had opened itself, on this device alone. It now sees every session here and on each paired device, under the title its tab shows, and can read, type into and close them. A paired device that cannot be reached is listed with the reason.\n- An AI app can also run a command or open a session on a paired device.\n- **Apps you allowed before this release get this access too, without asking again.** To take it back, choose Forget All under MCP Server in Settings ▸ Advanced. The note there, and the alert that asks you to allow an app, now say what the access covers.\n- On iPhone and iPad, `ighostvt-cli` typed in a shell did not find your paired devices or your relay. `hosts`, `pair`, `--host` and `drop` work there now.\n\nOn an iPad, opening a `.igvtfont` file in Files opens another window; your tabs are still in the first one. Fonts were tried on virtual iPhones on iOS 26.4 and 27.3, rootless and roothide, and on a virtual iPad on iPadOS 27.0.1, roothide; not on an iPad with a rootless bootstrap. When the font in use is replaced by a newer version, tabs already open keep the old one until they are opened again. MCP Server on a Mac was not run with this change.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.7-479-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.7-479.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-479/GhostRemote-1.7.7-479.ipa",
+          "size": 7144413,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.7.5",
-      "versionDate": "2026-12-28T03:16:47Z",
-      "size": 7140320,
-      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-476/GhostRemote-1.7.5-476.ipa",
+      "version": "1.7.7",
+      "versionDate": "2026-12-28T16:31:25Z",
+      "size": 7144413,
+      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-479/GhostRemote-1.7.7-479.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -115,18 +115,18 @@
       "versions": [
         {
           "version": "5.7.0",
-          "buildVersion": "181",
-          "date": "2026-12-26T10:48:13Z",
+          "buildVersion": "183",
+          "date": "2026-12-28T11:33:24Z",
           "localizedDescription": "- **Public profiles:** tap a name in a discussion or choose View Profile on a story to see posts and comments.\n- **Replies:** sign in and open My Profile to read replies. A badge shows how many you haven’t read.\n- **Home Screen widgets:** add Stories for your favourite feed or Bookmarks for stories you’ve saved.\n- **Pool and author search:** choose Pool in the feed menu, or filter search results by username.\n- **Tap to Open:** choose Article in Settings to open stories directly. Tap the count for comments.\n- **Browser gestures:** in Embedded Browser, swipe from the left edge to go back or the right to go forward.\n- **Reading discussions:** threads stay collapsed when you return. See story ages and follow links in text posts.\n- **Adaptive Dark Mode:** Safari’s Adaptive Dark Mode works in the In-App Browser on iPhone, with iOS 27.3 or later.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/weiran/Hackers/releases/download/v5.7.0%2B181/Hackers.ipa",
-          "size": 12372931,
+          "downloadURL": "https://gh-proxy.com/https://github.com/weiran/Hackers/releases/download/v5.7.0%2B183/Hackers.ipa",
+          "size": 12372784,
           "minOSVersion": "26.0"
         }
       ],
       "version": "5.7.0",
-      "versionDate": "2026-12-26T10:48:13Z",
-      "size": 12372931,
-      "downloadURL": "https://gh-proxy.com/https://github.com/weiran/Hackers/releases/download/v5.7.0%2B181/Hackers.ipa",
+      "versionDate": "2026-12-28T11:33:24Z",
+      "size": 12372784,
+      "downloadURL": "https://gh-proxy.com/https://github.com/weiran/Hackers/releases/download/v5.7.0%2B183/Hackers.ipa",
       "minOSVersion": "26.0"
     },
     {
@@ -229,7 +229,7 @@
         {
           "version": "3.5.1",
           "date": "2026-12-27T22:20:24Z",
-          "localizedDescription": "## What's new?\n\n3.5.1 fixes the in-app file importer on iOS 27. Picking files never called back when the sheet listed files and folders together, so APKs and other files chosen that way never arrived.\n\n### File importer on iOS 27\n- The in-app picker finishes when you pick files from a sheet that also lists folders\n- Importing APKs and other files through that picker works again on iOS 27\n\n## Known Issues\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\n- Android 17 can hit a GPU fault after it boots, which can close Husk. We've seen this on an iPad (10th generation)\n- Without JIT, Minecraft, some Flutter apps and some LÖVE games can fail\n- Browsers (Firefox, Brave, Opera) don't run yet because they need separate helper processes\n- Husk's Java runtime still has no garbage collector, so big apps can run out of memory in long sessions (#191)\n- Touch doesn't work yet in Godot 3 games (#200)\n- Apps with anti-tamper still won't run, and neither will apps that need Google Play services or a Google account\n- Winlator containers don't run\n- The older emulated Android is still slow. Use the translation layer for games\n\n## Thanks\nThanks to @RedsonBr140, @rakleed, @nanomolydev, @Na-Bian, @M1p0, @xiaoxin902, @younggglcy, @RageMC, @maojhx and @ruditimmermans for their work on this release, and to everyone who sent logs and crash reports ❤️\n\n## Links\n- Website: https://itslevii.dev",
+          "localizedDescription": "## What's new?\r\n\r\n3.5.1 fixes the in-app file importer on iOS 27. Picking files never called back when the sheet listed files and folders together, so APKs and other files chosen that way never arrived.\r\n\r\n### File importer on iOS 27\r\n- The in-app picker finishes when you pick files from a sheet that also lists folders\r\n- Importing APKs and other files through that picker works again on iOS 27\r\n\r\n## Known Issues\r\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\r\n- Android 17 can hit a GPU fault after it boots, which can close Husk. We've seen this on an iPad (10th generation)\r\n- Without JIT, Minecraft, some Flutter apps and some LÖVE games can fail\r\n- Browsers (Firefox, Brave, Opera) don't run yet because they need separate helper processes\r\n- Husk's Java runtime still has no garbage collector, so big apps can run out of memory in long sessions (#191)\r\n- Touch doesn't work yet in Godot 3 games (#200)\r\n- Apps with anti-tamper still won't run, and neither will apps that need Google Play services or a Google account\r\n- Winlator containers don't run\r\n- The older emulated Android is still slow. Use the translation layer for games\r\n\r\n## Thanks\r\nThanks to @RedsonBr140, @rakleed, @nanomolydev, @Na-Bian, @M1p0, @xiaoxin902, @younggglcy, @RageMC, @La2o, @maojhx and @ruditimmermans for their work on this release, and to everyone who sent logs and crash reports ❤️\r\n\r\n## Links\r\n- Website: https://itslevii.dev",
           "downloadURL": "https://gh-proxy.com/https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
           "size": 316418382,
           "minOSVersion": "16.4"
@@ -530,18 +530,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.5.1",
-          "date": "2026-12-21T12:39:03Z",
-          "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-          "size": 31561544,
+          "version": "2.5.2",
+          "date": "2026-12-28T12:51:57Z",
+          "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\r\n- 我的页面新增近 7 天观看统计\r\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\r\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\r\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\r\n- 修复时间表切换季度后未回到顶部的问题",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "size": 31508308,
           "minOSVersion": "13.0"
         }
       ],
-      "version": "2.5.1",
-      "versionDate": "2026-12-21T12:39:03Z",
-      "size": 31561544,
-      "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+      "version": "2.5.2",
+      "versionDate": "2026-12-28T12:51:57Z",
+      "size": 31508308,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
       "minOSVersion": "13.0"
     },
     {
@@ -1170,18 +1170,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.2.1",
-          "date": "2026-12-27T11:46:45Z",
-          "localizedDescription": "MoviePilot **2.2.1** 更新手机、平板和电视内置播放器。已有外部媒体服务器可以继续使用。\n\n### 本次更新\n\n- **Android 2.2.1 重新打包（12 月 28 日）**。修复点击 Emby 等媒体库条目时闪退、切集后双击和滑动手势失效、换曲后进度条无法定位，以及 Android TV 在扫码配对超时后闪退的问题。已安装旧包的用户可重新下载对应 APK 覆盖安装。\n- **播放与追剧**。多版本影片可按设备能力选版或手动切换。音轨和字幕偏好跟随账号，切集时按语言和用途重新匹配。电视端改进遥控器焦点、章节预览、跳过片段和播放诊断。\n- **Android 手机、平板和电视**。修正快速拖动后落点偏移、系统进度滞后和部分片源播放卡顿。硬解失败时可回退软解。增加双字幕、音频延迟、帧率匹配与可选 HDMI 直通，遇到无声时可切回 PCM。32 位电视盒子请选 Android TV 通用包。\n- **未加密蓝光原盘**。Android 和鸿蒙可操作支持的 HDMV 菜单。Apple 可从标题和章节列表进入正片或花絮。修复切回正片时的断点与部分原盘的章节定位问题。\n- **Apple TV、iPhone 和 iPad**。标准版增强杜比视界和多声道处理，实际输出取决于片源、系统及音响设备。Apple TV 补齐 Top Shelf 扩展配置、宽幅图片和高分辨率图标。\n- **鸿蒙手机、平板和智慧屏**。支持远程 ISO 多标题选择，改进双字幕、字幕偏移、跨季连播和同源播放。\n- **MoviePilot 自有媒体库**。断网后可在恢复连接时补报进度，避免旧设备覆盖新断点。配合支持这些功能的 V3 后端，可按分组归并跨库版本，按成员限制观看分级，并按需选择自适应清晰度或字幕烧录版本。\n\n### 可选的自有媒体库\n\n配合含本地库功能的 [MoviePilot V3 后端](https://github.com/jxxghp/MoviePilot/blob/v3/docs/local-media-library.md)，管理员可为家庭成员分配目录。支持按成员续播、同片多版本、本地 NFO 和外挂字幕。配置 FFmpeg 后可按需预览，单独开启转换后可以选择兼容版本。现有后端升级 App 后不会自动扫描目录或开启转换。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.1` | `MoviePilot-2.2.1-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.1` | `MoviePilot-2.2.1-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.1` | `MoviePilot-2.2.1-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.1` | `MoviePilot-2.2.1-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.1` | `MoviePilot-2.2.1-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.1` | `MoviePilot-2.2.1-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 10+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.1` | `MoviePilot-2.2.1-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.1` | `MoviePilot-2.2.1-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.1` | `MoviePilot-2.2.1-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `54`（Android 版本代码 `2020154`，HarmonyOS 版本代码 `2020154`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\nAndroid 与 Android TV 使用 [5c256b19](https://github.com/jxxghp/MoviePilot-App/commit/5c256b1998507c2807028fc6210e26396a710256) 重新构建。\n\n其他平台构建源码：[bc3c0e39e5e9aa668d8e267c27a877d119dc6ffa](https://github.com/jxxghp/MoviePilot-App/commit/bc3c0e39e5e9aa668d8e267c27a877d119dc6ffa)。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-ios-legacy-unsigned.ipa",
-          "size": 31449513,
+          "version": "2.2.2",
+          "date": "2026-12-28T23:56:38Z",
+          "localizedDescription": "MoviePilot **2.2.2** 更新手机、平板与电视的媒体库浏览和连接体验。\n\n### 本次更新\n\n- 发现页与媒体库可从右上角切换媒体来源，支持在已配置的存储实例中为本地媒体库分配目录。电视端可从发现详情直接打开当前成员已入库的作品。\n- 手机端简化登录页。电视端记住手动登录凭据，方便下次连接。\n- 修复 Android 媒体库详情、切集手势和电视配对超时问题。Android TV 通用包支持 Android 9。\n- 更新 Apple TV 应用图标与顶部货架图片，修复鸿蒙部分分库在来源切换菜单中不显示的问题。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.2` | `MoviePilot-2.2.2-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.2` | `MoviePilot-2.2.2-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.2` | `MoviePilot-2.2.2-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.2` | `MoviePilot-2.2.2-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.2` | `MoviePilot-2.2.2-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.2` | `MoviePilot-2.2.2-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 9+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.2` | `MoviePilot-2.2.2-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.2` | `MoviePilot-2.2.2-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.2` | `MoviePilot-2.2.2-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `61`（Android 版本代码 `2020261`，HarmonyOS 版本代码 `2020261`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[1a1c7533f87d50e16d55ca64eb10a7148fbb9e93](https://github.com/jxxghp/MoviePilot-App/commit/1a1c7533f87d50e16d55ca64eb10a7148fbb9e93)。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-legacy-unsigned.ipa",
+          "size": 31546834,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.2.1",
-      "versionDate": "2026-12-27T11:46:45Z",
-      "size": 31449513,
-      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.1/MoviePilot-2.2.1-ios-legacy-unsigned.ipa",
+      "version": "2.2.2",
+      "versionDate": "2026-12-28T23:56:38Z",
+      "size": 31546834,
+      "downloadURL": "https://gh-proxy.com/https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-legacy-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -1260,18 +1260,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.4.20",
-          "date": "2026-12-27T16:18:33Z",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.20-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.20-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **自定义应用图标、按平台无痕与 WebDAV 自动同步（Android & iOS）** 设置页新增「应用图标」，支持在 10 个内置模式图标间自由切换（Android 通过 `activity-alias` 保留原桌面快捷方式并同步更换 TV 横幅，iOS 内置 9 套备用图标，#1650）。新增「按平台设置无痕模式」（Android 手机 / 平板 / TV 与 iOS 同步补齐，iOS 同步补齐无痕总开关，#1645）；双端支持坚果云 / WebDAV 自动双向同步，并接入 `MyWebDAV`、`MyAcFun`、Kick、SOOP 与插件文件夹浏览、多集批量下载及小红书三行标题（#1668 #1671 #1288）。\n- **抖音短视频交互与评论区全面升级（Android & iOS）** 同一视频评论区关闭再打开记忆列表与滚动位置（#1684）；竖屏打开评论时上方视频自动缩入 / 上推至可视区不再被遮挡（#1686）；评论顶栏新增可点击的「大家都在搜」（#1683）；设置新增「左滑进入作者主页」开关，关闭后画面中间左右滑直接拖进度条（#1689）。视频底部文案下新增「合集 · 名称 · 第 N 集」入口条支持选集连播（#1687）与官方「内容由 AI 生成」声明提示（#1685）；新增「过滤图文」（#1681）与「隐藏作者与标题」（保留右侧栏，#1673），推荐流弹幕默认贴屏顶并支持切回顶栏下方（#1639）。Android 手机新增左滑进入作者主页跟手推入动画（#1660），修复「我的」关注列表为空、作者页合集为空、本人主页缺失作品及卡片重复时长角标（#1658 #1655 #1657 #1664）；修复 iOS 伴侣同步误清本机抖音登录（感谢 @dowevip，#1629）。\n- **红果、番茄、YouTube、TikTok 与伴侣同步修复（Android & iOS）** 红果短剧修复全屏返回刷剧流回到当前集（#1654）、伴侣同步不再回灌已删记录并补齐手机端长按删除（#1679）、接入官方同 IP 关联与「出品方 / 看完」筛选（#1626 #1651），TV 端支持追剧更新提醒与自动连播未看集；番茄小说支持自定义书源，漫画支持章节离线下载（#1652）。YouTube 与 TikTok 支持标题 / 评论自动翻译（#1651）；YouTube 双语字幕优先匹配实际语音轨并按语言分行合并（#1669），同步受益于 SABR `poToken` 后台提前刷新（#1642）。\n- **Android 播放稳定性与界面修正** 修复网盘 MKV 等单文件片源遇瞬时 502 时因 PGS 字幕轨提前报错导致有缓冲仍中断（#1640）；修复 Android 伴侣页与诊断信息「上次同步」显示 UTC 慢 8 小时的问题（#1677）；同步对齐 Android 手机端顶栏、模式切换与短视频控件布局（#1632 #1644 #1646）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.20-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-          "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.20/mydouyin-ios-0.4.20-unsigned.ipa",
-          "size": 22596887,
+          "version": "0.4.22",
+          "date": "2026-12-28T17:38:00Z",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.22-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.22-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音实况图播放与无水印保存、0.4.21 互动回归修复与搜索加速（Android & iOS）** 内核补传图文实况片段，Android 手机端新增「实况」角标并在翻到实况图时自动播一遍片段后回静图，抖音「分享和更多」新增无水印「保存视频 / 保存实况 / 保存图片」到相册（#1761）。修复 0.4.21 放弃「本机重新登录」清掉续期登录态导致点赞、评论与展开回复失效的问题（Android 与 iOS 同步修复），展开二级回复前等待页面签名就绪，并修复安卓扫码弹窗非按钮关闭残留登录中状态（#1762）。抖音搜索改为分阶段返回，首屏视频立即可看、账号与直播随后补全（#1690）；修复滑动跳过仍上报及每 15 秒重复上报观看记录（#1713）。\n- **播放稳定、插件全线路、B 站 1080P 恢复与片头片尾跳过（Android & iOS）** 懂片帝等插件在 Android TV 与移动端列出全部可用线路、不再因 `provider_id` 重复或为空被过滤，并修复 iOS「智能优选」与选线滚动定位（#1757）。播片中途卡缓冲 10 秒或断流自动重新解析并轮换插件线路（#1752）；B 站登录过期仅下发 480P 时自动兜底访客流恢复 1080P（#1766）；UC 网盘免登录直链修复 CDN 限速一直缓冲（#1625）；Android 软解掉帧降画质缩短至约 4 秒触发（#1546）；Android TV 与影视插件补齐跳过片头片尾时长设置与生效逻辑（#1745）；全平台本地登录凭据加密落盘存储（#1743）。\n- **车机界面缩放、底部发现手势、更新安装与各模式补齐（Android & iOS）** Android 新增「界面缩放」适配高分车机屏幕（#1758）；底栏「发现」再次点击自动刷新、长按快捷切换平台（#1755）；锁屏按钮回归播放画面（同步覆盖 iOS，#1736）；「弹幕位置」收入播放页更多面板（#1744）；红果短剧卡片补齐季数显示（手机 / TV / iOS，#1753）；B 站合集「下一集 / 上一集」与连播自动衔接合集后续视频（#1759），B 站与 YouTube 支持按列表自动连播下一个（#1742）；Android TikTok 博主主页支持本机完成人机验证不再强制要求桌面伴侣（#1748）；iOS 播放页内新增当前视频倍速调节（#1735）；Android 修复 Shield TV 覆盖更新退回桌面无进度页（#1739）及 MIUI 拦截静默安装时自动回退系统安装器（#1200）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.22-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.22/mydouyin-ios-0.4.22-unsigned.ipa",
+          "size": 22774374,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.4.20",
-      "versionDate": "2026-12-27T16:18:33Z",
-      "size": 22596887,
-      "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.20/mydouyin-ios-0.4.20-unsigned.ipa",
+      "version": "0.4.22",
+      "versionDate": "2026-12-28T17:38:00Z",
+      "size": 22774374,
+      "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.22/mydouyin-ios-0.4.22-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
