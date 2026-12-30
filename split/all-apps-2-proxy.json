@@ -9,6 +9,35 @@
   "sourceURL": "https://gh-proxy.com/https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-2-proxy.json",
   "apps": [
     {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "公众号少年歌行pro",
+      "subtitle": "轻量版 iOS IPA 商店客户端",
+      "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
+      ],
+      "tintColor": "#7030E0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.9",
+          "date": "2026-12-24T14:54:28Z",
+          "localizedDescription": "Getipa v1.5.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "downloadURL": "https://gh-proxy.com/https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+          "size": 3355627,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.5.9",
+      "versionDate": "2026-12-24T14:54:28Z",
+      "size": 3355627,
+      "downloadURL": "https://gh-proxy.com/https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+      "minOSVersion": "16.0"
+    },
+    {
       "name": "Ghost Remote",
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "developerName": "OwnGoal Studio",
@@ -24,18 +53,18 @@
       "versions": [
         {
           "version": "1.7.8",
-          "buildVersion": "482",
-          "date": "2026-12-30T02:15:51Z",
-          "localizedDescription": "iGhostVT 1.7.8-482 advances the marketing version to 1.7.8 with the mode-2031 theme sync and multi-scene focus fixes introduced in 1.7.7-481; it connects to devices on any 1.7 release.\n\n- A TUI in a remote or local session that reads the terminal's light or dark mode (DEC mode 2031) could stay stuck in the wrong color scheme when opened in a live session, when switching back to a tab, or when using a custom theme whose background differs from the system appearance. iGhostVT and Ghost Remote now sync the active tab's resolved terminal palette immediately when a program enables mode 2031, on tab switch, and when a scene or Mac window returns to focus, without repeating reports at an idle shell prompt or into unrelated programs after a TUI exits unexpectedly.\n- Returning an iOS scene to the background could send a false opposite-appearance theme report while iOS captured light and dark app-switcher snapshots, sometimes leaving stray `997;2n` characters at the prompt. Background snapshot reports are now suppressed until the scene becomes active again.\n- With more than one iOS window open (such as on iPad or iPhone Duo), text selection display stayed active on an unfocused terminal, key-bar updates leaked across windows, and an inactive scene could keep or steal the keyboard during background reconnects. Selection display now follows a single active terminal responder, key-bar geometry stays scoped to its window scene, and automatic focus restoration yields to another active window while user-initiated taps, tab switches, and unlocks take focus cleanly. (On iOS 27.2, returning to a previously visited warm scene can still lose the system Pinyin candidate bar due to an OS InputUI bug that also reproduces in a plain `UITextView`.)\n\nVerified on virtual iPhones running iOS 26.4 and iOS 27.0.1 (roothide) with live mode-2031 reporting across app switches, and in Ghost Remote on an iPhone Duo simulator (iOS 27.2) with a loopback remote session for both fixes. Mac Catalyst and native AppKit builds pass `make check`, `make mac-zip-check`, and `make test`; the Mac-only window-focus and appearance hooks were not exercised in a live Mac run.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.8-482-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.8-482.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-482/GhostRemote-1.7.8-482.ipa",
-          "size": 7207014,
+          "buildVersion": "483",
+          "date": "2026-12-30T10:52:37Z",
+          "localizedDescription": "iGhostVT 1.7.8-483 fixes rootless command execution and user lookup in `ighostvtd-io`; it connects to devices on any 1.7 release.\n\n- Running a command with an unprefixed executable path such as `/bin/sh` — including MCP `shell_exec` with its default shell and `ighostvt-cli new -- /bin/sh ...` — failed with `.invalidRequest` on rootless (`/var/jb`) devices because `ShellLaunch.validate` checked only the literal path. Command validation and login-shell lookup now resolve unprefixed paths under the active bootstrap prefix without double-prefixing paths already under `/var/jb`.\n- On rootless devices without `/var/jb/etc/passwd` (or without a `mobile` entry in the bootstrap passwd file), `ighostvtd-io` could fail to resolve `mobile` (uid 501) and leave sessions running without dropping privileges from root. `PasswdEntry` now checks the bootstrap passwd file (name then uid) before falling back to the system `/etc/passwd` and thread-safe libc `getpwnam_r`/`getpwuid_r` on iOS, while keeping macOS sessions scoped to the current user.\n\nVerified on virtual iPhones and iPads running iOS/iPadOS 26.4 and 27.x across both rootless (`/var/jb`, exercising the system `/etc/passwd` fallback to `uid=501` where `/var/jb/etc/passwd` is absent) and roothide bootstraps with `ighostvt-cli new -- /bin/sh -c ...` and default login shells, plus `make check`, `make mac-zip-check`, `make test`, and an `-O` optimized `PTYHarness` run.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.8-483-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.8-483.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-483/GhostRemote-1.7.8-483.ipa",
+          "size": 7207021,
           "minOSVersion": "15.0"
         }
       ],
       "version": "1.7.8",
-      "versionDate": "2026-12-30T02:15:51Z",
-      "size": 7207014,
-      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-482/GhostRemote-1.7.8-482.ipa",
+      "versionDate": "2026-12-30T10:52:37Z",
+      "size": 7207021,
+      "downloadURL": "https://gh-proxy.com/https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.8-483/GhostRemote-1.7.8-483.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -198,18 +227,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.10.3",
-          "date": "2026-12-30T04:39:35Z",
-          "localizedDescription": "# HGhubX v3.10.3\n\n本版是标准版 `v3.10.2` 后的小幅体验修复更新，重点打磨移动端底部搜索栏唤出软键盘的平滑度、修复平板与展开屏标准底栏错位遮挡并优化主标签切换流畅度；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 本次无代码变更，继续沿用 `tv-v3.10.2`）。\n\n## 新增与优化\n1. **主标签切换流畅度与温热预解冻优化（#802）**：恢复已访问主标签 45 秒离屏温热驻留，并在按下底栏标签、搜索球或返回球时提前预解冻已休眠页签（取消按压 2.5 秒后自动回休眠）；温热回切跳过同步滚动回填，记忆化分类频道卡片与横轨并将回切尺寸重测延后至 210ms 转场结束后；同步停用隐藏态底栏圆球与收起胶囊的实时毛玻璃和阴影开销，并为进场页签补齐布局绘制隔离，显著减少平板与手机切页首帧卡顿。\n\n## 修复\n1. **平板与非侧栏展开屏标准底栏错位与遮挡修复（#802）**：修复 Android/iPad 平板竖横屏及非侧栏展开屏上悬浮底栏贴死左侧、右侧搜索球压住「我的」、搜索展开与下滑收拢失效及页面底部内容被底栏遮挡的问题；底栏恢复居中分离式胶囊布局与完整底部安全留白，iPhone Duo 侧边竖栏保持不变。\n2. **移动端点击搜索唤出软键盘抽搐跳动修复（#801）**：修复点击底部搜索栏或清空按钮时底栏上下抽搐、iOS 键盘动画中途重置视口偏移、竖屏高键盘误切换 48px 短横屏紧凑栏以及搜索球展开图标跳位与毛玻璃闪回的问题；键盘抬升改为纯 GPU 1:1 锁步跟踪，搜索球保持等高与固定 44px 图标槽位。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包（原地覆盖升级保留数据）与便携包 `HGhubX_3.10.3_x64_portable.zip`，Linux 提供 `HGhubX_3.10.3_amd64.deb` 与 `HGhubX_3.10.3_x86_64.rpm`，macOS 提供 `HGhubX_3.10.3_arm64.dmg`（Apple 芯片）与 `HGhubX_3.10.3_x86_64.dmg`（Intel 芯片）；三端桌面包均随包内置对应架构的 LGPL `libmpv`。\n- Android 按处理器架构提供签名 APK（`versionCode=3010003`），同签名覆盖安装可保留本机视频源、收藏与观看记录；iOS 的 `HGhubX_3.10.3_ios.ipa`（内置 LGPL `MPVKit`）与 HarmonyOS 的 `HGhubX_3.10.3_ohos_arm64_unsigned.hap` 需自行签名安装。\n- Android TV 本次无代码变更，继续使用独立的 `tv-v3.10.2` 安装包，不与标准版混装。\n\n## 验证\n- 合并前完整变更已通过 [CI #52672547624](https://github.com/zxsos/HGhubX/actions/runs/52672547624)（全部 11 项通过，含 4 组浏览器冒烟与 2 组播放回归）、主干 [TV CI #52672942377](https://github.com/zxsos/HGhubX/actions/runs/52672942377) 与 [Publish i18n Packs #52672942275](https://github.com/zxsos/HGhubX/actions/runs/52672942275)。\n- 发布前已完成本地版本字段同步、i18n 词典、文档链接、壳净度、体积预算、Apple 工作流核验与 Chromium 多视口（Android 平板横竖屏 / iPad / 手机 / iPhone Duo）实测；各平台正式安装包与签名校验由 `v3.10.3` Release workflow 执行。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
-          "size": 21896695,
+          "version": "3.10.4",
+          "date": "2026-12-30T12:02:29Z",
+          "localizedDescription": "# HGhubX v3.10.4\n\n本版是标准版 `v3.10.3` 后的小幅性能与界面体验更新，重点加速视频源切换、冷启动与切源静默预热及首页/分类跨源列表加载，并修复窄屏设置页下拉挤压变形与错误恢复按钮网格空槽问题；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 `tv-v3.10.3`）。\n\n## 新增与优化\n1. **视频源切换加速、静默预热与跨源列表秒开缓存（#806）**：源目录快照与线路配置常驻内存，切源落盘不阻塞读路径；冷启动与切源后在后台静默预热当前视频源运行时（不发起额外网络请求），纯 HTTP 视频源跳过冗余的内置浏览器清理；健康主线路下延迟探测镜像源、合并连续快速切源的自动选线请求并防止跨源写回。前端快捷切源与「设置 → 视频源」首帧直出列表、图标按可见区域按需读取并按源精确订阅，首页与分类页新增跨源快照缓存（分别覆盖最近 12 源与 8 源），切入登录态源消除游客态先拉丢弃与登录后重拉的重复请求。\n\n## 修复\n1. **窄屏设置页下拉选择行挤压变形与对齐修复（#804）**：修复 320–430px 手机窄屏下「播放引擎」「硬件解码」「固定倍速」等选择行标题被压成竖排单字或长选项截断的问题 -> 窄屏改为标题占首行、下拉控件次行全宽展开，宽屏自动恢复三列横排；同步修复子标题与正文行图标对齐偏差，以及多源收藏、视频源筛选与定时关闭倒计时运行态的窄屏横向挤压。\n2. **错误恢复操作栏与「我的」页入口网格空槽修复（#805）**：修复页面加载失败提示遮罩在 3 项按钮组合下出现单列半宽空槽、「我的」页仅启用单一入口时右侧留白，以及「完成站点验证」按钮偶发通屏紧贴左右边界的问题 -> 1–4 项操作按钮对称铺满、奇数末项通栏对齐，「完成站点验证」统一收敛为居中胶囊按钮。\n3. **发布通知相册跳过校验清单文件（#803）**：Telegram 正式发布群通知不再附带 `SHA256SUMS.txt`，校验清单仅保留在 GitHub Release 页面。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包（原地覆盖升级保留数据）与便携包 `HGhubX_3.10.4_x64_portable.zip`，Linux 提供 `HGhubX_3.10.4_amd64.deb` 与 `HGhubX_3.10.4_x86_64.rpm`，macOS 提供 `HGhubX_3.10.4_arm64.dmg`（Apple 芯片）与 `HGhubX_3.10.4_x86_64.dmg`（Intel 芯片）；三端桌面包均随包内置对应架构的 LGPL `libmpv`。\n- Android 按处理器架构提供签名 APK（`versionCode=3010004`），同签名覆盖安装可保留本机视频源、收藏与观看记录；iOS 的 `HGhubX_3.10.4_ios.ipa`（内置 LGPL `MPVKit`）与 HarmonyOS 的 `HGhubX_3.10.4_ohos_arm64_unsigned.hap` 需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.10.3`，不与标准版混装。\n\n## 验证\n- PR #806 合并前已通过 [CI #52728670550](https://github.com/zxsos/HGhubX/actions/runs/52728670550)（全部 11 项通过，含 4 组浏览器冒烟与 2 组播放回归）、[TV CI #52728670659](https://github.com/zxsos/HGhubX/actions/runs/52728670659) 与 [i18n Packs Check #52728670655](https://github.com/zxsos/HGhubX/actions/runs/52728670655)；此前主干变更（#803–#805）已通过 [CI #52713169225](https://github.com/zxsos/HGhubX/actions/runs/52713169225) 与 [TV CI #52713169161](https://github.com/zxsos/HGhubX/actions/runs/52713169161)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、体积预算与 Apple 工作流核验；i18n 词典及各平台正式安装包与签名校验由 `v3.10.4` Release workflow 执行。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+          "size": 21911095,
           "minOSVersion": "15.0"
         }
       ],
-      "version": "3.10.3",
-      "versionDate": "2026-12-30T04:39:35Z",
-      "size": 21896695,
-      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
+      "version": "3.10.4",
+      "versionDate": "2026-12-30T12:02:29Z",
+      "size": 21911095,
+      "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
       "minOSVersion": "15.0"
     },
     {
@@ -512,6 +541,37 @@
       "minOSVersion": "15.0"
     },
     {
+      "name": "Jerkgram",
+      "bundleIdentifier": "com.jerkgram.ios",
+      "developerName": "Jerkgram",
+      "subtitle": "An unofficial Telegram client for iOS",
+      "localizedDescription": "An unofficial Telegram client for iOS with local chat folders, message edit history and optional backup encryption. Push notifications are currently unavailable.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/images/accounts.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/images/bot-chat.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/images/bot.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/images/photo.webp"
+      ],
+      "tintColor": "#482E42",
+      "category": "social",
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-30T12:05:26Z",
+          "localizedDescription": "![Jerkgram 2.0.0 for iOS](https://raw.githubusercontent.com/jerkgram/Jerkgram-iOS/v2.0.0/assets/readme/hero.png)\n\n**Stable · Build 243 · Telegram 13.5 · iOS 15+**\n\n[**Download IPA · Скачать IPA**](https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.0/Jerkgram-2.0.0.ipa) · [Install](https://jerkgram.app/#download) · [Установка](https://jerkgram.app/ru/#download)\n\n## What’s new since 1.3.1\n\n- **Music** · Tap a synced lyric to jump to that line. Switch between artwork and lyrics, manage the queue and keep playback controls above the tab bar. Voice messages still use the standard player.\n- **Chats** · Select an author’s messages beyond 10,000 results, hide stories or the recording button, and send Markdown symbols literally while keeping manual formatting.\n- **Local history** · Export a chat to HTML or JSON. In private chats, review how many messages and attachments can stay on this device before deleting the conversation for both people.\n- **Appearance** · Import fonts, choose which tabs to show and preview seasonal effects on your wallpaper.\n\nOn a fresh install, turn on the music player and local history in Jerkgram settings if you want them. **Sign the IPA before installing.** Jerkgram has no push notifications. You can keep the official Telegram app installed alongside it for alerts.\n\n[Full changelog](https://github.com/jerkgram/Jerkgram-iOS/blob/v2.0.0/CHANGELOG.md) · [Verify the download](https://github.com/jerkgram/Jerkgram-iOS/blob/v2.0.0/docs/RELEASES.md)\n\n---\n\n## Что нового после 1.3.1\n\n- **Музыка** · Нажмите на строку синхронизированного текста, чтобы перейти к ней в песне. Переключайтесь между текстом и обложкой, меняйте очередь и управляйте музыкой над панелью вкладок. Голосовые открываются в обычном плеере.\n- **Чаты** · Можно выделить больше 10 000 сообщений одного автора, скрыть истории или кнопку записи и отправлять символы Markdown как обычный текст. Ручное форматирование остаётся доступным.\n- **Локальная история** · Переписку можно выгрузить в HTML или JSON. Перед удалением личного чата у обоих участников видно, сколько сообщений и вложений удастся оставить на устройстве.\n- **Оформление** · Импортируйте шрифты, выбирайте вкладки нижней панели и примеряйте зимние эффекты на свои обои.\n\nНа чистой установке плеер и локальную историю можно включить в настройках Jerkgram. **Перед установкой подпишите IPA.** В Jerkgram нет push-уведомлений. Для них можно оставить официальный Telegram на том же устройстве.\n\n[Все изменения](https://github.com/jerkgram/Jerkgram-iOS/blob/v2.0.0/CHANGELOG_RU.md) · [Проверка загрузки](https://github.com/jerkgram/Jerkgram-iOS/blob/v2.0.0/docs/RELEASES.md)\n\n---\n\n**SHA-256 · `Jerkgram-2.0.0.ipa`**\n\n`02a5d27b2121d04226eb917a587f895a1f1f73facf3bc56686f659bd4b6017bf`\n\n[Source · Исходники](https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.0) · [SHA256SUMS](https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.0/SHA256SUMS.txt) · [iOS](https://t.me/JerkgramiOS) · [Community](https://t.me/JerkgramCommunity)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.0/Jerkgram-2.0.0.ipa",
+          "size": 108805257,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "13.5",
+      "versionDate": "2026-12-30T12:05:26Z",
+      "size": 108805257,
+      "downloadURL": "https://gh-proxy.com/https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.0/Jerkgram-2.0.0.ipa",
+      "minOSVersion": "15.0"
+    },
+    {
       "name": "Kazumi",
       "bundleIdentifier": "com.example.kazumi",
       "developerName": "Predidit",
@@ -632,6 +692,35 @@
       "versionDate": "2026-12-12T09:20:32Z",
       "size": 4772249,
       "downloadURL": "https://gh-proxy.com/https://github.com/missuo/kumone/releases/download/v0.4.2/Kumone-iOS-0.4.2.ipa",
+      "minOSVersion": "16.0"
+    },
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "Ping-2o",
+      "subtitle": "Profile-driven customization toolbox for sideloaded iPhones",
+      "localizedDescription": "lara-f2 is a profile-driven customization toolbox for sideloaded iPhones, using an ANE F2 kernel read/write chain and remotely served, signed device-offset profiles. The project describes it as intended for authorized research on owned hardware, with data-only post-exploit operations and no kernel code execution or persistence.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lara-f2/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lara-f2/images/lara.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lara-f2/images/tweaks.webp"
+      ],
+      "tintColor": "#B010F0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.4",
+          "date": "2026-12-28T20:35:38Z",
+          "localizedDescription": "# v2.0.4-terminus — MTE aned panic fix\r\n\r\nOff-main prerelease on `terminus-only` (main/release untouched).\r\n\r\n## Root cause\r\n\r\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\r\n24A446) both panicked in `aned` inside `AppleH16ANEInterface` with a\r\nsynchronous MTE tag check fault (`ESR 0x96000011`, corrupted pointer tag `0xf4`\r\nvs memory tag `0xf7`).\r\n\r\nConfirmed against `lxreeeeeeeeenz/mte-ane-research` findings: the ANE HWX\r\nparser DMA OOB write on MTE hardware bypasses tag storage and corrupts a\r\npointer at ANE engine descriptor +0xa0; aned's workloop later dereferences it\r\nand panics. The v2.0.3 beta-4 ANE-direct + persistent-bulk default on MTE made\r\nthis worse (every model load/unload is another DMA/teardown path). The socket\r\ncarrier itself is MTE-safe because its accesses are CPU-mediated and preserve\r\ntags via `lara_profile_preserve_ptr`.\r\n\r\n## Fixes (MTE-related code only)\r\n\r\n- MTE hardware default reverted to the beta-5 socket-carrier-only policy;\r\n  `-terminusdirect` / `-terminusbulk` are refused on MTE. MTE profile/geometry\r\n  failures and socket setup failures now fail closed (`-14`) instead of\r\n  falling back to legacy/ANE-direct. Runtime is retained after socket\r\n  activation (no teardown/public ANE model loads).\r\n- Added `krw_mte_patch_ane_object()` in `libkrw.m`: resolves `gConn` via the\r\n  profile's task IPC-space offsets to the `H11ANEInUserClient` kobject, scans\r\n  its 0x1a0-byte class allocation for a validated engine-descriptor pointer\r\n  (page offset 0x18, static vtable, valid +0xa0/+0xb0 pointers, pipe_count in\r\n  1..0x1000 at +0x1fec), then zeroes and verifies pipe_count so the kext's\r\n  `cbz` skips the aned crash block. Runs after proc context, before socket\r\n  setup; fails closed if no candidate is found. Structural ANE layout\r\n  constants only; no per-device kernel offsets.\r\n- Legacy F2 ANE model unloads and `IOServiceClose` are deferred before the\r\n  patch and retained on MTE afterwards (`gKrwMteCarrierOnly` teardown guard).\r\n- MTE selftest uses the socket read-only path (no ANE runtime calls).\r\n- 42-bit aperture check accepts logical tagged aperture pointers\r\n  (`0xfXfffd...`) while still rejecting the 39-bit band on 42-bit.\r\n\r\n## Verification\r\n\r\n- Release `iphoneos` build (unsigned): **BUILD SUCCEEDED**, version 2.0.4 (52).\r\n- Markers in built binary: `[mte_fix]` = 18, `mte-socket-active` = 1, literal\r\n  `\\n` = 0, `darksword` = 0, no kernelcache-download strings.\r\n- Static profile check: both affected lara profiles carry the required\r\n  task/IPC offsets and socket/PTOV fields; `terminus_port` supported.\r\n- Non-MTE regression on 24A435 (iPhone17,5, 39-bit): default classic path ran\r\n  (`carrier=socket`), `terminus selftest rc=0`, `libkrw selftest rc=0`,\r\n  RemoteCall initialized on SpringBoard, exit 0.\r\n- MTE hardware unavailable locally: MTE path is compile/static verified only.\r\n\r\n## SHA-256\r\n\r\n`944faf2427878e3bcefd4547c8ec4c5ccbfcf08ccfe42248ad0f21313cf10dc4  lara-f2.ipa`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
+          "size": 15668370,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.0.4",
+      "versionDate": "2026-12-28T20:35:38Z",
+      "size": 15668370,
+      "downloadURL": "https://gh-proxy.com/https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -1260,18 +1349,18 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.4.23",
-          "date": "2026-12-29T14:46:52Z",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.23-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.23-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 启动稳定性、断点续传、平台排序与核心提速（Android & iOS）** 修复 Android 启动内核途中被系统强杀或清后台后永久停在「内核上次启动时崩溃了」且覆盖重装无法进入的问题（单次强杀自动重启、连续两次才拦截并兼容 0.4.22 旧标记自恢复，#1808）；Android & iOS 全播放器新增画面旋转与镜像（#1775）；抖音评论回复三端统一按 `reply_to_reply_id` 展示嵌套层级（#1806）；手机/电视红果短剧「追剧」先出列表再后台检查更新、秒开不等待（#1790）；手机「切换平台」支持长按拖动自由排序（#1791）；影视下载支持断点续传并可保存到手机公共目录（#1781）；小红书/Instagram/X/Reddit/知乎插件支持视频与单图直接保存到相册（#1776）。\n- **Android TV 遥控器交互统一与手势/刷新修复（Android & Android TV）** 统一 Android TV 短视频与长视频遥控器交互：左右键快进/快退（步长可设）、底部精简信息栏与操作面板、信息栏显示发布时间与 IP 属地、缓冲不再反复弹出已隐藏的信息栏（#736、#1792、#1796、#1797）；在当前频道再按 OK 即可刷新，抖音和聚合直播新增「刷新」按钮（#1795）。修复手机短视频从「弹/锁/横屏」或右侧按钮起滑无法切视频（#1783）；从直播间返回「关注直播」自动刷新列表（#1774）；App 推荐载入失败时显示明确报错与登录/重试入口（#1777）；移动端连接漏发中间证书的自建 Jellyfin/Emby 服务器自动补全证书链并信任用户 CA（#1772）。\n- **共享核心升级（Android & iOS）** 虎牙账号同步「我的关注」（#1793）；虎牙长播超 10 秒 GOP 缓存去重防卡顿（#1807）；B 站收藏夹支持播放「仅自己可见」视频（#1794）；macOS/iOS 播放含重复 AUD 的 HLS TS 直播不再画面跳动（#1779）；红果短剧片库、评论与核心能力对齐。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.23-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-          "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa",
-          "size": 22933400,
+          "version": "0.4.24",
+          "date": "2026-12-30T08:05:11Z",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.24-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.24-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **插件生态大升级：短剧播放器对齐红果与第三方插件订阅（Android）** Android 竖屏刷剧播放器不再硬编码绑定红果，懂片帝及第三方短剧插件均可使用选集、倍速、画质、下载、弹幕、上下滑切集与自动连播（#1825）；手机端「设置 › 插件市场 › 插件订阅」支持添加、删除、导入/导出订阅链接及单源一键安装/更新/卸载，并向第三方插件开放首页大屏轮播（`type: \"hero\"`）、榜单（`type: \"top10\"`）与影视详情版式，同时防止订阅源冒充或一键顶替官方插件（#1828）；Android TV 放开所有声明 `reader` 能力的第三方插件进入电视阅读器（#1832）。\n- **抖音原生动态照片保存、播完暂停、精简右侧栏与手势修复（Android）** 抖音「分享和更多 › 保存实况」升级为标准原生 Motion Photo（无损转封装短片并混入 AAC 配乐拼成单张 `_1MP.jpg`，适配 Google 相册 / 小米 / OPPO / vivo，#1837）；新增「播完暂停」开关（设置与更多面板均可切，优先于自动连播，#1820）；新增默认关闭的可选「精简右侧栏」4 键模式（聚合点赞/收藏/听抖音，#1845）；修复从作者名及左下角可点区起手上下滑无法切视频（#1844）。\n- **红果冷启动秒开、封面持久缓存、番茄听书后台保活与 B 站最常访问（Android & Android TV）** 修复 Android 封面磁盘缓存因含启动端口/token 与 CDN 签名导致每次重启全部重下的问题（全平台封面受益），叠加红果本地记录首刷免等云同步，冷启动秒出列表（#1819）；红果刷剧页修复右侧「分享」误开播放设置并在爱心上方补齐出品方头像入口（#1826），双端演职员与演员作品页对齐（#1817）；B 站「动态」顶部新增「最常访问」UP 主头像横排（#1827）；番茄官方听书接入前台服务与换章唤醒锁修复锁屏自动换章连不上内核报错，并修复书架更新检查超时误标已查（#1839）；Android TV 修复抖音上下键呼出面板不生效（补上一个/下一个按钮）、红果长按菜单误触发立即播放、返回主界面焦点跳搜索栏，并将「音量均衡」与「默认播放倍速」拆为独立两行（#1836）。\n- **共享核心升级（Android & iOS）** 红果取消本地/云端观看记录上限（#1841）；B 站收藏夹仅按抹空标题判失效彻底放行私密视频（#1794）；懂片帝 403 自动回退直连（#1847）；WebDAV 缩略图与 `imageHeaders`（#1846）；插件选集 `locked` 透传与下一集跳过（#1830）；番茄书城「全部」题材（#1818）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.24-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
+          "size": 22949347,
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.4.23",
-      "versionDate": "2026-12-29T14:46:52Z",
-      "size": 22933400,
-      "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.23/mydouyin-ios-0.4.23-unsigned.ipa",
+      "version": "0.4.24",
+      "versionDate": "2026-12-30T08:05:11Z",
+      "size": 22949347,
+      "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
       "minOSVersion": "17.0"
     },
     {
@@ -1418,92 +1507,6 @@
       "size": 12191235,
       "downloadURL": "https://gh-proxy.com/https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
       "minOSVersion": "15.0"
-    },
-    {
-      "name": "OpenParsec",
-      "bundleIdentifier": "com.aigch.OpenParsec",
-      "developerName": "hugeBlack",
-      "subtitle": "Open Parsec client for iOS/iPadOS",
-      "localizedDescription": "An open-source Parsec client for iOS/iPadOS with mouse, keyboard, and touch-screen support.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/icon.webp",
-      "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenParsec/images/login.webp"
-      ],
-      "tintColor": "#BB01F0",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.1.0",
-          "date": "2026-12-26T23:17:12Z",
-          "localizedDescription": "knock knock\r\nwho's there?\r\n1k stars\r\n1k stars who?\r\n1k stars who's counting, **WE'RE ALMOST THERE**!!!\r\n\r\n## Welcome to OpenParsec v2.1.0!\r\n\r\nThis is everything that's been on the nightly since 2.0.0 in november.\r\n\r\nWe now have background audio, clipboard sync, controller sticks on Windows hosts, partial iPhone Duo support, and a lot of cursor, keyboard and connection fixes.\r\n\r\n---\r\n\r\nBefore you update:\r\n- iOS 15 or later is now required as our build environment runs on Xcode 27.3 to support iPhone Duo. if you're on iOS 14, stay on [2.0.0](https://github.com/NearFrame/OpenParsec/releases/tag/2.0.0)\r\n- controllers send their input a new way. if yours stops working, try settings > controller > Legacy Gamepad Input and tell us in #136\r\n- known issue same as 2.0.0, if the app freezes on Reconnecting, force quit and open it again\r\n\r\nstreaming\r\n- background audio setting, off by default, only the video pauses (#173)\r\n- picture setting: fit, fill or stretch (#174)\r\n- frame rate setting goes to the host too, 60 unless you change it (#158)\r\n- falls back to OpenGL when Metal can't draw the stream (#175)\r\n- Metal renderer rework (#155, #157)\r\n- picture refits when the window is resized while zoomed in, thanks @alessandrococciolo (#153)\r\n\r\ninput\r\n- controller sticks work on Windows hosts, thanks @k4lii (#171)\r\n- sync clipboard text with the host, off by default, thanks @alantangok (#135)\r\n- taps no longer get lost on Windows hosts (#154)\r\n- cursor catches up when a mouse on the host moves it, thanks @thtltntdmrhttn (#142)\r\n- cursor snaps to the screen edge for hot corners and window snapping, and clicks at the very edge go through (#174, #179)\r\n- tap to drag setting, and cursor momentum can be turned off, thanks @koboshchan (#152)\r\n- hardware keyboard settings: Windows Korean, and caps lock as esc / fn, thanks @zeberity123 (#102, #162)\r\n- keyboard closes when the stream drops or reconnects (#178)\r\n- ctrl, alt and shift on the key bar let go when the keyboard closes (#164)\r\n\r\napp\r\n- fills the open screen on iPhone Duo, host list scrolls from anywhere, thanks @nVitius (#184)\r\n- connecting no longer waits forever, and a failed connect says what to check on your network, thanks @bradmb (#124)\r\n- share the connection log from settings > developer (#165)\r\n- host list stays up after a stream instead of loading again from empty (#165)\r\n\r\nThanks to everyone who tested nightlies and sent logs, Merry Christmas!\r\n\r\n---\r\n\r\n# Generated by GitHub\r\n\r\n## What's Changed\r\n* Sync clipboard text with the host by @alantangok in https://github.com/NearFrame/OpenParsec/pull/135\r\n* Follow the host cursor on cursor events by @thtltntdmrhttn in https://github.com/NearFrame/OpenParsec/pull/142\r\n* Improve Local Network diagnostics, bounded retries, and log privacy by @bradmb in https://github.com/NearFrame/OpenParsec/pull/124\r\n* Cursor momentum and tap to drag config by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/152\r\n* stream viewport resize by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/153\r\n* fix #148 clicks drop from windows by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/154\r\n* metal present only new frames by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/155\r\n* metal render stats by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/156\r\n* Metal render thread by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/157\r\n* Host fps by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/158\r\n* esc key text by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/159\r\n* opq stream menu by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/160\r\n* Alert tint by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/161\r\n* log and settings prep by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/163\r\n* kb and mouse fix by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/164\r\n* Connect log share by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/165\r\n* Small UI by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/166\r\n* Nightly fixes by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/167\r\n* Add opt-in Windows Korean hardware keyboard support by @zeberity123 in https://github.com/NearFrame/OpenParsec/pull/102\r\n* Add optional Caps Lock as Esc / Fn layer by @zeberity123 in https://github.com/NearFrame/OpenParsec/pull/162\r\n* retry setup fail once by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/168\r\n* Ios 15 by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/169\r\n* Gamepad logging by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/170\r\n* reconnect fixes by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/172\r\n* Background audio by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/173\r\n* Fit fill stretch by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/174\r\n* OpenGL fallback by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/175\r\n* Send gamepad input as full state so analog sticks reach the host by @k4lii in https://github.com/NearFrame/OpenParsec/pull/171\r\n* Keyboard fixes by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/178\r\n* Edge clicks by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/179\r\n* Duo support by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/184\r\n* prep 2.1.0 release by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/185\r\n\r\n## New Contributors\r\n* @thtltntdmrhttn made their first contribution in https://github.com/NearFrame/OpenParsec/pull/142\r\n* @bradmb made their first contribution in https://github.com/NearFrame/OpenParsec/pull/124\r\n* @zeberity123 made their first contribution in https://github.com/NearFrame/OpenParsec/pull/102\r\n* @k4lii made their first contribution in https://github.com/NearFrame/OpenParsec/pull/171\r\n\r\n**Full Changelog**: https://github.com/NearFrame/OpenParsec/compare/2.0.0...2.1.0",
-          "downloadURL": "https://gh-proxy.com/https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
-          "size": 2015703,
-          "minOSVersion": "14.0"
-        }
-      ],
-      "version": "2.1.0",
-      "versionDate": "2026-12-26T23:17:12Z",
-      "size": 2015703,
-      "downloadURL": "https://gh-proxy.com/https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
-      "minOSVersion": "14.0"
-    },
-    {
-      "name": "Orca",
-      "bundleIdentifier": "com.thm.orcaios",
-      "developerName": "huami1314",
-      "subtitle": "iPhone client for Orca, the agent development environment",
-      "localizedDescription": "Community-maintained iPhone client for Orca, the agent development environment: pair with Orca on your Mac and chat with agents, follow their tool calls and run commands in an embedded Ghostty terminal, with Live Activities, Picture in Picture and push notifications when the app is closed. Requires iOS 26 and a Mac running Orca.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
-      "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/main.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/work.webp",
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/images/notification.webp"
-      ],
-      "tintColor": "#151619",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "0.2.1",
-          "date": "2026-12-26T16:23:01Z",
-          "localizedDescription": "### Added\n\n- A Usage widget for the Home Screen, small and medium: an agent's limits, how full they are and when they reset, with a button that has the computer read them again. It needs an app group from whoever signs the app.\n- A space in the empty field takes the suggested prompt, as a swipe does, and the suggestion says so.\n\n### Changed\n\n- Writing is always in the card, with the model beside the +. The one-line form used while the phone stood half open is gone.\n- Beside a list on an unfolded iPhone Duo, the composer rests level with the list's bar.\n\n### Fixed\n\n- The relay session was let go about half a minute after leaving the app, so coming back meant connecting again. It is kept, as before 0.2.0.\n- A chat whose model choices couldn't be read as it opened offered only the agent in its menu until a turn ended. They are read again.\n- A long chat could scroll up by itself a moment after it opened.\n- A message of only a file showed twice after it was sent.\n- A queued message showed no buttons and no sign of waiting until the computer had listed it. It shows as on its way.\n- The model chip could overlap the words in the composer on iPhone Duo.\n\n\n---\n\n## What's Changed\n* fix(composer): stop the model chip overlapping the text on iPhone Duo by @Ssiswent in https://github.com/huami1314/orca-ios/pull/9\n* fix(chat): stop a file-only message showing twice after it is sent by @Ssiswent in https://github.com/huami1314/orca-ios/pull/10\n* fix(chat): stop a long chat scrolling up by itself after it opens by @Ssiswent in https://github.com/huami1314/orca-ios/pull/12\n* feat(home): add a Home Screen usage widget with a refresh button by @Ssiswent in https://github.com/huami1314/orca-ios/pull/15\n\n## New Contributors\n* @Ssiswent made their first contribution in https://github.com/huami1314/orca-ios/pull/9\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.2.0...v0.2.1",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
-          "size": 20966216,
-          "minOSVersion": "26.0"
-        }
-      ],
-      "version": "0.2.1",
-      "versionDate": "2026-12-26T16:23:01Z",
-      "size": 20966216,
-      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
-      "minOSVersion": "26.0"
-    },
-    {
-      "name": "Orchard",
-      "bundleIdentifier": "com.makr.orchard",
-      "developerName": "MakrSas",
-      "subtitle": "Apple Silicon macOS Ventura running inside an iPhone app",
-      "localizedDescription": "Boots a real arm64 macOS Ventura guest on iPhone through Apple's own chain (AVPBooter, iBoot and XNU) on QEMU's apple-vm machine, with the GPU drawn through Metal by reims-vgpu. Requires JIT, a signing tool that adds the increased memory limit, and a macOS VM you make yourself. It is slow — light scenes reach 30–40 fps at best.",
-      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/icon.webp",
-      "screenshots": [
-        "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orchard/images/main.webp"
-      ],
-      "tintColor": "#F0C060",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.2",
-          "date": "2026-09-25T16:12:05Z",
-          "localizedDescription": "Orchard for iPhone 0.2: a faster emulator and a faster Metal path, plus a fix for guests that end up in Recovery.\n\nSetup and settings: [README](https://github.com/MakrSas/orchard-ios#readme).\n\n## Faster\n\nOn an iPhone 15 (A16), light scenes now reach 30–40 frames a second. Dragging a window runs at 10–15 frames a second (in 0.1 it dropped to around 7 once the Dock and menu bar were up).\n\n- **CPU (QEMU TCG)**\n  - The jump cache is bigger and better hashed, and keeps each process's blocks across context switches. Block-lookup misses fell from ~15% to ~3%.\n  - Changing ASID flushes only the user half of the TLB.\n  - The PMU is off, and fewer system-register writes end a translation block or flush the TLB.\n- **Fast pointer authentication** (on by default, in Settings → Machine → Processor). The guest still sees PAC, but no signature is computed. That was 10–15% of the emulator's time. Turn it off if macOS stops booting.\n- **Metal path (reims-vgpu)**\n  - A guest render pass stays on the GPU as one Metal pass, instead of a GPU round trip, a full-frame readback and a re-upload for every draw.\n  - Draw buffers come from a shared ring.\n  - Shader keys hash faster.\n  - Stores write back only the drawn area, with a NEON channel swap straight into guest pages.\n- **Tip:** 960×540 at 30 Hz is the sweet spot. In the guest, Reduce transparency helps dragging windows.\n\n## Fixed\n\n- **Guest stuck in Recovery with no disk.** This was macOS installing an automatic update, which cannot complete on this machine. Turn automatic updates off first thing; the README has the settings and the Terminal commands.\n- **Disk safety.** The disk is flushed when the app goes to the background and on Shut Down, and the log records guest flushes and I/O errors.\n\n## Also since 0.1\n\n- Sound (experimental, Settings → Machine → Sound).\n- A shared folder: Files → Orchard → Shared, mounted in the guest at `http://10.0.2.2:8080`.\n- Internet in the guest works.\n\n## You need\n\n- iOS 16 or later, tested on an iPhone 15 with iOS 27, and a phone with 6 GB of memory or more.\n- A signing tool that adds the increased memory limit capability, and JIT (such as StikDebug).\n- A macOS 13 VM made in UTM on a Mac.\n\nUnofficial, and not affiliated with Apple or ChefKiss. No Apple software is included. Licences: see LICENSE-NOTICE.md.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
-          "size": 18477287,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "0.2",
-      "versionDate": "2026-09-25T16:12:05Z",
-      "size": 18477287,
-      "downloadURL": "https://gh-proxy.com/https://github.com/MakrSas/orchard-ios/releases/download/v0.2/Orchard.ipa",
-      "minOSVersion": "16.0"
     }
   ],
   "news": []
