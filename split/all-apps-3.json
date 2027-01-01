@@ -9,6 +9,64 @@
   "sourceURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/split/all-apps-3.json",
   "apps": [
     {
+      "name": "Opaline",
+      "bundleIdentifier": "com.verback.YTLite",
+      "developerName": "verback2308",
+      "subtitle": "YouTube client for iOS 12+",
+      "localizedDescription": "A lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and up to 1080p playback. No ads, no tracking, no dependencies.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/player.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/channel.webp"
+      ],
+      "tintColor": "#FF0000",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "localizedDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home ([#122](https://github.com/verback2308/Opaline/issues/122)). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another ([#120](https://github.com/verback2308/Opaline/issues/120)). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size ([#131](https://github.com/verback2308/Opaline/issues/131)). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles ([#133](https://github.com/verback2308/Opaline/issues/133)). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left ([#132](https://github.com/verback2308/Opaline/issues/132)). If you speak it and something reads wrong, please open an issue.\n\n**Fixes**\n\n- The picture no longer freezes while the sound plays on ([#111](https://github.com/verback2308/Opaline/issues/111)). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds ([#127](https://github.com/verback2308/Opaline/issues/127)). Playback goes first, and likes and comments load after it.\n- The speed you picked stays after a pause or an interruption ([#126](https://github.com/verback2308/Opaline/issues/126)). It used to drop back to normal.\n- Lists stay where you left them after fullscreen or rotation ([#129](https://github.com/verback2308/Opaline/issues/129)).\n- A channel leaves Subscriptions as soon as you unsubscribe ([#130](https://github.com/verback2308/Opaline/issues/130)).\n- The description opens as text again, not as the word \"...more\" ([#134](https://github.com/verback2308/Opaline/issues/134)).\n- Channel avatars, \"Not interested\" and \"Don't recommend channel\" are back on Home ([#135](https://github.com/verback2308/Opaline/issues/135)).\n- The clock and battery are readable on the launch screen on iOS 12 ([#142](https://github.com/verback2308/Opaline/issues/142)).\n- Subtitles from the previous video no longer show over the next one.\n- A video opened from a link without signing in shows its title, views and date.\n- Comments open wherever you tap the preview. Taps on the comment text itself used to do nothing.\n\n**Also**\n\n- The server that the TV video source relies on kept restarting from December 14 to 17, which made some videos slow to start or fail. That is fixed for every version, so there is nothing to update for it.",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457,
+          "minOSVersion": "12.0"
+        }
+      ],
+      "version": "1.13.0",
+      "versionDate": "2026-12-17T15:44:58Z",
+      "size": 6760457,
+      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+      "minOSVersion": "12.0"
+    },
+    {
+      "name": "Open Screen Sharing",
+      "bundleIdentifier": "io.nekohasekai.screensharing",
+      "developerName": "nekohasekai",
+      "subtitle": "Remote desktop client optimized for Mac screen sharing",
+      "localizedDescription": "Open Screen Sharing is a free and open-source remote desktop client optimized for Mac screen sharing and public networks, while also offering first-class support for standard VNC and RDP.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/OpenScreenSharing/images/session.webp"
+      ],
+      "tintColor": "#39464D",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-26T03:46:00Z",
+          "localizedDescription": "* Make laptop mode optional\n* Fixes and improvements",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+          "size": 12191235,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.1.1",
+      "versionDate": "2026-12-26T03:46:00Z",
+      "size": 12191235,
+      "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+      "minOSVersion": "15.0"
+    },
+    {
       "name": "OpenParsec",
       "bundleIdentifier": "com.aigch.OpenParsec",
       "developerName": "hugeBlack",
@@ -327,18 +385,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.7.2",
-          "date": "2026-12-30T04:15:53Z",
-          "localizedDescription": "## 本次变更（Polaris v0.7.2）\n\n### 新增与升级\n- **软件源支持拖拽排序**：当订阅两个及以上软件源时，点击轮播下方更多菜单中的「调整顺序」，即可在半屏抽屉中按住右侧三横手柄自由拖拽排序；新的排列顺序会自动随本地备份与云端同步持久保存。\n- **「添加软件源」面板精简焕新**：输入框置顶成为第一视觉焦点，输入栏为空时右侧按钮自动显示「粘贴并添加」，键入链接后即刻切换为「添加」；下方推荐公开源取消复选框与多步勾选，改为单点胶囊按钮即可一键添加并解析。\n- **设置页令牌入口合二为一**：合并原有的云端同步与独立进阶令牌入口，统一收拢为「云端同步与 GitHub 令牌」，开启云端同步默认自动复用提额配额；仅需只读提额的用户仍可在抽屉底部折叠区单独配置，既有配置无缝保留。\n- **本地搜索支持英文名拼写容错**：搜索英文应用名时允许单字母拼写误差（如少打或误打一个字母仍可精准找回目标应用），同时保持精确命中与同义词联想优先排序。\n\n### 优化与修复\n- **修复 AltStore 官方公开源并无感迁移旧地址**：修正 AltStore 官方公开源直链地址以解决此前无法解析的问题，升级后会自动将老用户已订阅的旧地址无感迁移至新直链并自动去重，无需手动删源重添。\n- **增强严格软件源刷新兼容性**：部分软件源在强制刷新携带防缓存参数时会返回错误状态，现已支持自动回退纯净地址重试一次，显著提升拉取成功率。\n- **净化外部软件源简介**：自动去除外部软件源简介开头的搬运分类标签前缀，阅读更清爽；同一应用在收藏页合并展示时，优先保留开源库原本的干净简介。\n- **同步原生端自身更新追踪基线**：在 iOS 客户端收藏页中，Polaris 自身应用的更新追踪基线现已与当前真机安装版本严格对齐，与设置页「检查更新」保持完全一致。\n\n\n---\n\n**产物信息**：`polaris-v0.7.2-unsigned.ipa` · 1.94 MB · iOS 16.0+ · SHA-256 `b517cff0739acf01f7c78478ef58b4921fae9daee84c7c6584776db04eae59e4`\n\n<details>\n<summary>签名与安装说明</summary>\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.7.2-unsigned.ipa`（切勿下载 Source code），或通过软件源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore**、**TrollStore**（支持版本）或 **LiveContainer** 直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响核心浏览、离线缓存、转签与软件源管理等全部功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n### 4. 版本与合规说明\n- 最低系统：iOS 16.0 · 文件大小：1.94 MB（2033994 字节）· 线上免签 PWA：[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)\n- 本项目仅索引公开开源项目与外链，不托管安装包本体，不提供签名服务或证书销售；详见仓库 [README](https://github.com/capbeard/polaris#readme)。\n\n</details>",
-          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.7.2/polaris-v0.7.2-unsigned.ipa",
-          "size": 2033994,
+          "version": "0.8.0",
+          "date": "2027-01-01T00:12:16Z",
+          "localizedDescription": "### 中文\n- 聚焦纯 iOS 开源与侧载生态：全面聚焦 iOS 开源应用体验并移除安卓模块；旧版本中若曾保存其他平台偏好或备份，升级后将自动平滑切换至 iOS，不影响已有收藏与软件源。\n- 中英文双语与 6 大场景专题：新增完整英文界面并默认跟随系统语言自动切换；应用页新增中文圈热门、侧载必备、追番漫画、听歌电台、复古主机、极客自建 6 大精选专题。\n- 更新说明端侧翻译与维护状态微标：在支持的 iOS 系统上可一键调用系统本地翻译英文更新日志；卡片新增「已归档」与「超 1 年未更新」客观状态微标，并支持展示最低系统版本要求。\n- 桌面快捷方式与 60px 立体液态玻璃底栏：支持长按主屏幕图标快捷直达常用页面，展开卡片底部支持原生分享；底栏升级为 60px 立体液态玻璃质感。\n- 搜索与稳定性优化：GitHub 直搜支持跨端项目精确命中 .ipa、短词防误命中与无 .ipa 仓库自动折叠；修复收藏页卡死、巨魔商店误判、.tipa 转签、冷启动分享导入与弱网误弹离线提示。\n\n### English\n- Pure iOS open-source & sideload focus: streamlined exclusively for iOS (legacy prefs and backups migrate smoothly to iOS without losing favorites or sources).\n- Full English / Chinese UI & 6 curated collections: follows system language on first launch, with 6 scenario collections (Chinese Community Picks, Sideload Essentials, Anime & Manga, Music & Audio, Retro & Streaming, Self-Hosted & Geek).\n- On-device release-notes translation & activity badges: translate English changelogs locally on supported iOS devices; cards now show Archived / Inactive >1y status badges and minimum iOS requirements.\n- Home-screen shortcuts & 60px liquid-glass dock: long-press app icon shortcuts, native share sheet in expanded cards, and a refined 60px liquid-glass tab bar.\n- Search & stability fixes: cross-platform GitHub .ipa search, sharper short-word matching, non-IPA folding, plus fixes for Favorites freeze, TrollStore detection, .tipa handoff, cold-start share import, and false offline banners.\n\n<details>\n<summary>Artifact & Verification / 产物与校验信息</summary>\n\n- File: polaris-v0.8.0-unsigned.ipa (2,097,589 bytes, iOS 16.0+, unsigned)\n- SHA-256: 8dd1d1591205c747720b842a6514224d23efc2f2d1bcc573bd8aaecaffa703c0\n- Install via SideStore / AltStore / Feather / LCSign / TrollStore / LiveContainer.\n\n</details>",
+          "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.8.0/polaris-v0.8.0-unsigned.ipa",
+          "size": 2097589,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.7.2",
-      "versionDate": "2026-12-30T04:15:53Z",
-      "size": 2033994,
-      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.7.2/polaris-v0.7.2-unsigned.ipa",
+      "version": "0.8.0",
+      "versionDate": "2027-01-01T00:12:16Z",
+      "size": 2097589,
+      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.8.0/polaris-v0.8.0-unsigned.ipa",
       "minOSVersion": "16.0"
     },
     {
@@ -958,6 +1016,37 @@
       "minOSVersion": "26.0"
     },
     {
+      "name": "Swiftlili",
+      "bundleIdentifier": "life.vae.Swiftlili",
+      "developerName": "un1dea",
+      "subtitle": "非官方哔哩哔哩原生客户端",
+      "localizedDescription": "Swiftlili 是一款非官方的哔哩哔哩原生客户端，支持 iPhone、iPad、Apple TV 和 macOS。它使用 SwiftUI、UIKit 与 AVFoundation 构建，并采用液态玻璃风格设计。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/images/iphone-4.webp"
+      ],
+      "tintColor": "#F05090",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.2.5",
+          "date": "2027-01-01T04:56:59Z",
+          "localizedDescription": "非官方第三方哔哩哔哩原生客户端，支持 macOS、iPhone、iPad、Apple TV。\r\n\r\n## BUG 修复\r\n\r\n- 尝试修复部分 Mac 接外接 HDR 显示器时，HDR 视频无法播放\r\n- 首选线路中断或数据不完整时视频无法播放，现在会自动换到其他线路（macOS、iOS、tvOS）\r\n\r\n## 下载\r\n\r\n| 文件 | 平台 | 说明 |\r\n| --- | --- | --- |\r\n| Swiftlili-2.2.5-macOS.dmg | macOS 12+（Apple Silicon / Intel） | ad-hoc 签名，未经公证，首次启动见下方提示 |\r\n| Swiftlili-2.2.5-iOS.ipa | iOS / iPadOS 16+ | 未签名，需要用 AltStore、SideStore、Sideloadly 等工具以你自己的 Apple ID 重签后安装 |\r\n| Swiftlili-2.2.5-tvOS.ipa | tvOS 17+ | 未签名，用 Sideloadly 等工具重签后安装，或用 Xcode 从源码运行 |\r\n\r\n所有安装包均不含任何开发者证书。`SHA256SUMS.txt` 为校验值：\r\n\r\n```\r\na3a0b697613508a04026776591b3d80492c490977a2a0fab79324261aae5537b  Swiftlili-2.2.5-macOS.dmg\r\na0590853dc812e7bdd6a93577992db1734f607c7c720ad7d5290b7fdd4afc127  Swiftlili-2.2.5-iOS.ipa\r\n2ffd3bea03e77d23b53e8b96ecfd44332d26dcdfe16988c4bd16becf0ffe4e32  Swiftlili-2.2.5-tvOS.ipa\r\n```\r\n\r\n### macOS 首次启动被阻止\r\n\r\n前往 **系统设置 → 隐私与安全性 → 仍要打开**，或执行：\r\n\r\n```\r\nsudo xattr -rd com.apple.quarantine /Applications/Swiftlili.app\r\n```\r\n\r\n请仅对从本项目官方 Releases 下载的安装包执行上述命令。使用免费 Apple ID 重签的应用有效期为 7 天。\r\n\r\n本项目与哔哩哔哩（bilibili）无关，仅供学习与交流。",
+          "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.5/Swiftlili-2.2.5-iOS.ipa",
+          "size": 10991395,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.2.5",
+      "versionDate": "2027-01-01T04:56:59Z",
+      "size": 10991395,
+      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.5/Swiftlili-2.2.5-iOS.ipa",
+      "minOSVersion": "16.0"
+    },
+    {
       "name": "Swipt",
       "bundleIdentifier": "io.nekohasekai.swipt",
       "developerName": "nekohasekai",
@@ -1017,6 +1106,36 @@
       "size": 36249723,
       "downloadURL": "https://github.com/ndgthuan/tdrive/releases/download/v3.1.9/TDrive-v3.1.9-ios-unsigned.ipa",
       "minOSVersion": "16.0"
+    },
+    {
+      "name": "Tether",
+      "bundleIdentifier": "com.vsvirskyi.phoneshare",
+      "developerName": "Viktor Svirsky",
+      "subtitle": "Hotspot traffic that leaves as the iPhone's own",
+      "localizedDescription": "Tether runs a WireGuard server on your iPhone's Personal Hotspot. Your laptop (Windows, Mac or Linux), Android phone, iPad or travel router connects to it with a WireGuard client, and Tether makes every connection again from the iPhone, so the traffic counts as the phone's own. Setup and caveats: https://github.com/viktor-svirsky/tether#readme. Questions: https://discord.gg/c9DVf9bjSE",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/images/add-device.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/images/settings.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Tether/images/sharing.webp"
+      ],
+      "tintColor": "#e04020",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.19.0",
+          "date": "2027-01-01T01:45:46Z",
+          "localizedDescription": "Not signed with any identity. Sign it with SideStore, AltStore, Feather or your own certificate, see the [install guide](https://github.com/viktor-svirsky/tether/blob/main/docs/GUIDE.md#install).\n\nUsing SideStore or AltStore? [Add the source in one tap](https://viktor-svirsky.github.io/tether/add/) and get every update there.\n\n- Send traffic over cellular while sharing on Wi-Fi (#507)\n- One data limit for all devices together (#512)\n- Tether doesn't run full screen on the iPhone Duo (#513)\n- Fixed: Tether freezes in the background when the audio output goes away (#522)\n\nSHA-256 of Tether.ipa: `930ff6a9cdc2d2fdc85dcc4a97f61e309a705fc6cebcdc35d642d8152c786308`\n\nCheck it was built here, from this release's commit: `gh attestation verify Tether.ipa -R viktor-svirsky/tether --signer-workflow viktor-svirsky/tether/.github/workflows/release.yml`",
+          "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.19.0/Tether.ipa",
+          "size": 7313453,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "version": "1.19.0",
+      "versionDate": "2027-01-01T01:45:46Z",
+      "size": 7313453,
+      "downloadURL": "https://github.com/viktor-svirsky/tether/releases/download/v1.19.0/Tether.ipa",
+      "minOSVersion": "26.0"
     },
     {
       "name": "TiebaPure",
@@ -1185,19 +1304,19 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.21.0",
-          "buildVersion": "260",
-          "date": "2026-12-22T12:14:47Z",
-          "localizedDescription": "## v1.21.0\n\n### 修复\n\n- 阅读时网络短暂中断，停在原页也能自动重试加载图片（#301）。\n- 浏览大型本地收藏夹时，后台更新封面不再让列表突然跳回顶部（#296）。\n- 修复切换封面或离开页面后，缩略图加载失败仍可能被误报为应用异常的问题。\n\n### 新增\n\n- 图片加载失败时，可点击单张图片重试，也可用阅读器顶栏的刷新按钮批量重试（#301）。\n- 漫画详情页新增「跨源搜索」，可以用书名在其他漫画源查找作品，也能修改关键词后再搜（#295）。\n- 单源搜索支持跨页多选，可把多页选中的漫画一起加入本地收藏夹。搜索结果和本地收藏都支持区间选择（#163、#283）。\n- WebDAV 漫画归档支持按文件名搜索和拖动滚动条快速定位，切换筛选时保留已勾选的文件（#279、#280）。\n- 漫画源可在自己的设置里提供工具页，展示账号、签到日历或线路测速结果（#222）。\n- 支持漫画源在评论中只遮住剧透文字。点击可逐处揭开，复制时未揭开的内容仍会被遮住（#300）。\n- 应用新增韩语，可跟随系统或在「设置 → 应用 → 语言」切换。官网和 README 也提供韩文版。\n\n### 改进\n\n- 优先加载正在阅读的图片，复用同一站点的连接，减少重复连接的等待。预加载默认 4 张、最多 20 张，可按漫画源或单本漫画调整（#301、#309）。\n- 「漫画源」页可直接管理排序，搜索首页、结果页和聚合搜索都沿用所选顺序（#297）。\n- 「上次阅读」按所在分组显示进度，不再把连载和单行本的章数加在一起（#285）。\n- 网络收藏可点击整行添加或移除漫画（#281）。\n- 从应用打开官网鸣谢名单时，页面跟随应用语言。官网可查看隐私政策和 Windows 代码签名政策。\n- Windows 安装程序和主程序显示一致的完整版本号。\n\n### Windows 安装提示\n\n本版 Windows 安装程序和主程序仍未签名。请从项目官网或 GitHub Releases 下载。\n\n## Windows\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
-          "size": 22276471,
+          "version": "1.22.0",
+          "buildVersion": "261",
+          "date": "2026-12-31T16:01:29Z",
+          "localizedDescription": "<!-- VeneraNext: release greeting\n## v1.22.0 -->\n# 以此版本作别 2026，祝各位新的一年万事顺遂。\n# Signing off 2026 with this release. Wishing you smooth sailing into 2027.\n\n### 新增\n\n- 本地漫画支持外挂字幕（实验），默认关闭。在「设置 → 阅读器 → 外挂漫画字幕（实验）」开启后，可从阅读器顶栏载入本章的 ACBF 字幕、切换译文，或用原文和译文跨章搜索对白。\n- 历史记录可切换为画廊，单独设置列数，也可多选漫画加入本地收藏夹（#325）。\n- 漫画源可以给评论中的单张图片或 GIF 加上剧透遮罩，点击揭开后才加载图片（#305）。\n- 可在阅读页顶栏的「设置」中单独关闭当前漫画源的图片自动重试。关闭后，仍可点「重试」或用顶栏刷新补图（#301）。\n\n### 字幕制作\n\n阅读器可离线显示已有字幕，不会自动识字或翻译。项目仓库另提供 Windows 桌面制作工具，可在本地识字和校对，也可自行配置外部翻译服务。\n\n### 修复\n\n- 修复阅读时因连接中断或服务器迟迟不响应而长时间白屏的问题。重试时优先加载当前屏幕上的图片，并显示排队和重试进度。\n- 修复部分 Android TV 设备按一次返回会连续关闭两层弹窗的问题。查看本页对白时，按返回先回到字幕面板，再回到阅读器。\n- 竖向连续和瀑布流模式下，保存、分享和收藏优先选中屏幕中央的图片（#335）。\n- 减少滚动阅读时收藏图标闪烁、页码反复出现的问题（#337）。\n- 修复操作提示和归档文件名挡住滚轮或手指滑动的问题（#336）。\n- 修复 Linux 桌面版在部分 Wayland/X11 环境下窗口外围出现黑色边框的问题（#333）。\n- 修复漫画封面上的阅读进度、收藏和更新标签在不同字号下边缘错位的问题（#343）。\n- 从首页、探索或分类切回大型本地收藏夹时，列表会恢复原来的位置。收藏没有变化时，不再整页重新加载（#317）。\n- 搜索结果页确认筛选后才重新搜索。切换漫画源时使用输入框里最新的关键词，不再带入原源自动添加的语言条件。返回可恢复原来的结果和筛选状态（#324）。\n- 调整搜索源顺序后，首页「漫画源」卡片与「已安装」列表的顺序保持一致（#297）。\n- 修复部分漫画源无法从网页中读取链接和文字的问题。\n- 更新包下载失败时，保留最初的错误原因，方便排查。\n\n## Windows\n\n本版 Windows 主程序和安装器未签名。请从本页下载，可在附件列表核对 SHA-256。\n\nThe Windows app and installer are unsigned for this release. Download them here and check the SHA-256 digests under Assets.\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa",
+          "size": 22421966,
           "minOSVersion": "14.0"
         }
       ],
-      "version": "1.21.0",
-      "versionDate": "2026-12-22T12:14:47Z",
-      "size": 22276471,
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+      "version": "1.22.0",
+      "versionDate": "2026-12-31T16:01:29Z",
+      "size": 22421966,
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa",
       "minOSVersion": "14.0"
     },
     {
@@ -1408,127 +1527,6 @@
       "size": 7318542,
       "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.30/WrapPin-Standard-1.0.30-build123-unsigned.ipa",
       "minOSVersion": "18.0"
-    },
-    {
-      "name": "YouProEXTRA",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "developerName": "alibusut",
-      "subtitle": "YouTube mod with customizable tweaks",
-      "localizedDescription": "YouPro mod of YouTube for iOS. Includes no ads, background playback, downloads, iSponsorBlock, PiP, and a host of customizable tweaks.",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/list.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/YouProEXTRA/images/play.webp"
-      ],
-      "tintColor": "#F02030",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "21.51.1",
-          "buildVersion": "21.51.1",
-          "date": "2026-12-21T19:25:11Z",
-          "localizedDescription": "### Latest Release, ENJOY!!\r\n> [!NOTE]\r\n> - 📺Full 4KHDR support.\r\n> - 📦Downloads working partially. depending on hardware codecs. \r\n> - 🫧 Liquid Glass and iPhone Duo support.\r\n> \r\n> - - -\r\n> #### Extra Tweaks:\r\n> - `YouPip` `YTUHD` `YTweaks` `YouSpeed` `YouMute` `YouLoop` `YTABConfig` `YouQuality` `YouChooseQuality`  `YouGetCaption` `YTLowContrastMode` \r\n> -  `Return-YouTube-Dislikes` `DontEatMyContent` `Open in YouTube (Safari Extension)`\r\n\r\n> [!WARNING]\r\n> - 21.34.3+ builds require iOS 17+ now.\r\n> - Live videos do not work.",
-          "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.51.1_1.3.4.ipa",
-          "size": 139324719,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "version": "21.51.1",
-      "versionDate": "2026-12-21T19:25:11Z",
-      "size": 139324719,
-      "downloadURL": "https://github.com/mrdrvt99/YouProEXTRA/releases/download/youproextra-ipa3/YouProExtra_21.51.1_1.3.4.ipa",
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "ZFeed",
-      "bundleIdentifier": "com.mcxen.ZFeed",
-      "developerName": "mcxen",
-      "subtitle": "轻量、纯净的多源 RSS 阅读器",
-      "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
-      ],
-      "tintColor": "#F97316",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "0.0.5",
-          "date": "2026-12-16T04:31:00Z",
-          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at ed4783888172c4a58f9d89042e692b91c5b8ba4e -->\r\n\r\n\r\n\r\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.4...v0.0.5",
-          "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa",
-          "size": 16383437,
-          "minOSVersion": "16.4"
-        }
-      ],
-      "version": "0.0.5",
-      "versionDate": "2026-12-16T04:31:00Z",
-      "size": 16383437,
-      "downloadURL": "https://github.com/mcxen/ZFeed/releases/download/v0.0.5/zfeed-v0.0.5-unsigned.ipa",
-      "minOSVersion": "16.4"
-    },
-    {
-      "name": "ZhihuMinusMinus",
-      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
-      "developerName": "huamurui",
-      "subtitle": "轻量、纯净的第三方知乎客户端",
-      "localizedDescription": "基于 React Native (Expo) 构建的轻量级第三方知乎客户端，无广告，支持多账号切换、游客模式、全局主题色自定义与深色模式，可查看热榜、推荐、回答、文章、想法与评论区，并支持从 GitHub Releases 自动更新。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/hot.webp"
-      ],
-      "tintColor": "#0084FF",
-      "category": "social",
-      "versions": [
-        {
-          "version": "0.10.3",
-          "date": "2026-12-16T15:01:43Z",
-          "localizedDescription": "✨ 新增\r\n\r\n- 设置中新增「知乎网页版」，支持在应用内浏览知乎，并拦截外部应用跳转。\r\n\r\n🔧 优化与修复\r\n\r\n- 优化 iOS 底部导航栏交互，回滚时自动展开，避免横向翻页误触发。\r\n- 补充 iOS 点击首页标签刷新时的触感反馈。\r\n- 优化回答预览加载失败时的错误提示，方便排查代理及去广告规则导致的问题。\r\n- 修复话题「精华」和「等待回答」列表加载异常。\r\n- 修复 Android 打开知乎网页版时可能出现的闪退。\r\n- 更新部分依赖及 README，补充更多界面截图。\r\n- 正文图片加载失败后自动重试一次，仍然失败时可点击占位图重新加载。\r\n\r\n❤️ 感谢贡献\r\n\r\n感谢 @hhh2210、@NobetaSena 的贡献！\r\n\r\n完整更新记录：v0.10.2...v0.10.3\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.2...v0.10.3",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
-          "size": 15361147,
-          "minOSVersion": "15.1"
-        }
-      ],
-      "version": "0.10.3",
-      "versionDate": "2026-12-16T15:01:43Z",
-      "size": 15361147,
-      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
-      "minOSVersion": "15.1"
-    },
-    {
-      "name": "小浣熊阅读",
-      "bundleIdentifier": "com.epiboly.legado",
-      "developerName": "Aminark",
-      "subtitle": "搜书快一点，读书舒服一点",
-      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
-      ],
-      "tintColor": "#315C50",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.1.30",
-          "buildVersion": "45",
-          "date": "2026-12-28T02:06:07Z",
-          "localizedDescription": "小浣熊阅读 0.1.30（构建 45），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复部分书源在搜索时触发的闪退。书源较多时限制并发，降低内存占用。（#58）\n- 修复部分文件提供器中无法选择 `.legadobackup` 备份的问题。选中后先校验并显示预览，确认后再合并书库。（#59）\n- 测试书源时可以离开页面，重启后可继续未完成的任务。支持按结果分组，同章比对可标记疑似错章、缺节和重复内容。\n- 「文件管理」支持将本地书或已缓存的网络书导出为 TXT 或 EPUB。可选择章节，导出前可预览缺章、缺图和疑似推广段落。\n- 长按书架上的网络文字书可打开离线副本。可在「其他设置」中开启追更后自动缓存新章，默认仅在 Wi-Fi 下下载。\n- 多人朗读会结合对白前后的动作判断说话者。离线朗读新增多种可选语音包。切换 EPUB 原排版和文字朗读时，结合上下文定位阅读进度。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 `SHA256SUMS` 校验文件。本版尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
-          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.30/legado-ios-v0.1.30-build45-unsigned.ipa",
-          "size": 33691930,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "version": "0.1.30",
-      "versionDate": "2026-12-28T02:06:07Z",
-      "size": 33691930,
-      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.30/legado-ios-v0.1.30-build45-unsigned.ipa",
-      "minOSVersion": "15.0"
     }
   ],
   "news": []
