@@ -424,16 +424,16 @@
       "versions": [
         {
           "version": "3.8.19",
-          "date": "2027-01-01T10:50:31Z",
-          "localizedDescription": "- 升级到 LiveContainer 3.8.19，恢复官方横排列表，可按名称、安装时间或最近启动排序。美化版在设置中选择「列表」使用官方横排，切回「网格」恢复主题主页。\n- 修复旧版自定义排序在拖动后可能被覆盖的问题，保留 Tweaks 和 Add-ons 独立加载、多任务横屏及悬浮切换。\n- 内置 StikDebug 升级至 3.4.0，更新离线 DDI。重新进入 SideStore 时尝试恢复缺失的远程配对协议设置。\n- 增加账号保护，已有登录数据时停用一键配置，登录失败时避免主动退出已有账号。\n\n**登录提醒**  本版未合并 PR #35，未确认解决 SideStore 新登录报错 -20970。已登录用户请勿退出账号。登录和续签尚未经过真机验证。",
+          "date": "2027-01-01T23:24:54Z",
+          "localizedDescription": "- 修复登录问题，SideStore 接入 iLoader 登录方式。首次登录后，会话保存在设备钥匙串中，重新打开时自动验证并尝试恢复。\r\n- 修复登录后再次进入 SideStore 可能闪退的问题。手动和后台续签会等待登录恢复完成，减少启动时刷新失败的情况。\r\n- 日常续签优先只更新描述文件，兼容时无需重新安装整个应用。签名不兼容时自动回退到整包重签。\r\n- 改进开发证书复用。遇到证书数量上限（7460）时会再次检查可用证书，仍需释放名额时可在前台选择并确认。后台不会自动撤销证书。\r\n\r\n**升级提示**　请选用原来的版本覆盖安装。首次切换到 iLoader 可能需要重新登录。撤销证书会影响使用它的其他应用和设备，不确定用途时请取消。",
           "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.19-Ultimate.ipa",
-          "size": 86769042,
+          "size": 91025605,
           "minOSVersion": "15.0"
         }
       ],
       "version": "3.8.19",
-      "versionDate": "2027-01-01T10:50:31Z",
-      "size": 86769042,
+      "versionDate": "2027-01-01T23:24:54Z",
+      "size": 91025605,
       "downloadURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/master/mirrors/LiveContainer-Ultimate/LiveContainer-SideStore-3.8.19-Ultimate.ipa",
       "minOSVersion": "15.0"
     },
@@ -613,13 +613,13 @@
     {
       "appID": "com.kdt.livecontainer",
       "title": "LiveContainer-Ultimate 3.8.19 · 01 Jan 2027",
-      "identifier": "LiveContainer-Ultimate-release-v3.8.19.1-ultimate",
+      "identifier": "LiveContainer-Ultimate-release-v3.8.19.9-ultimate",
       "caption": "LiveContainer-Ultimate 3.8.19 is available.",
-      "date": "2027-01-01T10:50:31Z",
+      "date": "2027-01-01T23:24:54Z",
       "tintColor": "#0050FF",
       "imageURL": "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/LiveContainer-Ultimate/images/news.png",
       "notify": true,
-      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.19.1-ultimate"
+      "url": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.19.9-ultimate"
     },
     {
       "appID": "com.pxx917144686.App",
