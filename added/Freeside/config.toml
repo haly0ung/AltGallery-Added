@@ -1,0 +1,38 @@
+# altgen config for the Freeside AltStore source.
+# NOTE: small-source-only, lives in added/ (not apps/).
+# Release IPA UNSIGNED (no embedded.mobileprovision, no _CodeSignature).
+# Bundle ID com.freeside.app, internal 1.0.2 (build 16), min iOS 26.0
+# verified against v1.0.2 IPA 2027-01-02 (8,600,553 bytes).
+
+[github]
+repo = "enzoreael/freeside"
+
+[source]
+name = "Freeside"
+subtitle = "Freeside AltStore source by AltGallery & AltGen"
+description = "Auto-updated AltStore source for Freeside"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Freeside/icon.png"
+website = "https://github.com/enzoreael/freeside"
+tint_color = "#0A84FF"
+
+[app]
+name = "Freeside"
+bundle_identifier = "com.freeside.app"
+developer_name = "enzoreael"
+subtitle = "机端 IPA 签名安装"
+description = "Freeside — 基于 lara-f2 / lara-nonce 的机端 IPA 签名安装工具，支持 iOS 27.0.1–27.2.1（A12+）。默认复用现有描述文件安装，无 3 应用和 10 个 App ID 上限，也不用 7 天续签；重启后点一下重新开启。安装前可改名、改包名、换图标、注入 dylib/deb 插件。安装包未签名，需要用自己的证书签名。仅供个人学习交流。"
+icon_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Freeside/icon.png"
+tint_color = "#0A84FF"
+min_os_version = "26.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = 'Freeside\.ipa$'
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/haly0ung/AltGallery-Added/refs/heads/master/added/Freeside/images/news.png"
+
+[output]
+path = "apps.json"
